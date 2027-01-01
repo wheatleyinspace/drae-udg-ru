@@ -1,0 +1,316 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:54\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e03_029_000/e03_029_000.po\n"
+"X-Crowdin-File-ID: 1799\n"
+
+#. …ッ！
+msgctxt "0001 | KOMARU NAEGI"
+msgid "...Ah!"
+msgstr ""
+
+#. あいつらには親子の絆すら通用しないのよ。
+#. 説得とか…そんな甘っちょろい次元の話じゃないわよ。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Those brats don't even care about family. Things\n"
+"like persuasion... It will never work."
+msgstr ""
+
+#. そうだ！　あいつらは人間じゃねー！
+#. 悪魔の子供なんだ！
+msgctxt "0003 | ADULT O"
+msgid "That's right! They're not human, they're demons!"
+msgstr ""
+
+#. それに…どっちにしろ親子の絆を使おうにも
+#. 無理ってモンだ。
+msgctxt "0004 | HAIJI TOUWA"
+msgid "And not just that, even if we tried to use\n"
+"family to persuade them, it's not possible."
+msgstr ""
+
+#. ここで生き残ってる連中には、
+#. 最初からガキなんていねーからな。
+msgctxt "0005 | HAIJI TOUWA"
+msgid "The survivors here don't have any\n"
+"children anyway."
+msgstr ""
+
+#. …え？
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "...Huh?"
+msgstr ""
+
+#. ま、待って…子供がいないってここの全員が？
+#. これだけ…大人がいるのに？
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "W-Wait, you mean everyone here doesn't have\n"
+"any kids? But there's so many adults here!"
+msgstr ""
+
+#. もちろん、偶然じゃねーだろうな。
+#. あいつらはガキのいるオトナを優先的に殺してるんだ。
+msgctxt "0008 | HAIJI TOUWA"
+msgid "It's probably not a coincidence. Those kids are\n"
+"focusing on parents first."
+msgstr ""
+
+#. な、なんで…？
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Wh-Why?"
+msgstr ""
+
+#. さぁな…自分を生んで育てた存在が憎いんじゃねーか？
+#. まったく狂ってやがるぜ…
+msgctxt "0010 | HAIJI TOUWA"
+msgid "Who knows...? They have a deep-seeded hatred of\n"
+"the ones who raised them. It's messed up."
+msgstr ""
+
+#. とにかく、そんな狂った連中の説得なんて無理だ。
+#. オレは絶対に反対だぞ。
+msgctxt "0011 | HAIJI TOUWA"
+msgid "...It's impossible to persuade a group like\n"
+"that. I'm completely against the idea."
+msgstr ""
+
+#. でも…戦うのも無理で説得も無理なら、
+#. これからどうするつもりなの？
+msgctxt "0012 | SHIROKUMA"
+msgid "But, if fighting is impossible, and persuasion\n"
+"is impossible... What are you going to do?"
+msgstr ""
+
+#. だから言ってんだろ…
+#. しばらく、ここでチャンスを窺うのが得策だってよ。
+msgctxt "0013 | HAIJI TOUWA"
+msgid "Didn't I already say it? The best plan is to\n"
+"just wait for a while for a good opportunity."
+msgstr ""
+
+#. で…その<CLT 03>『しばらく』<CLT>っていつ？
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "And exactly how long is this <CLT 03>\"for a while\"<CLT>?"
+msgstr ""
+
+#. そ、それはまだわかんねーけど…
+#. とにかく…今は耐え忍ぶ時なんだよ。
+msgctxt "0015 | HAIJI TOUWA"
+msgid "I-I don't know. But now's the time to\n"
+"toughen up and endure it."
+msgstr ""
+
+#. <CLT 03>『チャンスを窺う』<CLT>だの<CLT 03>『耐え忍ぶ時』<CLT>だの…
+#. 何もしない事をそれっぽく言い換えてるだけじゃない。
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "You say <CLT 03>\"wait\"<CLT> and <CLT 03>\"endure\"<CLT>... You're just\n"
+"repeating the fact you're not gonna do anything."
+msgstr ""
+
+#. …部外者のお前に何がわかるんだ。
+msgctxt "0017 | HAIJI TOUWA"
+msgid "...You're an outsider. How could you\n"
+"possibly understand?"
+msgstr ""
+
+#. オレは…このレジスタンスのリーダーなんだ。
+#. ここのみんなの事を考えなきゃなんねーんだよ。
+msgctxt "0018 | HAIJI TOUWA"
+msgid "I am...the leader of this Resistance. I have to\n"
+"think about the lives of *everyone* here."
+msgstr ""
+
+#. 何がレジスタンスのリーダーよ…
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "What \"resistance\"?"
+msgstr ""
+
+#. あ、あんたみたいなヘッポコギブスには、
+#. レジスターのバーコードリーダーだって荷が重いわよ。
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "A useless l-leader like you... You're even more\n"
+"of a burden than this chick!"
+msgstr ""
+
+#. …なんだと？
+msgctxt "0021 | HAIJI TOUWA"
+msgid "What did you say?"
+msgstr ""
+
+#. ちょ、ちょっと！　２人とも！
+msgctxt "0022 | SHIROKUMA"
+msgid "H-Hey! You two!"
+msgstr ""
+
+#. 回りの事も考えねーで、好き勝手言いたい放題か…
+#. オメーはガキと一緒だな。
+msgctxt "0023 | HAIJI TOUWA"
+msgid "You don't think about others and just say whatever\n"
+"you want... You're no different than those kids."
+msgstr ""
+
+#. ガキは…あんたの方じゃない。
+#. グチグチ愚痴垂れるだけで…何にもしないで…
+msgctxt "0024 | TOUKO FUKAWA"
+msgid "You're the one who's a child. Complaining,\n"
+"not even doing anything..."
+msgstr ""
+
+#. オレのやり方が間違ってるって言うなら勝手に出てけ…
+#. 誰も止めやしねーよ。
+msgctxt "0025 | HAIJI TOUWA"
+msgid "If you don't like the way I lead, then you can\n"
+"*leave*. No one is going to stop you."
+msgstr ""
+
+#. 言われなくたって出てくけど…
+#. 間違ってるのは…絶対にあんたの方よ…！
+msgctxt "0026 | TOUKO FUKAWA"
+msgid "You don't have to tell me twice, I'm leaving.\n"
+"But I know you're wrong."
+msgstr ""
+
+#. 行くわよ…おまる。
+msgctxt "0027 | TOUKO FUKAWA"
+msgid "Let's go...Omaru."
+msgstr ""
+
+#. ………………
+msgctxt "0028 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. …間違ってるのは腐川さんの方だよ。
+msgctxt "0029 | KOMARU NAEGI"
+msgid "You're the one who's wrong, Toko."
+msgstr ""
+
+#. …は？
+msgctxt "0030 | TOUKO FUKAWA"
+msgid "...Huh?"
+msgstr ""
+
+#. あ、あんた…何言ってんのよ！？
+msgctxt "0031 | TOUKO FUKAWA"
+msgid "Wh-What are you saying!?"
+msgstr ""
+
+#. 腐川さんは…わかってないよ…
+#. 弱い人達の気持ちが…全然わかってない。
+msgctxt "0032 | KOMARU NAEGI"
+msgid "You...don't understand... You don't understand\n"
+"the feelings of the weak at all..."
+msgstr ""
+
+#. あ、あたしは…弱い事を責めてるんじゃなくて…
+#. それに甘えて…何もしようとしない事を言ってんのよ…
+msgctxt "0033 | TOUKO FUKAWA"
+msgid "I-I'm not blaming them for being weak, I'm\n"
+"blaming them for using it as an excuse!"
+msgstr ""
+
+#. それが、わかってないって言ってんだよ！
+msgctxt "0034 | KOMARU NAEGI"
+msgid "That's exactly my point!"
+msgstr ""
+
+#. 何かをしようにも自信が持てないんだよ！
+#. 自分が弱い事は、自分自身が１番よく知ってるから！
+msgctxt "0035 | KOMARU NAEGI"
+msgid "The reason they don't do anything is because\n"
+"they can't build confidence! I would know!"
+msgstr ""
+
+#. 腐川さんは、希望ヶ峰学園とか未来機関とか、
+#. そんな所に選ばれる、強くて才能ある人だから…
+msgctxt "0036 | KOMARU NAEGI"
+msgid "You're someone strong, with talent, chosen\n"
+"for Hope's Peak Academy and Future Foundation..."
+msgstr ""
+
+#. わたし達みたいな弱い人間の気持ちが
+#. わかんないんだよっ！
+msgctxt "0037 | KOMARU NAEGI"
+msgid "You don't know how people like me feel! You don't\n"
+"know what it's like!"
+msgstr ""
+
+#. …弱い人間の気持ちがわからない？
+#. …選ばれた人間？
+msgctxt "0038 | TOUKO FUKAWA"
+msgid "...I don't understand what it's like to be weak?\n"
+"You think I'm \"chosen\"?"
+msgstr ""
+
+#. ふざけんじゃないわよぉ！
+msgctxt "0039 | TOUKO FUKAWA"
+msgid "You must be kidding."
+msgstr ""
+
+#. あたしの…どこが強いのよ！
+#. こんな劣等感の塊みたいな…あたしがっ！
+msgctxt "0040 | TOUKO FUKAWA"
+msgid "What's so great about me, huh? I'm a w-walking\n"
+"inferiority complex!"
+msgstr ""
+
+#. あたしだって自信なんてないわよ！
+#. ずっとずっと…今だってないわよ！
+msgctxt "0041 | TOUKO FUKAWA"
+msgid "I don't have confidence! I never have!"
+msgstr ""
+
+#. けど、そんな言い訳して何が変わるの！？
+#. 何も変わんないわよっ！
+msgctxt "0042 | TOUKO FUKAWA"
+msgid "But what's going to change if I just keep\n"
+"saying that? Using that as an excuse every day!?"
+msgstr ""
+
+#. あ、あたしは…あのコロシアイでそれを知ったから、
+#. だから…必死になんとかしなきゃって思って…
+msgctxt "0043 | TOUKO FUKAWA"
+msgid "I-I learned that...from the killing. I suffered\n"
+"for it, but I did something about it."
+msgstr ""
+
+#. そ、それを<CLT 03>『選ばれた人間』<CLT>って一言で片付けるなんて
+#. そんなの絶対に許さないわよっ！
+msgctxt "0044 | TOUKO FUKAWA"
+msgid "So for you to say that I was just <CLT 03>\"chosen,\"<CLT> like\n"
+"I had nothing to do with it... I won't allow it."
+msgstr ""
+
+#. ………………
+msgctxt "0045 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. ちょっと待って！　ケンカはダメだって！
+msgctxt "0046 | SHIROKUMA"
+msgid "Please, wait guys! Ooh, fighting is a big no no!"
+msgstr ""
+
+#. た、大変だッ！　モノクマが襲ってきたぞーーッ！！
+msgctxt "0047 | ADULT Q"
+msgid "E-Emergency! Monokumas are attacking us!"
+msgstr ""
+
+#. …えっ！？
+msgctxt "0048 | KOMARU NAEGI"
+msgid "Huh!?"
+msgstr ""
+
