@@ -1,0 +1,82 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:52\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e02_051_000/e02_051_000.po\n"
+"X-Crowdin-File-ID: 1669\n"
+
+#. 大人がこんなにたくさん…！
+msgctxt "0001 | KOMARU NAEGI"
+msgid "So many adults here!"
+msgstr ""
+
+#. 地下に…こんな場所があったとはね。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "I never expected there'd be an underground\n"
+"base like this..."
+msgstr ""
+
+#. ここは、街が作られた当時からある古い貯水庫なんだ。
+#. もちろん、コドモ達もここの事は知らないよ。
+msgctxt "0003 | SHIROKUMA"
+msgid "It's an old warehouse where they used to store\n"
+"water tanks. The kids don't know about it!"
+msgstr ""
+
+#. …あのコンテナとかはどうしたの？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "...Um, what's with those trailers?"
+msgstr ""
+
+#. ボクが運んできたんだ。
+#. みんなが暮らしやすいようにね。
+msgctxt "0005 | SHIROKUMA"
+msgid "I brought them here to make it a little\n"
+"easier for everyone to live."
+msgstr ""
+
+#. えへへ、意外と力持ちでしょう。
+#. こう見えても、モノクマと同じ性能だからね。
+msgctxt "0006 | SHIROKUMA"
+msgid "Ehehe, aren't I strong? I might not look like it,\n"
+"but I'm built the same way as a Monokuma."
+msgstr ""
+
+#. だから…こう見えてって…
+#. 明らかにモノクマじゃないの。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "\"Might not look like it\"? You look *exactly*\n"
+"like a Monokuma..."
+msgstr ""
+
+#. せっかくだから、みんなと話してみなって。
+#. ボクとの話はその後でいいからさ。
+msgctxt "0008 | SHIROKUMA"
+msgid "Since you're here, you might as well talk to\n"
+"everyone! You can talk to me after."
+msgstr ""
+
+#. まったく…勝手なヤツね…
+#. こっちは別に話したくなんてないわよ…
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "You one-sided idiot... It's not like I want\n"
+"to talk to them..."
+msgstr ""
+
+#. ………………
+msgctxt "0010 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
