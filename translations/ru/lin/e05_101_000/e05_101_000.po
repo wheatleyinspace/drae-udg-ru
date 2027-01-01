@@ -1,0 +1,254 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:56\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e05_101_000/e05_101_000.po\n"
+"X-Crowdin-File-ID: 2043\n"
+
+#. わたしは…今は押さない方がいいと思う。
+#. 少なくとも…今は。
+msgctxt "0001 | KOMARU NAEGI"
+msgid "I...don't think it's a good idea to break it...\n"
+"At least...not right now..."
+msgstr ""
+
+#. そ、そうです…それでいいんですよ。
+msgctxt "0002 | KOTOKO UTSUGI"
+msgid "Th-That's right... Good..."
+msgstr ""
+
+#. ありがとうね、お姉ちゃん！
+#. モナカの大事なコントローラーを壊さないでくれて！
+msgctxt "0003 | MONACA"
+msgid "Thank you, Big Sis! Thank you so much for not\n"
+"breaking Monaca's special controller!"
+msgstr ""
+
+#. あんた…どっちなのよっ！
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Jeez, which side are you on!?"
+msgstr ""
+
+#. だってー、キャストが揃う前にエンドロールなんて、
+#. 可哀想でしょ？
+msgctxt "0005 | MONACA"
+msgid "It would be such a bummer if the end credits\n"
+"started rolling before all the cast was here..."
+msgstr ""
+
+#. …キャスト？
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Cast...?"
+msgstr ""
+
+#. んーと…多分もうすぐじゃないかな？
+#. きっと今頃エクスカリバー号の廊下を走ってて…
+msgctxt "0007 | MONACA"
+msgid "Hm... He'll be here soon. Probably running\n"
+"down the hallway right now..."
+msgstr ""
+
+#. ほら、あの扉に手を…っ！
+msgctxt "0008 | MONACA"
+msgid "See! His hand's on the door!"
+msgstr ""
+
+#. 見つけたぞ…モナカ。
+msgctxt "0009 | HAIJI TOUWA"
+msgid "Found you... Monaca."
+msgstr ""
+
+#. ほらねー、モナカの勘がぴったり的中ー！
+#. さすがは兄妹！　わかっちゃうんだなー！
+msgctxt "0010 | MONACA"
+msgid "Seee! Just like Monaca said! Bullseye! We do\n"
+"have a sibling connection after all."
+msgstr ""
+
+#. あ、あんた…なんでここに…？
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "Y-You... Why are you here?"
+msgstr ""
+
+#. ………………
+msgctxt "0012 | HAIJI TOUWA"
+msgid "..."
+msgstr ""
+
+#. お兄ちゃん、モナカを助けに来てくれたんでしょ？
+msgctxt "0013 | MONACA"
+msgid "Big Brother came to saaave Monaca, right?"
+msgstr ""
+
+#. ねぇ、酷いんだよ…
+#. みんなして、モナカを虐めるんだよ？
+msgctxt "0014 | MONACA"
+msgid "They're being so mean! Everybody's\n"
+"bullying Monaca!"
+msgstr ""
+
+#. コドモにもオトナにも虐められて…
+#. モナカ可哀想でしょ？
+msgctxt "0015 | MONACA"
+msgid "Monaca's getting picked on by the kids\n"
+"*and* the adults... Isn't that awful?"
+msgstr ""
+
+#. だから、お兄ちゃーん！
+#. モナカを助けてよぉ！
+msgctxt "0016 | MONACA"
+msgid "Big Brother, save Monaca!"
+msgstr ""
+
+#. ………………
+msgctxt "0017 | HAIJI TOUWA"
+msgid "..."
+msgstr ""
+
+#. まさか…あんた本当に…
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "Don't tell me that's what you're\n"
+"actually here for..."
+msgstr ""
+
+#. あはははははははははははははははははははははっ！
+msgctxt "0019 | HAIJI TOUWA"
+msgid "Ahahahahahahaha!"
+msgstr ""
+
+#. バカ言ってんじゃねーよ！
+#. 誰がお前なんかを助けるかッ！
+msgctxt "0020 | HAIJI TOUWA"
+msgid "Don't be an idiot! Who the hell's\n"
+"gonna save you!?"
+msgstr ""
+
+#. お、お兄ちゃん…？
+msgctxt "0021 | MONACA"
+msgid "B-Big Brother..."
+msgstr ""
+
+#. やめろッ！　お前なんか妹じゃねー！
+msgctxt "0022 | HAIJI TOUWA"
+msgid "Stop calling me that! You're not my sister!"
+msgstr ""
+
+#. 親父の子だから仕方なく家に置いてやってただけだ！
+#. 家族なんて思った事は１度もねーんだよ！
+msgctxt "0023 | HAIJI TOUWA"
+msgid "You're just the old man's mistake... I didn't\n"
+"want you around! I never thought of you as family!"
+msgstr ""
+
+#. なんで…そんな酷い事言うの…？
+#. モナカ…まだ子供なのに…
+msgctxt "0024 | MONACA"
+msgid "Why...? Why are you being so mean...?\n"
+"Monaca's just a child..."
+msgstr ""
+
+#. 黙れ！　毛も生え揃ってねぇガキが
+#. 好き勝手やってきたツケが回ってきたんだ！
+msgctxt "0025 | HAIJI TOUWA"
+msgid "You're no child! You're a brat who never learned\n"
+"her place and now it's biting you in the ass!"
+msgstr ""
+
+#. モナカ、お前はもう終わりだ！
+#. オレが終わらせてやるッ！
+msgctxt "0026 | HAIJI TOUWA"
+msgid "It's over, Monaca. I'm finishing this now."
+msgstr ""
+
+#. やめてよ…お兄ちゃん…
+#. こ、怖いよぉ…
+msgctxt "0027 | MONACA"
+msgid "Please, stop Big Brother... I'm scared..."
+msgstr ""
+
+#. あ、あの…灰慈さん…
+msgctxt "0028 | KOMARU NAEGI"
+msgid "U-Um, Mister Haiji..."
+msgstr ""
+
+#. それが…モノクマを操ってるコントローラーか。
+msgctxt "0029 | HAIJI TOUWA"
+msgid "So that's...the controller for the Monokumas..."
+msgstr ""
+
+#. …えっ？
+msgctxt "0030 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. 何やってんだ…さっさとそいつを壊して、
+#. この悪夢を終わらせろ…！
+msgctxt "0031 | HAIJI TOUWA"
+msgid "What're you doing? Hurry up and destroy it!\n"
+"End this nightmare already!"
+msgstr ""
+
+#. やめてよ…そのコントローラーを壊したら、
+#. 今までモナカがやって来た事が無意味になっちゃう…
+msgctxt "0032 | MONACA"
+msgid "Please stop! If you destroy that controller,\n"
+"all of Monaca's hard work will be wasted..."
+msgstr ""
+
+#. そうしたら<CLT 03>“２代目江ノ島盾子”<CLT>になれなくなって…
+#. 世界を…絶望に染め上げられなくなっちゃうよぉ！
+msgctxt "0033 | MONACA"
+msgid "I won't be able to create <CLT 03>The Successor<CLT>...\n"
+"I won't be able to inflict despair on the world!"
+msgstr ""
+
+#. どこまで…狂ってやがんだ。
+msgctxt "0034 | HAIJI TOUWA"
+msgid "How crazy are you...?"
+msgstr ""
+
+#. さっさとしろッ！　そいつをぶっ壊すんだ！
+msgctxt "0035 | HAIJI TOUWA"
+msgid "Now hurry! Hurry and destroy it!"
+msgstr ""
+
+#. わ、わかってるけど…でも…
+msgctxt "0036 | KOMARU NAEGI"
+msgid "I-I know, but..."
+msgstr ""
+
+#. お姉さん、壊したらダメです！
+#. これはきっと…オトナ達の罠なんです！
+msgctxt "0037 | KOTOKO UTSUGI"
+msgid "Don't! You can't destroy it, this is\n"
+"some kind of trap!"
+msgstr ""
+
+#. 壊せッ！　壊すんだ、苗木こまるっ！
+msgctxt "0038 | HAIJI TOUWA"
+msgid "Destroy it! Destroy it, Komaru!"
+msgstr ""
+
+#. な、何よこれ…
+#. 何が…どうなってるの…？
+msgctxt "0039 | TOUKO FUKAWA"
+msgid "Wh-What...? What's going on...?"
+msgstr ""
+
+#. ………………
+msgctxt "0040 | MONACA"
+msgid "..."
+msgstr ""
+
