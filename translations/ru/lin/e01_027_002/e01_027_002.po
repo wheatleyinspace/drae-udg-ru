@@ -1,0 +1,133 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:51\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e01_027_002/e01_027_002.po\n"
+"X-Crowdin-File-ID: 1523\n"
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>It's time for a tutorial!<CLT>"
+msgstr ""
+
+#. <CLT 06>ここでは戦いを有利に進める為のプチ必需品、<CLT>
+#. <CLT 06>スキルについてご紹介させていただきます。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "<CLT 06>I'd like to introduce some small necessities-<CLT> \n"
+"<CLT 06>skills that'll turn the battle in your favor.<CLT>"
+msgstr ""
+
+#. <CLT 06>まずは、<CLT><CLT 03>ＯＰＴＩＯＮＳボタン<CLT><CLT 06>でメニュー画面を表示し、<CLT>
+#. <CLT 03>Ｌ２／Ｒ２ボタン<CLT><CLT 06>でスキル画面に切り替えましょう。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 06>First, bring up the menu with<CLT> <CLT 03>OPTIONS button<CLT>\n"
+"<CLT 06>and switch to the skills screen with<CLT> <CLT 03>L2/R2 buttons<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>まずは、<CLT><CLT 03>ＳＴＡＲＴボタン<CLT><CLT 06>でメニュー画面を表示し、<CLT>
+#. <CLT 03>ＬＴ／ＲＴボタン<CLT><CLT 06>でスキル画面に切り替えましょう。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "<CLT 06>First, bring up the menu with<CLT> <CLT 03>START button<CLT>\n"
+"<CLT 06>and switch to the skill screen with<CLT> <CLT 03>LT/RT button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>まずは、<CLT><CLT 03>Escキー<CLT><CLT 06>でメニュー画面を表示し、<CLT>
+#. <CLT 03>Ｚキー／Ｘキー<CLT><CLT 06>でスキル画面に切り替えましょう。<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "<CLT 06>First, bring up the menu with<CLT> <CLT 03>Esc Key<CLT>\n"
+"<CLT 06>and switch to the skill screen with<CLT> <CLT 03>Z Key/X Key<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>方向キー<CLT><CLT 06>でスキルの選択を、<CLT>
+#. <CLT 03>○ボタン<CLT><CLT 06>でスキルの着脱を行う事ができます。@@@<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "<CLT 06>Choose skills using the<CLT> <CLT 03>directional buttons<CLT>\n"
+"<CLT 06>and attach / detach with the<CLT> <CLT 03>○ button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>方向キー<CLT><CLT 06>でスキルの選択を、<CLT>
+#. <CLT 03>○ボタン<CLT><CLT 06>でスキルの着脱を行う事ができます。<CLT>
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "<CLT 06>Choose skills using the<CLT> <CLT 03>directional buttons<CLT>\n"
+"<CLT 06>and attach / detach with the<CLT> <CLT 03>× button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>方向パッド<CLT><CLT 06>でスキルの選択を、<CLT>
+#. <CLT 03>Ａボタン<CLT><CLT 06>でスキルの着脱を行う事ができます。<CLT>
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "<CLT 06>Choose skills using the<CLT> <CLT 03>directional buttons<CLT>\n"
+"<CLT 06>and attach / detach with the<CLT> <CLT 03>Ａ button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>Ａ、Ｓ、Ｗ、Ｄキー<CLT><CLT 06>でスキルの選択を、<CLT>
+#. <CLT 03>Ｅキー<CLT><CLT 06>でスキルの着脱を行う事ができます。<CLT>
+msgctxt "0009 | EMPTY SPEAKER"
+msgid "<CLT 06>Choose skills using the<CLT> <CLT 03>A,S,W,D Key<CLT>\n"
+"<CLT 06>and attach / detach with the <CLT> <CLT 03>E Key<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>ななな、なんと！　あなた様は現時点ですでに、<CLT>
+#. <CLT 06>スキルを１つお持ちいただいているようです！<CLT>
+msgctxt "0010 | EMPTY SPEAKER"
+msgid "<CLT 06>S-S-Surprise! It appears you already have<CLT>\n"
+"<CLT 06>one skill! Hooray!<CLT>"
+msgstr ""
+
+#. <CLT 06>こちらのスキルを装着しますと、<CLT>
+#. <CLT 06>ターゲットを自動的にロックできるようになります。<CLT>
+msgctxt "0011 | EMPTY SPEAKER"
+msgid "<CLT 06>If you attach this skill, you'll be able to<CLT>\n"
+"<CLT 06>automatically lock on to the target.<CLT>"
+msgstr ""
+
+#. <CLT 06>スキルは街中に配置された参考書を獲得する事で、<CLT>
+#. <CLT 06>身につけることができます。<CLT>
+msgctxt "0012 | EMPTY SPEAKER"
+msgid "<CLT 06>By finding reference books around<CLT>\n"
+"<CLT 06>town, you can get new skills.<CLT>"
+msgstr ""
+
+#. <CLT 06>装着を忘れずに、戦いを有利に進めましょう。<CLT>
+msgctxt "0013 | EMPTY SPEAKER"
+msgid "<CLT 06>Don't forget to attach them to turn the<CLT>\n"
+"<CLT 06>tides of war!<CLT>"
+msgstr ""
+
+#. <CLT 06>ちなみに、スキルの装着には、<CLT>
+#. <CLT 03>スキルポイント<CLT><CLT 06>が必要となりますが…<CLT>
+msgctxt "0014 | EMPTY SPEAKER"
+msgid "<CLT 06>By the way, attaching skills would require<CLT> \n"
+"<CLT 03>skill points<CLT><CLT 06>...<CLT>"
+msgstr ""
+
+#. <CLT 06>このスキルポイントは、<CLT>
+#. <CLT 06>こまるが<CLT><CLT 03>レベルアップ<CLT><CLT 06>すると増えていきます。<CLT>
+msgctxt "0015 | EMPTY SPEAKER"
+msgid "<CLT 06>Skill points increase when Komaru<CLT>\n"
+"<CLT 03>levels up<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>…ありがちですね。<CLT>
+msgctxt "0016 | EMPTY SPEAKER"
+msgid "<CLT 06>Pretty standard stuff.<CLT>"
+msgstr ""
+
+#. <CLT 06>さぁ、いっぱいモノクマを倒して、<CLT>
+#. <CLT 06>どんどんレベルアップしましょう！<CLT>
+msgctxt "0017 | EMPTY SPEAKER"
+msgid "<CLT 06>Now then, defeat a lot of Monokumas<CLT>\n"
+"<CLT 06>and level up quick!<CLT>"
+msgstr ""
+
