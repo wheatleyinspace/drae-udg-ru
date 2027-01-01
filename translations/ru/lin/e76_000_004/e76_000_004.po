@@ -1,0 +1,297 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:01\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e76_000_004/e76_000_004.po\n"
+"X-Crowdin-File-ID: 2483\n"
+
+#. さぁ、撃って！　撃つんだ、こまるちゃん！
+msgctxt "0001 | SHIROKUMA"
+msgid "C'mon, shoot me! Shoot me, Komaru!"
+msgstr ""
+
+#. こまるちゃん、腐川さん！
+#. お願いだよ、みんなを守って！
+msgctxt "0002 | SHIROKUMA"
+msgid "Komaru, Toko! Please, save everyone!"
+msgstr ""
+
+#. わかってる…今度こそ頑張るっ！
+msgctxt "0003 | KOMARU NAEGI"
+msgid "I know... I'm going to do my best this time!"
+msgstr ""
+
+#. こまるちゃん、腐川さん…
+#. 後は任せたよ。
+msgctxt "0004 | SHIROKUMA"
+msgid "Komaru, Toko... I leave the rest to you."
+msgstr ""
+
+#. ………………
+msgctxt "0005 | SHIROKUMA"
+msgid "..."
+msgstr ""
+
+#. さぁ、撃って！　撃つんだ、こまるちゃん！
+msgctxt "0006 | SHIROKUMA"
+msgid "C'mon, shoot me! Shoot me, Komaru!"
+msgstr ""
+
+#. うぅ…うぅぅうううう…！
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Ugh... Ugh!"
+msgstr ""
+
+#. 葉隠さんに『殺すリスト』を渡そうか？
+msgctxt "0008 | SYSTEM/CHOICE"
+msgid "Should I hand over the \"Hit List\" to \n"
+"Miss Hagakure?"
+msgstr ""
+
+#. 渡す
+msgctxt "0009 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. 渡さない
+msgctxt "0010 | SYSTEM/CHOICE"
+msgid "Don't Hand Over"
+msgstr ""
+
+#. “タカアキックス”を渡します
+msgctxt "0011 | SYSTEM/CHOICE"
+msgid "Hand Over \"Takaakix\""
+msgstr ""
+
+#. 渡す
+msgctxt "0012 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “ゴンタケルス”を渡します
+msgctxt "0013 | SYSTEM/CHOICE"
+msgid "Hand Over \"Gontakerus\""
+msgstr ""
+
+#. 渡す
+msgctxt "0014 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “カノンドス”を渡します
+msgctxt "0015 | SYSTEM/CHOICE"
+msgid "Hand Over \"Kanondosu\""
+msgstr ""
+
+#. 渡す
+msgctxt "0016 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “ユータックス”を渡します
+msgctxt "0017 | SYSTEM/CHOICE"
+msgid "Hand Over \"Yutax\""
+msgstr ""
+
+#. 渡す
+msgctxt "0018 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “ヒロノザウルス”を渡します
+msgctxt "0019 | SYSTEM/CHOICE"
+msgid "Hand Over \"Hironosaurus\""
+msgstr ""
+
+#. 渡す
+msgctxt "0020 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “アヤカネゴン”を渡します
+msgctxt "0021 | SYSTEM/CHOICE"
+msgid "Hand Over \"Ayakanegon\""
+msgstr ""
+
+#. 渡す
+msgctxt "0022 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “タイチンチン”を渡します
+msgctxt "0023 | SYSTEM/CHOICE"
+msgid "Hand Over \"Taichinchin\""
+msgstr ""
+
+#. 渡す
+msgctxt "0024 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “タイチンチン”を渡します
+msgctxt "0025 | SYSTEM/CHOICE"
+msgid "Hand Over \"Taichinchin\""
+msgstr ""
+
+#. 渡す
+msgctxt "0026 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “ネコネコマル”を渡します
+msgctxt "0027 | SYSTEM/CHOICE"
+msgid "Hand Over \"Nekonekomaru\""
+msgstr ""
+
+#. 渡す
+msgctxt "0028 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “マダフジルス”を渡します
+msgctxt "0029 | SYSTEM/CHOICE"
+msgid "Hand Over \"Madafujirus\""
+msgstr ""
+
+#. 渡す
+msgctxt "0030 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “キモシツジックス”を渡します
+msgctxt "0031 | SYSTEM/CHOICE"
+msgid "Hand Over \"Gross Butlerix\""
+msgstr ""
+
+#. 渡す
+msgctxt "0032 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “ドンコマル”を渡します
+msgctxt "0033 | SYSTEM/CHOICE"
+msgid "Hand Over \"Slowpokemaru\""
+msgstr ""
+
+#. 渡す
+msgctxt "0034 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “ギリヒトティン”を渡します
+msgctxt "0035 | SYSTEM/CHOICE"
+msgid "Hand Over \"Kirihitotein\""
+msgstr ""
+
+#. 渡す
+msgctxt "0036 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “ケンイチロウックス”を渡します
+msgctxt "0037 | SYSTEM/CHOICE"
+msgid "Hand Over \"Kenshirox\""
+msgstr ""
+
+#. 渡す
+msgctxt "0038 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “カメコックス”を渡します
+msgctxt "0039 | SYSTEM/CHOICE"
+msgid "Hand Over \"Kamekox\""
+msgstr ""
+
+#. 渡す
+msgctxt "0040 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. た、助けてくれーッ！
+msgctxt "0041 | ADULT"
+msgid "H-Help meee!"
+msgstr ""
+
+#. 嫌だーッ！　死にたくないー！
+msgctxt "0042 | ADULT"
+msgid "No! Stop! I don't want to die!"
+msgstr ""
+
+#. 嫌っ…やめてーーーーッ！
+msgctxt "0043 | ADULT"
+msgid "No! Please stop!"
+msgstr ""
+
+#. お願い！　助けてっ！
+msgctxt "0044 | ADULT"
+msgid "Please, save me!"
+msgstr ""
+
+#. ゆ、許して…なんでもするから…っ！
+msgctxt "0045 | ADULT"
+msgid "F-Forgive me, I'll do anything!"
+msgstr ""
+
+#. このモノクマ…あたし達が入って来た入り口とは
+#. 別の所から湧いているみたいね…
+msgctxt "0046 | TOUKO FUKAWA"
+msgid "These Monokumas... They're not coming\n"
+"in from where we did..."
+msgstr ""
+
+#. 少し…敵の勢いが弱まってきたよ…！
+msgctxt "0047 | KOMARU NAEGI"
+msgid "Their force is getting smaller!"
+msgstr ""
+
+#. もうひと踏ん張りだよ！
+msgctxt "0048 | SHIROKUMA"
+msgid "Just a little bit more umph!"
+msgstr ""
+
+#. えっ？　し、死んじゃったの…？
+msgctxt "0049 | KOMARU NAEGI"
+msgid "Huh? A-Are they...dead?"
+msgstr ""
+
+#. あっちはもう…手遅れみたいね…
+msgctxt "0050 | TOUKO FUKAWA"
+msgid "Looks like...it's too late for some of them."
+msgstr ""
+
+#. …そんなっ！
+msgctxt "0051 | KOMARU NAEGI"
+msgid "No..."
+msgstr ""
+
+#. 助けてあげられなくて…ごめんなさいっ。
+msgctxt "0052 | KOMARU NAEGI"
+msgid "I'm sorry...I couldn't save you..."
+msgstr ""
+
+#. 血を見るのは嫌だけど…人が死ぬ瞬間はもっと嫌ね。
+msgctxt "0053 | TOUKO FUKAWA"
+msgid "I'm afraid of blood, but...I dislike watching\n"
+"people die even more."
+msgstr ""
+
+#. こまるちゃん、そっちじゃないよ！
+#. 早く！　時間がないんだ！
+msgctxt "0054 | SHIROKUMA"
+msgid "Komaru, not that way!\n"
+"Hurry! There's no time!"
+msgstr ""
+
