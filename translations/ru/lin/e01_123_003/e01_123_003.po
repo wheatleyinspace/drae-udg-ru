@@ -1,0 +1,56 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:52\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e01_123_003/e01_123_003.po\n"
+"X-Crowdin-File-ID: 1609\n"
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>Tutorial time!<CLT>"
+msgstr ""
+
+#. <CLT 06>先ほど手に入れられました<CLT><CLT 03>『カンサツ』<CLT><CLT 06>の、<CLT>
+#. <CLT 06>もう１つの活用方法をご紹介させていだだきます。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "<CLT 06>Allow me to introduce another way to use<CLT> \n"
+"<CLT 03>Detect<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>こちらの謎のキラキラを見つけましたら、<CLT>
+#. <CLT 03>『カンサツ』<CLT><CLT 06>の光を照射し続けて下さいませ。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 06>If you find this mysterious sparkle, try using<CLT>\n"
+"<CLT 03>Detect<CLT> <CLT 06>continuously on it.<CLT>"
+msgstr ""
+
+#. <CLT 06>ステキなアイツに会えるはずでございます。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "<CLT 06>Then, you get to see your favorite li'l kids!<CLT>"
+msgstr ""
+
+#. <CLT 06>こちらのキラキラは、<CLT>
+#. <CLT 06>各章に５つずつ隠されております。<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "<CLT 06>There are 5 sparkles hidden in each chapter.<CLT>"
+msgstr ""
+
+#. <CLT 06>シャレシャレなあなた様のご趣味に合えば、<CLT>
+#. <CLT 06>収集してみるのも一興かもしれません…<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "<CLT 06>It would be super fun to try to collect them<CLT>\n"
+"<CLT 06>all, right? All the cool kids are doing it.<CLT>"
+msgstr ""
+
