@@ -1,0 +1,181 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:55\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e04_135_001/e04_135_001.po\n"
+"X-Crowdin-File-ID: 1891\n"
+
+#. あの…そろそろ教えて貰えません？
+#. ここに何があるんですか？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Um... Isn't it about time you tell us\n"
+"what you're hiding here?"
+msgstr ""
+
+#. だから、何度も言ってんだろ。
+#. オレ達にとっての<CLT 03>“最後の希望”<CLT>だってよ。
+msgctxt "0002 | HAIJI TOUWA"
+msgid "I've told you already. It's our <CLT 03>last hope<CLT>."
+msgstr ""
+
+#. そいつはこの工場の最深部にあるんだが…
+#. ただ、ちょっと問題があってな。
+msgctxt "0003 | HAIJI TOUWA"
+msgid "And it's deep inside this factory. However,\n"
+"we do have a bit of a problem."
+msgstr ""
+
+#. それが…オレがここに来るのを
+#. 渋ってた理由でもあるんだが…
+msgctxt "0004 | HAIJI TOUWA"
+msgid "It's the reason I was hesitant to come\n"
+"here in the first place."
+msgstr ""
+
+#. な、なんなのよ…？　さっさと言いなさいよ。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Wh-What? Just say it."
+msgstr ""
+
+#. この秘密工場は、侵入者を排除する為に、
+#. モノクマに警備されているんだ…
+msgctxt "0006 | HAIJI TOUWA"
+msgid "...In order to deter intruders and thieves, our\n"
+"family uses Monokumas to guard the area..."
+msgstr ""
+
+#. …モノクマに！？
+msgctxt "0007 | KOMARU NAEGI"
+msgid "...Monokumas!?"
+msgstr ""
+
+#. しかも、その警備のモノクマを管理している管理室とは
+#. 暴動が始まって以来、音信不通だ…
+msgctxt "0008 | HAIJI TOUWA"
+msgid "Ever since the riot, we haven't been able\n"
+"to contact the office that controls them."
+msgstr ""
+
+#. おそらく、ここのモノクマ共も、
+#. 暴動の影響で制御がぶっ壊れちまってるんだろーな。
+msgctxt "0009 | HAIJI TOUWA"
+msgid "To what I can guess, the Monokumas here had\n"
+"their control functions broken."
+msgstr ""
+
+#. たとえオレでも、
+#. 見境なく襲って来るはずだぞ…
+msgctxt "0010 | HAIJI TOUWA"
+msgid "I bet they would even attack *me*, like\n"
+"I was any other adult."
+msgstr ""
+
+#. ちょ、ちょっと待ちなさいって！
+#. 色々…お、おかしいわよ！
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "Okay, j-just wait! Slow down a sec!"
+msgstr ""
+
+#. そもそも、どうしてモノクマが警備してんのよ！
+#. あれは…ガキ共が連れて来たんじゃないの！？
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "Why are the Monokumas here in the first place!?\n"
+"Didn't the kids bring them?"
+msgstr ""
+
+#. ま、そういう反応だよな…
+msgctxt "0013 | HAIJI TOUWA"
+msgid "Yeah, I expected this reaction..."
+msgstr ""
+
+#. けど、その理由もここを進んでいけばわかる。
+#. 後は自分の目で確認してみてくれ。
+msgctxt "0014 | HAIJI TOUWA"
+msgid "But you'll know the answer to that question\n"
+"as well once we're through here."
+msgstr ""
+
+#. あ、あんた…さっきから怪し過ぎよ…！
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Y-You... You're being awfully suspicious..."
+msgstr ""
+
+#. だろうな…自分でもそう思うくらいだ。
+msgctxt "0016 | HAIJI TOUWA"
+msgid "Yeah, probably. I even think so myself."
+msgstr ""
+
+#. けど…今はオレを信じてくれ。
+msgctxt "0017 | HAIJI TOUWA"
+msgid "But for now...will you please trust me?"
+msgstr ""
+
+#. 頼む、ここを突破できるのはお前らしかいねーんだ。
+#. お前らの力を貸してくれ！
+msgctxt "0018 | HAIJI TOUWA"
+msgid "I'm begging you, you two are the only ones who\n"
+"can make it through here. You have to help!"
+msgstr ""
+
+#. オレなんかには、ここのモノクマの警備網は破れねー。
+#. けど、もう諦めたくねーんだよ。
+msgctxt "0019 | HAIJI TOUWA"
+msgid "There's no way I can do it alone, but I'm not\n"
+"just going to abandon the hope that's in here."
+msgstr ""
+
+#. オレはお前らの言葉で気付いたんだ。
+#. 諦めずに立ち向かわなきゃなんねーってな。
+msgctxt "0020 | HAIJI TOUWA"
+msgid "I took your words to heart... That I need\n"
+"to fight back, no giving up."
+msgstr ""
+
+#. 灰慈さん…
+msgctxt "0021 | KOMARU NAEGI"
+msgid "Haiji..."
+msgstr ""
+
+#. 腐川さん…とりあえず行ってみない？
+#. もうここまで来ちゃったんだしさ…
+msgctxt "0022 | KOMARU NAEGI"
+msgid "Toko, why don't we just try going there for now?\n"
+"I mean, we've gone this far already..."
+msgstr ""
+
+#. ………………
+msgctxt "0023 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. 途中で信用できなくなったら…
+#. あんたを置いてソッコーで帰るからね。
+msgctxt "0024 | TOUKO FUKAWA"
+msgid "If he does anything I don't like along the way...\n"
+"I'm turning around and leaving."
+msgstr ""
+
+#. あぁ、それで構わねーさ。
+msgctxt "0025 | HAIJI TOUWA"
+msgid "That sounds fair to me."
+msgstr ""
+
+#. <CLT 03>“奥の手”<CLT>はこの工場の最深部だ…
+#. まずは下の階に行くエレベーターに乗るぞ。
+msgctxt "0026 | HAIJI TOUWA"
+msgid "The <CLT 03>trump card<CLT> is deep inside this factory. We\n"
+"need to take the elevator to the bottom floor."
+msgstr ""
+
