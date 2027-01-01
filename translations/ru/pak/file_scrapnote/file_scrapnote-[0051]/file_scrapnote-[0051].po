@@ -1,0 +1,80 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:04\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0051]/file_scrapnote-[0051].po\n"
+"X-Crowdin-File-ID: 2753\n"
+
+#. 昔話じゃなーい
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Not A Fairy Tale"
+msgstr ""
+
+#. 母親に捨てられて、
+#. 顔も見た事のないお父さんの所に預けられるだなんて、
+#. まさか自分がこんな目に遭うだなんて、
+#. 思ってもみなかったにゃー。
+#. これが昔話だったら、
+#. 主人公はどこぞのイケてる王子様と結ばれる所だけど、
+#. でも知ってるよーん。
+#. 現実は現実でしかなくて、昔話じゃなーい。
+#. ため息しか出なーい。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "I never expected my mother would abandon me\n"
+"to my father, someone I never met before. I\n"
+"never thought something like that could happen\n"
+"to me, meow. If this were a fairy tale, the main\n"
+"character would tie the knot with a prince from\n"
+"somewhere. But I knooow this is reality. Not\n"
+"some silly old tale. The only thing I can do\n"
+"is siiigh..."
+msgstr ""
+
+#. 勝手にやって勝手に産みくさって、
+#. その上勝手に捨てるって、あははのはー。
+#. どんだけ人格者なのー？
+#. 素敵すぎるにも程があるよー。
+#. あ、そうそう。素敵と言えば、
+#. 新しい家族のみんなもなのじゃー。
+#. 部外者である私への態度が露骨しゅぎー。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "Selfishly do their business, selfishly give\n"
+"birth, and then to top it off, selfishly abandon.\n"
+"Hehehe. Such pathetic characters. How splendid.\n"
+"Ah, right, right. Speaking of splendid, all of\n"
+"my new family is so splendid, too! The attitude\n"
+"they have towards me, the outsider, is faaar\n"
+"tooo obviooous."
+msgstr ""
+
+#. 私が冗談を言うと凍る空気。
+#. 私が笑うとお前は笑うなよって顔。
+#. ほんとヤバいステキすぎー！
+#. きゃきゃきゃきゃーんっ！
+#. ステキすぎて死にたくなっちゃうーっ！
+#. なんつってー。
+#. 　
+#. いや、ほんと…なんつってー、だよー。
+#. 冗談だったらどれだけいいかー。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "When I say a joke, the room freezes. When I smile,\n"
+"they make a face that says \"you don't deserve\n"
+"to laugh.\" They're sooo amazing! It's sooo\n"
+"splendid! Kya kya kya kyaaan! So splendid that\n"
+"I wanna die!\n\n"
+"Juuust kidding!\n\n"
+"No seriously, I was kidding. Just a joke."
+msgstr ""
+
