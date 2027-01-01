@@ -1,0 +1,43 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:56\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e05_091_000/e05_091_000.po\n"
+"X-Crowdin-File-ID: 2027\n"
+
+#. このどれかが正解って事は…確率は３分の１だね。
+msgctxt "0001 | KOMARU NAEGI"
+msgid "If one of these doors is correct... We have\n"
+"a one in three chance of getting it right."
+msgstr ""
+
+#. 確率に頼ってないで…ちゃんと考えなさいよ。
+#. ほら、頭を叩いて手掛かりを思い出すのよ。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "D-Don't rely on probability! Think about it!\n"
+"Smack your head and remember!"
+msgstr ""
+
+#. 叩いたら…逆に忘れちゃいそうだよ。
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Hitting my head might make me *forget*..."
+msgstr ""
+
+#. あっ、そうだ…！
+#. <CLT 03>“アレ”<CLT>が手掛かりになるのかも！
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Right! <CLT 03>That<CLT> might be a clue!"
+msgstr ""
+
