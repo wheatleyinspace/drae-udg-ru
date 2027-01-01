@@ -1,0 +1,76 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:03\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0001]/file_scrapnote-[0001].po\n"
+"X-Crowdin-File-ID: 2653\n"
+
+#. モノクマに脚を潰された
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Monokuma crushed my leg."
+msgstr ""
+
+#. もう１歩も歩ける気がしない。
+#. いや、気じゃない。本当に歩けない。
+#. モノクマに足をやられちまった。
+#. それなのに…
+#. まだモノクマはその辺をウヨウヨしてやがる。
+#. 俺は死ぬんだろう。
+#. あのロボットに殺されるんだろう…
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "I don't think I can take another step. I know\n"
+"I can't take another step. I can't walk.\n"
+"Monokuma destroyed my leg and I can't move.\n"
+"They're still around here, looking for me. I'm\n"
+"probably going to die. They're going to find\n"
+"me and kill me."
+msgstr ""
+
+#. いや、やめよう。
+#. そんなことを考えてもしょうがない。
+#. 何か前向きな事を考えよう。
+#. もしも生きて帰れたら、
+#. 家族と一緒にどこか水辺に行きたい。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "But I can't keep thinking about that kind of\n"
+"thing. I have to think happy thoughts now.\n\n"
+"If I make it home alive, I want to go to\n"
+"the beach with my family."
+msgstr ""
+
+#. キラキラ眩しい水面とまっちろい娘の肌を、
+#. 嫁と一緒に見守るんだ。
+#. 水辺で転んだ娘が泣きながら俺の所に寄ってきて、
+#. しょうがないなぁ、なんて言ってワンピースから
+#. 水を絞ってやって…
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "I want to see the sparkling water again. I want\n"
+"to sit on the sand with my wife and watch\n"
+"our beautiful daughter play.\n"
+"And if she trips and falls, and gets a scrape,\n"
+"I want to say, \"There there, it's okay, sweetie.\""
+msgstr ""
+
+#. …ダメだ。
+#. 数分後には死んでいるだろうって時に、
+#. 未来の事なんかを考えるべきじゃない。
+#. 死にたくないのに死ぬしかないのが…１番きつい。
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "No, I can't. I can't think about the future. I'm\n"
+"just going to die in a few minutes. I don't\n"
+"want to die. But I know I will. \n\n"
+"This is the worst feeling I have ever felt."
+msgstr ""
+
