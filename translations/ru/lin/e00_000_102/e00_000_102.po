@@ -1,0 +1,443 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:50\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e00_000_102/e00_000_102.po\n"
+"X-Crowdin-File-ID: 1445\n"
+
+#. 驚いたぞ…
+#. まさか、お前がここまでやるとはな…
+msgctxt "0001 | BYAKUYA TOGAMI"
+msgid "What a surprise... I never expected you to\n"
+"be this good..."
+msgstr ""
+
+#. いいか、お前は一生俺の傍にいろ！
+#. 離れる事は許さんぞ、これは命令だ！
+msgctxt "0002 | BYAKUYA TOGAMI"
+msgid "Listen up! Stay by my side, and I'll protect you\n"
+"for the rest of your life! That's an order!"
+msgstr ""
+
+#. お前は犬で、俺がご主人様だ。
+#. お前に拒否権なんてないんだよ。
+msgctxt "0003 | BYAKUYA TOGAMI"
+msgid "You are the dog, and I am the master! You\n"
+"have no right to decline."
+msgstr ""
+
+#. スキル『採集家』獲得
+msgctxt "0004 | BYAKUYA TOGAMI"
+msgid "Obtained skill \"Gatherer.\""
+msgstr ""
+
+#. モノクマメダル５００枚獲得
+msgctxt "0005 | BYAKUYA TOGAMI"
+msgid "Obtained 500 Monocoins."
+msgstr ""
+
+#. よく頑張ったな…
+#. とりあえず褒めておいてやるよ。
+msgctxt "0006 | BYAKUYA TOGAMI"
+msgid "You did well... I guess you've earned some\n"
+"praise, for now."
+msgstr ""
+
+#. 特別に、これからも俺の側にいる事を、
+#. 許可してやろう…
+msgctxt "0007 | BYAKUYA TOGAMI"
+msgid "From here on... I'll allow you to stay by my side."
+msgstr ""
+
+#. モノクマメダル３００枚獲得
+msgctxt "0008 | BYAKUYA TOGAMI"
+msgid "Obtained 300 Monocoins."
+msgstr ""
+
+#. まぁ、豚の割には良くやった方だが…
+#. それにしても不思議だな。
+msgctxt "0009 | BYAKUYA TOGAMI"
+msgid "Well, you did fine for a pig I guess. But\n"
+"it is a little strange..."
+msgstr ""
+
+#. …お前はなぜ生きているんだ？
+#. 自己嫌悪で死にたくならないのか？
+msgctxt "0010 | BYAKUYA TOGAMI"
+msgid "Why haven't you killed yourself yet, pig?\n"
+"Don't you just want to die from embarrassment?"
+msgstr ""
+
+#. モノクマメダル１００枚獲得
+msgctxt "0011 | BYAKUYA TOGAMI"
+msgid "Obtained 100 Monocoins."
+msgstr ""
+
+#. この汚物めが…！
+#. 全身をアルコールで洗って出直してこい…！
+msgctxt "0012 | BYAKUYA TOGAMI"
+msgid "Filth! Take a bath in some bleach before you\n"
+"dare approach me again!"
+msgstr ""
+
+#. モノクマメダル５０枚獲得
+msgctxt "0013 | BYAKUYA TOGAMI"
+msgid "Obtained 50 Monocoins."
+msgstr ""
+
+#. 素晴らしい、想定以上の働きだ。
+msgctxt "0014 | BYAKUYA TOGAMI"
+msgid "Amazing. Far beyond even my expectations..."
+msgstr ""
+
+#. よし、決めたぞ。
+#. 俺はお前と共に十神家を復興させる。
+msgctxt "0015 | BYAKUYA TOGAMI"
+msgid "Alright, I've decided. I will restore the\n"
+"glorious Togami family with you."
+msgstr ""
+
+#. まずは薬指のサイズを教えろ。
+#. 少しは見られる指にしてやるよ。
+msgctxt "0016 | BYAKUYA TOGAMI"
+msgid "But first, tell me... What is the size of your\n"
+"ring finger? A ring would look good on you..."
+msgstr ""
+
+#. スキル『注目の肉体』獲得
+msgctxt "0017 | BYAKUYA TOGAMI"
+msgid "Obtained skill \"Star Body.\""
+msgstr ""
+
+#. モノクマメダル５００枚獲得
+msgctxt "0018 | BYAKUYA TOGAMI"
+msgid "Obtained 500 Monocoins."
+msgstr ""
+
+#. フッ、お前ならこのくらいはできると思っていたぞ。
+#. この俺が認めた女なんだ…当然だろう。
+msgctxt "0019 | BYAKUYA TOGAMI"
+msgid "Hm, I figured you'd be able to do this well.\n"
+"As expected of the woman I...acknowledge."
+msgstr ""
+
+#. モノクマメダル３００枚獲得
+msgctxt "0020 | BYAKUYA TOGAMI"
+msgid "Obtained 300 Monocoins."
+msgstr ""
+
+#. フン…まだまだだな。
+#. お前の俺への想いはそんなものか？
+msgctxt "0021 | BYAKUYA TOGAMI"
+msgid "Hmph, still so much to learn. Is this really how \n"
+"much you care about me?"
+msgstr ""
+
+#. もっと、俺の中をこじ開けるつもりでこい。
+#. それくらいでなければ十神白夜は手に入らんぞ。
+msgctxt "0022 | BYAKUYA TOGAMI"
+msgid "Come at me like you're trying to rip me open!\n"
+"That's the only way to earn Byakuya Togami!"
+msgstr ""
+
+#. モノクマメダル１００枚獲得
+msgctxt "0023 | BYAKUYA TOGAMI"
+msgid "Obtained 100 Monocoins."
+msgstr ""
+
+#. まったく、使えんヤツだ…
+#. ペットボトルのフタの方がまだ使い勝手がある。
+msgctxt "0024 | BYAKUYA TOGAMI"
+msgid "Jeez, how pathetic. A piece of trash would be\n"
+"of more use to me."
+msgstr ""
+
+#. そんな貴様なんぞに頼らねばならないとは…
+#. 自分で自分を殺したくなるな。
+msgctxt "0025 | BYAKUYA TOGAMI"
+msgid "To actually have to rely on an imbecile like\n"
+"you... It makes me want to kill myself."
+msgstr ""
+
+#. モノクマメダル５０枚獲得
+msgctxt "0026 | BYAKUYA TOGAMI"
+msgid "Obtained 50 Monocoins."
+msgstr ""
+
+#. さすが…俺が命を預けた女だ。
+#. お前を信じたのは間違いではなかったな。
+msgctxt "0027 | BYAKUYA TOGAMI"
+msgid "As expected of the woman I entrusted with my\n"
+"life. It was not wrong of me to believe in you."
+msgstr ""
+
+#. …ん？　何を驚いた顔をしている？
+msgctxt "0028 | BYAKUYA TOGAMI"
+msgid "...Hm? Why the surprised expression?"
+msgstr ""
+
+#. バカが…俺が信じているのは最初からお前だけだ。
+#. それくらいは知っておけ…
+msgctxt "0029 | BYAKUYA TOGAMI"
+msgid "You idiot... You're the only one I trust. Don't\n"
+"you know that by now?"
+msgstr ""
+
+#. スキル『リレイズ』獲得
+msgctxt "0030 | BYAKUYA TOGAMI"
+msgid "Obtained skill \"Reraise.\""
+msgstr ""
+
+#. モノクマメダル５００枚獲得
+msgctxt "0031 | BYAKUYA TOGAMI"
+msgid "Obtained 500 Monocoins."
+msgstr ""
+
+#. なかなか良い身のこなしだったぞ…
+#. まるで猫みたいじゃないか。
+msgctxt "0032 | BYAKUYA TOGAMI"
+msgid "You carried yourself quite well...\n"
+"Almost like...a cat..."
+msgstr ""
+
+#. 面白い…俺様が飼ってやるよ。
+msgctxt "0033 | BYAKUYA TOGAMI"
+msgid "Interesting. Very well, I shall be your master."
+msgstr ""
+
+#. 首輪と猫耳を付けて…
+#. たまの褒美に膝の上に乗せてやってもいいぞ。
+msgctxt "0034 | BYAKUYA TOGAMI"
+msgid "We'll need a collar and cat ears for you...\n"
+"And as a reward, I'll even let you sit on my lap."
+msgstr ""
+
+#. モノクマメダル３００枚獲得
+msgctxt "0035 | BYAKUYA TOGAMI"
+msgid "Obtained 300 Monocoins."
+msgstr ""
+
+#. 愚民の割には…まぁ頑張った方か。
+msgctxt "0036 | BYAKUYA TOGAMI"
+msgid "Despite the fact that you're a foolish\n"
+"commoner... I suppose you at least worked hard."
+msgstr ""
+
+#. モノクマメダル１００枚獲得
+msgctxt "0037 | BYAKUYA TOGAMI"
+msgid "Obtained 100 Monocoins."
+msgstr ""
+
+#. ………………
+msgctxt "0038 | BYAKUYA TOGAMI"
+msgid "..."
+msgstr ""
+
+#. 靴の裏にガムが付いているんだ…
+#. お前の口でキレイに拭き取ってみせろ。
+msgctxt "0039 | BYAKUYA TOGAMI"
+msgid "There's gum on the bottom of my shoe.\n"
+"Get it off with your mouth."
+msgstr ""
+
+#. それができたら、特別に許してやらない事もない…
+#. ただし、靴の裏を唾液で汚すなよ。
+msgctxt "0040 | BYAKUYA TOGAMI"
+msgid "I suppose I can forgive you after that... Of\n"
+"course, I don't want your spit on my shoe, either."
+msgstr ""
+
+#. モノクマメダル５０枚獲得
+msgctxt "0041 | BYAKUYA TOGAMI"
+msgid "Obtained 50 Monocoins."
+msgstr ""
+
+#. 安心したぞ。
+#. どこにも傷は負ってないようだな。
+msgctxt "0042 | BYAKUYA TOGAMI"
+msgid "I'm relieved. It appears you aren't hurt."
+msgstr ""
+
+#. お前は俺のものだからな。
+#. 勝手に傷を付けられると腹が立つんだよ。
+msgctxt "0043 | BYAKUYA TOGAMI"
+msgid "You are mine, after all. I would lose my temper\n"
+"if you got yourself hurt without my permission."
+msgstr ""
+
+#. いいか、お前を傷付けていいのは俺だけなんだ。
+#. 他のヤツなんかに傷付けられるなよ。
+msgctxt "0044 | BYAKUYA TOGAMI"
+msgid "Now listen. I am the only one who can hurt you.\n"
+"You better not be hurt by anyone else."
+msgstr ""
+
+#. スキル『破壊衝動』獲得
+msgctxt "0045 | BYAKUYA TOGAMI"
+msgid "Obtained skill \"Destroying Urge.\""
+msgstr ""
+
+#. モノクマメダル５００枚獲得
+msgctxt "0046 | BYAKUYA TOGAMI"
+msgid "Obtained 500 Monocoins."
+msgstr ""
+
+#. お前の頑張りはわかっているが…
+#. 俺がいつお前を認めるかは俺が決める事だ。
+msgctxt "0047 | BYAKUYA TOGAMI"
+msgid "I know you're working hard, but... I decide\n"
+"when you've worked hard enough."
+msgstr ""
+
+#. まぁ、せいぜい頑張るんだな…
+#. この先も俺はずっとお前を見ているからな。
+msgctxt "0048 | BYAKUYA TOGAMI"
+msgid "Keep doing your best. And I'll keep watching you."
+msgstr ""
+
+#. モノクマメダル３００枚獲得
+msgctxt "0049 | BYAKUYA TOGAMI"
+msgid "Obtained 300 Monocoins."
+msgstr ""
+
+#. …褒美はおあずけだな。
+msgctxt "0050 | BYAKUYA TOGAMI"
+msgid "...Your reward is withheld."
+msgstr ""
+
+#. 犬みたいに尻尾を振ってクンクン鳴いても無駄だぞ。
+#. この十神白夜に認められたければ結果を出す事だ。
+msgctxt "0051 | BYAKUYA TOGAMI"
+msgid "Even if you beg like a dog, I won't budge. If you\n"
+"want to be acknowledged by a Togami, get results."
+msgstr ""
+
+#. モノクマメダル１００枚獲得
+msgctxt "0052 | BYAKUYA TOGAMI"
+msgid "Obtained 100 Monocoins."
+msgstr ""
+
+#. おい、手を出せ。唾を吐きたくなった。
+msgctxt "0053 | BYAKUYA TOGAMI"
+msgid "Open your palm. I think I need to spit."
+msgstr ""
+
+#. 貴様が使えないのは承知済みだが…
+#. せめて、ちり紙程度の役には立ってみせろ。
+msgctxt "0054 | BYAKUYA TOGAMI"
+msgid "I already know you're useless, but maybe you\n"
+"can at least be useful as a garbage can."
+msgstr ""
+
+#. モノクマメダル５０枚獲得
+msgctxt "0055 | BYAKUYA TOGAMI"
+msgid "Obtained 50 Monocoins."
+msgstr ""
+
+#. 俺は…やっと気付いたぞ。
+msgctxt "0056 | BYAKUYA TOGAMI"
+msgid "I... I finally realize..."
+msgstr ""
+
+#. いちいち俺を怒らせ、そして喜ばせるお前は…
+#. 誰よりも俺の世界に影響力を持っているんだってな。
+msgctxt "0057 | BYAKUYA TOGAMI"
+msgid "You actually make me angry and happy each time...\n"
+"You have more influence over me than anyone."
+msgstr ""
+
+#. なぁ、ずっと一緒にいようぜ。
+#. 一緒に老人になって、一緒に死のうぜ。
+msgctxt "0058 | BYAKUYA TOGAMI"
+msgid "Let's be together for the rest of our lives.\n"
+"Grow old together, die together..."
+msgstr ""
+
+#. さぁ出発だ…俺達の未来にテイクオフ。
+msgctxt "0059 | BYAKUYA TOGAMI"
+msgid "For now, we depart. Take off towards our future."
+msgstr ""
+
+#. スキル『自家発電』獲得
+msgctxt "0060 | BYAKUYA TOGAMI"
+msgid "Obtained skill \"Inner Power Generator.\""
+msgstr ""
+
+#. モノクマメダル５００枚獲得
+msgctxt "0061 | BYAKUYA TOGAMI"
+msgid "Obtained 500 Monocoins."
+msgstr ""
+
+#. まさか最後までやり遂げるとはな…
+#. 俺はお前の力を完全に見誤っていたようだ。
+msgctxt "0062 | BYAKUYA TOGAMI"
+msgid "To achieve success right to the very end...\n"
+"It appears I had underestimated your prowess."
+msgstr ""
+
+#. なんだ…何を怒ってる？
+#. この俺様が謝っているんだ…許せよ。
+msgctxt "0063 | BYAKUYA TOGAMI"
+msgid "What? What are you upset about?\n"
+"I'm trying to...apologize here."
+msgstr ""
+
+#. た、頼むから……許してくれよ。
+msgctxt "0064 | BYAKUYA TOGAMI"
+msgid "I-I... I'm sorry. Please, forgive me."
+msgstr ""
+
+#. モノクマメダル３００枚獲得
+msgctxt "0065 | BYAKUYA TOGAMI"
+msgid "Obtained 300 Monocoins."
+msgstr ""
+
+#. どうした…？
+#. 随分と疲れ切った顔をしているじゃないか。
+msgctxt "0066 | BYAKUYA TOGAMI"
+msgid "What happened? You look tired."
+msgstr ""
+
+#. お前の疲れた顔は征服欲をそそられるな。
+#. もっと近くに寄って…その顔を見せてみろよ。
+msgctxt "0067 | BYAKUYA TOGAMI"
+msgid "Your expression brings out the conqueror in me.\n"
+"Come closer... Show me that frail little face..."
+msgstr ""
+
+#. モノクマメダル１００枚獲得
+msgctxt "0068 | BYAKUYA TOGAMI"
+msgid "Obtained 100 Monocoins."
+msgstr ""
+
+#. まったく…最後の最後まで、
+#. 貴様は役立たずのクズだったな。
+msgctxt "0069 | BYAKUYA TOGAMI"
+msgid "Jeez, right until the end you prove yourself a\n"
+"worthless piece of trash."
+msgstr ""
+
+#. 貴様のような出来の悪い生徒には補習が必要だ。
+#. 後でみっちりシゴいてやるよ。
+msgctxt "0070 | BYAKUYA TOGAMI"
+msgid "A student like you requires after school lessons.\n"
+"I'll train you thoroughly later."
+msgstr ""
+
+#. モノクマメダル５０枚獲得
+msgctxt "0071 | BYAKUYA TOGAMI"
+msgid "Obtained 50 Monocoins."
+msgstr ""
+
