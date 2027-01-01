@@ -1,0 +1,157 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:52\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e02_003_003/e02_003_003.po\n"
+"X-Crowdin-File-ID: 1627\n"
+
+#. 電車…やっぱり動いてないね。
+msgctxt "0001 | KOMARU NAEGI"
+msgid "The train's not moving..."
+msgstr ""
+
+#. そんなの…わかり切ってた事じゃない…
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Yes, but we already knew that..."
+msgstr ""
+
+#. そうなんだけど…実際に確認しちゃうと、
+#. やっぱりヘコむって言うか…
+msgctxt "0003 | KOMARU NAEGI"
+msgid "I know but... To see it in person, stopped like\n"
+"this... It makes me kinda down, is all."
+msgstr ""
+
+#. …ったく、それしきの事で、
+#. イチイチへこんでどうすんのよ…！
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Jeez, are you really going to get depressed over\n"
+"every little thing?"
+msgstr ""
+
+#. そうだよね…線路を歩いていけば、
+#. きっと街の外へ出られるはずだもんね。
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Yeah, you're right. We should just walk along\n"
+"the railway. Then we'll be safe, right?"
+msgstr ""
+
+#. だ、だから…そんなの確認してみないとわからないって
+#. 言ってるじゃない…
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "L-Like I said earlier, we can't know\n"
+"that for sure..."
+msgstr ""
+
+#. あんた…無駄に信じ切ってると、
+#. 裏切られた時のダメージが増えるだけよ…？
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Believing a lie so strongly just makes the\n"
+"truth that much more painful."
+msgstr ""
+
+#. アイドルは非処女で当たり前…
+#. 宝くじは当選番号を操作している人間がいる…
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "Pop idols aren't virgins, lottery numbers\n"
+"are fixed..."
+msgstr ""
+
+#. そのくらい割り切ってた方が…
+#. この世界は生きやすくできてるのよ。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "This world is much easier to deal with if you\n"
+"look at it rationally."
+msgstr ""
+
+#. なんか、ちょっと話が逸れた気がするけど…
+msgctxt "0010 | KOMARU NAEGI"
+msgid "I think...you might have gone a bit off topic\n"
+"there..."
+msgstr ""
+
+#. とりあえず…行ってみるしかないって事だよね？
+msgctxt "0011 | KOMARU NAEGI"
+msgid "For now, there's no other option than to\n"
+"try, right?"
+msgstr ""
+
+#. そう…ね…
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "You're...right."
+msgstr ""
+
+#. ………………
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. …どうしたの、腐川さん？
+#. 何か不安なの？
+msgctxt "0014 | KOMARU NAEGI"
+msgid "...Something wrong, Toko? Are you worried about\n"
+"something?"
+msgstr ""
+
+#. えっ？　べ、別に…なんでもないわよ。
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Huh? N-No, not really. It's nothing."
+msgstr ""
+
+#. ただ…言ったでしょ？
+#. あたしは…暗いのが苦手だって。
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "It's just... Didn't I tell you? I'm afraid\n"
+"of the dark."
+msgstr ""
+
+#. …本当にそれだけ？
+#. 心配事があるとかじゃ…ない？
+msgctxt "0017 | KOMARU NAEGI"
+msgid "...Is that all? There's something else\n"
+"bugging you, isn't there?"
+msgstr ""
+
+#. 嫌な予感がするとか、妙な危険を感じるとか、
+#. 具体的にこういう所に注意した方がいいとか…
+msgctxt "0018 | KOMARU NAEGI"
+msgid "Listen, if you have a bad feeling about this, or\n"
+"you can sense some kind of danger..."
+msgstr ""
+
+#. あんた…人をセンサーか何かと
+#. 勘違いしてるんじゃないの？
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "What, do you think I'm some kind of\n"
+"psychic danger detector or something?"
+msgstr ""
+
+#. 行くなら…さっさと行くわよ。
+#. どうするかは…後で考えればいいんだし…
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "If we're gonna do this, let's hurry up and do\n"
+"it now. We'll have time to think later."
+msgstr ""
+
+#. …お互いにね。
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "...The both of us."
+msgstr ""
+
+#. …？　う、うん。
+msgctxt "0022 | KOMARU NAEGI"
+msgid "Huh? O-Okay..."
+msgstr ""
+
