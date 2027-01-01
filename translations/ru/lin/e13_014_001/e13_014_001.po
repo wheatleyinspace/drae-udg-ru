@@ -1,0 +1,190 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e13_014_001/e13_014_001.po\n"
+"X-Crowdin-File-ID: 2163\n"
+
+#. …あ？
+msgctxt "0001 | HIROKO HAGAKURE"
+msgid "...Huh?"
+msgstr ""
+
+#. …え？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. カ、カメ子ぉっ！　無事だったのねぇっ！
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "K-Kameko! So you were safe!"
+msgstr ""
+
+#. カメ子って…虫…だよね？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Kameko...? Is this...a bug?"
+msgstr ""
+
+#. む、虫とは何よ虫とはぁっ！
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Wh-What do you mean, \"bug\"!?"
+msgstr ""
+
+#. カメ子は、あたしの大切な友じ…
+#. いや、あたしの大切な友虫よっ！
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "Kameko is my dear friend... No, not just a friend,\n"
+"but an insect friend... A friendsect!"
+msgstr ""
+
+#. カメ子を舐め腐った発言をすると、
+#. あんたと言えど許さないわよッ！
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "If you *ever* call her bug again, I\n"
+"won't forgive you!"
+msgstr ""
+
+#. ………………
+msgctxt "0008 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. ………………
+msgctxt "0009 | HIROKO HAGAKURE"
+msgid "..."
+msgstr ""
+
+#. 臭い臭いと蔑まれるあたしの気持ちを共有できるのは、
+#. 同じく悪臭を発するカメ子だけ！
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "The only one who knows what it's like to be\n"
+"called smelly is my Kameko!"
+msgstr ""
+
+#. あたしが教室に入る度にクラス全員が咳きこんでも、
+#. カメ子だけは咳きこまないでくれた！
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "Every time my classmates coughed when I walked in,\n"
+"Kameko was the only one who didn't!"
+msgstr ""
+
+#. あたしとカメ子の信頼関係は、
+#. そんじょそこらの人間と虫とは違うんだからぁ！
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "The trust relationship between me and Kameko\n"
+"goes deeper than any human and insect out there!"
+msgstr ""
+
+#. 腐川っち…
+msgctxt "0013 | HIROKO HAGAKURE"
+msgid "Fufu..."
+msgstr ""
+
+#. もう大丈夫だよ、腐川さん…
+msgctxt "0014 | KOMARU NAEGI"
+msgid "It's okay, Toko..."
+msgstr ""
+
+#. …は？
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "...Huh?"
+msgstr ""
+
+#. 腐川さんは１人じゃないから…
+#. だから…自分を騙さなくてもいいんだよ…
+msgctxt "0016 | KOMARU NAEGI"
+msgid "You're not alone... You don't have to\n"
+"lie to yourself anymore..."
+msgstr ""
+
+#. 自分でもわかってるんでしょ？
+msgctxt "0017 | HIROKO HAGAKURE"
+msgid "You already know it, don't you?"
+msgstr ""
+
+#. な、何がよ…
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "Wh-What...?"
+msgstr ""
+
+#. カメ子はただの虫だよ。
+msgctxt "0019 | HIROKO HAGAKURE"
+msgid "Kameko is a regular insect."
+msgstr ""
+
+#. なっ、だから虫は虫でも友虫だって…
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "What!? Like I said, she's no insect,\n"
+"she's a friendsect!"
+msgstr ""
+
+#. 腐川っち！
+msgctxt "0021 | HIROKO HAGAKURE"
+msgid "Fufu!"
+msgstr ""
+
+#. ………………
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. 虫に人間の気持ちはわからない。
+msgctxt "0023 | HIROKO HAGAKURE"
+msgid "Insects don't understand how humans feel..."
+msgstr ""
+
+#. でもカメ子はっ…！
+msgctxt "0024 | TOUKO FUKAWA"
+msgid "But Kameko!"
+msgstr ""
+
+#. 腐川さんッ！
+msgctxt "0025 | KOMARU NAEGI"
+msgid "Toko!"
+msgstr ""
+
+#. ………………
+msgctxt "0026 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. そうよね…カメ子はただの虫…
+#. あたしはその現実を…認めてもいいのよね…
+msgctxt "0027 | TOUKO FUKAWA"
+msgid "Y-You're right... Kameko is just...a normal\n"
+"insect. I... I can accept that."
+msgstr ""
+
+#. もう、自分を騙さなくていいんだよ。
+msgctxt "0028 | KOMARU NAEGI"
+msgid "You don't have to lie to yourself anymore."
+msgstr ""
+
+#. 腐川っちが思ってるより、
+#. 世界はずっと優しいんだから。
+msgctxt "0029 | HIROKO HAGAKURE"
+msgid "The world is a kinder place than you think."
+msgstr ""
+
+#. そう…そうよね…
+msgctxt "0030 | TOUKO FUKAWA"
+msgid "Y-Yeah..."
+msgstr ""
+
+#. …また会えるといいわね…カメ子…
+msgctxt "0031 | TOUKO FUKAWA"
+msgid "...I hope to see you again, Kameko..."
+msgstr ""
+
