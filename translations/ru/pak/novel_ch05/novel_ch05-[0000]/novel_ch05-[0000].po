@@ -1,0 +1,1439 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:05\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/novel_ch05/novel_ch05-[0000]/novel_ch05-[0000].po\n"
+"X-Crowdin-File-ID: 2809\n"
+
+#. ――５章――
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Chapter 5"
+msgstr ""
+
+#. 【葉隠康比呂】
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "【Yasuhiro Hagakure】"
+msgstr ""
+
+#. 眼前に花音っちの顔が見える。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "I see Kanon's face above me."
+msgstr ""
+
+#. 眉間に皺を寄せて歯を食いしばって涙を溜めて…
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "Frowning, gritting her teeth, tears forming\n"
+"in her eyes..."
+msgstr ""
+
+#. おいおい、なんて顔をしてるんだべ…
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "Hey, hey, what kind of face is that...?"
+msgstr ""
+
+#. せっかく整ってるのに勿体ねぇぞ…
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "You're too pretty to be crying like that..."
+msgstr ""
+
+#. …じゃなくて。
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "...Why are you...?"
+msgstr ""
+
+#. …そうだ。
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "Oh, that's right..."
+msgstr ""
+
+#. 俺は花音っちに首を絞められている。
+msgctxt "0009 | EMPTY SPEAKER"
+msgid "I'm being choked by Kanon."
+msgstr ""
+
+#. そんな現実を認識すると…
+msgctxt "0010 | EMPTY SPEAKER"
+msgid "I acknowledge it. I accept it..."
+msgstr ""
+
+#. やべぇ…
+msgctxt "0011 | EMPTY SPEAKER"
+msgid "Crap..."
+msgstr ""
+
+#. 視界がぼやけていく。
+msgctxt "0012 | EMPTY SPEAKER"
+msgid "My vision gets all hazy..."
+msgstr ""
+
+#. 意識が遠のいていく。
+msgctxt "0013 | EMPTY SPEAKER"
+msgid "My consciousness is slipping..."
+msgstr ""
+
+#. このままじゃ死んじまう。
+msgctxt "0014 | EMPTY SPEAKER"
+msgid "I'm going to die."
+msgstr ""
+
+#. どうにか花音っちを押しのけなくては――
+msgctxt "0015 | EMPTY SPEAKER"
+msgid "I have to push her off of me somehow."
+msgstr ""
+
+#. しかし血が十分に巡っていないのか、指の１本を動かす
+#. こともできねぇ。
+msgctxt "0016 | EMPTY SPEAKER"
+msgid "But I can't even move a single finger."
+msgstr ""
+
+#. お…は…
+msgctxt "0017 | EMPTY SPEAKER"
+msgid "What...?"
+msgstr ""
+
+#. にを…
+msgctxt "0018 | EMPTY SPEAKER"
+msgid "What are you...?"
+msgstr ""
+
+#. ってる…
+msgctxt "0019 | EMPTY SPEAKER"
+msgid "Saying...?"
+msgstr ""
+
+#. べ…
+msgctxt "0020 | EMPTY SPEAKER"
+msgid "..."
+msgstr ""
+
+#. 意識が…
+msgctxt "0021 | EMPTY SPEAKER"
+msgid "I'm..."
+msgstr ""
+
+#. 途…
+msgctxt "0022 | EMPTY SPEAKER"
+msgid "fading..."
+msgstr ""
+
+#. 切…
+msgctxt "0023 | EMPTY SPEAKER"
+msgid "away..."
+msgstr ""
+
+#. れ……
+msgctxt "0024 | EMPTY SPEAKER"
+msgid "..."
+msgstr ""
+
+#. JAPANESE LINE NOT FOUND
+msgctxt "0025 | EMPTY SPEAKER"
+msgid "[EMPTY_LINE]"
+msgstr ""
+
+#. JAPANESE LINE NOT FOUND
+msgctxt "0026 | EMPTY SPEAKER"
+msgid "[EMPTY_LINE]"
+msgstr ""
+
+#. JAPANESE LINE NOT FOUND
+msgctxt "0027 | EMPTY SPEAKER"
+msgid "[EMPTY_LINE]"
+msgstr ""
+
+#. 「たりらりらーんの、こにゃにゃちわ～っ！」
+msgctxt "0028 | KOTOKO UTSUGI"
+msgid "\"Tra la la! Why, hellooo there!\""
+msgstr ""
+
+#. そんな呑気な声が聞こえたと思った次の瞬間――
+msgctxt "0029 | KOTOKO UTSUGI"
+msgid "The moment after I hear it..."
+msgstr ""
+
+#. 数十秒ぶりに補給される酸素で、脳みそがパチパチと弾
+#. けた。
+msgctxt "0030 | KOTOKO UTSUGI"
+msgid "My brain crackles and bursts from the sudden\n"
+"rush of oxygen."
+msgstr ""
+
+#. 髪の先からつま先まで、血液が一気に巡り巡る感覚に襲
+#. われた。
+msgctxt "0031 | KOTOKO UTSUGI"
+msgid "From my hair to my toes, I feel the blood\n"
+"flowing through my body again."
+msgstr ""
+
+#. その感覚に１拍遅れて付いてくるように、今まで白けて
+#. いた視界が鮮明になっていく。
+msgctxt "0032 | KOTOKO UTSUGI"
+msgid "What was once covered in a white fog begins to\n"
+"clear up, and I can see clearly."
+msgstr ""
+
+#. …は？
+msgctxt "0033 | KOTOKO UTSUGI"
+msgid "...Huh?"
+msgstr ""
+
+#. 仰向けで寝転ぶ俺の足の９メートルほど先に、メタリッ
+#. クオレンジのロボットが見える。
+msgctxt "0034 | KOTOKO UTSUGI"
+msgid "Just a few feet away from my body, I can see\n"
+"a metallic red robot."
+msgstr ""
+
+#. 何かの見間違いや幻覚じゃねぇかと瞬きを繰り返すが、
+#. しかし、ここまで来て現実じゃねぇ方がありえねぇ。
+msgctxt "0035 | KOTOKO UTSUGI"
+msgid "I blink my eyes, thinking I'm just seeing things,\n"
+"but the picture doesn't change."
+msgstr ""
+
+#. ロボットの肩の上には、いつかのピンク髪の女子小学生。
+msgctxt "0036 | KOTOKO UTSUGI"
+msgid "The pink-haired grade school girl from earlier\n"
+"sits on the robot's shoulder."
+msgstr ""
+
+#. 空白の時間を理解する。
+msgctxt "0037 | KOTOKO UTSUGI"
+msgid "I understand what happened now."
+msgstr ""
+
+#. あのロボットが花音っちを吹き飛ばしたのだ。
+msgctxt "0038 | KOTOKO UTSUGI"
+msgid "That robot knocked Kanon off of me."
+msgstr ""
+
+#. だから俺のクビシメは解除されたのだ。
+msgctxt "0039 | KOTOKO UTSUGI"
+msgid "That's why she stopped choking me."
+msgstr ""
+
+#. べホエホと咳き込みながら身体を起こす。
+msgctxt "0040 | KOTOKO UTSUGI"
+msgid "I cough and sit up."
+msgstr ""
+
+#. 花音っちがロボットと大立ち回りを演じている。
+msgctxt "0041 | KOTOKO UTSUGI"
+msgid "Kanon is in the middle of a wild battle\n"
+"with the robot."
+msgstr ""
+
+#. 「あんな恥ずかしめを受けた落とし前、しかとつけても
+#. らうのですっ！」
+msgctxt "0042 | KOTOKO UTSUGI"
+msgid "\"You need to be punished for doing such a\n"
+"shameful thing to me!\""
+msgstr ""
+
+#. 線路の枕木の上でうなだれる花音っちの脳天めがけて、
+#. 黒板のようなサイズの大斧が振り下ろされる。
+msgctxt "0043 | KOTOKO UTSUGI"
+msgid "The huge axe swings down towards Kanon's head\n"
+"as she stands on top of the rail."
+msgstr ""
+
+#. 間一髪のところで、花音っちが右後方に飛ぶ。
+msgctxt "0044 | KOTOKO UTSUGI"
+msgid "Just a moment before it lands, Kanon jumps\n"
+"back and to the right."
+msgstr ""
+
+#. 枕木の脇に敷かれた砂利の上を不格好に転がる。
+msgctxt "0045 | KOTOKO UTSUGI"
+msgid "The axe slams down into the gravel on the ground."
+msgstr ""
+
+#. 上空１メートルほどの高さに浮かんでいたロボットが、
+#. 重力に則ってその場に足をつく。
+msgctxt "0046 | KOTOKO UTSUGI"
+msgid "The robot hovers for a few seconds above the spot."
+msgstr ""
+
+#. ギチンと硬い音。
+msgctxt "0047 | KOTOKO UTSUGI"
+msgid "The robot's engines make a loud whooshing noise."
+msgstr ""
+
+#. 転がる花音っちに向けて走り出す。
+msgctxt "0048 | KOTOKO UTSUGI"
+msgid "Kanon quickly rolls on the floor to dodge the\n"
+"robot's charge."
+msgstr ""
+
+#. 花音っちが腕の力で上半身を起こす。
+msgctxt "0049 | KOTOKO UTSUGI"
+msgid "Kanon pushes herself up..."
+msgstr ""
+
+#. 左足で地面を蹴ってロボットに向けて跳ぶ。
+msgctxt "0050 | KOTOKO UTSUGI"
+msgid "And then kicks off the ground, jumping\n"
+"at the robot."
+msgstr ""
+
+#. 花音っちを踏みつけようとしていたロボットの、足と足
+#. の間をすり抜ける。
+msgctxt "0051 | KOTOKO UTSUGI"
+msgid "She passes right between its two huge legs,\n"
+"just barely avoiding being squashed."
+msgstr ""
+
+#. ロボットが振り返る。
+msgctxt "0052 | KOTOKO UTSUGI"
+msgid "The robot turns around."
+msgstr ""
+
+#. 大きな斧を振り下ろす。
+msgctxt "0053 | KOTOKO UTSUGI"
+msgid "The huge axe comes down fast once more."
+msgstr ""
+
+#. これまた間一髪のところで、花音っちが避ける――
+msgctxt "0054 | KOTOKO UTSUGI"
+msgid "Just as it was about to land, Kanon\n"
+"dives out of the way."
+msgstr ""
+
+#. 完全に女子小学生のペース…
+msgctxt "0055 | KOTOKO UTSUGI"
+msgid "This grade school girl is in total control\n"
+"of this battle..."
+msgstr ""
+
+#. 花音っちは防戦一方だ。
+msgctxt "0056 | KOTOKO UTSUGI"
+msgid "The only thing Kanon can do is stay on her\n"
+"toes and try to avoid being killed."
+msgstr ""
+
+#. ハッキング銃を使わないのを見るに、どうやらタマが切
+#. れちまってんだろう。
+msgctxt "0057 | KOTOKO UTSUGI"
+msgid "She isn't using her Hacking Gun. She must\n"
+"be out of ammo."
+msgstr ""
+
+#. それなら今まで通り肉弾戦を挑めばよい――
+msgctxt "0058 | KOTOKO UTSUGI"
+msgid "In that case, maybe she can try a hand-to-hand\n"
+"fight like she did before..."
+msgstr ""
+
+#. という訳じゃねぇ。
+msgctxt "0059 | KOTOKO UTSUGI"
+msgid "No, that won't work this time."
+msgstr ""
+
+#. 女子小学生はロボットの肩の上に乗っている。
+msgctxt "0060 | KOTOKO UTSUGI"
+msgid "Her opponent is sitting on top of the\n"
+"enormous robot's shoulder."
+msgstr ""
+
+#. ＪＫの手足の届く高さじゃない。
+msgctxt "0061 | KOTOKO UTSUGI"
+msgid "Even Kanon couldn't jump that high."
+msgstr ""
+
+#. 圧倒的にリーチが足りない。
+msgctxt "0062 | KOTOKO UTSUGI"
+msgid "The distance is too large for her to cover."
+msgstr ""
+
+#. それに――
+msgctxt "0063 | KOTOKO UTSUGI"
+msgid "And not only that..."
+msgstr ""
+
+#. おそらく、花音っちは右足を負傷している。
+msgctxt "0064 | KOTOKO UTSUGI"
+msgid "But I think Kanon's right leg is injured, too."
+msgstr ""
+
+#. 動きに今までのキレがねぇ。
+msgctxt "0065 | KOTOKO UTSUGI"
+msgid "She's not as fast as she usually is."
+msgstr ""
+
+#. 右足を庇いながら攻撃をかわしているのが、ありありと
+#. わかる。
+msgctxt "0066 | KOTOKO UTSUGI"
+msgid "While she's evading attacks, she's\n"
+"obviously favoring one leg."
+msgstr ""
+
+#. …時間の問題だ。
+msgctxt "0067 | KOTOKO UTSUGI"
+msgid "...It's only a matter of time."
+msgstr ""
+
+#. きっと、このままじゃ、花音っちは負ける。
+msgctxt "0068 | KOTOKO UTSUGI"
+msgid "If this keeps up...Kanon is going to die."
+msgstr ""
+
+#. ロボットの斧に脳天を割られ、無様な血の染みとなる。
+msgctxt "0069 | KOTOKO UTSUGI"
+msgid "That axe is going to split her head right open,\n"
+"and she'll be nothing more than a bloody corpse..."
+msgstr ""
+
+#. そんな未来を想像すると、ちり紙で背中をなぞられたよ
+#. うに身体中の毛穴が開く。
+msgctxt "0070 | KOTOKO UTSUGI"
+msgid "Picturing it sends shivers up my spine."
+msgstr ""
+
+#. 花音っちが俺で、俺が花音っちじゃなくてよかった――
+msgctxt "0071 | KOTOKO UTSUGI"
+msgid "I'm glad I'm not in her shoes."
+msgstr ""
+
+#. そんな最悪な本音に死にたくなる。
+msgctxt "0072 | KOTOKO UTSUGI"
+msgid "Thinking such a horrible thing...I'm so\n"
+"ashamed."
+msgstr ""
+
+#. 俺の中の俺が言う。
+msgctxt "0073 | KOTOKO UTSUGI"
+msgid "I hear a voice inside myself..."
+msgstr ""
+
+#. 「なんで傍観者を決め込んでんだよ！　お前が助けない
+#. で誰が助けんだべ！」
+msgctxt "0074 | KOTOKO UTSUGI"
+msgid "\"What, are you just gonna be a bystander, now?\n"
+"If you don't save her, who the hell will!?\""
+msgstr ""
+
+#. それはわかるけど、でも――
+msgctxt "0075 | KOTOKO UTSUGI"
+msgid "Well, to be fair..."
+msgstr ""
+
+#. あの女は俺を殺そうとしたんだべ！
+msgctxt "0076 | KOTOKO UTSUGI"
+msgid "This chick tried to kill me!"
+msgstr ""
+
+#. どうにか助けられたとしても、今度こそ殺されないとも
+#. 言い切れねぇ！　俺が助ける義理がねぇって！
+msgctxt "0077 | KOTOKO UTSUGI"
+msgid "Even if I can save her somehow, how do I know she\n"
+"won't try to kill me later!?"
+msgstr ""
+
+#. 「そういう話じゃねぇべっ！」
+msgctxt "0078 | KOTOKO UTSUGI"
+msgid "\"Come on, you have to help!\""
+msgstr ""
+
+#. …わかってる。
+msgctxt "0079 | KOTOKO UTSUGI"
+msgid "...Yeah, I know."
+msgstr ""
+
+#. これはそういう話じゃねぇ。
+msgctxt "0080 | KOTOKO UTSUGI"
+msgid "I can't think about what might happen."
+msgstr ""
+
+#. 希望ヶ峰学園を卒業して未来機関に所属した俺が、どれ
+#. だけ変わったか――
+msgctxt "0081 | KOTOKO UTSUGI"
+msgid "After graduating from Hope's Peak Academy and\n"
+"working for Future Foundation, how much I changed..."
+msgstr ""
+
+#. どれだけ成長したか――
+msgctxt "0082 | KOTOKO UTSUGI"
+msgid "How much I grew..."
+msgstr ""
+
+#. 俺が俺のやるべきことをやれるかどうか――
+msgctxt "0083 | KOTOKO UTSUGI"
+msgid "I have to try..."
+msgstr ""
+
+#. これはそういうシーンだ。
+msgctxt "0084 | KOTOKO UTSUGI"
+msgid "In this situation, I have to."
+msgstr ""
+
+#. これはそういう物語だ。
+msgctxt "0085 | KOTOKO UTSUGI"
+msgid "This is a story like that."
+msgstr ""
+
+#. 俺は未来機関１４支部所属、葉隠康比呂だ。
+msgctxt "0086 | KOTOKO UTSUGI"
+msgid "I am Yasuhiro Hagakure. Future Foundation.\n"
+"Branch 14."
+msgstr ""
+
+#. 俺は花音っちの元へと走るべきだ。
+msgctxt "0087 | KOTOKO UTSUGI"
+msgid "I should run to her."
+msgstr ""
+
+#. しかし――
+msgctxt "0088 | KOTOKO UTSUGI"
+msgid "But..."
+msgstr ""
+
+#. 足が震える。
+msgctxt "0089 | KOTOKO UTSUGI"
+msgid "My legs are shaking."
+msgstr ""
+
+#. 胃が痙攣する。
+msgctxt "0090 | KOTOKO UTSUGI"
+msgid "My stomach is cramping."
+msgstr ""
+
+#. 俺の細胞のすべてが、花音っちの元へ駆けるのを拒んで
+#. いる。
+msgctxt "0091 | KOTOKO UTSUGI"
+msgid "Every cell in my body is trying to resist the\n"
+"urge to go help her."
+msgstr ""
+
+#. まるで時間稼ぎでもするみたいに、自分の未来を占って
+#. みる。
+msgctxt "0092 | KOTOKO UTSUGI"
+msgid "For some reason, I tell my own fortune again."
+msgstr ""
+
+#. 占いの中の俺は絶望している。
+msgctxt "0093 | KOTOKO UTSUGI"
+msgid "I see myself, fallen into despair."
+msgstr ""
+
+#. 花音っちの死体を前にして、なんとも言えない気持ちに
+#. なっている。
+msgctxt "0094 | KOTOKO UTSUGI"
+msgid "I have a horrible, sinking feeling standing over\n"
+"Kanon's body."
+msgstr ""
+
+#. 現実の俺は壁に背を預けて、ガチガチと歯を鳴らしなが
+#. ら震えている。
+msgctxt "0095 | KOTOKO UTSUGI"
+msgid "Back in the present, my teeth are chattering\n"
+"together, and I have my back against the wall..."
+msgstr ""
+
+#. 【仲島花音】
+msgctxt "0096 | KOTOKO UTSUGI"
+msgid "【Kanon Nakajima】"
+msgstr ""
+
+#. あ、ヤバいと思ったときにはすでに――
+msgctxt "0097 | KOTOKO UTSUGI"
+msgid "Aw, crap."
+msgstr ""
+
+#. メタリックオレンジの大きな足が、私めがけて振り下ろ
+#. されていた。
+msgctxt "0098 | KOTOKO UTSUGI"
+msgid "The huge, metallic leg swung down at me."
+msgstr ""
+
+#. とっさに後方に跳んで衝撃を和らげようとするも、右足
+#. をやってしまったせいで、想定の半分の距離も跳べない。
+msgctxt "0099 | KOTOKO UTSUGI"
+msgid "I jump backwards, trying to soften the impact, but\n"
+"my injured leg keeps me from dodging completely."
+msgstr ""
+
+#. 想定の倍以上の蹴りが、私の腹部に直撃する。
+msgctxt "0100 | KOTOKO UTSUGI"
+msgid "The kick hits me square in my stomach, twice\n"
+"as hard as I expected."
+msgstr ""
+
+#. 「――カハッ！」
+msgctxt "0101 | KOTOKO UTSUGI"
+msgid "\"Ugh!\""
+msgstr ""
+
+#. 聞くに堪えない汚い音が漏れる。
+msgctxt "0102 | KOTOKO UTSUGI"
+msgid "A horribly gross sound I can't bear to hear\n"
+"spills out of my mouth."
+msgstr ""
+
+#. 恥ずかしさを感じる間もなく、砕石の上を１０メートル
+#. 近く転がる。
+msgctxt "0103 | KOTOKO UTSUGI"
+msgid "But before I can really be embarrassed about it,\n"
+"I'm flying backwards through the air."
+msgstr ""
+
+#. 皮膚を剥がされるような激痛に襲われる。
+msgctxt "0104 | KOTOKO UTSUGI"
+msgid "I land sharply on the gravel and roll. It feels\n"
+"like my skin's peeling off."
+msgstr ""
+
+#. 「ぅっぐゅは！」
+msgctxt "0105 | KOTOKO UTSUGI"
+msgid "\"Grah!\""
+msgstr ""
+
+#. 私の喉を絞るような声に、言子ちゃんの可愛らしい声が
+#. 重なる。
+msgctxt "0106 | KOTOKO UTSUGI"
+msgid "Kotoko's extra-cute voice is heard over my\n"
+"sounds of agony."
+msgstr ""
+
+#. 「ホッホッホッホ、魔物ごときが私に逆らうから、この
+#. ような目に遭うのですよ！」
+msgctxt "0107 | KOTOKO UTSUGI"
+msgid "\"Ho ho ho ho, this is what you get when you\n"
+"defy me, Demon!\""
+msgstr ""
+
+#. いつの間にか閉じていた瞼を開く。
+msgctxt "0108 | KOTOKO UTSUGI"
+msgid "I close and open my eyes slowly."
+msgstr ""
+
+#. ロボットを下りた言子ちゃんが、３メートルほど向こう
+#. で高らかに笑っている。
+msgctxt "0109 | KOTOKO UTSUGI"
+msgid "Kotoko has stepped off of her robot and is laughing\n"
+"at me a few feet away."
+msgstr ""
+
+#. 数十秒前の私なら今がチャンスと跳躍して、言子ちゃん
+#. の首根っこを掴んでいるところだが…
+msgctxt "0110 | KOTOKO UTSUGI"
+msgid "I might have used this opportunity to leap out\n"
+"and grab the brat by the neck, but..."
+msgstr ""
+
+#. しかし、今の私にそれができないからこそ、言子ちゃん
+#. はロボットを下りているのだ。
+msgctxt "0111 | KOTOKO UTSUGI"
+msgid "My body is broken. I can barely move. Kotoko\n"
+"obviously knows that and is taunting me."
+msgstr ""
+
+#. 私の足は見るも無惨なことになっている。
+msgctxt "0112 | KOTOKO UTSUGI"
+msgid "My leg is a horrible sight to see."
+msgstr ""
+
+#. 少しでも無理をしようものなら、もう１歩も歩けなくな
+#. るのではないかという気さえする。
+msgctxt "0113 | KOTOKO UTSUGI"
+msgid "Even if I force myself, I don't think I could\n"
+"take another step."
+msgstr ""
+
+#. …いや、気じゃない。
+msgctxt "0114 | KOTOKO UTSUGI"
+msgid "...No, I don't think...I know."
+msgstr ""
+
+#. わかる。
+msgctxt "0115 | KOTOKO UTSUGI"
+msgid "I know."
+msgstr ""
+
+#. 実感がある。
+msgctxt "0116 | KOTOKO UTSUGI"
+msgid "This pain is real."
+msgstr ""
+
+#. 私の足は死にかけている。
+msgctxt "0117 | KOTOKO UTSUGI"
+msgid "My leg is useless now."
+msgstr ""
+
+#. どうにかこの場をやり過ごすことができたとしても、そ
+#. れ以降歩けなくなるかもしれない。
+msgctxt "0118 | KOTOKO UTSUGI"
+msgid "Even if I somehow get out of this situation,\n"
+"I don't think I can ever walk again."
+msgstr ""
+
+#. そんな未来に現実味が湧くほどに、私の足は絶望的な状
+#. 況だ。
+msgctxt "0119 | KOTOKO UTSUGI"
+msgid "Looking at my leg makes me feel despair for\n"
+"my future..."
+msgstr ""
+
+#. 皮を剥いだ木のように、惑星の表面のような筋細胞が大
+#. きく顔を出している。
+msgctxt "0120 | KOTOKO UTSUGI"
+msgid "Like a tree stripped of bark, my muscles are\n"
+"showing through my skin."
+msgstr ""
+
+#. 足から顔を上げると気づく。
+msgctxt "0121 | KOTOKO UTSUGI"
+msgid "I look up from my leg and notice Kotoko\n"
+"moving towards me."
+msgstr ""
+
+#. 言子ちゃんの右手に、マジックハンドのようなものが握
+#. られている。
+msgctxt "0122 | KOTOKO UTSUGI"
+msgid "She's holding some kind of extending claw toy in\n"
+"her hand."
+msgstr ""
+
+#. 何か新しい武器だろうか。
+msgctxt "0123 | KOTOKO UTSUGI"
+msgid "I wonder if it's some kind of new weapon."
+msgstr ""
+
+#. あれで私に引導を渡すつもりだろうか。
+msgctxt "0124 | KOTOKO UTSUGI"
+msgid "Is she going to deliver the final blow\n"
+"with that thing...?"
+msgstr ""
+
+#. その武器を手に、言子ちゃんが近づいてくる。
+msgctxt "0125 | KOTOKO UTSUGI"
+msgid "She steps right up to me."
+msgstr ""
+
+#. 「実はですね、昨日靴下で縛られている際に気づいてし
+#. まったのですよ」
+msgctxt "0126 | KOTOKO UTSUGI"
+msgid "\"I noticed when I was getting tied up\n"
+"by my socks...\""
+msgstr ""
+
+#. そう言う言子ちゃんの声は――
+msgctxt "0127 | KOTOKO UTSUGI"
+msgid "Her voice..."
+msgstr ""
+
+#. 何故だろう。
+msgctxt "0128 | KOTOKO UTSUGI"
+msgid "What is it?"
+msgstr ""
+
+#. 好奇心に満ちているように感じられる。
+msgctxt "0129 | KOTOKO UTSUGI"
+msgid "Is it...curiosity?"
+msgstr ""
+
+#. 「強気すぎるところがたまに傷ですけど、お姉さんはな
+#. かなかどうして、キャワいらしい顔をしていらっしゃい
+#. ますよね」
+msgctxt "0130 | KOTOKO UTSUGI"
+msgid "\"Maybe I don't like your whole 'strong-willed'\n"
+"thing, but your face is...quite adorbs.\""
+msgstr ""
+
+#. 「…は？」
+msgctxt "0131 | KOTOKO UTSUGI"
+msgid "\"...What?\""
+msgstr ""
+
+#. 「ほら、前にも言いましたよね？　私はキャワいいもの
+#. マニアなのです。キャワいいものに目がないのです。
+msgctxt "0132 | KOTOKO UTSUGI"
+msgid "\"I told you, didn't I? I am an enthusiast for all\n"
+"things adorbs. I just love them so much!"
+msgstr ""
+
+#. そして、キャワいいものマニアであると同時に、アバズ
+#. レドスケベ星人なのです！」
+msgctxt "0133 | KOTOKO UTSUGI"
+msgid "And in addition to being an adorbs enthusiast,\n"
+"I'm also a super perverted bad girl!\""
+msgstr ""
+
+#. 「…何が言いたいの？」
+msgctxt "0134 | KOTOKO UTSUGI"
+msgid "\"...What the hell are you trying to say?\""
+msgstr ""
+
+#. 「キャワいいお姉さんのことを、私が開発してあげまし
+#. ょーっ！」
+msgctxt "0135 | KOTOKO UTSUGI"
+msgid "\"You're so adorbs, I wanna motivate you!\""
+msgstr ""
+
+#. 「…………」
+msgctxt "0136 | KOTOKO UTSUGI"
+msgid "\"...\""
+msgstr ""
+
+#. この子は何を言っているんだろう。
+msgctxt "0137 | KOTOKO UTSUGI"
+msgid "What is this kid saying...?"
+msgstr ""
+
+#. そんな風に私が思うのとほぼ同時――
+msgctxt "0138 | KOTOKO UTSUGI"
+msgid "Just as that thought crosses my head..."
+msgstr ""
+
+#. 「きゃうんっ！」
+msgctxt "0139 | KOTOKO UTSUGI"
+msgid "\"Kyaaa!\""
+msgstr ""
+
+#. 鳥肌の立ちそうな、アニメのような声が聞こえる。
+msgctxt "0140 | KOTOKO UTSUGI"
+msgid "I hear a cutesy voice cry out. It almost\n"
+"gives me goose bumps."
+msgstr ""
+
+#. いや…
+msgctxt "0141 | KOTOKO UTSUGI"
+msgid "Wait a minute..."
+msgstr ""
+
+#. 今のは私のあげた声だ。
+msgctxt "0142 | KOTOKO UTSUGI"
+msgid "That was my voice!"
+msgstr ""
+
+#. 言子ちゃんの持つマジックハンドのようなものが、私の
+#. 身体をまさぐったのだ。
+msgctxt "0143 | KOTOKO UTSUGI"
+msgid "Kotoko is molesting my body with her grabby hands\n"
+"toy!"
+msgstr ""
+
+#. 言子ちゃんが高らかに言う。
+msgctxt "0144 | KOTOKO UTSUGI"
+msgid "The pink-haired girl talks to me."
+msgstr ""
+
+#. 「これは携帯式触手マッスィーンなのです！　開発力は
+#. 据え置き型のものよりも劣りますが、それを補ってあま
+#. りあるほどの、機動力と携帯性を備えているのです！」
+msgctxt "0145 | KOTOKO UTSUGI"
+msgid "\"This is the portable motivation machine! It's not\n"
+"as powerful as the original version, though...\""
+msgstr ""
+
+#. 再度マジックハンドのようなものが、私の身体へと伸び
+#. る――
+msgctxt "0146 | KOTOKO UTSUGI"
+msgid "Once again, it stretches towards my body..."
+msgstr ""
+
+#. 「ちょ、やめ――」
+msgctxt "0147 | KOTOKO UTSUGI"
+msgid "\"Wait, stop!\""
+msgstr ""
+
+#. 「やめないのです！　お姉さんにはこれがないと生きて
+#. いけない身体になってもらうのです！
+msgctxt "0148 | KOTOKO UTSUGI"
+msgid "\"Never! I will train you to like this so much\n"
+"that you can't live without it!"
+msgstr ""
+
+#. ご飯のときもお風呂のときも、頭の中にはコレばっかり、
+#. コレ以外のすべてがどうでもいい。
+msgctxt "0149 | KOTOKO UTSUGI"
+msgid "Nothing else will matter. When you're eating,\n"
+"when you're bathing... You'll be thinking about it."
+msgstr ""
+
+#. そんな肉便器へとメガ進化して頂くのですっ！」
+msgctxt "0150 | KOTOKO UTSUGI"
+msgid "And then you'll Mega Evolve into a super\n"
+"promiscuous lady!\""
+msgstr ""
+
+#. マジックハンドのようなもの――
+msgctxt "0151 | KOTOKO UTSUGI"
+msgid "The toy, or rather..."
+msgstr ""
+
+#. もとい携帯式触手マシーンが、私の身体をもてあそぶ。
+msgctxt "0152 | KOTOKO UTSUGI"
+msgid "The portable tentacle motivation machine...is\n"
+"toying with my body."
+msgstr ""
+
+#. 「ほれほれー、ここがええのんですかー！？」
+msgctxt "0153 | KOTOKO UTSUGI"
+msgid "\"C'mon, c'mon! You like it here, don't you?\""
+msgstr ""
+
+#. 謎の寒気に襲われる。
+msgctxt "0154 | KOTOKO UTSUGI"
+msgid "A strange feeling rushes up my body."
+msgstr ""
+
+#. 「嫌よ嫌よも好きのウチなのですよーっ！」
+msgctxt "0155 | KOTOKO UTSUGI"
+msgid "\"Remember, 'no' will eventually become 'yes'!\""
+msgstr ""
+
+#. 頭がじわり…と、白けていく。
+msgctxt "0156 | KOTOKO UTSUGI"
+msgid "My mind is slowly going blank..."
+msgstr ""
+
+#. 「どうですどうですぅっ？　男の子より全然いいですよ
+#. ねーっ！？」
+msgctxt "0157 | KOTOKO UTSUGI"
+msgid "\"How about this!? I can do it better\n"
+"than any boy, can't I!?\""
+msgstr ""
+
+#. 断じて触手マシーンで感じている訳ではない。
+msgctxt "0158 | KOTOKO UTSUGI"
+msgid "Oh, Hell no, this does not feel good."
+msgstr ""
+
+#. 私の太ももは血に濡れている。
+msgctxt "0159 | KOTOKO UTSUGI"
+msgid "My thigh is drenched in blood."
+msgstr ""
+
+#. 砕石を転がった際に、深く血管を傷つけてしまったのだ
+#. ろう。
+msgctxt "0160 | KOTOKO UTSUGI"
+msgid "My veins and arteries have probably been\n"
+"ripped open..."
+msgstr ""
+
+#. そこからダクダクと血が流れ出ている。
+msgctxt "0161 | KOTOKO UTSUGI"
+msgid "Blood is pouring out with every heartbeat.\n"
+"Thump, thump..."
+msgstr ""
+
+#. ダクダクダクダク――
+msgctxt "0162 | KOTOKO UTSUGI"
+msgid "Thump, thump..."
+msgstr ""
+
+#. ダクダクダクダク――
+msgctxt "0163 | KOTOKO UTSUGI"
+msgid "Thump, thump..."
+msgstr ""
+
+#. ダクダクダクダクダクダクダクダクダクダクダクダク――
+msgctxt "0164 | KOTOKO UTSUGI"
+msgid "Thump, thump, thump, thump, thump..."
+msgstr ""
+
+#. その分だけ、身体から体温が奪われていく。
+msgctxt "0165 | KOTOKO UTSUGI"
+msgid "The more blood that comes out, the lower\n"
+"my body temperature feels."
+msgstr ""
+
+#. 頭の中が白けていく。
+msgctxt "0166 | KOTOKO UTSUGI"
+msgid "My head has gone totally blank."
+msgstr ""
+
+#. 言子ちゃんの触手マシーンにいじられた分だけ、血の巡
+#. りが早まっているのだろうか。
+msgctxt "0167 | KOTOKO UTSUGI"
+msgid "The more I'm fondled, the more I feel my\n"
+"blood flow speed up..."
+msgstr ""
+
+#. ペースをあげて、私は死へと近づいていく。
+msgctxt "0168 | KOTOKO UTSUGI"
+msgid "Which means I'm that much closer to death..."
+msgstr ""
+
+#. ちょべりばだ…
+msgctxt "0169 | KOTOKO UTSUGI"
+msgid "...Wack."
+msgstr ""
+
+#. こんな無様な死に方はない。
+msgctxt "0170 | KOTOKO UTSUGI"
+msgid "A shameful death like this... So uncool."
+msgstr ""
+
+#. 女子小学生に身体をまさぐられて、少し気持ちよくなり
+#. ながら死んでいくだなんて…
+msgctxt "0171 | KOTOKO UTSUGI"
+msgid "Dying while being molested by a grade school\n"
+"girl...and kinda...feeling good..."
+msgstr ""
+
+#. あぁ、でも、いいのか…
+msgctxt "0172 | KOTOKO UTSUGI"
+msgid "...Oh well."
+msgstr ""
+
+#. そもそも、私は近いうちに自ら命を絶つつもりだったの
+#. だ。
+msgctxt "0173 | KOTOKO UTSUGI"
+msgid "I was planning on ending my own life\n"
+"sooner or later, anyway."
+msgstr ""
+
+#. そうして、レオンお兄ちゃんのところに行くつもりだっ
+#. たのだ。
+msgctxt "0174 | KOTOKO UTSUGI"
+msgid "That's how I can see Big Brother Leon again."
+msgstr ""
+
+#. 何も哀しいことなんて…
+msgctxt "0175 | KOTOKO UTSUGI"
+msgid "Nothing to be sad about..."
+msgstr ""
+
+#. いや――
+msgctxt "0176 | KOTOKO UTSUGI"
+msgid "No."
+msgstr ""
+
+#. レオンお兄ちゃんの後を追いたいのはそうだけど、こん
+#. な終わり方は違う。
+msgctxt "0177 | KOTOKO UTSUGI"
+msgid "It's true that I want to see him again, but\n"
+"this ending is just wrong."
+msgstr ""
+
+#. こんな終わり方は嫌だ。
+msgctxt "0178 | KOTOKO UTSUGI"
+msgid "I don't want it to end like this."
+msgstr ""
+
+#. 私は私の意志で死にたい。
+msgctxt "0179 | KOTOKO UTSUGI"
+msgid "If I die, I'm going out on my own terms."
+msgstr ""
+
+#. 他人の意志を、自分のそれみたいに言い訳しながら終わ
+#. りたくない。
+msgctxt "0180 | KOTOKO UTSUGI"
+msgid "I don't want to die, making excuses like this."
+msgstr ""
+
+#. レオンお兄ちゃんみたいに、哀しい終わり方はしたくな
+#. い。
+msgctxt "0181 | KOTOKO UTSUGI"
+msgid "I don't want a sad ending...like Leon's."
+msgstr ""
+
+#. しかし、そんなことを言っても仕方がない…
+msgctxt "0182 | KOTOKO UTSUGI"
+msgid "But my opinion doesn't really matter right\n"
+"now, does it?"
+msgstr ""
+
+#. だって、もう…私には…
+msgctxt "0183 | KOTOKO UTSUGI"
+msgid "After all, I'm already..."
+msgstr ""
+
+#. 何も成す術はないのだから…
+msgctxt "0184 | KOTOKO UTSUGI"
+msgid "Out of options."
+msgstr ""
+
+#. 「ほよよっ！？」
+msgctxt "0185 | KOTOKO UTSUGI"
+msgid "\"Hoyoyoyo!?\""
+msgstr ""
+
+#. そんな声と共に、私をまさぐっていた触手マシーンが停
+#. 止する。
+msgctxt "0186 | KOTOKO UTSUGI"
+msgid "With that weird sound, the molestation stops."
+msgstr ""
+
+#. 言子ちゃんが背後を振り返る。
+msgctxt "0187 | KOTOKO UTSUGI"
+msgid "Kotoko turns around."
+msgstr ""
+
+#. 地面が揺れている。
+msgctxt "0188 | KOTOKO UTSUGI"
+msgid "The ground is shaking."
+msgstr ""
+
+#. ごぉおーん、と低い音が鳴っている。
+msgctxt "0189 | KOTOKO UTSUGI"
+msgid "There's a low, deep sound rumbling in the tunnel."
+msgstr ""
+
+#. 「こんちくしょーですーっ！」
+msgctxt "0190 | KOTOKO UTSUGI"
+msgid "\"Dammiiit!\""
+msgstr ""
+
+#. 言子ちゃんが触手マシーンをロボットのコントローラー
+#. に持ち替える。
+msgctxt "0191 | KOTOKO UTSUGI"
+msgid "Kotoko reaches for her robot controller."
+msgstr ""
+
+#. 何事だろうと上半身を起こすと気づく。
+msgctxt "0192 | KOTOKO UTSUGI"
+msgid "Wondering what in the world is going on, I sit up."
+msgstr ""
+
+#. 枕木の上の私達目がけて――
+msgctxt "0193 | KOTOKO UTSUGI"
+msgid "On top of the tracks, something is coming at us."
+msgstr ""
+
+#. ホームに停車していた電車が走り出している。
+msgctxt "0194 | KOTOKO UTSUGI"
+msgid "The train is coming!"
+msgstr ""
+
+#. 「…は？」
+msgctxt "0195 | KOTOKO UTSUGI"
+msgid "\"Huh!?\""
+msgstr ""
+
+#. １０秒後には、私と言子ちゃんを轢き殺す。
+msgctxt "0196 | KOTOKO UTSUGI"
+msgid "In 10 seconds, the train is going to run\n"
+"me and Kotoko over."
+msgstr ""
+
+#. そんな距離にまで電車は近づいている。
+msgctxt "0197 | KOTOKO UTSUGI"
+msgid "The electric train keeps coming."
+msgstr ""
+
+#. え、ちょ待ってなにそれ！
+msgctxt "0198 | KOTOKO UTSUGI"
+msgid "Wait, this isn't right either!"
+msgstr ""
+
+#. 触手マシーンで死ぬのも嫌だけど、電車に引かれて死ぬ
+#. のはもっと嫌だよ！
+msgctxt "0199 | KOTOKO UTSUGI"
+msgid "I don't wanna die from some tentacle machine, but\n"
+"I don't wanna get run over by a train, either!"
+msgstr ""
+
+#. 私が恐怖に肩をいからせていると――
+msgctxt "0200 | KOTOKO UTSUGI"
+msgid "My shoulders perk up in indignation."
+msgstr ""
+
+#. 線路の脇で停止していたロボットが飛び出してくる。
+msgctxt "0201 | KOTOKO UTSUGI"
+msgid "The robot parked on the side of the tracks\n"
+"suddenly jumps out."
+msgstr ""
+
+#. 相撲取りの稽古のように電車を受け止める。
+msgctxt "0202 | KOTOKO UTSUGI"
+msgid "Like a sumo wrestler, the robot grapples\n"
+"with the oncoming train."
+msgstr ""
+
+#. ィビギギギギギギギギギギギギギギギギギギギギギギ！
+msgctxt "0203 | KOTOKO UTSUGI"
+msgid "Metal scrapes on metal."
+msgstr ""
+
+#. 黒板を引っ掻くような爆音――
+msgctxt "0204 | KOTOKO UTSUGI"
+msgid "Loud crashing sounds ring out."
+msgstr ""
+
+#. ロボットの足と地面の間に朱色の火花が立つ。
+msgctxt "0205 | KOTOKO UTSUGI"
+msgid "Crimson sparks fly out underneath\n"
+"the robot's feet."
+msgstr ""
+
+#. 電車の勢いに押し負けたロボットが、私達へ向かって後
+#. 退してくる。
+msgctxt "0206 | KOTOKO UTSUGI"
+msgid "Unable to withstand the force of the train,\n"
+"the robot is sliding backwards towards us."
+msgstr ""
+
+#. 鳥肌を引っこ抜く音と共に、電車の顔とロボットの背中
+#. が近づいて来る。
+msgctxt "0207 | KOTOKO UTSUGI"
+msgid "The sound of the clashing metal gets closer..."
+msgstr ""
+
+#. 「はうあぁっ！」
+msgctxt "0208 | KOTOKO UTSUGI"
+msgid "\"Hwah!\""
+msgstr ""
+
+#. 私を放置したまま、言子ちゃんが右後方に跳ぶ。
+msgctxt "0209 | KOTOKO UTSUGI"
+msgid "Kotoko jumps to the right."
+msgstr ""
+
+#. ロボットと電車の軌道から外れる。
+msgctxt "0210 | KOTOKO UTSUGI"
+msgid "She flattens herself up against the wall."
+msgstr ""
+
+#. 私は依然として線路の上だ。
+msgctxt "0211 | KOTOKO UTSUGI"
+msgid "I, of course, am still lying here on the tracks."
+msgstr ""
+
+#. このままでは勢いを落とした電車の底と地面の間で、
+#. ゴリゴリと頭蓋骨をすり下ろされてしまう…
+msgctxt "0212 | KOTOKO UTSUGI"
+msgid "If I can't move, my skull is gonna get crushed\n"
+"by either the robot or that train..."
+msgstr ""
+
+#. 電車に押されるロボットの足が、３メートルほど先に見
+#. える。
+msgctxt "0213 | KOTOKO UTSUGI"
+msgid "The giant red metal robot is just\n"
+"a few feet away from me now..."
+msgstr ""
+
+#. 終わった…
+msgctxt "0214 | KOTOKO UTSUGI"
+msgid "I'm finished..."
+msgstr ""
+
+#. ちょべりばだ…
+msgctxt "0215 | KOTOKO UTSUGI"
+msgid "Wack..."
+msgstr ""
+
+#. 死を覚悟して目を閉じる――
+msgctxt "0216 | KOTOKO UTSUGI"
+msgid "I close my eyes, waiting for death."
+msgstr ""
+
+#. すんと身体が浮く。
+msgctxt "0217 | KOTOKO UTSUGI"
+msgid "Suddenly, I feel like I'm floating!"
+msgstr ""
+
+#. 「ギリギリセーフだべっ！」
+msgctxt "0218 | KOTOKO UTSUGI"
+msgid "\"I've got you, girl!\""
+msgstr ""
+
+#. そんな声が聞こえて理解する。
+msgctxt "0219 | KOTOKO UTSUGI"
+msgid "As soon as I hear the voice, I understand."
+msgstr ""
+
+#. 私は葉隠に抱きかかえられたのだ。
+msgctxt "0220 | KOTOKO UTSUGI"
+msgid "Yasuhiro is picking me up."
+msgstr ""
+
+#. 葉隠は私を抱えたまま線路の上から下りて、ロボットと
+#. 電車に背を向けて走り出す。
+msgctxt "0221 | KOTOKO UTSUGI"
+msgid "Picking me up in his arms, Yasuhiro runs as fast\n"
+"as he can down the tracks."
+msgstr ""
+
+#. え、ちょ、待ってよ何この展開！
+msgctxt "0222 | KOTOKO UTSUGI"
+msgid "What's with this development!?"
+msgstr ""
+
+#. 混乱しながら、その解を求めて葉隠を見上げる。
+msgctxt "0223 | KOTOKO UTSUGI"
+msgid "In a panicked confusion, I look up at\n"
+"Yasuhiro for an answer."
+msgstr ""
+
+#. その顔は奥歯を噛み締めて、真っ青に染まっている。
+msgctxt "0224 | KOTOKO UTSUGI"
+msgid "His face was pale, and his teeth were clenched."
+msgstr ""
+
+#. 今のこの現実は、葉隠が勇気を出して獲得したものだと
+#. わかる。
+msgctxt "0225 | KOTOKO UTSUGI"
+msgid "When I see that, I realize..."
+msgstr ""
+
+#. あの電車は葉隠が発進させたものだと気付く。
+msgctxt "0226 | KOTOKO UTSUGI"
+msgid "He was the one who started up the train."
+msgstr ""
+
+#. なんで…
+msgctxt "0227 | KOTOKO UTSUGI"
+msgid "Why...?"
+msgstr ""
+
+#. 「私は葉隠を殺そうとしたのに…」
+msgctxt "0228 | KOTOKO UTSUGI"
+msgid "\"I tried...to kill you...\""
+msgstr ""
+
+#. 自分でも聞こえるかどうかという声で私が呟くと、葉隠
+#. は自分に言い聞かせるように、宣誓するように答える。
+msgctxt "0229 | KOTOKO UTSUGI"
+msgid "I mumble softly, almost too quietly to even hear.\n"
+"Yasuhiro answers firmly, as if taking an oath."
+msgstr ""
+
+#. 「俺は未来機関だべ！　いつまでも学生気分じゃいられ
+#. ないんだべ！」
+msgctxt "0230 | KOTOKO UTSUGI"
+msgid "\"I'm a member of Future Foundation! I can't be\n"
+"the helpless student forever!\""
+msgstr ""
+
+#. 涙腺が緩むのを感じる。
+msgctxt "0231 | KOTOKO UTSUGI"
+msgid "I feel myself tearing up."
+msgstr ""
+
+#. 罪悪感で胸の表面が傷つけられる。
+msgctxt "0232 | KOTOKO UTSUGI"
+msgid "My heart is heavy with guilt."
+msgstr ""
+
+#. 「やめてよ…」
+msgctxt "0233 | KOTOKO UTSUGI"
+msgid "\"Stop...\""
+msgstr ""
+
+#. そんなカッコいいことを言われたら、私がバカみたいじ
+#. ゃん…
+msgctxt "0234 | KOTOKO UTSUGI"
+msgid "If you say cool lines like that, you're gonna make\n"
+"me look like the idiot..."
+msgstr ""
+
+#. 葉隠が正しくて、私が間違えているみたいじゃん…
+msgctxt "0235 | KOTOKO UTSUGI"
+msgid "Like he was right, and I was wrong..."
+msgstr ""
+
+#. レオンお兄ちゃんの復讐を果たそうとした私が…
+msgctxt "0236 | KOTOKO UTSUGI"
+msgid "Trying to get revenge for Leon..."
+msgstr ""
+
+#. 私の愛し方が間違っているみたいじゃん…
+msgctxt "0237 | KOTOKO UTSUGI"
+msgid "Trying to win Leon's love..."
+msgstr ""
+
+#. 醜態を晒さぬように、どうにか感情を押し殺していると、
+#. 葉隠が文脈の破たんしたことを言う。
+msgctxt "0238 | KOTOKO UTSUGI"
+msgid "I try hard to suppress my shame. And just as I'm\n"
+"on the verge of an emotional breakthrough..."
+msgstr ""
+
+#. 「それに、俺には借金があるんだべ！」
+msgctxt "0239 | KOTOKO UTSUGI"
+msgid "\"Plus, I have a huge friggin' debt to worry about!\""
+msgstr ""
+
+#. 「…は？」
+msgctxt "0240 | KOTOKO UTSUGI"
+msgid "\"...Huh?\""
+msgstr ""
+
+#. 「そんなことより、このまま逃げ――」
+msgctxt "0241 | KOTOKO UTSUGI"
+msgid "\"But for now, we gotta run!\""
+msgstr ""
+
+#. 背後から爆音が轟く。
+msgctxt "0242 | KOTOKO UTSUGI"
+msgid "An explosive crash echoes out from behind us."
+msgstr ""
+
+#. その場に足を止めて葉隠が振り返る。
+msgctxt "0243 | KOTOKO UTSUGI"
+msgid "Yasuhiro stops and turns around."
+msgstr ""
+
+#. メタリックオレンジのロボットの横で、電車が派手に横
+#. 転している。
+msgctxt "0244 | KOTOKO UTSUGI"
+msgid "The train is now on its side, thrown off the\n"
+"tracks by the robot."
+msgstr ""
+
+#. 現実を…
+msgctxt "0245 | KOTOKO UTSUGI"
+msgid "Well, back to reality..."
+msgstr ""
+
+#. 最悪な現実を正しく認識する。
+msgctxt "0246 | KOTOKO UTSUGI"
+msgid "Bad timing."
+msgstr ""
+
+#. …何も私達は、この場をやり過ごせた訳ではないのだ。
+msgctxt "0247 | KOTOKO UTSUGI"
+msgid "Did I seriously think we were actually going to\n"
+"escape this situation?"
+msgstr ""
+
+#. 言子ちゃんも、言子ちゃんのロボットも、共に１つのダ
+#. メージも受けていない。
+msgctxt "0248 | KOTOKO UTSUGI"
+msgid "Kotoko and her robot haven't taken any\n"
+"damage whatsoever."
+msgstr ""
+
+#. 葉隠が行ったのはただの時間稼ぎだ。
+msgctxt "0249 | KOTOKO UTSUGI"
+msgid "The only thing Yasuhiro did was buy us time."
+msgstr ""
+
+#. 私達の圧倒的劣勢は何も変わっていない。
+msgctxt "0250 | KOTOKO UTSUGI"
+msgid "Our overwhelming lack of firepower hasn't changed."
+msgstr ""
+
+#. 「よ、よくもやってくれましたねえぇっ！」
+msgctxt "0251 | KOTOKO UTSUGI"
+msgid "\"H-How dare you, Demon!?\""
+msgstr ""
+
+#. ロボットが言子ちゃんをそっと掴み、そのまま肩に乗せ
+#. る。
+msgctxt "0252 | KOTOKO UTSUGI"
+msgid "The robot gently picks up Kotoko and places her\n"
+"on its shoulder."
+msgstr ""
+
+#. 私達の“終わり”目がけて走り出す。
+msgctxt "0253 | KOTOKO UTSUGI"
+msgid "And then, it runs right for us."
+msgstr ""
+
