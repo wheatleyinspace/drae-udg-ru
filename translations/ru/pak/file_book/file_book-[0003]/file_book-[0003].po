@@ -1,0 +1,63 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:02\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_book/file_book-[0003]/file_book-[0003].po\n"
+"X-Crowdin-File-ID: 2611\n"
+
+#. あの子の中の爆弾１
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "The Bomb Inside Her 1"
+msgstr ""
+
+#. 『あの子の中の爆弾１』
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "\"The Bomb Inside Her 1\""
+msgstr ""
+
+#. わたし、火薬田ゆみ（１６）は、
+#. どこにでもいる普通の女子高生――
+#. という訳ではないんだ。
+#. わたしの子宮には爆弾が詰まっていて、
+#. それはわたしが恋をすると爆発してしまうの。
+#. だからわたしは生まれてからの１６年間、
+#. 清純潔白を貫いてきたんだけど…
+#. わたしを好きだという男の子、
+#. 放燃焼太くんが現れて――
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "I, Yumi Kayakuda (16), am a normal high school\n"
+"girl in every way. At least, I wish that were the\n"
+"case. My womb is filled with bombs, so if I\n"
+"ever fall in love, they'd explode. That's why ever\n"
+"since I was born, I have been pure and innocent,\n"
+"but then...\n"
+"He appeared. Shota Honen, the boy who says he\n"
+"loves me..."
+msgstr ""
+
+#. 付かず離れず、恋人未満、友達以上がボクらの限界。
+#. 「ごめん、このままじゃ好きになっちゃうよ。
+#. わたしにひどい事して…！」
+#. あなたの心に火を付ける！？
+#. ちょっとエッチなハラハララブストーリー！
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "Keeping my distance, less than lovers, more than\n"
+"friends, pushes me to my limit. \"Sorry, but if\n"
+"this goes on, I'm going to fall for you. So do\n"
+"something horrible to me!\"\n"
+"Lighting up a fire in your heart!?\n"
+"A risque, thrilling love story!"
+msgstr ""
+
