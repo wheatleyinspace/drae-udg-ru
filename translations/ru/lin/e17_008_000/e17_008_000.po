@@ -1,0 +1,229 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e17_008_000/e17_008_000.po\n"
+"X-Crowdin-File-ID: 2215\n"
+
+#. あ、<CLT 03>『あのばく』<CLT>の２巻だよ！
+#. 新キャラの氷山溶子ちゃんがこれまた可愛いんだよ！
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Hey, the second volume of <CLT 03>\"The Bomb\"<CLT> series!\n"
+"Yoko Koriyama, the new girl, is so cute!"
+msgstr ""
+
+#. マンガなんて低俗な物には、
+#. 興味ないって言ってるじゃない！
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Didn't I tell you I'm not interested\n"
+"in this filth!?"
+msgstr ""
+
+#. そう言わないで、１回くらい読んでみてよ！
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Oh c'mon, don't say that. You should at\n"
+"least *try* reading one..."
+msgstr ""
+
+#. ２巻ラストのデートシーンなんて、
+#. マンガ史に残る傑作だって大評判なんだよ！
+msgctxt "0004 | KOMARU NAEGI"
+msgid "The final date scene from this volume is so good,\n"
+"it's considered a masterpiece of manga history!"
+msgstr ""
+
+#. いくらマンガ史に残ろうが、
+#. あたしの心に残らないのは確実よ…！
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "A masterpiece of crap is still crap."
+msgstr ""
+
+#. でも、デートと言えばこのあたり、
+#. 白夜様とのデートにうってつけのロケーションね。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "But speaking of dates, this area seems like a\n"
+"pretty good spot for a date with Master Byakuya."
+msgstr ""
+
+#. もちろん、モノクマなんて物騒なモノが
+#. 出なければの話だけど…
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Minus the Monokumas, obviously."
+msgstr ""
+
+#. 確かに！　甘いモノを食べながら、
+#. こういう水辺を２人で歩けたら素敵だろうね。
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Yeah, it'd be nice for a couple to walk on the\n"
+"shore and eat sweets, hand in hand..."
+msgstr ""
+
+#. 初めてするなら、そういうデートがいいなぁ。
+msgctxt "0009 | KOMARU NAEGI"
+msgid "I'd want a date like that for my first time."
+msgstr ""
+
+#. はぁっ！？
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "Huh!?"
+msgstr ""
+
+#. 純情ぶってるクソビッチだと思ってたけど、
+#. あんた男性経験ないの？
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "I took you for some sleazy tramp who just *acts*\n"
+"innocent! You really don't have *any* experience?"
+msgstr ""
+
+#. なくなくないよっ！
+msgctxt "0012 | KOMARU NAEGI"
+msgid "Of course not! Yes!"
+msgstr ""
+
+#. どっちよ！
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "Well which one is it!?"
+msgstr ""
+
+#. 両手で数えられないくらいに、ありまくりだよ！
+msgctxt "0014 | KOMARU NAEGI"
+msgid "I totally have experience! Lots of it! Too many\n"
+"to count with both hands!"
+msgstr ""
+
+#. け、携帯電話のカバーみたいに、
+#. 男前を取っ替え引っ替えだよ！
+msgctxt "0015 | KOMARU NAEGI"
+msgid "I flip through attractive boys like\n"
+"pages in a manga!"
+msgstr ""
+
+#. なんだ。やっぱり、
+#. あたしの見立ては当たってたのね。
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "So then you *are* just putting on an act."
+msgstr ""
+
+#. 顔に似合わず、
+#. 悪魔の毒々モンスターだったのね。
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "You don't look it, but you're a poisonous little\n"
+"succubus on the inside."
+msgstr ""
+
+#. いや、そこまででもないっていうか…
+msgctxt "0018 | KOMARU NAEGI"
+msgid "Uh, well, no, maybe not...*that* bad..."
+msgstr ""
+
+#. ビッチならビッチでいいじゃない。
+#. 自分の過去に胸を張りなさいよ。
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "No, really. If you're gonna be a slut, you\n"
+"should at least be proud of it."
+msgstr ""
+
+#. ごめんなさい…
+#. 嘘付きました。経験ありません…
+msgctxt "0020 | KOMARU NAEGI"
+msgid "Uh... Okay, I lied. I don't have any experience."
+msgstr ""
+
+#. …なんでそんな嘘をつくのよ。
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "Why would you lie about that?"
+msgstr ""
+
+#. その…腐川さんにバカにされたくなくて…つい…
+msgctxt "0022 | KOMARU NAEGI"
+msgid "Well... I didn't want you to make fun of me."
+msgstr ""
+
+#. …発想が四半世紀古いわよ。
+msgctxt "0023 | TOUKO FUKAWA"
+msgid "...Your views on sex are about a quarter\n"
+"of a century old."
+msgstr ""
+
+#. 異性経験でしか人間の価値を測れないだなんて、
+#. 心が貧しいにも程があるわ。
+msgctxt "0024 | TOUKO FUKAWA"
+msgid "Only the most narrow-minded vermin measure a\n"
+"person's worth by their sexual experience."
+msgstr ""
+
+#. でも、デートをした事はないけど、
+#. 男の子にデートに誘われた事はあるんだよ！？
+msgctxt "0025 | KOMARU NAEGI"
+msgid "Well, even though I never actually went on\n"
+"a date, I have been asked out before!"
+msgstr ""
+
+#. じゃあ、あんたは一丁前に誘いを断ったって事？
+msgctxt "0026 | TOUKO FUKAWA"
+msgid "So you turned them down?"
+msgstr ""
+
+#. うん、友達の前の彼氏とか、お父さんくらい年上とか、
+#. ちょっとなぁ…って人ばかりだったから。
+msgctxt "0027 | KOMARU NAEGI"
+msgid "Yeah, 'cause they were all my friend's exes, or\n"
+"like, guys older than my dad..."
+msgstr ""
+
+#. なんて言うか…らしいわね。
+msgctxt "0028 | TOUKO FUKAWA"
+msgid "...I can see that."
+msgstr ""
+
+#. あんたからはダメな男を寄せ付けるオーラが、
+#. ビンビン出てるもの。
+msgctxt "0029 | TOUKO FUKAWA"
+msgid "The aura that really pulls in the lecherous\n"
+"types is just bursting out of you."
+msgstr ""
+
+#. タバコ臭い部屋で男をパチンコへと送り出すのが、
+#. あんたの１０年後の未来よ。
+msgctxt "0030 | TOUKO FUKAWA"
+msgid "10 years from now, you'll probably be sold\n"
+"off to cover some low-life's gambling debts."
+msgstr ""
+
+#. やめて！　口に出したら本当になりそうだから！
+msgctxt "0031 | KOMARU NAEGI"
+msgid "Stop that! Don't say it, or it might come true!"
+msgstr ""
+
+#. 造形はそこまで悪くないけど、
+#. ダサい男から好かれそうな顔なのよね。
+msgctxt "0032 | TOUKO FUKAWA"
+msgid "Well, what can I say? You've got a face\n"
+"that ugly guys just love."
+msgstr ""
+
+#. 身の丈を弁えないダサい男が、
+#. <CLT 03>『俺でもいけそう』<CLT>と感じるギリのラインと言うか…
+msgctxt "0033 | TOUKO FUKAWA"
+msgid "The kind of face that makes them think,\n"
+"<CLT 03>\"Even I have a chance with her\"<CLT>..."
+msgstr ""
+
+#. うぅっ、なんだかその言葉、
+#. じわじわ効いてくるよ…
+msgctxt "0034 | KOMARU NAEGI"
+msgid "Well thanks, Toko, I'll remember that."
+msgstr ""
+
