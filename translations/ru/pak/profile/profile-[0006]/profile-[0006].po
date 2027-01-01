@@ -1,0 +1,71 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:05\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/profile/profile-[0006]/profile-[0006].po\n"
+"X-Crowdin-File-ID: 2827\n"
+
+#. １０月２３日
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Oct-23"
+msgstr ""
+
+#. ＡＢ型
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Blood Type AB"
+msgstr ""
+
+#. １３７ｃｍ
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "4'5\""
+msgstr ""
+
+#. ３３ｋｇ
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "73 lbs"
+msgstr ""
+
+#. ５８ｃｍ
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "23\""
+msgstr ""
+
+#. 紙の辞書
+#. モナカ
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "Dictionaries\n"
+"Monaca"
+msgstr ""
+
+#. ミミズ
+#. 注射
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "Earthworms\n"
+"Needles"
+msgstr ""
+
+#. 希望の戦士で賢者と副リーダーを担当し
+#. ている。社会的に成功する事を約束され
+#. た“超小学生級の社会の時間”。
+#. 他の希望の戦士よりもしっかりしており、
+#. 彼らのお守役のような役割も担っている。
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "Sage and vice leader of the Warriors\n"
+"of Hope. The \"Li'l Ultimate Social\n"
+"Studies.\" Is more mature than the\n"
+"other Warriors of Hope, and thus often\n"
+"plays the role of babysitter."
+msgstr ""
+
