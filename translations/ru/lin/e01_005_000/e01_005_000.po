@@ -1,0 +1,110 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:50\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e01_005_000/e01_005_000.po\n"
+"X-Crowdin-File-ID: 1501\n"
+
+#. ここって…病院なのかな？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Is this...a hospital?"
+msgstr ""
+
+#. 辛気臭いしジメジメして…あたしみたいね。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Dark and depressing... Just like me."
+msgstr ""
+
+#. …そ、そうなんだ。
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Yeah, right..."
+msgstr ""
+
+#. そうなんだ…って何よ。
+#. なんで否定しないのよ。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "\"Right\"!? Why didn't you deny it!?"
+msgstr ""
+
+#. つまり…あんたもそんな風に思ってるのね。
+#. やっぱり人間なんて信用ならないわね…
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "That means you agree, don't you!? Just as I\n"
+"thought, humans cannot be trusted..."
+msgstr ""
+
+#. 人間とか…腐川さんって凄い妄想力だね。
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Humans...? You're having delusions."
+msgstr ""
+
+#. 想像力って言いなさいよ…
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "I prefer to call it imagination!"
+msgstr ""
+
+#. な、なんなのよ、このシャッター…
+#. 下に下りられないじゃない…
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "Wh-Why's this shutter here? We can't even\n"
+"go down..."
+msgstr ""
+
+#. さっき、あたしが屋上に行った時はなかったのに…
+#. どうなってんのよ？
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "This wasn't here when I was on the roof\n"
+"before! What's going on?"
+msgstr ""
+
+#. 開けられないの…？
+msgctxt "0010 | KOMARU NAEGI"
+msgid "You can't open it?"
+msgstr ""
+
+#. …無理ね。電源入ってないし。
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "It's impossible, there's no power."
+msgstr ""
+
+#. じゃあ…どうすればいいのかな？
+msgctxt "0012 | KOMARU NAEGI"
+msgid "Then...what should we do?"
+msgstr ""
+
+#. シャッターを開ける魔法の呪文があるはずよ。
+#. それを見つけるわよ。
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "Oh, don't worry, there's a mystical spell that\n"
+"magically opens the door! Let's chant it together!"
+msgstr ""
+
+#. えっ？　呪文！？
+msgctxt "0014 | KOMARU NAEGI"
+msgid "What!? Seriously?"
+msgstr ""
+
+#. …な訳ないじゃない！
+#. 電源盤を探して電源を入れるに決まってるでしょ！
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Of course not! Obviously we just have to look\n"
+"for the switch and turn on the power!"
+msgstr ""
+
+#. そ、そうだよね…
+msgctxt "0016 | KOMARU NAEGI"
+msgid "O-Oh. Right..."
+msgstr ""
+
