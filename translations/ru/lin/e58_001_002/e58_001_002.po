@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:00\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e58_001_002/e58_001_002.po\n"
+"X-Crowdin-File-ID: 2363\n"
+
+#. シロクマが狙われてるよ！
+msgctxt "0001 | KOMARU NAEGI"
+msgid "They're going after Shirokuma!"
+msgstr ""
+
+#. 助けないとね…あんたが。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "*sigh*...Well I guess you gotta save him."
+msgstr ""
+
+#. ちょ、ちょっと、やめてよー！
+#. 壊れちゃうよー！
+msgctxt "0003 | SHIROKUMA"
+msgid "H-Hey, stop! I'll break!"
+msgstr ""
+
+#. いーやー！　死んじゃうー！
+msgctxt "0004 | SHIROKUMA"
+msgid "Nooo! I don't wanna die!"
+msgstr ""
+
+#. あぁ…光が広がってゆく…
+msgctxt "0005 | SHIROKUMA"
+msgid "Ah, the light...is getting brighter..."
+msgstr ""
+
+#. もうっ…いい加減にしてよぉ！
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Jeez, enough already!"
+msgstr ""
+
+#. こまるちゃん、助けてぇ！
+msgctxt "0007 | SHIROKUMA"
+msgid "Komaru, save me!"
+msgstr ""
+
+#. シロクマ、もう少しだから頑張って！
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Hold on Shirokuma! Just a little more!"
+msgstr ""
+
+#. 助かったよ！　じゃあ橋を掛けるね！
+msgctxt "0009 | SHIROKUMA"
+msgid "I'm saved! Okay, I'm gonna extend that bridge!"
+msgstr ""
+
+#. うん、よろしくね！
+msgctxt "0010 | KOMARU NAEGI"
+msgid "Thank you!"
+msgstr ""
+
+#. きゃあ！　モノクマ怖いッ！
+msgctxt "0011 | SHIROKUMA"
+msgid "Kyaaa! Monokuma scary!"
+msgstr ""
+
+#. きゃああ！　出たぁ！
+msgctxt "0012 | SHIROKUMA"
+msgid "Kyaaa! They're here!"
+msgstr ""
+
+#. ありがとうね、シロクマ！
+msgctxt "0013 | KOMARU NAEGI"
+msgid "Thank you, Shirokuma!"
+msgstr ""
+
+#. えへへへ！
+msgctxt "0014 | SHIROKUMA"
+msgid "Ehehehehe!"
+msgstr ""
+
+#. き、気を抜いてんじゃないわよっ！
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "D-Don't let your guard down!"
+msgstr ""
+
