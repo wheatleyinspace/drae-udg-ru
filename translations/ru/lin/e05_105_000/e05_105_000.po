@@ -1,0 +1,182 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:56\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e05_105_000/e05_105_000.po\n"
+"X-Crowdin-File-ID: 2051\n"
+
+#. ま、待ってよ…
+#. やっぱり…まだ壊せないよ…！
+msgctxt "0001 | KOMARU NAEGI"
+msgid "W-Wait, no! I can't break it yet!"
+msgstr ""
+
+#. つまり…お前はオレの言う事より、
+#. このガキの言う事を信じるってのか…？
+msgctxt "0002 | HAIJI TOUWA"
+msgid "So you're taking this little brat's word\n"
+"over mine?"
+msgstr ""
+
+#. そういう訳じゃなくって…
+msgctxt "0003 | KOMARU NAEGI"
+msgid "It's not like that..."
+msgstr ""
+
+#. ま、待ってください！
+#. そう言えば…思い出しましたよ！
+msgctxt "0004 | KOTOKO UTSUGI"
+msgid "P-Please, wait! I remember!"
+msgstr ""
+
+#. …は？　思い出した？
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Remember...what?"
+msgstr ""
+
+#. 前に…モナカとクロクマが内緒話をしてて…
+#. それを聞いてたのを思い出したんです。
+msgctxt "0006 | KOTOKO UTSUGI"
+msgid "A while ago, Monaca and Kurokuma were having a\n"
+"secret talk... I was listening in..."
+msgstr ""
+
+#. …あ？　いきなり何言ってんだ？
+msgctxt "0007 | HAIJI TOUWA"
+msgid "What are you talking about? Get to the point."
+msgstr ""
+
+#. あの時はただの冗談だと思っていましたが…
+#. もしかしたら、本当だったのかもしれません。
+msgctxt "0008 | KOTOKO UTSUGI"
+msgid "At the time, I thought they were kidding, but...\n"
+"Maybe they weren't..."
+msgstr ""
+
+#. だとしたら…大変です。
+msgctxt "0009 | KOTOKO UTSUGI"
+msgid "If that's the case...this is very bad."
+msgstr ""
+
+#. な、なんの話よ…？
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "Wh-What are you talking about!?"
+msgstr ""
+
+#. コドモ達が被っているモノクマヘッドは、
+#. モノクマの動力と連動してて…
+msgctxt "0011 | KOTOKO UTSUGI"
+msgid "The Monokuma Heads the kids are wearing... They're\n"
+"linked to the Monokumas' power source."
+msgstr ""
+
+#. モノクマの動力が止まったのを認識すると、
+#. 爆発する仕組みになってるって。
+msgctxt "0012 | KOTOKO UTSUGI"
+msgid "If that power source is cut off...the\n"
+"helmets explode."
+msgstr ""
+
+#. ば、爆発っ！？
+msgctxt "0013 | KOMARU NAEGI"
+msgid "Explode!?"
+msgstr ""
+
+#. だから、そのコントローラーを壊して、
+#. この街のモノクマを停止させてしまったら…
+msgctxt "0014 | KOTOKO UTSUGI"
+msgid "If you destroy the controller, the\n"
+"Monokumas stop..."
+msgstr ""
+
+#. モノクマキッズの頭が一斉に爆発して、
+#. あちこちに、コドモの首なし死体が転がってしまいます！
+msgctxt "0015 | KOTOKO UTSUGI"
+msgid "But all the Monokuma Heads will blow up! And\n"
+"then, headless children everywhere!"
+msgstr ""
+
+#. 何が爆発だ…そんな陳腐な作り話を信じると思ったか？
+msgctxt "0016 | HAIJI TOUWA"
+msgid "Oh, come on, an exploding helmet? You expect\n"
+"us to believe that made-up bullshit?"
+msgstr ""
+
+#. で、でも…本当に聞いたんですって！
+msgctxt "0017 | KOTOKO UTSUGI"
+msgid "B-But I'm serious! I heard them say it!"
+msgstr ""
+
+#. それに…あいつなら、
+#. それくらいは平気でやるはずです。
+msgctxt "0018 | KOTOKO UTSUGI"
+msgid "You know Monaca would totally pull\n"
+"something like that..."
+msgstr ""
+
+#. <CLT 03>“希望の戦士”<CLT>を裏切ったあいつなら、
+#. それくらいの事は平気でやるはずなんです。
+msgctxt "0019 | KOTOKO UTSUGI"
+msgid "She betrayed the <CLT 03>Warriors of Hope<CLT>... She could\n"
+"do it without even feeling guilty about it."
+msgstr ""
+
+#. ひ、酷いよ、言子ちゃん…
+#. モナカをそんな悪者にするなんて…
+msgctxt "0020 | MONACA"
+msgid "S-So mean, Kotoko! Making me out to\n"
+"be the bad guy..."
+msgstr ""
+
+#. モナカだってコントローラーを壊されたくないけどー、
+#. そんな嘘はあんまりだよー！
+msgctxt "0021 | MONACA"
+msgid "Monaca doesn't *want* the controller to be\n"
+"destroyed!"
+msgstr ""
+
+#. よ、よくもぬけぬけと…！
+msgctxt "0022 | KOTOKO UTSUGI"
+msgid "Bitch..."
+msgstr ""
+
+#. 今度は仲間割れか…？
+#. 嘘をつくなら口裏くらい合わせとけ。
+msgctxt "0023 | HAIJI TOUWA"
+msgid "A rift in the group now, huh? Well if you're\n"
+"both lying, you need to get your stories straight."
+msgstr ""
+
+#. ち、違います！　私はちゃんと聞いたんですって！
+msgctxt "0024 | KOTOKO UTSUGI"
+msgid "No, I'm serious! I heard it!"
+msgstr ""
+
+#. さぁ、もう終わりだ…
+#. さっさとそいつをぶっ壊しちまえよ。
+msgctxt "0025 | HAIJI TOUWA"
+msgid "That's enough. Destroy that thing already."
+msgstr ""
+
+#. ダ、ダメです！　絶対に壊しちゃダメです！！
+msgctxt "0026 | KOTOKO UTSUGI"
+msgid "N-No! Never, ever destroy that controller!"
+msgstr ""
+
+#. …え？　え？　え？
+msgctxt "0027 | KOMARU NAEGI"
+msgid "Huh...? Huh...?"
+msgstr ""
+
