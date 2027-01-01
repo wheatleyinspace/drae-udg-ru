@@ -1,0 +1,292 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:54\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e03_039_000/e03_039_000.po\n"
+"X-Crowdin-File-ID: 1827\n"
+
+#. エ、エッチー！
+#. こんなの…ギリギリアウトですよぉ！
+msgctxt "0001 | KOTOKO UTSUGI"
+msgid "P-Pervert! Th-This is borderline indecent!"
+msgstr ""
+
+#. こ、今度こそ…聞かせて貰うわよ！
+#. 白夜様はどこにいるのっ！？
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Shut up! This time around, I am definitely going\n"
+"to get you to talk! Where is Master Byakuya!?"
+msgstr ""
+
+#. コドモ相手に…なんて事するんだよ。
+msgctxt "0003 | ???"
+msgid "What are you doing to that child?"
+msgstr ""
+
+#. 魔物げないヤツら…いや、魔物らしいと言うべきか。
+msgctxt "0004 | NAGISA SHINGETSU"
+msgid "How immature of you... No, I guess it is\n"
+"rather Demonic, in a way."
+msgstr ""
+
+#. よってたかってコドモを虐待するのは、
+#. 魔物の得意技だもんな。
+msgctxt "0005 | NAGISA SHINGETSU"
+msgid "Ganging up and abusing a child. It's like a\n"
+"special skill all you adults have."
+msgstr ""
+
+#. し、新月くん！！
+msgctxt "0006 | KOTOKO UTSUGI"
+msgid "N-Nagisa!"
+msgstr ""
+
+#. な、何が虐待よ…！
+#. 元はと言えば…そっちが悪いんじゃない！
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Wh-What!? Abuse!? You guys are the ones\n"
+"who started all this!"
+msgstr ""
+
+#. 僕達はただ…コドモ達が安心して暮らせる、
+#. 平和な楽園が欲しいだけだ…
+msgctxt "0008 | NAGISA SHINGETSU"
+msgid "All we want is a peaceful paradise... Where\n"
+"children can live without fear."
+msgstr ""
+
+#. よく言うわよ！
+#. 散々モノクマを使って…お、大人を殺しておいて！
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "Don't make me laugh! You've been using those\n"
+"Monokumas this whole time to murder adults!"
+msgstr ""
+
+#. そうだよ…こんなに残酷な事しなくたって、
+#. 良かったはずだよ！
+msgctxt "0010 | KOMARU NAEGI"
+msgid "She's right... If all you wanted was a peaceful\n"
+"paradise, you shouldn't have done it like this!"
+msgstr ""
+
+#. 殺さなきゃ…ダメなんだよ。
+msgctxt "0011 | NAGISA SHINGETSU"
+msgid "There is no other choice. We must kill them. If\n"
+"we allow them to live, our paradise will be undone."
+msgstr ""
+
+#. 魔物を放っておいたら、コドモの楽園はきっと潰される。
+#. そうしたら、僕達はまた酷い目に遭う…
+msgctxt "0012 | NAGISA SHINGETSU"
+msgid "And if that happens, we will be forced to endure\n"
+"our pain once more. Nothing will change."
+msgstr ""
+
+#. 魔物達を１匹残らず消さなきゃ…
+#. 僕達は安心できないんだ。
+msgctxt "0013 | NAGISA SHINGETSU"
+msgid "We can never be at peace until we have wiped\n"
+"out every single one of them."
+msgstr ""
+
+#. だから、魔物は殺さなきゃダメなんだ！
+#. 僕達の世界を守る為にっ！
+msgctxt "0014 | NAGISA SHINGETSU"
+msgid "So we have to kill the Demons! To protect\n"
+"our world!"
+msgstr ""
+
+#. まるで…ゲームみたいな発想ね。
+#. ゲームのやり過ぎで…おかしくなってるんじゃないの？
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "That sounds like something from a damn video\n"
+"game! Have you lost your mind, kid!?"
+msgstr ""
+
+#. あぁ、そうだろうな…
+#. きっと、僕達はおかしいんだろうな。
+msgctxt "0016 | NAGISA SHINGETSU"
+msgid "Yeah, you're probably right... We've all\n"
+"gone mad."
+msgstr ""
+
+#. 大門も蛇太郎も言子ちゃんもモナカちゃんも僕も…
+#. みんなおかしくて…みんな壊れちゃってるんだろうな。
+msgctxt "0017 | NAGISA SHINGETSU"
+msgid "Masaru, Jataro, Kotoko, Monaca... We're\n"
+"probably all insane...broken."
+msgstr ""
+
+#. けど、それはオトナのせいだろ！
+#. 僕達をこんな風に壊したのはオトナじゃないか！
+msgctxt "0018 | NAGISA SHINGETSU"
+msgid "But whose fault is that!? The adults are\n"
+"the ones who broke us!"
+msgstr ""
+
+#. し、新月くん…！
+msgctxt "0019 | KOTOKO UTSUGI"
+msgid "Nagisa..."
+msgstr ""
+
+#. 正直に言おうか…
+#. 僕達はオトナが怖くて仕方がないんだよ。
+msgctxt "0020 | NAGISA SHINGETSU"
+msgid "You want to hear the truth? ...We're scared.\n"
+"We're all terrified of the adults..."
+msgstr ""
+
+#. オトナの足音が聞こえるだけで…
+#. オトナの気配を感じるだけで…
+msgctxt "0021 | NAGISA SHINGETSU"
+msgid "Hearing their footsteps...\n"
+"Sensing their presence..."
+msgstr ""
+
+#. 怖くて怖くて怖くなって…仕方がないんだよ。
+msgctxt "0022 | NAGISA SHINGETSU"
+msgid "We can't help but feel scared... \n"
+"Completely terrified."
+msgstr ""
+
+#. オトナがいる限り…
+#. 僕達が安心して暮らすのは無理なんだ。
+msgctxt "0023 | NAGISA SHINGETSU"
+msgid "As long as adults exist, we cannot rest... We\n"
+"cannot live in peace."
+msgstr ""
+
+#. もう…そうなっちゃってるんだよ。
+msgctxt "0024 | NAGISA SHINGETSU"
+msgid "At this point, the damage is irreversible."
+msgstr ""
+
+#. な、なんとなく…そんな気はしてたよ。
+#. キミ達も…可哀想なんだって…
+msgctxt "0025 | KOMARU NAEGI"
+msgid "I-I figured...that something like that was behind\n"
+"all of this. And I do pity you."
+msgstr ""
+
+#. でも…どんなに可哀想だからって言っても、
+#. 誰かを傷付けていい事にはならないよ！
+msgctxt "0026 | KOMARU NAEGI"
+msgid "But... No matter how pitiful you are, it\n"
+"doesn't mean that you can hurt others!"
+msgstr ""
+
+#. やられた事をやり返したって…
+#. そんなの、みんなが不幸になるだけじゃん！
+msgctxt "0027 | KOMARU NAEGI"
+msgid "To just treat them how they treated you... That's\n"
+"just going to make everyone equally miserable!"
+msgstr ""
+
+#. じゃあ、僕達はガマンすべきだって言うのか？
+#. <CLT 03>“希望”<CLT>を持っちゃいけないって言うのか？
+msgctxt "0028 | NAGISA SHINGETSU"
+msgid "So you're saying we should just take it? You're\n"
+"saying we should abandon all <CLT 03>hope<CLT>?"
+msgstr ""
+
+#. …き、希望？
+msgctxt "0029 | KOMARU NAEGI"
+msgid "...H-Hope?"
+msgstr ""
+
+#. いや、もういい…もう終わりにしよう…
+msgctxt "0030 | NAGISA SHINGETSU"
+msgid "No, it's fine. Let's end this already."
+msgstr ""
+
+#. この街から出てってくれないか。
+msgctxt "0031 | NAGISA SHINGETSU"
+msgid "I want you to leave this town."
+msgstr ""
+
+#. …えっ？
+msgctxt "0032 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. お前は僕達から逃げたいんだろう？
+#. この街から逃げたいんだろう？
+msgctxt "0033 | NAGISA SHINGETSU"
+msgid "You want to run away, right? You want to\n"
+"escape the city, right?"
+msgstr ""
+
+#. だったら逃がしてやる…
+#. もう、それでいいだろ？
+msgctxt "0034 | NAGISA SHINGETSU"
+msgid "Then I will let you leave. Satisfied?"
+msgstr ""
+
+#. …新月くん、いいんですか？
+msgctxt "0035 | KOTOKO UTSUGI"
+msgid "...Nagisa, are you sure?"
+msgstr ""
+
+#. リーダーである…僕の判断だ。
+msgctxt "0036 | NAGISA SHINGETSU"
+msgid "It's my decision...as leader."
+msgstr ""
+
+#. でも…モナカちゃんは？
+msgctxt "0037 | KOTOKO UTSUGI"
+msgid "But...what about Monaca?"
+msgstr ""
+
+#. …僕が説得するさ。
+msgctxt "0038 | NAGISA SHINGETSU"
+msgid "...I'll persuade her."
+msgstr ""
+
+#. ちょ、ちょっと待ちなさいよ…！
+#. あんた…本気で逃がそうって言ってるの？
+msgctxt "0039 | TOUKO FUKAWA"
+msgid "H-Hold on, are you seriously saying you're\n"
+"just gonna let her go!?"
+msgstr ""
+
+#. お前らさえいなかったら、
+#. 僕達の革命はもっと順調に進んでいたんだ…
+msgctxt "0040 | NAGISA SHINGETSU"
+msgid "Until you two arrived, our revolution was\n"
+"progressing smoothly."
+msgstr ""
+
+#. もうこれ以上…ジャマをしないで欲しいんだよ…
+msgctxt "0041 | NAGISA SHINGETSU"
+msgid "I don't want you to interfere any longer."
+msgstr ""
+
+#. だから、この街から出ていってくれ！
+#. もう僕達から逃げてくれっ！
+msgctxt "0042 | NAGISA SHINGETSU"
+msgid "So please, just get out of here!\n"
+"Stay away from us, please!"
+msgstr ""
+
+#. ………………
+msgctxt "0043 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. ………………
+msgctxt "0044 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
