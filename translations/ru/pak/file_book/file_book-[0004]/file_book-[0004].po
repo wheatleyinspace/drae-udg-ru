@@ -1,0 +1,64 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:02\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_book/file_book-[0004]/file_book-[0004].po\n"
+"X-Crowdin-File-ID: 2613\n"
+
+#. 清純家族交友
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Pure Family Companion"
+msgstr ""
+
+#. 『清純家族交友』
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "\"Pure Family Companion\""
+msgstr ""
+
+#. お父さんはわたしの同級生と浮気をしていて、
+#. お母さんはお爺ちゃんとお婆ちゃんを殴っていて、
+#. お兄ちゃんは街中の不良から追われていて、
+#. わたしは学校を爆破する為に日夜爆弾を作っていて――
+#. でも、わたし達にはこれが普通だ。
+#. これが普通の家族の形だ。
+#. 不満も不安もなくはないけど、
+#. でもそれってどこのウチだって一緒でしょ？
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "Dad's cheating with my classmate, Mom's beating up\n"
+"Grandpa and Grandma, my brother's chased around\n"
+"town by delinquents, and day and night I'm making\n"
+"this bomb to blow up the school...\n"
+"But this is normal for us. \n"
+"This is what a normal family looks like.\n"
+"I do have some complaints and worries, but any\n"
+"household would be the same, right?"
+msgstr ""
+
+#. そんなわたし達の家に『世間代表』を名乗る
+#. 『おかしな男の子』が転がりこんできて…
+#. 僕があなた達家族を正してあげます…って、
+#. 余計なお世話だよ。
+#. 『フツウ』になる代わりに歯車のズレてくる家族を、
+#. わたしは守る事ができるのか？
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "One day, a \"stained boy\" claiming to be a\n"
+"\"Representative for the World\" showed up at our\n"
+"house unexpectedly and said, \"I'm going to reform\n"
+"you and your family...\"\n"
+"It's none of your business!\n"
+"Will I be able to protect my family from being\n"
+"forced into \"normalcy\"?"
+msgstr ""
+
