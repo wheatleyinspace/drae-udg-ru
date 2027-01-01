@@ -1,0 +1,198 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e17_014_000/e17_014_000.po\n"
+"X-Crowdin-File-ID: 2227\n"
+
+#. JAPANESE LINE NOT FOUND
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "[EMPTY_LINE]"
+msgstr ""
+
+#. あ、これって…
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Ah, this is..."
+msgstr ""
+
+#. …そうよ、あたしの著作よ。文句ある？
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "...That's right, it's my novel. Got a\n"
+"problem with that?"
+msgstr ""
+
+#. 文句どころか…むしろ感激だよ！
+#. あたしも読んだよ！　泣けて面白くて最高だった！
+msgctxt "0004 | KOMARU NAEGI"
+msgid "No, not at all! I'm really impressed! I've read\n"
+"this! It was sad, and really good too!"
+msgstr ""
+
+#. そっかー、<CLT 03>“いそまに”<CLT>って、
+#. 腐川さんが作者だったんだね！
+msgctxt "0005 | KOMARU NAEGI"
+msgid "I can't believe it, you were the\n"
+"writer of <CLT 03>So Lingers<CLT>!"
+msgstr ""
+
+#. <CLT 03>“いそまに”<CLT>って…
+#. 人の著作を低俗な略称で呼ぶんじゃないわよ！
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "<CLT 03>So Lingers<CLT>? You're abbreviating the title of\n"
+"the book I wrote to my face?"
+msgstr ""
+
+#. それに、面白いのなんて当然じゃない！
+#. 誰が書いたと思ってるのよ！
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "And of *course* it's really good, who do\n"
+"you think wrote it!?"
+msgstr ""
+
+#. さ、さすが<CLT 03>“超高校級の文学少女”<CLT>…すごい自信だね…
+msgctxt "0008 | KOMARU NAEGI"
+msgid "A-As expected of the <CLT 03>Ultimate Writing Prodigy<CLT>,\n"
+"you sure have confidence..."
+msgstr ""
+
+#. でも、こんな素敵な恋愛小説が書ける腐川さんなら、
+#. 十神さんと結ばれるのも楽勝なんじゃない？
+msgctxt "0009 | KOMARU NAEGI"
+msgid "But I mean, if you can write a beautiful romance\n"
+"like this, you can definitely marry Byakuya!"
+msgstr ""
+
+#. バカな事を言うんじゃないわよ！
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "Don't be an idiot!"
+msgstr ""
+
+#. ここに書いてあるのは全部妄想だもの！
+#. 現実であんな事が出来るはずないじゃない！
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "What's written in there is pure fantasy! There's\n"
+"no way I can act like that in reality!"
+msgstr ""
+
+#. …そういうものなのかな。
+msgctxt "0012 | KOMARU NAEGI"
+msgid "...Oh, really?"
+msgstr ""
+
+#. だって、あたしが小説に書くのは、
+#. こうありたいって理想そのものだもの。
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "What I write in my novels is my idea\n"
+"of an ideal world."
+msgstr ""
+
+#. 決して自分はそんな風になれないから、
+#. だから小説に書けるのよ。
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "Because I know it will never be reality, I\n"
+"have to write it in fiction."
+msgstr ""
+
+#. 自分にないものだから書けるっておかしくない？
+#. 体験したから書けるって言うんだったら、わかるけど。
+msgctxt "0015 | KOMARU NAEGI"
+msgid "So you write it because you can't have it? But\n"
+"don't most writers write from experience?"
+msgstr ""
+
+#. 何もおかしい事なんてないわ。
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "Not necessarily."
+msgstr ""
+
+#. 幸せな人間には幸せな小説が書けないって言うのが、
+#. あたしの持論なの。
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "My theory is that happy people can only\n"
+"write happy, shallow novels."
+msgstr ""
+
+#. 不幸な人間は不幸だからこそ、
+#. こうありたいって理想を鮮明に思い描く事ができる…
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "But the downtrodden can vividly imagine their\n"
+"ideal world, perfectly envision true beauty..."
+msgstr ""
+
+#. その理想こそが、あたしの小説を構成する肝なのよ。
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "And that's the spirit that I put into my novels."
+msgstr ""
+
+#. わかるような、わからないような…
+msgctxt "0020 | KOMARU NAEGI"
+msgid "Well, I kinda get that... But I kinda don't."
+msgstr ""
+
+#. まぁ、そういう意味じゃ、
+#. これからも面白い小説が書けるか不安なんだけど…
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "But based on my theory, I wonder if I can keep\n"
+"writing interesting novels..."
+msgstr ""
+
+#. うん？　どういうこと？
+msgctxt "0022 | KOMARU NAEGI"
+msgid "Hm? What do you mean?"
+msgstr ""
+
+#. だ、だからぁっ！　あんたっていう友達ができても、
+#. 面白い小説が書けるか不安だって言ってるのよ！
+msgctxt "0023 | TOUKO FUKAWA"
+msgid "L-Like I said, I'm concerned! If I have a friend\n"
+"like you, and I'm happy..."
+msgstr ""
+
+#. あ、わたしと友達になって、
+#. ちょっと幸せになっちゃったって事？
+msgctxt "0024 | KOMARU NAEGI"
+msgid "So you mean... Making friends with me\n"
+"made you a little happier?"
+msgstr ""
+
+#. なっ…！
+msgctxt "0025 | TOUKO FUKAWA"
+msgid "What!?"
+msgstr ""
+
+#. あ、あんたみたいなグズグズダメ女！
+#. あたしの小説には１ミリだって干渉しないわっ！
+msgctxt "0026 | TOUKO FUKAWA"
+msgid "N-No, there's no way a crybaby schoolgirl like\n"
+"you could actually interfere with my writing!"
+msgstr ""
+
+#. あたしの小説の強度を舐めるんじゃないわよっ！
+msgctxt "0027 | TOUKO FUKAWA"
+msgid "You underestimate the intensity of my novels!"
+msgstr ""
+
+#. うぅっ…自分で言ったんじゃん。
+msgctxt "0028 | KOMARU NAEGI"
+msgid "But you said it yourself..."
+msgstr ""
+
+#. でも、それだけ自信満々なら、
+#. きっとこれからも大丈夫だよ。
+msgctxt "0029 | KOMARU NAEGI"
+msgid "Well, if you're that confident... I'm\n"
+"sure you'll be just fine."
+msgstr ""
+
