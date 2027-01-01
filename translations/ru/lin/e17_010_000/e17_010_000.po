@@ -1,0 +1,152 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e17_010_000/e17_010_000.po\n"
+"X-Crowdin-File-ID: 2219\n"
+
+#. そう言えばだけど、腐川さんが暗いのが苦手なのって、
+#. 幽霊とかオバケが怖いから？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Hey Toko, are you afraid of the dark because\n"
+"you're scared of ghosts?"
+msgstr ""
+
+#. …あたしの事をバカにしてるの？
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "...Are you serious?"
+msgstr ""
+
+#. 幽霊とかオバケなんて非科学的なモノ、
+#. あたしが信じる訳ないじゃない。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "There's no way I'd believe in ghosts and\n"
+"all that paranormal stuff."
+msgstr ""
+
+#. あたしは根っからの文系だけど、
+#. 現実的な考え方のできる文系なのよ。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "I may be liberal arts to the core, but I am\n"
+"capable of thinking logically."
+msgstr ""
+
+#. じゃあ、なんで暗いのが苦手なの？
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Then why are you afraid of the dark?"
+msgstr ""
+
+#. …あんた、えぐってくるわね。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "...You sure come gouging at me."
+msgstr ""
+
+#. えぐる…？
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Gouging?"
+msgstr ""
+
+#. えぐるって言ったら、
+#. 脇腹かトラウマしかないじゃない！
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "Gouging at my brain to force me to\n"
+"remember my trauma!"
+msgstr ""
+
+#. あたしが暗いのが苦手なのは、
+#. 暗くて狭い所に閉じ込められた経験から来てるのよ！
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "The reason I'm afraid of the dark is because of\n"
+"an experience I had, locked up in a dark place."
+msgstr ""
+
+#. あ、悪い事をして、
+#. 押し入れに閉じ込められちゃったり？
+msgctxt "0010 | KOMARU NAEGI"
+msgid "Oh, you did something bad so you got\n"
+"locked inside the closet?"
+msgstr ""
+
+#. わたしも経験あるよ。
+#. 狭くて暗くて、あれって意外と怖いんだよね。
+msgctxt "0011 | KOMARU NAEGI"
+msgid "That happened to me as a kid, too. It's so\n"
+"narrow and dark, it really is scary, huh?"
+msgstr ""
+
+#. あたしのトラウマなんだもの！
+#. そんなソフトな話な訳がないじゃないっ！
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "This is *me* we're talking about, my story\n"
+"is way more traumatic than that!"
+msgstr ""
+
+#. あたしはどこだかわからない暗闇に…
+#. 連続で３日３晩も閉じ込められたのよ。
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "I was locked up in a place I didn't even know for\n"
+"3 days and 3 nights."
+msgstr ""
+
+#. み、３日も！？
+msgctxt "0014 | KOMARU NAEGI"
+msgid "F-For 3 days!?"
+msgstr ""
+
+#. もちろんその間は、
+#. パンの１欠片だって口にさせて貰えなったわ。
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "And not even a crumb of bread to eat."
+msgstr ""
+
+#. それ以降、あたしの中で<CLT 03>『暗い』<CLT>と<CLT 03>『辛い』<CLT>が
+#. 無意識下で結びついちゃったのよ。
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "Ever since then, my mind connects <CLT 03>\"dark\"<CLT>\n"
+"and <CLT 03>\"trauma\"<CLT> subconsciously."
+msgstr ""
+
+#. うぅっ、今思い出しても全身に鳥肌が立つわ…
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "Ugh, just thinking about it now is\n"
+"giving me goosebumps."
+msgstr ""
+
+#. どんな理由で…誰に閉じ込められたの？
+msgctxt "0018 | KOMARU NAEGI"
+msgid "Why were you locked up...? And who did\n"
+"that to you!?"
+msgstr ""
+
+#. ………………
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. ………………
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. うううっ…お、思い出しただけで…！
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "Ugh, I... Remembering it is just..."
+msgstr ""
+
+#. ごめん…聞かない方が良かったね…
+msgctxt "0022 | KOMARU NAEGI"
+msgid "S-Sorry... I shouldn't have asked."
+msgstr ""
+
