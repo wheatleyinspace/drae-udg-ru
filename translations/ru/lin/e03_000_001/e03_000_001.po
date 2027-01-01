@@ -1,0 +1,430 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:53\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e03_000_001/e03_000_001.po\n"
+"X-Crowdin-File-ID: 1741\n"
+
+#. ボクらは<CLT 03>“人類史上最大最悪の絶望的事件”<CLT>の最中に、
+#. 希望ヶ峰学園に閉じ込められて…
+msgctxt "0001 | MAKOTO NAEGI"
+msgid "We were trapped inside Hope's Peak Academy\n"
+"during <CLT 03>The Tragedy<CLT>..."
+msgstr ""
+
+#. 同級生同士で…コロシアイをさせられたんだ。
+msgctxt "0002 | MAKOTO NAEGI"
+msgid "We were forced...to kill each other.\n"
+"Our classmates."
+msgstr ""
+
+#. コ、コロシアイ！？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "K-Kill!?"
+msgstr ""
+
+#. ボクらの目の前で、何人もの同級生が
+#. お互いに殺し合った…
+msgctxt "0004 | MAKOTO NAEGI"
+msgid "A lot of our classmates ended up killing each\n"
+"other. Right in front of our eyes."
+msgstr ""
+
+#. 今思い出しても…最低で絶望的な体験だよ。
+msgctxt "0005 | MAKOTO NAEGI"
+msgid "Even after all this time, the memory... The\n"
+"despair... I can still feel it."
+msgstr ""
+
+#. それって…映画とかの話じゃないんだよね？
+msgctxt "0006 | KOMARU NAEGI"
+msgid "It wasn't just...some movie, or game?"
+msgstr ""
+
+#. 映画じゃなくて現実の話だ。
+#. あれは…実際に起った事なんだ。
+msgctxt "0007 | MAKOTO NAEGI"
+msgid "It wasn't a movie, it was reality. It\n"
+"actually happened."
+msgstr ""
+
+#. しかも…その様子は全国に生放送されてたのよ。
+#. 人類史上最大最悪の絶望的事件の一環としてね。
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "And it was all broadcast live, as part of The\n"
+"Tragedy."
+msgstr ""
+
+#. コロシアイ学園生活を仕組んだ<CLT 03>“黒幕”<CLT>は、
+#. 世界中に<CLT 03>“絶望”<CLT>を伝染させる為に…
+msgctxt "0009 | MAKOTO NAEGI"
+msgid "The <CLT 03>mastermind<CLT> behind it all wanted to spread\n"
+"<CLT 03>despair<CLT> throughout the world."
+msgstr ""
+
+#. <CLT 03>“希望の象徴”<CLT>である希望ヶ峰学園の生徒達が
+#. 絶望に染まって、コロシアイをする光景を…
+msgctxt "0010 | MAKOTO NAEGI"
+msgid "They wanted to show the whole world..."
+msgstr ""
+
+#. …世界中に見せ付けようとしたんだ。
+msgctxt "0011 | MAKOTO NAEGI"
+msgid "...the students of Hope's Peak Academy, the\n"
+"<CLT 03>symbols of hope<CLT>, falling to despair and death."
+msgstr ""
+
+#. ………………
+msgctxt "0012 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. …どう？　相槌打つ気力もなくなる話でしょう？
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "...Well? No chiming in with a remark\n"
+"this time?"
+msgstr ""
+
+#. で、でもさ…腐川さんやお兄ちゃんが、
+#. こうして生きてるって事は…
+msgctxt "0014 | KOMARU NAEGI"
+msgid "B-But wait, you two are still alive, so..."
+msgstr ""
+
+#. あぁ、ボクらはその学園生活を企てた黒幕を倒して、
+#. なんとか生き延びたんだ。
+msgctxt "0015 | MAKOTO NAEGI"
+msgid "Yeah, we were able to defeat the mastermind who\n"
+"planned the killing game and survive."
+msgstr ""
+
+#. …もちろん、たくさんの犠牲は出てしまったけど。
+msgctxt "0016 | MAKOTO NAEGI"
+msgid "...Of course, we couldn't save everybody..."
+msgstr ""
+
+#. それから、ボクらは希望ヶ峰学園を後にして、
+#. 外の世界へと出ていったんだ。
+msgctxt "0017 | MAKOTO NAEGI"
+msgid "And after that, we left Hope's Peak Academy\n"
+"and went into the outside world."
+msgstr ""
+
+#. けど…外の世界は、想像以上に大変な事になってて、
+#. 正直ボクらは何度もくじけかけたけど…
+msgctxt "0018 | MAKOTO NAEGI"
+msgid "But...outside, it was more horrifying than we\n"
+"expected. It was easy to get discouraged."
+msgstr ""
+
+#. それでも、一緒に生き残った仲間と支え合う事で、
+#. なんとか前へと進む事ができたんだ。
+msgctxt "0019 | MAKOTO NAEGI"
+msgid "But by supporting each other, the friends who\n"
+"survived Hell together...we moved forward."
+msgstr ""
+
+#. それからしばらくして、ボクらは未来機関に保護され、
+#. それをきっかけに、未来機関に所属する事にしたんだ。
+msgctxt "0020 | MAKOTO NAEGI"
+msgid "Soon we came under Future Foundation protection.\n"
+"We chose to lend ourselves to the cause."
+msgstr ""
+
+#. あの事件が終わってもなお、絶望を広めようとしている
+#. <CLT 03>『絶望の残党』<CLT>と戦う為にね…
+msgctxt "0021 | MAKOTO NAEGI"
+msgid "To fight against the <CLT 03>Remnants of Despair<CLT>, who\n"
+"are still trying to spread despair to the world."
+msgstr ""
+
+#. …そうだよね？　腐川さん。
+msgctxt "0022 | MAKOTO NAEGI"
+msgid "Right, Toko?"
+msgstr ""
+
+#. ううっ…うううっ…！
+msgctxt "0023 | TOUKO FUKAWA"
+msgid "Ugh...*sob*."
+msgstr ""
+
+#. 腐川さん！？　泣いてるのっ！？
+msgctxt "0024 | KOMARU NAEGI"
+msgid "Toko!? Are you...crying?"
+msgstr ""
+
+#. な、泣かずにいられないわよぉ…
+#. あの時の苦労を…お、思い出すと…！
+msgctxt "0025 | TOUKO FUKAWA"
+msgid "Of c-course I am... Remembering the suffering\n"
+"and heartache, it..."
+msgstr ""
+
+#. そっか…わたし全然知らなかったよ。
+#. わたしが監禁されてる間にそんな事があったなんて…
+msgctxt "0026 | KOMARU NAEGI"
+msgid "I see... I didn't know about that at all. I never\n"
+"thought something like that was going on..."
+msgstr ""
+
+#. でも…みんな凄いね。
+msgctxt "0027 | KOMARU NAEGI"
+msgid "But...you guys are so amazing."
+msgstr ""
+
+#. わたしなんか、すぐ諦めちゃってたのに…
+#. お兄ちゃん達はちゃんと立ち向かってたんだね。
+msgctxt "0028 | KOMARU NAEGI"
+msgid "I gave up immediately, but you guys... You guys\n"
+"fought and confronted the problem..."
+msgstr ""
+
+#. そりゃあ…お兄ちゃんだって変わるか。
+msgctxt "0029 | KOMARU NAEGI"
+msgid "I guess that's why you've changed."
+msgstr ""
+
+#. いや、ボクは別に…
+#. ずっとみんなに助けられてただけだし…
+msgctxt "0030 | MAKOTO NAEGI"
+msgid "No, not really... I was always being\n"
+"saved by everyone else..."
+msgstr ""
+
+#. フン、よく言うわよ…
+msgctxt "0031 | TOUKO FUKAWA"
+msgid "Hmph, *you* saying that..."
+msgstr ""
+
+#. あんたの兄さんはね…<CLT 03>“超高校級の希望”<CLT>とか言われて
+#. はしゃいじゃったせいか…
+msgctxt "0032 | TOUKO FUKAWA"
+msgid "Your brother got so hyped up from being\n"
+"declared the <CLT 03>Ultimate Hope<CLT>..."
+msgstr ""
+
+#. 誰よりもみんなを引っ張ろうと、
+#. ずっと躍起になってたのよ。
+msgctxt "0033 | TOUKO FUKAWA"
+msgid "He was always dragging everyone along,\n"
+"so eager about everything."
+msgstr ""
+
+#. ちょ、ちょっと、腐川さん！
+#. ボクははしゃいでなんて…
+msgctxt "0034 | MAKOTO NAEGI"
+msgid "H-Hey! I wouldn't say I was \"hyped\"\n"
+"about it..."
+msgstr ""
+
+#. あら…<CLT 03>『みんなを引っ張ってた』<CLT>ってところは
+#. 否定しないのね…
+msgctxt "0035 | TOUKO FUKAWA"
+msgid "Oh? But you don't deny the\n"
+"<CLT 03>\"dragging everyone along\"<CLT> part, huh..."
+msgstr ""
+
+#. も、もう…勘弁してよ…
+msgctxt "0036 | MAKOTO NAEGI"
+msgid "Jeez, take it easy on me..."
+msgstr ""
+
+#. お兄ちゃん…やっぱり変わったね。
+msgctxt "0037 | KOMARU NAEGI"
+msgid "Makoto... You've definitely changed."
+msgstr ""
+
+#. こまるまで何言うんだよ…ボクは何も変わらないって。
+msgctxt "0038 | MAKOTO NAEGI"
+msgid "You too, Komaru? What do you mean? I\n"
+"haven't changed a bit..."
+msgstr ""
+
+#. ううん、そんな事ない。
+#. お兄ちゃん、すごく変わったよ。
+msgctxt "0039 | KOMARU NAEGI"
+msgid "No, really. You really changed."
+msgstr ""
+
+#. 妹のわたしが言うのも変だけど、
+#. なんか大人っぽくなったっていうか…
+msgctxt "0040 | KOMARU NAEGI"
+msgid "Might be weird for your little sister to say\n"
+"this, but you seem more mature now."
+msgstr ""
+
+#. こうして少し喋っただけでも、
+#. 前よりずっと頼もしく感じるもん。
+msgctxt "0041 | KOMARU NAEGI"
+msgid "Just from this conversation I can tell\n"
+"you're more reliable than you used to be."
+msgstr ""
+
+#. そんな事ない…と思うんだけどな。
+msgctxt "0042 | MAKOTO NAEGI"
+msgid "Well... I don't really think so, though."
+msgstr ""
+
+#. それに引き換え…わたしは本当に何も変わってないよ。
+#. 閉じ込められた時からずっと…
+msgctxt "0043 | KOMARU NAEGI"
+msgid "But me... I haven't changed at all,\n"
+"not since my imprisonment..."
+msgstr ""
+
+#. ………………
+msgctxt "0044 | MAKOTO NAEGI"
+msgid "..."
+msgstr ""
+
+#. それなんだけどさ…
+#. ボクは、こまるに謝らなくちゃいけないんだ。
+msgctxt "0045 | MAKOTO NAEGI"
+msgid "Listen, about that. There's something I need\n"
+"to apologize for."
+msgstr ""
+
+#. えっ？　謝るって…？
+msgctxt "0046 | KOMARU NAEGI"
+msgid "Huh? Apologize?"
+msgstr ""
+
+#. お前がこの街で監禁されてたのは…
+#. ボク達のせいなんだ。
+msgctxt "0047 | MAKOTO NAEGI"
+msgid "The reason you were imprisoned there... It's\n"
+"because of us."
+msgstr ""
+
+#. ボク達が<CLT 03>“黒幕”<CLT>に選ばれてさえいなければ、
+#. こまる達も、こんな目には遭わずに済んだんだ…
+msgctxt "0048 | MAKOTO NAEGI"
+msgid "If we weren't chosen by the <CLT 03>mastermind<CLT>,\n"
+"you wouldn't have ended up like this."
+msgstr ""
+
+#. えっ？　どういう事？
+msgctxt "0049 | KOMARU NAEGI"
+msgid "Huh? What do you mean?"
+msgstr ""
+
+#. この街に監禁されてたのは、お前だけじゃなくて、
+#. コロシアイ学園生活の<CLT 03>“関係者全員”<CLT>なんだよ。
+msgctxt "0050 | MAKOTO NAEGI"
+msgid "You aren't the only prisoner in Towa. With you is\n"
+"<CLT 03>everyone who was relevant<CLT> to our classmates."
+msgstr ""
+
+#. 黒幕は、希望ヶ峰学園に閉じ込めたボクらに、
+#. 殺人を犯させる為に…
+msgctxt "0051 | MAKOTO NAEGI"
+msgid "In order to make us commit murder..."
+msgstr ""
+
+#. ボクらの<CLT 03>“関係者達”<CLT>を拉致して、
+#. <CLT 03>“動機”<CLT>に利用しようとしたんだ。
+msgctxt "0052 | MAKOTO NAEGI"
+msgid "The mastermind abducted <CLT 03>people relevant to us<CLT>\n"
+"and tried to use them as a <CLT 03>motive<CLT>."
+msgstr ""
+
+#. 実際には使われる事なく終わったけど…
+#. <CLT 03>『大切な人同士の殺し合い』<CLT>ってテーマだったらしい。
+msgctxt "0053 | MAKOTO NAEGI"
+msgid "We managed to stop it before it got that far, but\n"
+"the theme was <CLT 03>Killing Among Loved Ones<CLT>..."
+msgstr ""
+
+#. こまる達が殺し合う映像をボクらに見せ付ける事で、
+#. 殺人をけしかけようとしたんだろうな。
+msgctxt "0054 | MAKOTO NAEGI"
+msgid "The mastermind was going to force us to watch you\n"
+"kill each other, to make us really lose all hope."
+msgstr ""
+
+#. みんなが拉致された時の映像は、
+#. 別の形での動機としても使われたけど…
+msgctxt "0055 | MAKOTO NAEGI"
+msgid "The video of you, our family, being abducted\n"
+"was used for motive as well."
+msgstr ""
+
+#. あれはただの前振りで、
+#. 実際には、そんな事が計画されていたらしいんだ。
+msgctxt "0056 | MAKOTO NAEGI"
+msgid "But that was just the beginning. The mastermind\n"
+"was planning something far more cruel."
+msgstr ""
+
+#. でも、結局はその動機が使われる前に、
+#. 黒幕は自ら生んだ絶望に飲み込まれてしまったんだ。
+msgctxt "0057 | MAKOTO NAEGI"
+msgid "In the end, the mastermind was swallowed by\n"
+"the despair, and that motive was left unused."
+msgstr ""
+
+#. でも…わたしはその後もずっと監禁されてたよ？
+msgctxt "0058 | KOMARU NAEGI"
+msgid "But, even after that...I was still imprisoned."
+msgstr ""
+
+#. 黒幕の遺志を継ぐ<CLT 03>『絶望の残党』<CLT>の仕業だろうな。
+#. 彼らが監禁を続けていたんだ…
+msgctxt "0059 | MAKOTO NAEGI"
+msgid "Probably the doings of the <CLT 03>Remnants of Despair<CLT>,\n"
+"trying to succeed the mastermind's will."
+msgstr ""
+
+#. そのせいで<CLT 03>“要救助民”<CLT>の行方は、
+#. 手掛かりすら掴めない状態がずっと続いていたんだ。
+msgctxt "0060 | MAKOTO NAEGI"
+msgid "Because of them, we were totally in the dark\n"
+"about where the <CLT 03>Captives<CLT> were being held."
+msgstr ""
+
+#. だけど…数日前に突然、
+#. 未来機関に匿名の通報があったんだよ。
+msgctxt "0061 | MAKOTO NAEGI"
+msgid "But a few days ago, Future Foundation received\n"
+"an anonymous tip."
+msgstr ""
+
+#. 塔和シティーの<CLT 03>“あるマンション”<CLT>に、
+#. コロシアイ学園生活の関係者達が監禁されてるって…
+msgctxt "0062 | MAKOTO NAEGI"
+msgid "We were told captives from the killing game were\n"
+"being held in a <CLT 03>certain apartment<CLT> in Towa City."
+msgstr ""
+
+#. それで…十神さん達があのマンションに…
+msgctxt "0063 | KOMARU NAEGI"
+msgid "So that's why Byakuya and the others were\n"
+"at my apartment..."
+msgstr ""
+
+#. だけど…ちょうどそんなタイミングに、
+#. あのクソガキ共の暴動が起きたせいで…
+msgctxt "0064 | TOUKO FUKAWA"
+msgid "But because of those rioting little brats\n"
+"and their machines..."
+msgstr ""
+
+#. <CLT 03>“要救助民”<CLT>の救出作戦どころか…
+#. 主人公の白夜様まで、捕まってしまう羽目になったのよ。
+msgctxt "0065 | TOUKO FUKAWA"
+msgid "The plan for saving the <CLT 03>Captives<CLT> was scrapped,\n"
+"and even Master, the protagonist, was captured."
+msgstr ""
+
