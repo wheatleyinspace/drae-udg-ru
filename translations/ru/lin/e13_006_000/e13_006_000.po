@@ -1,0 +1,249 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:57\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e13_006_000/e13_006_000.po\n"
+"X-Crowdin-File-ID: 2127\n"
+
+#. <CLT 03>『老害』<CLT>とか<CLT 03>『不気味』<CLT>とか<CLT 03>『気持ち悪い』<CLT>とか、
+#. いつにも増して酷い書き方だね。
+msgctxt "0001 | HIROKO HAGAKURE"
+msgid "Jeez... <CLT 03>\"annoying, old, creepy, gross\"<CLT>...\n"
+"They were even more cruel than usual this time."
+msgstr ""
+
+#. オボッチャマに誠心誠意、
+#. 遣えているだけだろうにさ。
+msgctxt "0002 | HIROKO HAGAKURE"
+msgid "He's probably just a faithful servant to\n"
+"his Young master..."
+msgstr ""
+
+#. 年を取ってれば取ってるほど敵とか、
+#. そういうルールでもあるんでしょうか？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "I wonder if the kids think like... The older\n"
+"they are, the bigger the enemy?"
+msgstr ""
+
+#. こ、こここ、これはっ…！
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Th-Th-Th-This is!"
+msgstr ""
+
+#. ん？　どうしたの？
+msgctxt "0005 | HIROKO HAGAKURE"
+msgid "Hm? What's up?"
+msgstr ""
+
+#. どうもこうも…一大事だわ！
+#. 世界中の海水が甘くなるくらいの…超絶一大事よぉっ！
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "Don't \"what's up\" me! This is a grave matter! An\n"
+"Earth-shattering event!"
+msgstr ""
+
+#. 本当にどうしたのさ…
+#. 頭でも打ったんじゃないだろうね。
+msgctxt "0007 | HIROKO HAGAKURE"
+msgid "Seriously...what? Did you hit your\n"
+"head or something?"
+msgstr ""
+
+#. ファイルに書かれてた十神白夜さんっていうのは、
+#. 腐川さんの好きな人なんです。
+msgctxt "0008 | KOMARU NAEGI"
+msgid "This is Byakuya Togami's name here on the file.\n"
+"It's who Toko likes."
+msgstr ""
+
+#. だから興奮してるんだと思います。
+msgctxt "0009 | KOMARU NAEGI"
+msgid "That's why she's so excited, I think."
+msgstr ""
+
+#. こ、興奮なんてしてないわっ！
+#. あたしがしてるのは心配よ！
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "I-I'm not excited, I'm worried!"
+msgstr ""
+
+#. だって白夜様の執事って事は、
+#. 将来のあたしの執事って事だもの！
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "If he's Master's butler, that makes him *my*\n"
+"butler too! In the future!"
+msgstr ""
+
+#. も、もしもの事があったらどうするのよ！
+#. とっとと助けに行くわよぉ！
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "Wh-What's going to happen if he gets hurt!?\n"
+"We have to go save him!"
+msgstr ""
+
+#. …今まで通り、葉隠さんに任せれば大丈夫じゃない？
+msgctxt "0013 | KOMARU NAEGI"
+msgid "Why don't we just leave it to Miss Hagakure\n"
+"like we usually do?"
+msgstr ""
+
+#. こまるっちの言う通りだよ。
+#. アタシ達に任せてくれれば、何も問題いらないからさ。
+msgctxt "0014 | HIROKO HAGAKURE"
+msgid "Yeah, listen to Koko! Just leave it to us,\n"
+"it's not a problem."
+msgstr ""
+
+#. そ、それはそうだけど…でも…
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "W-Well, maybe, but..."
+msgstr ""
+
+#. うん？　どうしたの？
+msgctxt "0016 | HIROKO HAGAKURE"
+msgid "Hm? What is it?"
+msgstr ""
+
+#. お、恩を売っておきたいのよっ！
+#. あたしに逆らえない様にしておきたいの！
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "I-I want him to owe me one... I want to make it\n"
+"so he cannot defy me!"
+msgstr ""
+
+#. そしたら白夜様の料理に媚薬を仕込ませたり、
+#. 隠し撮りをさせたり…夢のような事がし放題だもの！
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "With that butler in my pocket, I can do anything I\n"
+"desire! Like love potions or hidden cameras..."
+msgstr ""
+
+#. どこまでもゲスいね…
+msgctxt "0019 | HIROKO HAGAKURE"
+msgid "Sleazy until the end..."
+msgstr ""
+
+#. ですね…
+msgctxt "0020 | KOMARU NAEGI"
+msgid "Totally..."
+msgstr ""
+
+#. た、他人だからそんな事が言えるのよ！
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "Y-You guys just don't get it!"
+msgstr ""
+
+#. あたしにしたら地球が爆発するくらいの大事なんだから
+#. どこまでもゲスくなるのはむしろ普通よ！
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "This is a huge deal for me! This is like...the\n"
+"world exploding! I gotta be sleazy till the end!"
+msgstr ""
+
+#. でも、そんな方法で十神さんと結ばれても、
+#. 嬉しくないんじゃない？
+msgctxt "0023 | KOMARU NAEGI"
+msgid "But even if you were one day able to tie the knot\n"
+"with Byakuya...would that really make you happy?"
+msgstr ""
+
+#. グッ…そ、それは…
+msgctxt "0024 | TOUKO FUKAWA"
+msgid "Geh, th-that's..."
+msgstr ""
+
+#. そこで止まれるなら止めておきな。
+msgctxt "0025 | HIROKO HAGAKURE"
+msgid "You should stop before it's too late."
+msgstr ""
+
+#. ズルして勝った後悔で、
+#. 一生苦しめられる事もあるんだからさ。
+msgctxt "0026 | HIROKO HAGAKURE"
+msgid "You regret a win by cheating more than\n"
+"an honest loss."
+msgstr ""
+
+#. その感じだと、
+#. 葉隠さんは何か後悔してるんですか？
+msgctxt "0027 | KOMARU NAEGI"
+msgid "...Do you feel some kind of regret too,\n"
+"Miss Hagakure?"
+msgstr ""
+
+#. あぁ、若気の至りでね。
+msgctxt "0028 | HIROKO HAGAKURE"
+msgid "Yeah...I was young."
+msgstr ""
+
+#. アタシは前の夫とどうしても一緒になりたくて、
+#. しちゃいけない事をしちゃったんだ。
+msgctxt "0029 | HIROKO HAGAKURE"
+msgid "I did something I shouldn't have because I wanted\n"
+"to be with my ex husband no matter what."
+msgstr ""
+
+#. それがバレて前の夫とは終わっちゃったんだけど、
+#. そん時はむしろほっとしたね。
+msgctxt "0030 | HIROKO HAGAKURE"
+msgid "But when I got found out, I had to end it with\n"
+"him. But then...I was honestly relieved."
+msgstr ""
+
+#. やっと自分の罪から解放されたって。
+msgctxt "0031 | HIROKO HAGAKURE"
+msgid "I was relieved that I was finally\n"
+"free from my sin."
+msgstr ""
+
+#. じ、実体験である分…重みのある言葉ね…
+msgctxt "0032 | TOUKO FUKAWA"
+msgid "Sounds...ominous."
+msgstr ""
+
+#. 聞いてよければですけど、
+#. 葉隠さんのしたズルっていうのは…
+msgctxt "0033 | KOMARU NAEGI"
+msgid "If you don't mind me asking, what did\n"
+"you mean by \"cheat\"...?"
+msgstr ""
+
+#. …いや、やめておくよ。
+#. 話しても軽蔑されるだけだからね。
+msgctxt "0034 | HIROKO HAGAKURE"
+msgid "...No, I shouldn't. Even if I explained myself,\n"
+"I'm sure you'd think less of me."
+msgstr ""
+
+#. ………………
+msgctxt "0035 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. とにかく、執事さんはなんとかするから任せてよ。
+#. それでいいね、腐川っち？
+msgctxt "0036 | HIROKO HAGAKURE"
+msgid "Anyway, I'll do something about that butler.\n"
+"Leave it to me. That okay, Toto?"
+msgstr ""
+
+#. えぇ…あたしは正面突破で、
+#. 自分の恋愛を獲得してみせるわ…！
+msgctxt "0037 | TOUKO FUKAWA"
+msgid "Yes...I will achieve my heart's desire with\n"
+"a full-frontal assault instead!"
+msgstr ""
+
