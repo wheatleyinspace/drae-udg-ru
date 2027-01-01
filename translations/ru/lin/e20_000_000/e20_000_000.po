@@ -1,0 +1,261 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:59\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e20_000_000/e20_000_000.po\n"
+"X-Crowdin-File-ID: 2273\n"
+
+#. 水で文字が滲んじゃってて、
+#. ここから先は読めないね…
+msgctxt "0001 | KOMARU NAEGI"
+msgid "The letters are smudged here...\n"
+"We can't read it after that."
+msgstr ""
+
+#. なんでよりによって、
+#. こういう平和っぽいファイルが滲んでるのよ…
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Why did it have to be the one *nice* file\n"
+"that gets messed up?"
+msgstr ""
+
+#. あたしはいっつもそうだわ。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "It's always been like that for me."
+msgstr ""
+
+#. 珍しく外出しようとすると雨が降るし…
+#. 小銭を落とす時は大体が５００円玉だし…
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "The one day I go outside, it rains... Whenever\n"
+"I drop money, it's always the highest bill..."
+msgstr ""
+
+#. それはマーフィーの法則だよ。
+msgctxt "0005 | SHIROKUMA"
+msgid "It's like Murphy's Law."
+msgstr ""
+
+#. 高価な物ほどよく壊れるとか、
+#. 洗車を始めるといつも雨が降り出すとか。
+msgctxt "0006 | SHIROKUMA"
+msgid "The more expensive the item, the more likely it\n"
+"is to break. When you wash your car, it rains."
+msgstr ""
+
+#. そういう悲観によって見出された、
+#. 実際はありもしない法則の事を言うんだ。
+msgctxt "0007 | SHIROKUMA"
+msgid "It's not a scientific theory or anything. It's\n"
+"just a theory popularized by pessimists."
+msgstr ""
+
+#. あ、あたしがネクラでネガティブだから、
+#. ありもしない法則を見出してるって！？
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "A-Are you saying that I must believe in that\n"
+"law because I'm so negative and gloomy!?"
+msgstr ""
+
+#. ブスのクセに自意識過剰も大概にしろって！？
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "You're saying I can't be a little self-conscious,\n"
+"even though I'm ugly!?"
+msgstr ""
+
+#. そ、そこまでは言ってないよ！
+msgctxt "0010 | SHIROKUMA"
+msgid "I-I didn't say that at all!"
+msgstr ""
+
+#. 豆知識として、そういう考え方もあるんだよって、
+#. 教えてあげようと思っただけで…
+msgctxt "0011 | SHIROKUMA"
+msgid "I just wanted to give you a bit of trivia about\n"
+"an interesting idea, that's all..."
+msgstr ""
+
+#. 余計なお世話よ…それに、どうせ教えるなら、
+#. もっと身になる情報を教えなさいよ。
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "None of your business! And if you're going to\n"
+"teach me something, make it more useful next time!"
+msgstr ""
+
+#. うん？　身になる情報って？
+msgctxt "0013 | SHIROKUMA"
+msgid "Hm? Information more useful to you?"
+msgstr ""
+
+#. ずばり、あんたは何者なの！？
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "For example, just what the hell *are* you!?"
+msgstr ""
+
+#. １００歩譲って、ＡＩが搭載されている理由は
+#. わからないとしても…
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Let's assume it's true that you really have no\n"
+"idea why you have an AI loaded inside you..."
+msgstr ""
+
+#. あんたが意志を持ってから今までの事なら、
+#. 詳細に説明できるはずよね。
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "Because you have consciousness, you should be able\n"
+"to explain what happened up till now, in detail."
+msgstr ""
+
+#. …それを説明するのはいいけど、
+#. その前に、１つだけ約束してくれるかな？
+msgctxt "0017 | SHIROKUMA"
+msgid "...Well, I don't mind explaining, but...\n"
+"Promise me one thing, first?"
+msgstr ""
+
+#. …約束？
+msgctxt "0018 | KOMARU NAEGI"
+msgid "...Promise?"
+msgstr ""
+
+#. 今からボクの言う事は、その…とても怪しいんだ。
+#. それでも信じてくれるなら、正直に話すよ。
+msgctxt "0019 | SHIROKUMA"
+msgid "What I'm going to tell you will sound...fishy.\n"
+"But if you promise you'll believe me, I'll talk."
+msgstr ""
+
+#. 約束しないと言わないなんて…
+#. そんなの脅しと一緒じゃない。
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "So you're not going to talk unless we promise?\n"
+"Sounds like a threat."
+msgstr ""
+
+#. だって、疑われるのは嫌だから…
+msgctxt "0021 | SHIROKUMA"
+msgid "I just don't want to be doubted..."
+msgstr ""
+
+#. わかったわよ。約束するわ。
+#. あたし達は話を聞いても、あんたの事を疑わない。
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "Fine. We \"promise.\" Even if you tell us something\n"
+"crazy, we'll believe you."
+msgstr ""
+
+#. ありがとうっ！
+msgctxt "0023 | SHIROKUMA"
+msgid "Thank you!"
+msgstr ""
+
+#. じゃあ、ボクの今までを正直に話すね。
+msgctxt "0024 | SHIROKUMA"
+msgid "Then I'll give you the truth."
+msgstr ""
+
+#. ボクが目覚めたのは、
+#. コドモとモノクマが街を襲い始めたテロの初日なんだ。
+msgctxt "0025 | SHIROKUMA"
+msgid "The day I awoke was the first day of the violence,\n"
+"when the Monokumas began their attack."
+msgstr ""
+
+#. 場所はちょうどここの真上だったかな…
+#. モノクマがオトナを襲う様子を見て、思ったんだ。
+msgctxt "0026 | SHIROKUMA"
+msgid "It was right here, just above us... I saw\n"
+"Monokumas attacking adults, and I thought..."
+msgstr ""
+
+#. ボクがどうにかしなくちゃいけない…！
+msgctxt "0027 | SHIROKUMA"
+msgid "...I have to do something!"
+msgstr ""
+
+#. それからボクは、体を白く塗って、赤い目を隠して、
+#. コドモの知らない隠れ場所を見つけて…
+msgctxt "0028 | SHIROKUMA"
+msgid "I painted my body white, and covered my red eye,\n"
+"and found a spot the children don't know about."
+msgstr ""
+
+#. そこを秘密基地にして、傷付いたオトナを探しては
+#. 匿っているんだよ。
+msgctxt "0029 | SHIROKUMA"
+msgid "I made the secret base there. Every time I found\n"
+"an adult, I brought them back there to hide."
+msgstr ""
+
+#. …テロの初日に自我が芽生えたって、
+#. きな臭いにも程があるわね。
+msgctxt "0030 | TOUKO FUKAWA"
+msgid "So you just happened to wake up on the very day\n"
+"the riots start. It's fishy alright."
+msgstr ""
+
+#. それこそガキでも、あんたとモノクマの出所は、
+#. 同じだと考えるわよ。
+msgctxt "0031 | TOUKO FUKAWA"
+msgid "Even a kid would assume you and the Monokumas\n"
+"have the same origin."
+msgstr ""
+
+#. でもボクは、このボディのように潔白だから…
+msgctxt "0032 | SHIROKUMA"
+msgid "But I'm pure white inside, just like this body..."
+msgstr ""
+
+#. 自分で塗っただけじゃない。
+msgctxt "0033 | TOUKO FUKAWA"
+msgid "You just painted yourself."
+msgstr ""
+
+#. で、そろそろ白状する気になった？
+#. ボクはスパイですって。
+msgctxt "0034 | TOUKO FUKAWA"
+msgid "You feel like confessing? That you're a spy?"
+msgstr ""
+
+#. う、疑わないって約束したのにぃ…
+msgctxt "0035 | SHIROKUMA"
+msgid "Y-You promised that you wouldn't doubt me!"
+msgstr ""
+
+#. フン、そんな口約束なんて守るはずないじゃない。
+msgctxt "0036 | TOUKO FUKAWA"
+msgid "Hmph, there's no way I'd keep a verbal\n"
+"promise to a mechanical bear."
+msgstr ""
+
+#. うぅっ、だから…言いたくなかったんだよ…
+msgctxt "0037 | SHIROKUMA"
+msgid "Ugh, this is why I didn't want to tell you..."
+msgstr ""
+
+#. さすがにわたしもでき過ぎだと思うけど…
+#. でも、今は信じるしかないよ。
+msgctxt "0038 | KOMARU NAEGI"
+msgid "Even I think it sounds a bit strange, but... Right\n"
+"now, the only thing we can do is believe him."
+msgstr ""
+
+#. モノクマを信じるくらいなら、
+#. 結婚詐欺師を信じた方がまだマシだわ。
+msgctxt "0039 | TOUKO FUKAWA"
+msgid "Believe in a Monokuma? I'd put more\n"
+"faith in a sham marriage."
+msgstr ""
+
