@@ -1,0 +1,117 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:57\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e13_012_001/e13_012_001.po\n"
+"X-Crowdin-File-ID: 2153\n"
+
+#. 顔の部分がこすれててイマイチ見えないけど…
+msgctxt "0001 | HIROKO HAGAKURE"
+msgid "The picture of his face is kinda smudged, so\n"
+"I can't really see him clearly, but..."
+msgstr ""
+
+#. 機械機器だとかネットだとか、
+#. なんだかインテリっぽい男だね。
+msgctxt "0002 | HIROKO HAGAKURE"
+msgid "It says he's good with \"machines\"... Probably\n"
+"a pretty smart guy."
+msgstr ""
+
+#. インテリかどうかはわからないけど、
+#. まぁ、こいつが理系なのは確かでしょうね。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "I don't know if he's smart or what, but he's\n"
+"definitely good at science."
+msgstr ""
+
+#. ザ・文系のあたしと相入れない雰囲気が、
+#. ビンビン漂ってるもの。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "The liberal arts girl in me can already tell\n"
+"we aren't gonna get along."
+msgstr ""
+
+#. だったら、うん。
+#. いつにも増して助けてやらないとね。
+msgctxt "0005 | HIROKO HAGAKURE"
+msgid "Well if he's the science type, that's all the\n"
+"more reason to save him."
+msgstr ""
+
+#. なんで理系だと、いつにも増すんですか？
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Why does it matter if he's a science type?"
+msgstr ""
+
+#. 知ってるかもしれないけど、塔和シティは今、
+#. 外部との通信が遮断されてるんだよ。
+msgctxt "0007 | HIROKO HAGAKURE"
+msgid "I'm sure you already know, but Towa City is\n"
+"completely cut off right now."
+msgstr ""
+
+#. もしも、そういう技術者だったら、
+#. 外と連絡を取る方法を知ってるかもしれないでしょ？
+msgctxt "0008 | HIROKO HAGAKURE"
+msgid "If he's a tech expert, he might know a way\n"
+"to make contact with the outside, right?"
+msgstr ""
+
+#. 待ちなさいよ。ここにいるのは全員、
+#. 塔和シティの大人でしょ？
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "Hold it. The people here are all adults from\n"
+"Towa City, right?"
+msgstr ""
+
+#. だったら、そんな技術を持った人間も、
+#. 何人かいるんじゃないの？
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "Then shouldn't there be a lot of people\n"
+"here who are tech geeks?"
+msgstr ""
+
+#. いや、それがいないんだよ。
+#. どれだけ探しても見つかるのは死体ばかりなんだ。
+msgctxt "0011 | HIROKO HAGAKURE"
+msgid "Unfortunately, no... There...aren't even\n"
+"that many people left."
+msgstr ""
+
+#. きっと子供達は、機械技術に長ける大人から、
+#. 優先的に殺してったんだろうね。
+msgctxt "0012 | HIROKO HAGAKURE"
+msgid "I guess the kids targeted the adults who were\n"
+"good with technology early on."
+msgstr ""
+
+#. そんな…
+msgctxt "0013 | KOMARU NAEGI"
+msgid "That's..."
+msgstr ""
+
+#. ま、どれだけの技術を持ってるかはわからないけど
+#. 彼は絶対に助けてみせるよ。
+msgctxt "0014 | HIROKO HAGAKURE"
+msgid "Well, I don't know what kind of skills he\n"
+"has, but I'll make sure we save him."
+msgstr ""
+
+#. アタシのお色気パワーで…なんてね。
+msgctxt "0015 | HIROKO HAGAKURE"
+msgid "With my sex appeal... Nah, just kiddin'."
+msgstr ""
+
