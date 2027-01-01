@@ -1,0 +1,87 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:01\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e77_001_004/e77_001_004.po\n"
+"X-Crowdin-File-ID: 2491\n"
+
+#. ダメだ、ロックが掛かってる！
+#. 先に警報を止めるぞ！
+msgctxt "0001 | HAIJI TOUWA"
+msgid "No good! It's locked!\n"
+"We gotta shut off the alarm first!"
+msgstr ""
+
+#. ダメだ、ロックが掛かってる！
+#. 先に警報を止めるぞ！
+msgctxt "0002 | HAIJI TOUWA"
+msgid "No good! It's locked!\n"
+"We gotta shut off the alarm first!"
+msgstr ""
+
+#. ダメだ、ロックが掛かってる！
+#. 先に警報を止めるぞ！
+msgctxt "0003 | HAIJI TOUWA"
+msgid "No good! It's locked!\n"
+"We gotta shut off the alarm first!"
+msgstr ""
+
+#. ダメだ、ロックが掛かってる！
+#. 先に警報を止めるぞ！
+msgctxt "0004 | HAIJI TOUWA"
+msgid "No good! It's locked!\n"
+"We gotta shut off the alarm first!"
+msgstr ""
+
+#. ダメだ、ロックが掛かってる！
+#. 先に警報を止めるぞ！
+msgctxt "0005 | HAIJI TOUWA"
+msgid "No good! It's locked!\n"
+"We gotta shut off the alarm first!"
+msgstr ""
+
+#. ダメだ、ロックが掛かってる！
+#. 先に警報を止めるぞ！
+msgctxt "0006 | HAIJI TOUWA"
+msgid "No good! It's locked!\n"
+"We gotta shut off the alarm first!"
+msgstr ""
+
+#. ダメだ、ロックが掛かってる！
+#. 先に警報を止めるぞ！
+msgctxt "0007 | HAIJI TOUWA"
+msgid "No good! It's locked!\n"
+"We gotta shut off the alarm first!"
+msgstr ""
+
+#. 気のせいかな…
+#. 見た事ある部品が流れてるけど…
+msgctxt "0008 | KOMARU NAEGI"
+msgid "I feel like...I've seen these parts coming\n"
+"out somewhere before. Is it just me?"
+msgstr ""
+
+#. ………………
+msgctxt "0009 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. あのエレベーターで下の階に行くぞ。
+#. もう少しで最深部だ。
+msgctxt "0010 | HAIJI TOUWA"
+msgid "Let's take the elevator down. Just a\n"
+"bit further now."
+msgstr ""
+
