@@ -1,0 +1,148 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:50\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e00_006_000/e00_006_000.po\n"
+"X-Crowdin-File-ID: 1455\n"
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>It's time for a tutorial!<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｌ２ボタン<CLT><CLT 06>を押すと、ハッキング銃を構えます。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "<CLT 06>If you press the<CLT> <CLT 03>L2 button<CLT><CLT 06>, you ready<CLT>\n"
+"<CLT 06>the Hacking Gun.<CLT>"
+msgstr ""
+
+#. <CLT 03>ＬＴボタン<CLT><CLT 06>を押すと、ハッキング銃を構えます。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 06>If you press the<CLT> <CLT 03>LT button<CLT><CLT 06>, you ready<CLT>\n"
+"<CLT 06>the Hacking Gun.<CLT>"
+msgstr ""
+
+#. <CLT 03>マウス右ボタン<CLT><CLT 06>を押すと、ハッキング銃を構えます。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "<CLT 06>If you press the<CLT> <CLT 03>Right mouse button<CLT><CLT 06>, you ready<CLT>\n"
+"<CLT 06>the Hacking Gun.<CLT>"
+msgstr ""
+
+#. <CLT 03>右スティック<CLT><CLT 06>を動かすことで、<CLT>
+#. <CLT 06>照準を合わせる事ができます。<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "<CLT 06>The<CLT> <CLT 03>right stick<CLT> <CLT 06>focuses the reticle.<CLT>"
+msgstr ""
+
+#. <CLT 03>右スティック<CLT><CLT 06>を動かすことで、<CLT>
+#. <CLT 06>照準を合わせる事ができます。<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "<CLT 06>The<CLT> <CLT 03>right stick<CLT> <CLT 06>focuses the reticle.<CLT>"
+msgstr ""
+
+#. <CLT 03>マウス<CLT><CLT 06>を動かすことで、<CLT>
+#. <CLT 06>照準を合わせる事ができます。<CLT>
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "<CLT 06>The<CLT> <CLT 03>Mouse<CLT> <CLT 06>focuses the reticle.<CLT>"
+msgstr ""
+
+#. <CLT 06>構えた状態で<CLT><CLT 03>Ｒ２ボタン<CLT><CLT 06>を押すと、<CLT>
+#. <CLT 06>コトダマを発射します。<CLT>
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "<CLT 06>If you press the<CLT> <CLT 03>R2 button<CLT> <CLT 06>with the gun<CLT>\n"
+"<CLT 06>out, you fire the Truth Bullet.<CLT>"
+msgstr ""
+
+#. <CLT 06>構えた状態で<CLT><CLT 03>ＲＴボタン<CLT><CLT 06>を押すと、<CLT>
+#. <CLT 06>コトダマを発射します。<CLT>
+msgctxt "0009 | EMPTY SPEAKER"
+msgid "<CLT 06>If you press the<CLT> <CLT 03>RT button<CLT> <CLT 06>with the gun<CLT>\n"
+"<CLT 06>out, you fire the Truth Bullet.<CLT>"
+msgstr ""
+
+#. <CLT 06>構えた状態で<CLT><CLT 03>マウス左ボタン<CLT><CLT 06>を押すと、<CLT>
+#. <CLT 06>コトダマを発射します。<CLT>
+msgctxt "0010 | EMPTY SPEAKER"
+msgid "<CLT 06>If you press the<CLT> <CLT 03>Left mouse button<CLT> <CLT 06>with the gun<CLT>\n"
+"<CLT 06>out, you fire the Truth Bullet.<CLT>"
+msgstr ""
+
+#. <CLT 03>□ボタン<CLT><CLT 06>を押すとコトダマメニューが開き、<CLT>
+msgctxt "0011 | EMPTY SPEAKER"
+msgid "<CLT 06>Pressing the<CLT> <CLT 03>□ button<CLT> <CLT 06>opens the<CLT>\n"
+"<CLT 06>Truth Bullets Selection Screen.<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｘボタン<CLT><CLT 06>を押すとコトダマメニューが開き、<CLT>
+msgctxt "0012 | EMPTY SPEAKER"
+msgid "<CLT 06>Pressing the<CLT> <CLT 03>X button<CLT> <CLT 06>opens the<CLT>\n"
+"<CLT 06>Truth Bullets Selection Screen.<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｆキー<CLT><CLT 06>を押すとコトダマメニューが開き、<CLT>
+msgctxt "0013 | EMPTY SPEAKER"
+msgid "<CLT 06>Pressing the<CLT> <CLT 03>F Key<CLT> <CLT 06>opens the<CLT>\n"
+"<CLT 06>Truth Bullets Selection Screen.<CLT>"
+msgstr ""
+
+#. <CLT 03>方向キー<CLT><CLT 06>で選ぶ事で<CLT>
+#. <CLT 06>コトダマを切り替えられます。<CLT>
+msgctxt "0014 | EMPTY SPEAKER"
+msgid "<CLT 06>You can switch Truth Bullets<CLT>\n"
+"<CLT 06>with the<CLT> <CLT 06>directional buttons<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>方向パッド<CLT><CLT 06>で選ぶ事で<CLT>
+#. <CLT 06>コトダマを切り替えられます。<CLT>
+msgctxt "0015 | EMPTY SPEAKER"
+msgid "<CLT 06>You can switch Truth Bullets<CLT>\n"
+"<CLT 06>with the<CLT> <CLT 06>directional pad<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>１～８キー<CLT><CLT 06>で選ぶ事で<CLT>
+#. <CLT 06>コトダマを切り替えられます。<CLT>
+msgctxt "0016 | EMPTY SPEAKER"
+msgid "<CLT 06>You can switch Truth Bullets<CLT>\n"
+"<CLT 06>with the<CLT> <CLT 06>1 to 8 Key<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>コトダマの切り替えはメニューを開かずに、<CLT>
+#. <CLT 03>方向キー<CLT><CLT 06>のみで行う事もできます。<CLT>
+msgctxt "0017 | EMPTY SPEAKER"
+msgid "<CLT 06>You can also switch Truth Bullets outside the<CLT>\n"
+"<CLT 06>menu with the<CLT> <CLT 03>directional buttons<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>コトダマの切り替えはメニューを開かずに、<CLT>
+#. <CLT 03>方向パッド<CLT><CLT 06>のみで行う事もできます。<CLT>
+msgctxt "0018 | EMPTY SPEAKER"
+msgid "<CLT 06>You can also switch Truth Bullets outside the<CLT>\n"
+"<CLT 06>menu with the<CLT> <CLT 03>directional buttons<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>コトダマの切り替えはメニューを開かずに、<CLT>
+#. <CLT 03>１～８キー<CLT><CLT 06>のみで行う事もできます。<CLT>
+msgctxt "0019 | EMPTY SPEAKER"
+msgid "<CLT 06>You can also switch Truth Bullets outside the<CLT>\n"
+"<CLT 06>menu with the<CLT> <CLT 03>1 to 8 Key<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>モノクマ<CLT><CLT 06>を相手に、<CLT>
+#. <CLT 06>色とりどりのコトダマをお試し下さいませ。<CLT>
+msgctxt "0020 | EMPTY SPEAKER"
+msgid "<CLT 06>Try using all the multicolored Truth Bullets<CLT>\n"
+"<CLT 06>against the<CLT> <CLT 06>Monokumas.<CLT>"
+msgstr ""
+
