@@ -1,0 +1,59 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:00\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e61_002_002/e61_002_002.po\n"
+"X-Crowdin-File-ID: 2389\n"
+
+#. やっと出て来られたね…
+#. てっぺんまで後どのくらいかな？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "We're finally out... I wonder how\n"
+"much longer to the top."
+msgstr ""
+
+#. まだ３階よ…この調子だと今日中は無理ね。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "We're still on the 3rd floor... At this rate,\n"
+"we won't reach the top if we had a whole day."
+msgstr ""
+
+#. お、落ち着いてね！
+#. ここから落ちたら…し、死んじゃうからね！
+msgctxt "0003 | KOMARU NAEGI"
+msgid "C-Calm down! If we fall from here...w-we'd\n"
+"die for sure!"
+msgstr ""
+
+#. …あんたの方こそ落ち着きなさい。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "...Why don't *you* calm down?"
+msgstr ""
+
+#. やった！　これで階段が使えるね！
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Yay! Now we can use the stairs!"
+msgstr ""
+
+#. モ、モノクマだ！　気を付けてっ！
+msgctxt "0006 | ???"
+msgid "M-Monokumas! Be careful!"
+msgstr ""
+
+#. やった！　これで階段が使えるね！
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Yay! Now we can use the stairs!"
+msgstr ""
+
