@@ -1,0 +1,180 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e17_015_000/e17_015_000.po\n"
+"X-Crowdin-File-ID: 2229\n"
+
+#. JAPANESE LINE NOT FOUND
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "[EMPTY_LINE]"
+msgstr ""
+
+#. 過激そうな小説だね…
+#. 結構興味あるんじゃない？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "This novel seems pretty...intense...\n"
+"Interested?"
+msgstr ""
+
+#. 例えＳＭを題材にしているっぽくても、
+#. あたしが読むには値しないわ。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Even with the S&M bits, it's beneath me."
+msgstr ""
+
+#. どうせ、昼はタクトを振って、
+#. 夜は鞭を振られているとか言いだすクソ本よ！
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "It's probably just some sloppily-written,\n"
+"wish-fulfillment fanfiction garbage."
+msgstr ""
+
+#. そんなオオギリみたいな事は言わないと思うけど…
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Oh I'm sure it's not going *that* bad..."
+msgstr ""
+
+#. いいや！　絶対に言うわよ！
+#. だって、圧倒的にタイトルに才能が感じられないもの！
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "No, it's definitely going to be *that* bad. I\n"
+"can feel the lack of talent from here."
+msgstr ""
+
+#. タイトルがダサい本は中身もダサい、
+#. これは誰にも否定できないこの世の真理だわ！
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Any book with a title this bad has to be just\n"
+"as bad on the inside!"
+msgstr ""
+
+#. <CLT 03>“超高校級の文学少女”<CLT>の腐川さんが言うなら、
+#. そうなんだろうね…
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Well, if the <CLT 03>Ultimate Writing Prodigy<CLT> says\n"
+"it, I'm sure it's true..."
+msgstr ""
+
+#. ＳＭなんて美味しい題材…ドＭのあたしだったら、
+#. １００倍上手に料理してやるのに…
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "A tasty subject like S&M, boiled down to this\n"
+"crap... A true masochist like me would do better."
+msgstr ""
+
+#. こんなクソ本が出版ルートに乗ってるだなんて、
+#. どんだけ人材が枯渇してるのよ。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "How did this even get published? They must\n"
+"*really* be getting desperate to put this out."
+msgstr ""
+
+#. そう言えば、ドМの腐川さんは
+#. そういう経験があったりするの？
+msgctxt "0011 | KOMARU NAEGI"
+msgid "Hey... As a um, \"true masochist\"... Have\n"
+"you ever had that kind of experience?"
+msgstr ""
+
+#. 縛られたりとか、吊るされたりとか？
+#. そ、そんな卑猥な行為した事ある訳ないじゃない！
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "What, like being tied up or suspended? Th-There's\n"
+"no way I'd do such...indecent things!"
+msgstr ""
+
+#. でも、そういう経験がないのに、
+#. なんで自分がドМだなんてわかるの？
+msgctxt "0013 | KOMARU NAEGI"
+msgid "But then how do you know you're a masochist\n"
+"if you've never done that stuff before?"
+msgstr ""
+
+#. 煙草を吸った事ない人が、
+#. 自分は煙草大好き人間だって言うようなものじゃない？
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Isn't that like someone saying they love\n"
+"cigarettes, but they've never smoked before?"
+msgstr ""
+
+#. あたしの想像力を舐めて貰っちゃ困るわね…
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "You underestimate my imagination."
+msgstr ""
+
+#. あたしは暇さえあれば、白夜様に踏まれ、
+#. 縛られ、吊るされてるのよ…想像の中でね。
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "Every spare moment I'm being stepped on, tied\n"
+"up, suspended by my Master... In my head."
+msgstr ""
+
+#. 胸を張って言われても…
+msgctxt "0017 | KOMARU NAEGI"
+msgid "...You sound pretty proud about that."
+msgstr ""
+
+#. でも、そう言えば１度だけ…
+#. 現実の中でも、縛られて吊るされた事があったわね。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "But that reminds me, one time, I was really\n"
+"tied up and suspended."
+msgstr ""
+
+#. えっ！？　十神さんに！？
+msgctxt "0019 | KOMARU NAEGI"
+msgid "Huh!? By Byakuya!?"
+msgstr ""
+
+#. いいえ…今では名前も覚えていない男によ。
+#. 小学３年生くらいの時だったわね。
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "No... I don't even remember his name now. It was\n"
+"when I was in 3rd grade."
+msgstr ""
+
+#. クラスで給食費泥棒が起こって、
+#. なぜかあたしの机から、盗まれたブツが出てきたの。
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "Someone's lunch money got stolen, and it somehow\n"
+"ended up in my desk."
+msgstr ""
+
+#. あたしは泥棒扱いを受けて、水道ホースで縛られて
+#. 登り棒の１番上から吊るされたわ。
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "My classmates thought I did it, so they tied\n"
+"me up to the jungle gym with a garden hose."
+msgstr ""
+
+#. そんな…
+msgctxt "0023 | KOMARU NAEGI"
+msgid "That's horrible..."
+msgstr ""
+
+#. その時はゾクゾクしただけで興奮はしなかったし…
+#. あたしがドＭなのとは…微塵も関係ないでしょうけど。
+msgctxt "0024 | TOUKO FUKAWA"
+msgid "At the time, I felt a...tingling sensation...\n"
+"But I'm sure that's not related."
+msgstr ""
+
+#. ゾクゾクって…絶対に原体験じゃん！
+msgctxt "0025 | KOMARU NAEGI"
+msgid "No, that *definitely* sounds like a\n"
+"formative experience!"
+msgstr ""
+
