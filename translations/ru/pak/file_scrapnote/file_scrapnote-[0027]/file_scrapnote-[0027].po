@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:03\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0027]/file_scrapnote-[0027].po\n"
+"X-Crowdin-File-ID: 2705\n"
+
+#. 魔物の殺し方、寄り抜き傑作選③
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "How to Kill Demons Masterpiece no. 3"
+msgstr ""
+
+#. ベロをロープでしばって、速い車につないで殺す。
+#. １０００００００本のネジを打ちこんで、
+#. かっこよくして殺す。
+#. たくさん水を飲ませてから、
+#. 大きなレイトウコに入れて殺す。
+#. うんちをたくさん食べさせて殺す。
+#. 火で殺す。
+#. ウキウキ、ムキムキ、さんしょの木ー！
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Tie the tongue with a rope and then tie it to\n"
+"a really fast car to kill them. Nail a hundred\n"
+"gazillion nails onto them in a cool pattern and\n"
+"then they die. Make them drink a lotta water and\n"
+"then lock them in the freezer. Make them\n"
+"eat their own poopoo and kill them with fire.\n"
+"Ta-daa! They'll never expect it!"
+msgstr ""
+
