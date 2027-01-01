@@ -1,0 +1,134 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:59\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e20_001_000/e20_001_000.po\n"
+"X-Crowdin-File-ID: 2275\n"
+
+#. よりによって…確かにその通りだよ…
+msgctxt "0001 | ???"
+msgid "After everything...it just had to be here."
+msgstr ""
+
+#. よりによって塔和シティが、
+#. こんな事になってしまうなんてね…
+msgctxt "0002 | ???"
+msgid "Out of everywhere on Earth, it had to be Towa\n"
+"to end up like this."
+msgstr ""
+
+#. なんだか引っかかる言い方ね。
+#. あんたもこの街に思い入れがある訳？
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "You seem especially upset about it. Did you\n"
+"have some kind of reverence for this place?"
+msgstr ""
+
+#. 思い入れって程じゃないけど…言ったでしょ？
+#. 僕はセキュリティの仕事をしていたって。
+msgctxt "0004 | ???"
+msgid "It's not quite that... Didn't I tell you? I\n"
+"used to work in security."
+msgstr ""
+
+#. セキュリティと言っても、僕がやっていたのは、
+#. セキュリティシステムのプログラムの構築でさ。
+msgctxt "0005 | ???"
+msgid "Well, I say security... What I actually did was\n"
+"architect security system programs."
+msgstr ""
+
+#. そんな僕みたいな人間にとって…
+#. ここは憧れの街なんだ。
+msgctxt "0006 | ???"
+msgid "For someone like me, this place was\n"
+"truly something special."
+msgstr ""
+
+#. …憧れの街？
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Something special?"
+msgstr ""
+
+#. 塔和シティは、世界最新鋭の技術と規模を合わせ持つ、
+#. 世界有数の機械都市だからね。
+msgctxt "0008 | ???"
+msgid "Towa City leads the world's technology industry\n"
+"in both complexity and scale."
+msgstr ""
+
+#. 自分の腕を塔和シティで試したい、
+#. そう思ってる技術者は少なくないんだよ。
+msgctxt "0009 | ???"
+msgid "There are tons of engineers out there who come to\n"
+"Towa City to test their skills."
+msgstr ""
+
+#. 確かに、どこかでそんな話を聞いたかもしれないわね。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "You're right, I think I've heard that somewhere."
+msgstr ""
+
+#. 世界中にばらまかれた毒ガスをどうにかしたのも、
+#. 塔和グループの開発した空気清浄機だとか。
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "I heard that the air purifier developed by Towa\n"
+"solved the toxic atmosphere problem."
+msgstr ""
+
+#. 他にも、塔和グループは<CLT 03>“絶望”<CLT>に対抗する為に、
+#. 武器やシェルターを作ったり…
+msgctxt "0012 | ???"
+msgid "Also, Towa Group built advanced weaponry and\n"
+"shelters to fight against <CLT 03>despair<CLT>."
+msgstr ""
+
+#. そういう意味でも、塔和シティは憧れの街なんだよ。
+msgctxt "0013 | ???"
+msgid "So Towa City is special for that reason, too."
+msgstr ""
+
+#. …ま、僕も最近知ったばっかりなんだけどね。
+msgctxt "0014 | ???"
+msgid "But, that's something I just learned\n"
+"recently."
+msgstr ""
+
+#. そんなに凄い街なら、モノクマを一気にやっつける
+#. 防衛ロボットとかもあったりするんじゃないですか！？
+msgctxt "0015 | KOMARU NAEGI"
+msgid "If this city is so advanced, why isn't there a\n"
+"giant defense robot to fend off Monokumas?"
+msgstr ""
+
+#. いや…きっと反撃に使われる恐れのある機械は、
+#. ほとんど壊されちゃってるんじゃないのかな。
+msgctxt "0016 | ???"
+msgid "Um... I'm sure that any kind of weaponry was\n"
+"stolen or destroyed when all this first started."
+msgstr ""
+
+#. じゃあやっぱり、なんとしても、
+#. 未来機関に連絡を取らなきゃですね！
+msgctxt "0017 | KOMARU NAEGI"
+msgid "Then nothing's changed. We gotta contact\n"
+"Future Foundation, no matter what!"
+msgstr ""
+
+#. ………………
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
