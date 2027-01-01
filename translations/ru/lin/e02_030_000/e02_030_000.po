@@ -1,0 +1,132 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:52\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e02_030_000/e02_030_000.po\n"
+"X-Crowdin-File-ID: 1655\n"
+
+#. なんだろうこれ…
+#. 殺すリストって、最悪な響きだけど…
+msgctxt "0001 | KOMARU NAEGI"
+msgid "What is this? \"Hit List\"...? That doesn't\n"
+"sound good."
+msgstr ""
+
+#. それに、なんで朝日奈くんの名前が…
+msgctxt "0002 | KOMARU NAEGI"
+msgid "And not only that, but... Yuta's name is\n"
+"on here..."
+msgstr ""
+
+#. こんな物騒なファイルを見るのは、
+#. ボクも初めてだよ…
+msgctxt "0003 | SHIROKUMA"
+msgid "This is the first time I've seen this, as\n"
+"well. It is pretty...unsettling."
+msgstr ""
+
+#. これは…
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "This is..."
+msgstr ""
+
+#. な、何かわかったの？
+msgctxt "0005 | KOMARU NAEGI"
+msgid "D-Did you remember something?"
+msgstr ""
+
+#. ええ、これはガキ共の作ったモノでしょうね。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "Yeah, it's probably something the brats made."
+msgstr ""
+
+#. こまるや水泳馬鹿みたいなターゲットを、
+#. 効率よく狩り殺す為のリストよ。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "A list made so that they can efficiently hunt\n"
+"and kill targets like you and that idiot swimmer."
+msgstr ""
+
+#. そんな…
+msgctxt "0008 | KOMARU NAEGI"
+msgid "That's horrible..."
+msgstr ""
+
+#. だってほら、見なさいよここ、
+#. <CLT 03>『生息予想地』<CLT>って書いてあるじゃない。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "Take a look at this part. It says\n"
+"<CLT 03>Hunting Grounds<CLT>."
+msgstr ""
+
+#. あんたら達ターゲットを探している人間なんて、
+#. 未来機関とガキ共の２つに１つ。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "There are only two groups looking for you.\n"
+"Future Foundation...and those damn brats."
+msgstr ""
+
+#. それに<CLT 03>『殺すリスト』<CLT>なんて馬鹿げた名前…
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "And with this stupid title, <CLT 03>Hit List<CLT>..."
+msgstr ""
+
+#. これはターゲットを効率よく狩る為に
+#. ガキ共が作った物で間違いないわ。
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "It's got to be those brats. They made this."
+msgstr ""
+
+#. でも…なんでそんな物がここに…
+msgctxt "0013 | KOMARU NAEGI"
+msgid "But why...? Why would something like this\n"
+"be here?"
+msgstr ""
+
+#. きっと…子供が落としたんじゃないかな？
+msgctxt "0014 | SHIROKUMA"
+msgid "Maybe a kid dropped it."
+msgstr ""
+
+#. 回数は多くないけど、
+#. この辺りで子供が遊んでいるのを見た事があるし。
+msgctxt "0015 | SHIROKUMA"
+msgid "It's rare, but I've seen kids playing\n"
+"around here."
+msgstr ""
+
+#. やっぱり、監禁されてたのは全員…
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "Just as I thought, the ones who were\n"
+"imprisoned were all..."
+msgstr ""
+
+#. うん？　何かわかったの？
+msgctxt "0017 | KOMARU NAEGI"
+msgid "Hm? Do you know something?"
+msgstr ""
+
+#. わ、わからなくはないけれど、説明すると長くなるわ。
+#. 時期を見計らって教えるわよ。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "I-I kind of understand it, but it will take a\n"
+"while to explain. I'll let you know soon..."
+msgstr ""
+
+#. …うん、腐川さんが言うなら…わかったよ。
+msgctxt "0019 | KOMARU NAEGI"
+msgid "...Okay, if you say so..."
+msgstr ""
+
