@@ -1,0 +1,1504 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:04\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/novel_ch03/novel_ch03-[0001]/novel_ch03-[0001].po\n"
+"X-Crowdin-File-ID: 2801\n"
+
+#. ＣＤビデオレンタルショップを出て、コンクリート張り
+#. の海岸沿いを歩いていると、花音っちがスーツの裾をぐ
+#. いと引っ張ってきた。
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "We leave the store, and Kanon tugs on my sleeve."
+msgstr ""
+
+#. 「葉隠！　シーハーがルーエーミーだよ！」
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "\"Yasu, I can see the igebre!\""
+msgstr ""
+
+#. 「…は？」
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "\"...What?\""
+msgstr ""
+
+#. 「あれ見てよ！」
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "\"Look, the bridge!\""
+msgstr ""
+
+#. 花音っちが指を差す方向に首を向ける。
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "I turn my head to see where she's pointing."
+msgstr ""
+
+#. 「…おおぉぉっ！」
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "\"Oooh!\""
+msgstr ""
+
+#. 水平線まで続く橋が小さく見える。
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "I see a small bridge on the horizon."
+msgstr ""
+
+#. 「あそこからこの街を出られんだよね！」
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "\"We can get out of town from there, right!?\""
+msgstr ""
+
+#. 「きっとそうに違いねぇ！　俺のおかげで花音っちは救
+#. われたべ！」
+msgctxt "0009 | EMPTY SPEAKER"
+msgid "\"Definitely! Thanks to me, you're saved!\""
+msgstr ""
+
+#. 「いやいや…葉隠は何もしてくれてないじゃん…」
+msgctxt "0010 | EMPTY SPEAKER"
+msgid "\"Uh... You didn't do anything...\""
+msgstr ""
+
+#. 「花音っちの恋愛的未来を占ったり、モノクマの出現に
+#. 目を光らせたり、俺がいなかったら花音っちはここまで
+#. 辿りつけなかったはずだべ！」
+msgctxt "0011 | EMPTY SPEAKER"
+msgid "\"I told your fortune, and I kept an eye out for\n"
+"Monokumas! If I weren't around, you'd be toast!\""
+msgstr ""
+
+#. 「…うん、まぁいいけどさー」
+msgctxt "0012 | EMPTY SPEAKER"
+msgid "\"...Whatevs.\""
+msgstr ""
+
+#. 花音っちの声は、あからさまに納得がいっていないが――
+msgctxt "0013 | EMPTY SPEAKER"
+msgid "Kanon is clearly not convinced."
+msgstr ""
+
+#. しかし、そんなことはどうでもいい！
+msgctxt "0014 | EMPTY SPEAKER"
+msgid "But who cares!?"
+msgstr ""
+
+#. 街の外に出られるのだ！
+msgctxt "0015 | EMPTY SPEAKER"
+msgid "We can get the hell out of here!"
+msgstr ""
+
+#. これで俺の勝利は確定したようなものだ！
+msgctxt "0016 | EMPTY SPEAKER"
+msgid "I can just taste my victory!"
+msgstr ""
+
+#. 俺は花音っちを無事街の外まで送り届けた謝礼として、
+#. ８００万を獲得するんだ！
+msgctxt "0017 | EMPTY SPEAKER"
+msgid "A reward for rescuing the princess... 8 million,\n"
+"all mine!"
+msgstr ""
+
+#. 橋がオレンジ色に光る。
+msgctxt "0018 | EMPTY SPEAKER"
+msgid "Suddenly, the bridge lights up in bright orange."
+msgstr ""
+
+#. 地面を揺らすような爆音が轟く。
+msgctxt "0019 | EMPTY SPEAKER"
+msgid "The sound of an explosion shakes the ground\n"
+"beneath our feet."
+msgstr ""
+
+#. 橋から立体的な煙が立ち上る。
+msgctxt "0020 | EMPTY SPEAKER"
+msgid "Smoke billows from the bridge."
+msgstr ""
+
+#. 「…は？」
+msgctxt "0021 | EMPTY SPEAKER"
+msgid "\"...What?\""
+msgstr ""
+
+#. 瞬間的な爆発の後に――
+msgctxt "0022 | EMPTY SPEAKER"
+msgid "And just after the enormous explosion..."
+msgstr ""
+
+#. 車線がいくつも通っている大きな橋が崩落した。
+msgctxt "0023 | EMPTY SPEAKER"
+msgid "Our bridge of hope collapses into the water."
+msgstr ""
+
+#. いや――
+msgctxt "0024 | EMPTY SPEAKER"
+msgid "No..."
+msgstr ""
+
+#. 崩落している。
+msgctxt "0025 | EMPTY SPEAKER"
+msgid "It hasn't totally collapsed yet."
+msgstr ""
+
+#. 今もなお、遠くに見える橋は不気味な音を立てて崩落し
+#. ている。
+msgctxt "0026 | EMPTY SPEAKER"
+msgid "Watching from afar, I can see the bridge bending\n"
+"and straining, making a creepy, moaning sound."
+msgstr ""
+
+#. 「…………」
+msgctxt "0027 | EMPTY SPEAKER"
+msgid "\"...\""
+msgstr ""
+
+#. そんなバカな…
+msgctxt "0028 | EMPTY SPEAKER"
+msgid "Impossible..."
+msgstr ""
+
+#. えぇっと…夢とか…？
+msgctxt "0029 | EMPTY SPEAKER"
+msgid "Is this just a bad dream or something?"
+msgstr ""
+
+#. ありえない現実を否定して欲しい――
+msgctxt "0030 | EMPTY SPEAKER"
+msgid "I can't believe it's true..."
+msgstr ""
+
+#. その一心で隣の花音っちに視線をやる。
+msgctxt "0031 | EMPTY SPEAKER"
+msgid "I look for assurance from Kanon."
+msgstr ""
+
+#. まるで合わせ鏡のように、俺と同じく口をあんぐりと開
+#. けている。
+msgctxt "0032 | EMPTY SPEAKER"
+msgid "As if I was looking into a mirror, she's making\n"
+"the same stunned facial expression as me."
+msgstr ""
+
+#. 俺の認識は…間違いじゃ…ねぇ…
+msgctxt "0033 | EMPTY SPEAKER"
+msgid "She knows the truth as well as I do."
+msgstr ""
+
+#. 俺達が目指していた橋が崩落している。
+msgctxt "0034 | EMPTY SPEAKER"
+msgid "The bridge is gone."
+msgstr ""
+
+#. 花音っちが息を漏らすように言う。
+msgctxt "0035 | EMPTY SPEAKER"
+msgid "Kanon sighs."
+msgstr ""
+
+#. 「…どうしよう」
+msgctxt "0036 | EMPTY SPEAKER"
+msgid "\"...What should we do?\""
+msgstr ""
+
+#. 「どうしようって…」
+msgctxt "0037 | EMPTY SPEAKER"
+msgid "\"Well...\""
+msgstr ""
+
+#. ――どうしろってんだよ……
+msgctxt "0038 | EMPTY SPEAKER"
+msgid "What the hell should we do?"
+msgstr ""
+
+#. 「あなた達は、ただただ狩られればよいのですっ！」
+msgctxt "0039 | KOTOKO UTSUGI"
+msgid "\"You Demons are all gonna get hunted!\""
+msgstr ""
+
+#. アニメのような声が聞こえて振り返る。
+msgctxt "0040 | KOTOKO UTSUGI"
+msgid "I hear a voice straight out of an anime\n"
+"and turn around."
+msgstr ""
+
+#. 巨大な斧を持った、メタリックオレンジのロボットが見
+#. える。
+msgctxt "0041 | KOTOKO UTSUGI"
+msgid "I see a huge red robot holding an enormous axe."
+msgstr ""
+
+#. まるでそういうカードゲームに描かれそうな大きな斧を
+#. 持ったロボットが、５メートルほど向こうで浮かんでい
+#. る。
+msgctxt "0042 | KOTOKO UTSUGI"
+msgid "A robot holding a huge axe, like one you would find\n"
+"in a trading card game, is floating just feet away."
+msgstr ""
+
+#. 腰の脇についた筒状の部位から蒸気を噴射して、その力
+#. を利用して浮かんでいるようだ…
+msgctxt "0043 | KOTOKO UTSUGI"
+msgid "It looks like it's floating with some kind of\n"
+"steam propulsion on its hips..."
+msgstr ""
+
+#. ――じゃなくて！
+msgctxt "0044 | KOTOKO UTSUGI"
+msgid "...Wait, now's not the time to think about\n"
+"the mechanics of it!"
+msgstr ""
+
+#. ロボット！？　なんだそりゃ！？
+msgctxt "0045 | KOTOKO UTSUGI"
+msgid "It's a friggin' robot! What the heck!?"
+msgstr ""
+
+#. 混乱していると気づく。
+msgctxt "0046 | KOTOKO UTSUGI"
+msgid "And then there's this little girl..."
+msgstr ""
+
+#. ロボットの手前で、女子小学生が仁王立ちしている。
+msgctxt "0047 | KOTOKO UTSUGI"
+msgid "Some elementary school girl is standing in a\n"
+"power stance in front of the robot."
+msgstr ""
+
+#. どこかで見覚えのある、桃色の髪の毛を２つに結ったか
+#. わいこちゃんだ。
+msgctxt "0048 | KOTOKO UTSUGI"
+msgid "A cutie with pink hair done up in twin tails.\n"
+"I feel like I've seen her before."
+msgstr ""
+
+#. 女子小学生は首からコントローラーのようなモノを下げ
+#. ている。
+msgctxt "0049 | KOTOKO UTSUGI"
+msgid "She has some lunchbox-looking controller hanging\n"
+"from her neck."
+msgstr ""
+
+#. あのロボットを操縦するためのものだろうか。
+msgctxt "0050 | KOTOKO UTSUGI"
+msgid "Is she using that to control the robot?"
+msgstr ""
+
+#. とにもかくにも――
+msgctxt "0051 | KOTOKO UTSUGI"
+msgid "Anyway..."
+msgstr ""
+
+#. 「…なんだべお前」
+msgctxt "0052 | KOTOKO UTSUGI"
+msgid "\"...Who the hell are you?\""
+msgstr ""
+
+#. 「これはこれは、大変失礼致しました。自己紹介がまだ
+#. でしたね」
+msgctxt "0053 | KOTOKO UTSUGI"
+msgid "\"Oh, how rude of me! I haven't introduced myself!\""
+msgstr ""
+
+#. 女子小学生がスカートの裾を持ち上げて、華麗にその場
+#. でくるりと回る。
+msgctxt "0054 | KOTOKO UTSUGI"
+msgid "She lifts the hem of her skirt and curtsies\n"
+"graciously."
+msgstr ""
+
+#. 「私は希望の戦士で戦士を務めています。空木言子と申
+#. します。
+msgctxt "0055 | KOTOKO UTSUGI"
+msgid "\"I have the duty of the Fighter in the\n"
+"Warriors of Hope. My name is Kotoko Utsugi."
+msgstr ""
+
+#. 女の子なのに戦士だなんて不自然だと思われるかもしれ
+#. ませんが、大事なのは肩書きではなく生き様ですから
+#. ね。私はこれぇっぽっちも気を揉んじゃいないのです」
+msgctxt "0056 | KOTOKO UTSUGI"
+msgid "Maybe it's a little strange for a girl to be the\n"
+"Fighter, but it's the spirit that matters.\""
+msgstr ""
+
+#. 女子小学生の自己紹介が終わると同時、俺の隣で花音っ
+#. ちが言う。
+msgctxt "0057 | KOTOKO UTSUGI"
+msgid "Just when the little girl finishes her\n"
+"introduction, Kanon speaks up."
+msgstr ""
+
+#. 「あの子って…」
+msgctxt "0058 | KOTOKO UTSUGI"
+msgid "\"That kid...\""
+msgstr ""
+
+#. 「何か知ってんのか？」
+msgctxt "0059 | KOTOKO UTSUGI"
+msgid "\"Huh? Do you know her?\""
+msgstr ""
+
+#. 「あの子は子供のテロの首謀者の１人。それに――」
+msgctxt "0060 | KOTOKO UTSUGI"
+msgid "\"She's one of kids who's running this little\n"
+"operation. And not only that...\""
+msgstr ""
+
+#. 「それに？」
+msgctxt "0061 | KOTOKO UTSUGI"
+msgid "\"What?\""
+msgstr ""
+
+#. 「知らないの？　何年か前に有名子役としてドラマにＣ
+#. Ｍに引っ張りだこだったの。
+msgctxt "0062 | KOTOKO UTSUGI"
+msgid "\"Way back, she was a child actress. Super\n"
+"popular, everyone loved her."
+msgstr ""
+
+#. コトコト煮込んだ言子のシチュー、空木言子もウッキウ
+#. キって」
+msgctxt "0063 | KOTOKO UTSUGI"
+msgid "Kotoko's stew, simmered and stewed,\n"
+"Kotoko loves it, how about you?\""
+msgstr ""
+
+#. 「そのお話は御法度なのです！」
+msgctxt "0064 | KOTOKO UTSUGI"
+msgid "\"That jingle is forbidden!\""
+msgstr ""
+
+#. 女子小学生が叫ぶ。
+msgctxt "0065 | KOTOKO UTSUGI"
+msgid "She shouts out suddenly."
+msgstr ""
+
+#. 「訳のわからない衣装を着せられて、ゲロマズシチュー
+#. を宣伝してたなんて、この上ない黒歴史なのです！」
+msgctxt "0066 | KOTOKO UTSUGI"
+msgid "\"Putting on that ridiculous costume and promoting\n"
+"that nasty soup was an awful experience for me!\""
+msgstr ""
+
+#. 「そう？　すんごく可愛かったけど、あのＣＭ」
+msgctxt "0067 | KOTOKO UTSUGI"
+msgid "\"Really? I thought you were super cute\n"
+"in that commercial.\""
+msgstr ""
+
+#. テロの首謀者を目の当たりにしているというのに、花音
+#. っちから焦りの表情は窺えない。
+msgctxt "0068 | KOTOKO UTSUGI"
+msgid "Even though one of the leaders of the riots is\n"
+"standing right in front of us, Kanon doesn't react."
+msgstr ""
+
+#. それこそ、親戚の子供に問いかけるような口調だ。
+msgctxt "0069 | KOTOKO UTSUGI"
+msgid "In fact, she's actin' like she's talking to\n"
+"a little cousin or something."
+msgstr ""
+
+#. 「キミくらい可愛かったら、どんな黒歴史も白歴史だっ
+#. て。むしろ全然誇っていいと思うけど」
+msgctxt "0070 | KOTOKO UTSUGI"
+msgid "\"A cute little girl like you? You shouldn't have\n"
+"any bad memories. You should be proud of it.\""
+msgstr ""
+
+#. 「私がキャワいいのは、どこまでも当たり前のことなの
+#. です！　当たり前のことを言われても、ちっとも嬉しく
+#. ないのです！」
+msgctxt "0071 | KOTOKO UTSUGI"
+msgid "\"Well obviously I'm adorbs, but that's not the\n"
+"point! I'm still not happy about it!\""
+msgstr ""
+
+#. フンーッ！　と、女子小学生は鼻息を荒くして続ける。
+msgctxt "0072 | KOTOKO UTSUGI"
+msgid "The grade schooler pouts and huffs."
+msgstr ""
+
+#. 「当たり前と言えば、さも当然のごとく『えっちな人は
+#. 髪の毛が伸びるのが早い』という迷信が１人歩きしてい
+#. ますが――
+msgctxt "0073 | KOTOKO UTSUGI"
+msgid "\"Speaking of obvious, you know that superstition\n"
+"that perverted people's hair grows faster?"
+msgstr ""
+
+#. あれは実際には『夜遅くまで起きている人は髪の毛が伸
+#. びやすい』という科学的事実に準拠している俗説なので
+#. す！」
+msgctxt "0074 | KOTOKO UTSUGI"
+msgid "Not true! Science has shown that it's actually\n"
+"people who stay up late that grow hair faster!\""
+msgstr ""
+
+#. 花音っちが大げさにリアクションをとる。
+msgctxt "0075 | KOTOKO UTSUGI"
+msgid "Kanon overreacts comically."
+msgstr ""
+
+#. 「すごーい！　知らなかったー！」
+msgctxt "0076 | KOTOKO UTSUGI"
+msgid "\"Wooow! I totally didn't know that!\""
+msgstr ""
+
+#. 「うふふふふ、豆知識は『マメチシキ』というネーミン
+#. グからしてキャワいいですからね。
+msgctxt "0077 | KOTOKO UTSUGI"
+msgid "\"Ufufufu, isn't it just the most adorbs\n"
+"thing ever?"
+msgstr ""
+
+#. キャワいいモノマニアの私が豆知識マニアなのは、もは
+#. や必然なのですよ」
+msgctxt "0078 | KOTOKO UTSUGI"
+msgid "An adorbs enthusiast like myself would of\n"
+"course be into adorbs trivia as well!\""
+msgstr ""
+
+#. 「確かに豆とか木の実とかって、丸くて小さくて可愛い
+#. もんね」
+msgctxt "0079 | KOTOKO UTSUGI"
+msgid "\"Yes of course, trivial things are often\n"
+"small and cute.\""
+msgstr ""
+
+#. おいおい、花音っちよ…
+msgctxt "0080 | KOTOKO UTSUGI"
+msgid "Hey, Kanon...?"
+msgstr ""
+
+#. なんで世間話に花を咲かせてるんだべ…
+msgctxt "0081 | KOTOKO UTSUGI"
+msgid "Why are you making small talk with this chick?"
+msgstr ""
+
+#. 「およよ、お姉さんはなかなかどうして、お話のわかる
+#. 御方なようですね」
+msgctxt "0082 | KOTOKO UTSUGI"
+msgid "\"Ohoho! It appears you understand much, miss!\""
+msgstr ""
+
+#. 「私は人当たりがいいのだけが長所なんだよね。
+msgctxt "0083 | KOTOKO UTSUGI"
+msgid "\"Well, my only strong point is that I'm outgoing\n"
+"and sociable."
+msgstr ""
+
+#. そんな私からお願いだけど、私達を見逃してくんない？」
+msgctxt "0084 | KOTOKO UTSUGI"
+msgid "So how about this? As a request from a sociable\n"
+"girl like me, how about you let us go?\""
+msgstr ""
+
+#. なるほど…！
+msgctxt "0085 | KOTOKO UTSUGI"
+msgid "Ah, I see!"
+msgstr ""
+
+#. 花音っちが女子小学生と、どうでもいい話に花を咲かせ
+#. ていたのは、何も本気で友達になれると思ったからでも、
+#. 俺達の危機的状況を忘れたからでもなかったのだ。
+msgctxt "0086 | KOTOKO UTSUGI"
+msgid "Kanon wasn't making small talk because she forgot\n"
+"about our situation or wanted to make friends..."
+msgstr ""
+
+#. 女子小学生に取り入って、見逃してもらうのが目的だっ
+#. たのだ。
+msgctxt "0087 | KOTOKO UTSUGI"
+msgid "It's because she's trying to get on this girl's\n"
+"good side, and hope that she lets us be."
+msgstr ""
+
+#. しかし、花音っちのそんな思惑は叶わなかった。
+msgctxt "0088 | KOTOKO UTSUGI"
+msgid "But that didn't work out."
+msgstr ""
+
+#. 「それはなりませぬっ！　私はキャワいいものマニアで
+#. あるのと同時に、あなたがた魔物が憎くて仕方がないの
+#. です。魔物には死っ、あるのみなのでーっす！」
+msgctxt "0089 | KOTOKO UTSUGI"
+msgid "\"Never! I may be into everything adorbs, but I\n"
+"cannot let Demons go! Only death for Demons!\""
+msgstr ""
+
+#. 女子小学生はそう叫ぶと同時、首から下げたコントロー
+#. ラーから生えるレバーを、グイッと奥に押し込んだ。
+msgctxt "0090 | KOTOKO UTSUGI"
+msgid "The pink-haired girl shouts triumphantly, then\n"
+"yanks a lever on her controller."
+msgstr ""
+
+#. その動作と連動するように、メタリックオレンジのロボ
+#. ットが俺達へと突っ込んでくる。
+msgctxt "0091 | KOTOKO UTSUGI"
+msgid "The metallic red robot charges towards us!"
+msgstr ""
+
+#. 空気を削るようなホバー音。
+msgctxt "0092 | KOTOKO UTSUGI"
+msgid "The sound of its engines cut the atmosphere."
+msgstr ""
+
+#. ０から１００の超加速――
+msgctxt "0093 | KOTOKO UTSUGI"
+msgid "It goes from 0 to 60 in the blink of an eye!"
+msgstr ""
+
+#. 先ほどまでプラモデルサイズに見えていたそれは、一瞬
+#. 後には４トントラック大に見えるまで俺らに近づき――
+msgctxt "0094 | KOTOKO UTSUGI"
+msgid "It barely looked real a second ago, but now the\n"
+"robot looks bigger than a 4 ton truck..."
+msgstr ""
+
+#. 頭上で大斧を構える。
+msgctxt "0095 | KOTOKO UTSUGI"
+msgid "It swings its huge axe just above our heads."
+msgstr ""
+
+#. あれで俺達の命を潰すつもりだとわかる。
+msgctxt "0096 | KOTOKO UTSUGI"
+msgid "No doubt about it, this robot's going to\n"
+"use that axe to kill us."
+msgstr ""
+
+#. 「あ――」
+msgctxt "0097 | KOTOKO UTSUGI"
+msgid "\"Ah...\""
+msgstr ""
+
+#. やば――
+msgctxt "0098 | KOTOKO UTSUGI"
+msgid "Crap!"
+msgstr ""
+
+#. 避けられない――
+msgctxt "0099 | KOTOKO UTSUGI"
+msgid "Can't dodge it!"
+msgstr ""
+
+#. そう認識したときにはすでに、俺は突風に横殴りにでも
+#. されたかのように、真横に吹き飛んでいる。
+msgctxt "0100 | KOTOKO UTSUGI"
+msgid "And just as I accept my fate, I get knocked\n"
+"sideways, as if blown away by a gust of strong wind."
+msgstr ""
+
+#. ロボットの大斧に薙ぎ払われたのか？
+msgctxt "0101 | KOTOKO UTSUGI"
+msgid "Was I mowed down by the robot's giant axe?"
+msgstr ""
+
+#. いや――
+msgctxt "0102 | KOTOKO UTSUGI"
+msgid "No..."
+msgstr ""
+
+#. １拍遅れて理解する。
+msgctxt "0103 | KOTOKO UTSUGI"
+msgid "A heartbeat later, I realize..."
+msgstr ""
+
+#. 花音っちにタックルを決められたのだ。
+msgctxt "0104 | KOTOKO UTSUGI"
+msgid "Kanon tackled me aside."
+msgstr ""
+
+#. 俺は花音っちの身体の下で、無様に地べたに転がってい
+#. る。
+msgctxt "0105 | KOTOKO UTSUGI"
+msgid "I crash to the floor and roll underneath her body."
+msgstr ""
+
+#. 今さっきまで俺達が立っていたその場所には、大きな斧
+#. が地面を割って突き刺さっている。
+msgctxt "0106 | KOTOKO UTSUGI"
+msgid "The axe continues to swing, splitting the\n"
+"air we just occupied a moment ago."
+msgstr ""
+
+#. 花音っちの判断がなければ、俺は脳天を割られて見るも
+#. 無惨な肉の塊に仕上がっていた。
+msgctxt "0107 | KOTOKO UTSUGI"
+msgid "If it weren't for Kanon, my dome would have been\n"
+"split right in half! That woulda been gross..."
+msgstr ""
+
+#. もしかしたらの未来に心臓が高鳴る。
+msgctxt "0108 | KOTOKO UTSUGI"
+msgid "My heart skips a beat, imagining that nasty scene."
+msgstr ""
+
+#. その場に吐いちまいそうになる。
+msgctxt "0109 | KOTOKO UTSUGI"
+msgid "Makes me want to vomit."
+msgstr ""
+
+#. しかし、そんな風に意気地がないのは俺だけだ。
+msgctxt "0110 | KOTOKO UTSUGI"
+msgid "But apparently, I'm the only weak one here."
+msgstr ""
+
+#. 「ちっ、次は外さないのです！」
+msgctxt "0111 | KOTOKO UTSUGI"
+msgid "\"Tch, I won't miss next time!\""
+msgstr ""
+
+#. 女子小学生が舌打ちをするのと同時――
+msgctxt "0112 | KOTOKO UTSUGI"
+msgid "As the grade schooler clenches her teeth\n"
+"in frustration..."
+msgstr ""
+
+#. 花音っちは瞬間的に飛び起きて、女子小学生に向けて地
+#. 面を蹴った。
+msgctxt "0113 | KOTOKO UTSUGI"
+msgid "Kanon jumps to her feet, landing right\n"
+"in front of the girl."
+msgstr ""
+
+#. 「それでも全然構わないし」
+msgctxt "0114 | KOTOKO UTSUGI"
+msgid "\"Try it.\""
+msgstr ""
+
+#. まるで重力を無視したかのように、女子小学生へと大き
+#. く跳躍する。
+msgctxt "0115 | KOTOKO UTSUGI"
+msgid "She leaps into the air, so high it looks like\n"
+"she can defy gravity."
+msgstr ""
+
+#. １歩――
+msgctxt "0116 | KOTOKO UTSUGI"
+msgid "1..."
+msgstr ""
+
+#. ２歩――
+msgctxt "0117 | KOTOKO UTSUGI"
+msgid "2..."
+msgstr ""
+
+#. ３歩――
+msgctxt "0118 | KOTOKO UTSUGI"
+msgid "3..."
+msgstr ""
+
+#. 丁度３歩で、女子小学生へと突進する。
+msgctxt "0119 | KOTOKO UTSUGI"
+msgid "In 3 seconds, she closes the distance."
+msgstr ""
+
+#. そのままの勢いで抱きつくようにして、女子小学生をそ
+#. の場に組み敷く。
+msgctxt "0120 | KOTOKO UTSUGI"
+msgid "Like an embarrassing hug, she pins down the\n"
+"elementary school girl in a heartbeat."
+msgstr ""
+
+#. 「次は外さないも何も、次なんてやってこないからさー」
+msgctxt "0121 | KOTOKO UTSUGI"
+msgid "\"You said you won't miss next time, but sorry,\n"
+"there won't be a next time.\""
+msgstr ""
+
+#. 女子小学生の手からリモコンをさらって、明後日の方向
+#. に放り投げる。
+msgctxt "0122 | KOTOKO UTSUGI"
+msgid "She grabs the controller from the pink-haired girl's\n"
+"hands and throws it as far as she can."
+msgstr ""
+
+#. 女子小学生は花音っちに組み敷かれて、うんともすんと
+#. も動けないでいる。
+msgctxt "0123 | KOTOKO UTSUGI"
+msgid "Pinned down by Kanon, the other girl can't\n"
+"even budge."
+msgstr ""
+
+#. 「お、重い！　重いです！　魔物の女は重いのです！」
+msgctxt "0124 | KOTOKO UTSUGI"
+msgid "\"H-Heavy! Too heavy! Demons are so heavyyy!\""
+msgstr ""
+
+#. 「重いから動けないんじゃなくって、関節を締めてるか
+#. らだっつーの！」
+msgctxt "0125 | KOTOKO UTSUGI"
+msgid "\"I'm not 'heavy'! I'm just pinning down\n"
+"your arms and legs!\""
+msgstr ""
+
+#. 一瞬の形勢逆転――
+msgctxt "0126 | KOTOKO UTSUGI"
+msgid "A reversal of fortune, just like that..."
+msgstr ""
+
+#. 超絶かっこいいべ…！
+msgctxt "0127 | KOTOKO UTSUGI"
+msgid "Awesome!"
+msgstr ""
+
+#. それから花音っちは女子小学生からニーソックスを脱が
+#. せ、それで両手両足首を拘束した。
+msgctxt "0128 | KOTOKO UTSUGI"
+msgid "Kanon pulls off the grade schooler's knee socks\n"
+"and ties up her arms and legs with them."
+msgstr ""
+
+#. 捻りはちまきのようにギチギチに絞ったので、刃物でも
+#. 持ってこない限り、自分であれを解くのは不可能だ。
+msgctxt "0129 | KOTOKO UTSUGI"
+msgid "She twisted them as hard as a rope, tying her\n"
+"up so tightly she'd need a knife to escape."
+msgstr ""
+
+#. 「ご、後生です！　どうか外して下さいな！」
+msgctxt "0130 | KOTOKO UTSUGI"
+msgid "\"P-Please, mercy! Untie me!"
+msgstr ""
+
+#. 「こんなエッチな姿で放置されたんじゃ、希望の戦士の
+#. みんなに見せる顔がないのです！」
+msgctxt "0131 | KOTOKO UTSUGI"
+msgid "If you leave me in this perverted pose, I couldn't\n"
+"show my face to the Warriors of Hope ever again!"
+msgstr ""
+
+#. 「これで緊縛プレイに目覚めてしまったら、どうやって
+#. 責任を取ってくれるのですか！？」
+msgctxt "0132 | KOTOKO UTSUGI"
+msgid "If I develop a bondage fetish from this,\n"
+"you better take responsibility!"
+msgstr ""
+
+#. 「私のご主人様になってくれるのですか！？　ワンと鳴
+#. いたらお尻を撫でてくれるのですか！？」
+msgctxt "0133 | KOTOKO UTSUGI"
+msgid "Are you trying to be my Master or something? Gonna\n"
+"pat my butt if I bark like a dog!?\""
+msgstr ""
+
+#. 女子小学生がわんわんと命乞いをする。
+msgctxt "0134 | KOTOKO UTSUGI"
+msgid "The grade schooler squirms and begs."
+msgstr ""
+
+#. そんな声には１つも応えず、花音っちは女子小学生に詰
+#. め寄る。
+msgctxt "0135 | KOTOKO UTSUGI"
+msgid "Ignoring all of the pink-haired girl's complaints,\n"
+"Kanon moves closer to her."
+msgstr ""
+
+#. 「ほんとキミ達どういうつもり？　私がいなかったら、
+#. あのおじさんは死んじゃってたんだけど」
+msgctxt "0136 | KOTOKO UTSUGI"
+msgid "\"Seriously, what are you thinking!? If I wasn't\n"
+"here, that old man would be dead, y'know!?\""
+msgstr ""
+
+#. 当然、花音っちの言うおじさんとは俺のことだ。
+msgctxt "0137 | KOTOKO UTSUGI"
+msgid "Oh, so I guess I'm an \"old man\" now. Great."
+msgstr ""
+
+#. ２０ウン歳で『おじさん』という呼称については、ひと
+#. まず置いておくとして――
+msgctxt "0138 | KOTOKO UTSUGI"
+msgid "I'm still in my 20s, dammit..."
+msgstr ""
+
+#. 確かに花音っちがいなかったら、俺は完全に死んでいた。
+msgctxt "0139 | KOTOKO UTSUGI"
+msgid "But it is true that I'd be dead as a doornail\n"
+"if Kanon weren't there."
+msgstr ""
+
+#. それは事実だが――
+msgctxt "0140 | KOTOKO UTSUGI"
+msgid "That's for sure."
+msgstr ""
+
+#. しかし、少しも傷つかないと言ったらウソになる。
+msgctxt "0141 | KOTOKO UTSUGI"
+msgid "But...I'd be lying if I didn't say it hurts\n"
+"my pride a little..."
+msgstr ""
+
+#. 未来機関だなんだとうそぶいても、俺は助けられてばっ
+#. かりだ…
+msgctxt "0142 | KOTOKO UTSUGI"
+msgid "I'm a member of Future Foundation, yet here I am\n"
+"constantly needing her to save me..."
+msgstr ""
+
+#. 「死んでたも何も、殺そうとしたのです！　死んでくれ
+#. て本望なのです！」
+msgctxt "0143 | KOTOKO UTSUGI"
+msgid "\"Of course he would be! I wanted to kill him!\n"
+"His death is my long-desired dream!\""
+msgstr ""
+
+#. 「めっ！　だって、そんなことしたら！」
+msgctxt "0144 | KOTOKO UTSUGI"
+msgid "\"Bad girl! If you keep acting like this...\""
+msgstr ""
+
+#. 「めっ！　じゃないのです！　魔物には死、あるのみな
+#. のです！」
+msgctxt "0145 | KOTOKO UTSUGI"
+msgid "\"Don't you 'bad girl' me! All Demons deserve death!\""
+msgstr ""
+
+#. 「つかさっきからなんなの？　その魔物って。もしかし
+#. て大人のこと？」
+msgctxt "0146 | KOTOKO UTSUGI"
+msgid "\"Okay, seriously, what is up with this 'Demons'\n"
+"thing? Are you talking about the adults?\""
+msgstr ""
+
+#. 「そういうことなのです。大人は魔物。魔物は大人。つ
+#. まり大人は死ぬべきなのです」
+msgctxt "0147 | KOTOKO UTSUGI"
+msgid "\"Mmhm. Adults are Demons. Demons are adults. And\n"
+"all adults deserve to die.\""
+msgstr ""
+
+#. 「なんでそんな――」
+msgctxt "0148 | KOTOKO UTSUGI"
+msgid "\"Why...?\""
+msgstr ""
+
+#. 「大人が死ぬべきだからに他ならないのです！」
+msgctxt "0149 | KOTOKO UTSUGI"
+msgid "\"I don't owe you an explanation! Adults must die!\""
+msgstr ""
+
+#. 自分達のテロの思想を語る女子小学生には、後ろめたさ
+#. のような色は見当たらない。自分達の行いに誇りを持っ
+#. ているのだとわかる。
+msgctxt "0150 | KOTOKO UTSUGI"
+msgid "There's not an ounce of guilt in her voice. These\n"
+"kids are proud of what they're doing, I can tell."
+msgstr ""
+
+#. 花音っちもそんな雰囲気を読み取ったのだろう。
+msgctxt "0151 | KOTOKO UTSUGI"
+msgid "Kanon must have interpreted it that way as well."
+msgstr ""
+
+#. 飽きれた顔をしつつも、女子小学生に説教をするような
+#. ことはしない。
+msgctxt "0152 | KOTOKO UTSUGI"
+msgid "She shows her disappointment in her face, but\n"
+"she doesn't give the pink-haired girl a lecture."
+msgstr ""
+
+#. 「…キミ達の目的はわかったけどさ、じゃあなんで私を
+#. 監禁したりした訳？　まさか大人だからなんて言わない
+#. よね」
+msgctxt "0153 | KOTOKO UTSUGI"
+msgid "\"...Then why did you imprison me? You better\n"
+"not say it's because I'm an adult.\""
+msgstr ""
+
+#. 「はい？」
+msgctxt "0154 | KOTOKO UTSUGI"
+msgid "\"Huh?\""
+msgstr ""
+
+#. 女子小学生がぽかんと口を開ける。
+msgctxt "0155 | KOTOKO UTSUGI"
+msgid "The grade school girl stares blankly."
+msgstr ""
+
+#. 「お姉さんを監禁したのは私達ではないのです。あれは
+#. 塔和のうんこクズ共の仕業なのです」
+msgctxt "0156 | KOTOKO UTSUGI"
+msgid "\"We're not the ones who imprisoned you. The\n"
+"stupid, trashy Towa people did that."
+msgstr ""
+
+#. …は？
+msgctxt "0157 | KOTOKO UTSUGI"
+msgid "...Huh?"
+msgstr ""
+
+#. 一体何を言ってんだ？
+msgctxt "0158 | KOTOKO UTSUGI"
+msgid "What did she say?"
+msgstr ""
+
+#. 花音っちも俺と同じ気持ちなのだろう。
+msgctxt "0159 | KOTOKO UTSUGI"
+msgid "Kanon is just as confused."
+msgstr ""
+
+#. 今まで以上に表情を険しくして、女子小学生に詰め寄る。
+msgctxt "0160 | KOTOKO UTSUGI"
+msgid "Her expression turns harder than ever, and\n"
+"she draws closer to the little girl."
+msgstr ""
+
+#. 「…訳わかんないこと言って、煙に巻こうとしたって、
+#. そうはいかないかんね。
+msgctxt "0161 | KOTOKO UTSUGI"
+msgid "\"If you're trying to confuse me, it's not\n"
+"going to work."
+msgstr ""
+
+#. わかってるでしょ？　自分の状況。私達はキミに酷いこ
+#. とをすることもできるんだから」
+msgctxt "0162 | KOTOKO UTSUGI"
+msgid "You know the situation you're in. We can do\n"
+"something horrible to you for revenge.\""
+msgstr ""
+
+#. 「酷いことって…ムチで打ったりろうそくを垂らしたり
+#. ですか！？　やはりこれは緊縛プレイの布石…！
+msgctxt "0163 | KOTOKO UTSUGI"
+msgid "\"Something horrible? Like whip me, or drip hot\n"
+"wax on me!? I knew it, this is bondage play!"
+msgstr ""
+
+#. 私もついに、新しいニューロードを歩き始めてしまうの
+#. ですねーっ！」
+msgctxt "0164 | KOTOKO UTSUGI"
+msgid "I can feel myself start to like it... A new\n"
+"awakening inside me!\""
+msgstr ""
+
+#. 「じゃないし！　キミ今言ったよね！？　私を監禁した
+#. のは塔和だって。何！？　それどういう意味！？」
+msgctxt "0165 | KOTOKO UTSUGI"
+msgid "\"Oh shut up, no it isn't! You said Towa imprisoned\n"
+"me. What are you talking about!?\""
+msgstr ""
+
+#. 「どうもこうも、言葉通りの意味なのです。知らないの
+#. ですか？
+msgctxt "0166 | KOTOKO UTSUGI"
+msgid "\"What am I talking about? Exactly what I said.\n"
+"You don't know...?"
+msgstr ""
+
+#. 塔和グループは“真の超高校級の絶望”こと、ジュンコ
+#. お姉ちゃんと一時的に繋がっていてですね。
+msgctxt "0167 | KOTOKO UTSUGI"
+msgid "Towa Group is in cahoots with the 'True Ultimate\n"
+"Despair,' Big Sis Junko."
+msgstr ""
+
+#. お姉ちゃんの主催するコロシアイ学園生活をフォローす
+#. るために、お姉さん方を監禁したのですよ」
+msgctxt "0168 | KOTOKO UTSUGI"
+msgid "In order to support the game Big Sis Junko was\n"
+"playing at that school, they kidnapped you.\""
+msgstr ""
+
+#. 確かに塔和グループと“絶望”は繋がっている。それは
+#. 間違いねぇ。
+msgctxt "0169 | KOTOKO UTSUGI"
+msgid "So it's definitely true that Towa Group is linked\n"
+"to the \"Despair.\""
+msgstr ""
+
+#. しかし、花音っち達要救助民――
+msgctxt "0170 | KOTOKO UTSUGI"
+msgid "But, if Kanon is a Captive..."
+msgstr ""
+
+#. 俺らの身内を監禁したのも塔和グループ？
+msgctxt "0171 | KOTOKO UTSUGI"
+msgid "Does that mean Towa Group was responsible for\n"
+"abducting all of our loved ones?"
+msgstr ""
+
+#. 想像以上に、塔和と“絶望”の癒着は深いレベルまで進
+#. んでいたようだった。
+msgctxt "0172 | KOTOKO UTSUGI"
+msgid "It looks like the relationship between Towa and\n"
+"\"Despair\" is deeper than I thought."
+msgstr ""
+
+#. それに、ジュンコお姉ちゃん…？
+msgctxt "0173 | KOTOKO UTSUGI"
+msgid "And on top of that, \"Big Sis Junko\"...?"
+msgstr ""
+
+#. 嫌な予感で背筋が凍る。
+msgctxt "0174 | KOTOKO UTSUGI"
+msgid "An icy feeling crawls up my spine."
+msgstr ""
+
+#. 花音っちも自分が想定していた以上の展開に、フリーズ
+#. 気味なのだろう。
+msgctxt "0175 | KOTOKO UTSUGI"
+msgid "Kanon is frozen in place as well, staring."
+msgstr ""
+
+#. 何の言葉を返すこともしない。
+msgctxt "0176 | KOTOKO UTSUGI"
+msgid "She doesn't say a word."
+msgstr ""
+
+#. 「…………」
+msgctxt "0177 | KOTOKO UTSUGI"
+msgid "\"...\""
+msgstr ""
+
+#. 俺らの無言には応えずに、女子小学生が続ける。
+msgctxt "0178 | KOTOKO UTSUGI"
+msgid "The pink-haired grade schooler keeps talking."
+msgstr ""
+
+#. 「しかし、先ほど『一時的に』と言ったように、うんこ
+#. びちゃびちゃ塔和グループは、中途半端なところでお姉
+#. ちゃんを裏切りました。
+msgctxt "0179 | KOTOKO UTSUGI"
+msgid "\"But Stupid Poop Towa Group betrayed Big Sis\n"
+"Junko at the worst possible time."
+msgstr ""
+
+#. なので私達のテロには、うんこブリブリ塔和グループへ
+#. の復讐という意味も、大きく含まれるのですよ。
+msgctxt "0180 | KOTOKO UTSUGI"
+msgid "So...our lust for violence includes getting\n"
+"revenge on that nasty Towa Group!"
+msgstr ""
+
+#. ジュンコお姉ちゃんを裏切るだなんて、１００億回殺し
+#. てもまだ足りませんからね」
+msgctxt "0181 | KOTOKO UTSUGI"
+msgid "Betraying Big Sis Junko is unforgivable! Even a\n"
+"hundred billion deaths isn't enough for them!\""
+msgstr ""
+
+#. 混乱が加速する。
+msgctxt "0182 | KOTOKO UTSUGI"
+msgid "Okay, now this is getting even more confusing."
+msgstr ""
+
+#. 気づくと俺は叫んでいる。
+msgctxt "0183 | KOTOKO UTSUGI"
+msgid "Before I even realized it, I was shouting something."
+msgstr ""
+
+#. 「待つべっ！」
+msgctxt "0184 | KOTOKO UTSUGI"
+msgid "\"Hold on!\""
+msgstr ""
+
+#. 今まで俺のことをいないも同然に扱っていた女子２名の
+#. 視線が突き刺さる。
+msgctxt "0185 | KOTOKO UTSUGI"
+msgid "As if just noticing me for the first time, both\n"
+"girls turn towards me."
+msgstr ""
+
+#. 「ジュンコお姉ちゃんって、江ノ島盾子のことか！？
+#. ジュンコお姉ちゃんを裏切ったからってことは、お前ら
+#. は絶望の残党なのか！？」
+msgctxt "0186 | KOTOKO UTSUGI"
+msgid "\"'Big Sis Junko,' is that Junko Enoshima? Does\n"
+"that mean you're with the Remnants of Despair?\""
+msgstr ""
+
+#. しかし、女子小学生は俺の質問に答えない。
+msgctxt "0187 | KOTOKO UTSUGI"
+msgid "The little girl dodges my question."
+msgstr ""
+
+#. 「ちなみに『裏切り』という言葉は、初めは濁らずに
+#. 『うらきり』だったのです。『ときどき』や『いけば
+#. な』も初めは濁っていなくてですね、これは連濁という
+#. ――」
+msgctxt "0188 | KOTOKO UTSUGI"
+msgid "\"By the way, 'betrayal' and 'trail' are not spelled\n"
+"the same because of their different origins...\""
+msgstr ""
+
+#. 「待つべ！　そんなことより、俺の質問に答えるべ！」
+msgctxt "0189 | KOTOKO UTSUGI"
+msgid "\"Shut your mouth! Answer me!\""
+msgstr ""
+
+#. 「いえいえ、私はあなた方の質問には答えません。お兄
+#. さんお姉さんとの会話はこれにて終了。ガラガラ店じま
+#. いなのです」
+msgctxt "0190 | KOTOKO UTSUGI"
+msgid "\"Ummm...nope. Not gonna answer. This conversation\n"
+"is over. Sorry, we're closed.\""
+msgstr ""
+
+#. 「そんなの花音っちが許さねぇぞ！」
+msgctxt "0191 | KOTOKO UTSUGI"
+msgid "\"Kanon won't just let you stay quiet!\""
+msgstr ""
+
+#. 「え？　あぁ、そうだね…」
+msgctxt "0192 | KOTOKO UTSUGI"
+msgid "\"Huh? Oh, yeah! I won't!\""
+msgstr ""
+
+#. 「あれを見てもそんな風に言えますか？」
+msgctxt "0193 | KOTOKO UTSUGI"
+msgid "\"Oh? Will you still act tough after\n"
+"you take a look at that...?\""
+msgstr ""
+
+#. 地面に寝転ぶ女子小学生が、俺達の背後に向けて顎をし
+#. ゃくる。
+msgctxt "0194 | KOTOKO UTSUGI"
+msgid "The pink-haired trickster nods her head,\n"
+"looking behind us."
+msgstr ""
+
+#. 振り返ると、２０メートルほど向こうに――
+msgctxt "0195 | KOTOKO UTSUGI"
+msgid "When I turn around, I see..."
+msgstr ""
+
+#. 両手に大きなドリルをつけたロボットが見える。
+msgctxt "0196 | KOTOKO UTSUGI"
+msgid "A robot with huge drills for arms closing in on us!"
+msgstr ""
+
+#. 両手のドリルを前方に突き出して、砂煙を立てながらこ
+#. ちらへ向けてドカドカと走っている。
+msgctxt "0197 | KOTOKO UTSUGI"
+msgid "Thrusting both drills forward, roaring as they\n"
+"spin, the robot rushes us."
+msgstr ""
+
+#. ロボットの肩には赤髪の男子小学生の姿。
+msgctxt "0198 | KOTOKO UTSUGI"
+msgid "A red-haired boy sits on the robot's shoulder."
+msgstr ""
+
+#. 「言子ちゃーん！　リーダーのオレっちが、ズバンと主人
+#. 公らしく助けにきたぜーっ！」
+msgctxt "0199 | KOTOKO UTSUGI"
+msgid "\"Kotoko! The Main Character, the leader, Hero class\n"
+"is here to rescue youuu!\""
+msgstr ""
+
+#. 次から次へとなんなんだべ！？
+msgctxt "0200 | KOTOKO UTSUGI"
+msgid "Another one!? What the hell is goin' on!?"
+msgstr ""
+
+#. 「花音っち！　逃げっぞ！」
+msgctxt "0201 | KOTOKO UTSUGI"
+msgid "\"Kanon, run!\""
+msgstr ""
+
+#. 花音っちは落ち着き払って首を横に振る。
+msgctxt "0202 | KOTOKO UTSUGI"
+msgid "Kanon calmly shakes her head no."
+msgstr ""
+
+#. 「葉隠も聞きたいことがあるんでしょ！　だったら戦う
+#. しかないっしょ！」
+msgctxt "0203 | KOTOKO UTSUGI"
+msgid "\"You want answers, don't you? Then we\n"
+"have to fight!\""
+msgstr ""
+
+#. そんな格好のいいセリフとともに、走行中のロボットに
+#. 向けてハッキング銃を構える。
+msgctxt "0204 | KOTOKO UTSUGI"
+msgid "With that sweet line, she readies her Hacking\n"
+"Gun at the charging robot."
+msgstr ""
+
+#. 確かに、花音っちの身体能力とハッキング銃さばきをも
+#. ってすれば、あのロボットと戦うのも難しくないかもし
+#. れねぇが…
+msgctxt "0205 | KOTOKO UTSUGI"
+msgid "With Kanon's physical ability and gunplay skills,\n"
+"that robot shouldn't be too much for her, but..."
+msgstr ""
+
+#. 「あ」と花音っちが声をあげる。
+msgctxt "0206 | KOTOKO UTSUGI"
+msgid "She gasps with a sudden realization."
+msgstr ""
+
+#. 「…忘れてた。タマ切れてたの」
+msgctxt "0207 | KOTOKO UTSUGI"
+msgid "\"I forgot, I'm out of ammo!\""
+msgstr ""
+
+#. 「はあっ！？」
+msgctxt "0208 | KOTOKO UTSUGI"
+msgid "\"Huuuh!?\""
+msgstr ""
+
+#. 「この子と戦う前になくなっちゃっててさ、だから素手
+#. でこの子を取り押さえたんだけど――」
+msgctxt "0209 | KOTOKO UTSUGI"
+msgid "\"I ran out before we met this brat. That's why\n"
+"I just tackled her...\""
+msgstr ""
+
+#. こちらへと駆けてくるロボットを操縦しているらしき小
+#. 学生は、ロボットの肩に乗っている。
+msgctxt "0210 | KOTOKO UTSUGI"
+msgid "The kid riding on the drill robot's shoulders\n"
+"is definitely too far away to tackle..."
+msgstr ""
+
+#. あれほどのリーチを取られては、素手でやり合うのは不
+#. 可能だ。
+msgctxt "0211 | KOTOKO UTSUGI"
+msgid "There's no way that same trick would work twice..."
+msgstr ""
+
+#. 「逃げるしかねぇべっ！」
+msgctxt "0212 | KOTOKO UTSUGI"
+msgid "\"No choice now! We gotta run, dude!\""
+msgstr ""
+
+#. 花音っちと共に走り出す。
+msgctxt "0213 | KOTOKO UTSUGI"
+msgid "I start sprinting with Kanon."
+msgstr ""
+
+#. 振り返る余裕もない全力疾走。
+msgctxt "0214 | KOTOKO UTSUGI"
+msgid "Running at full speed, I don't even look\n"
+"over my shoulder."
+msgstr ""
+
+#. 俺らがその場を離れて７秒もしないで、白いロボットの
+#. 足音が聞こえなくなる。
+msgctxt "0215 | KOTOKO UTSUGI"
+msgid "Not even 7 seconds later, I can no longer hear\n"
+"the white and gold robot following us."
+msgstr ""
+
+#. 振り返ると、ロボットは女子小学生の元で足を止めてい
+#. る。
+msgctxt "0216 | KOTOKO UTSUGI"
+msgid "I risk a glance backwards and see that it's\n"
+"over by where the little girl is."
+msgstr ""
+
+#. 「おい魔物ども！　次はオレっちが相手をしてやるからな
+#. ぁっ！」
+msgctxt "0217 | KOTOKO UTSUGI"
+msgid "\"Hey, you bastard Demons! Next time you see me,\n"
+"you're dead!\""
+msgstr ""
+
+#. 「大門くん！　それはなりませぬ！　あいつらは私が
+#. とっちめるのです！」
+msgctxt "0218 | KOTOKO UTSUGI"
+msgid "\"Masaru, no! I have to be the one who defeats them!\""
+msgstr ""
+
+#. 「へへっ、そんな情けないカッコで何言ってんだーい！」
+msgctxt "0219 | KOTOKO UTSUGI"
+msgid "\"Heh, you're one to talk. The way you look now...\""
+msgstr ""
+
+#. 「ぐぬぬっ、これだから男子小学生はデリカシーがない
+#. と言うのですよっ…！」
+msgctxt "0220 | KOTOKO UTSUGI"
+msgid "\"Argh, grade school boys are so insensitive!\""
+msgstr ""
+
+#. 俺らを追ってくる心配はないようだが、しかし安心はで
+#. きねぇ。
+msgctxt "0221 | KOTOKO UTSUGI"
+msgid "It doesn't look like they're gonna chase us, but\n"
+"still, I'm far from relieved."
+msgstr ""
+
+#. それからさらに１０分ほど全力疾走を続け、これまた人
+#. 気のない路地で立ち止まる。
+msgctxt "0222 | KOTOKO UTSUGI"
+msgid "We keep running for about 10 minutes, then duck\n"
+"into an alley on an empty street."
+msgstr ""
+
+#. やっぱり花音っちは息の１つも切れていないが、おっさ
+#. んの俺は口から心臓が出てきて死にそうだ。
+msgctxt "0223 | KOTOKO UTSUGI"
+msgid "As usual, Kanon wasn't tired at all, but for an old\n"
+"man like me, that sprint was rough."
+msgstr ""
+
+#. 「もーう、葉隠ってば情けないんだぁ。ムージーでも通
+#. えばー？」
+msgctxt "0224 | KOTOKO UTSUGI"
+msgid "\"Jeez, you're pathetic. Why don't you try\n"
+"hitting the ymgay every once in a while?\""
+msgstr ""
+
+#. …あぁ、ジムのことか。と、一拍遅れて理解する。
+msgctxt "0225 | KOTOKO UTSUGI"
+msgid "...Oh! Gym! She meant gym... Right."
+msgstr ""
+
+#. 「よ、余計なお世話ぁ、だべ…」
+msgctxt "0226 | KOTOKO UTSUGI"
+msgid "\"Th-That's none of your business, dude...\""
+msgstr ""
+
+#. １０分強を掛けて呼吸を整えてから尋ねる。
+msgctxt "0227 | KOTOKO UTSUGI"
+msgid "After spending about 10 minutes just catching my\n"
+"breath, I ask her a question."
+msgstr ""
+
+#. 「あのガキ共はなんなんだ？　なんでモノクマに続いて
+#. ロボットまで…」
+msgctxt "0228 | KOTOKO UTSUGI"
+msgid "\"Who are those brats? They've got Monokumas and\n"
+"those other super robot things...\""
+msgstr ""
+
+#. 「さぁ？　やっぱり塔和が噛んでると考えるのが妥当な
+#. んじゃん？　言子ちゃんも、そんなこと言ってたし」
+msgctxt "0229 | KOTOKO UTSUGI"
+msgid "\"Who knows? But Towa has got to be behind it.\n"
+"It fits with what Kotoko was saying.\""
+msgstr ""
+
+#. 「…………」
+msgctxt "0230 | KOTOKO UTSUGI"
+msgid "\"...\""
+msgstr ""
+
+#. モノクマもあのロボットも、塔和グループが作ったもの？
+msgctxt "0231 | KOTOKO UTSUGI"
+msgid "Did Towa Group make those robots...and\n"
+"the Monokumas?"
+msgstr ""
+
+#. それにあの女子小学生は、ジュンコお姉ちゃんって…
+msgctxt "0232 | KOTOKO UTSUGI"
+msgid "And that pink-haired punk said \"Big Sis Junko\"..."
+msgstr ""
+
+#. 一体この街はどうなっちまってんだ…
+msgctxt "0233 | KOTOKO UTSUGI"
+msgid "What in the world is going on in this town...?"
+msgstr ""
+
+#. 「考えてもしょうがないっしょ。私の目的は子供を倒す
+#. ことじゃないし」
+msgctxt "0234 | KOTOKO UTSUGI"
+msgid "\"No point wasting time thinking about it. My plan\n"
+"isn't to defeat the children.\""
+msgstr ""
+
+#. 「だな、ガキなんか相手にしないで、とっととこんな街
+#. 出てやるべ」
+msgctxt "0235 | KOTOKO UTSUGI"
+msgid "\"Yeah, right. We ain't here to deal with some\n"
+"rascals. We gotta get out of this city.\""
+msgstr ""
+
+#. 「え？　あー、うん、そっか。そうだね…。私達の目的
+#. は街の外に出ることだよね」
+msgctxt "0236 | KOTOKO UTSUGI"
+msgid "\"Huh? Oh, yeah, right. Right. Our plan is to\n"
+"get out of this town...\""
+msgstr ""
+
+#. 「ん？　何か他に目的があんのか？」
+msgctxt "0237 | KOTOKO UTSUGI"
+msgid "\"Do you...have some other goal...?\""
+msgstr ""
+
+#. 「え、いや、別に目的なんてないよ。ないない。フツー
+#. にない。どこを探してもない。もぉっ、葉隠ってば疑い
+#. 深いんだからー」
+msgctxt "0238 | KOTOKO UTSUGI"
+msgid "\"No, not like that. Not at all. I definitely do not\n"
+"have my own plans, stop asking. Jeez, you're pushy.\""
+msgstr ""
+
+#. 「…………」
+msgctxt "0239 | KOTOKO UTSUGI"
+msgid "\"...\""
+msgstr ""
+
+#. 「あ、そんなことより、ロボットから逃げながら思って
+#. たんだけど、橋がダメでも電車で街の外に出られるんじゃ
+#. ん？
+msgctxt "0240 | KOTOKO UTSUGI"
+msgid "\"Anyway, I was thinking, if the bridge doesn't work,\n"
+"couldn't we use the subway trains instead?"
+msgstr ""
+
+#. ここの地下鉄、海の下を通って街の外に繋がってたはず
+#. だからさ！
+msgctxt "0241 | KOTOKO UTSUGI"
+msgid "The subway station should be connected to\n"
+"the outside world!"
+msgstr ""
+
+#. うんうん！　それがいいよ！
+msgctxt "0242 | KOTOKO UTSUGI"
+msgid "Yeah, yeah! Yes! This is a dope plan!"
+msgstr ""
+
+#. 今はこの案についてだけ考えるべきだよね！
+msgctxt "0243 | KOTOKO UTSUGI"
+msgid "We should definitely try that out, yeah."
+msgstr ""
+
+#. 私の真の目的なんかどうでもいいよね！」
+msgctxt "0244 | KOTOKO UTSUGI"
+msgid "I mean, who cares about my plan and\n"
+"stuff, whatever!\""
+msgstr ""
+
+#. 「…………」
+msgctxt "0245 | KOTOKO UTSUGI"
+msgid "\"...\""
+msgstr ""
+
+#. 何をそんなにテンパる必要があるのか尋ねても、花音っ
+#. ちは頑なに答えなかった。
+msgctxt "0246 | KOTOKO UTSUGI"
+msgid "I'm sure she wouldn't answer me if I questioned\n"
+"her about why she's acting so strange..."
+msgstr ""
+
+#. 何も隠してなんかないし――って、そんな訳がねぇ。
+msgctxt "0247 | KOTOKO UTSUGI"
+msgid "Could she be hiding something...? Nah, couldn't be."
+msgstr ""
+
+#. まあ、それはともかくとして――
+msgctxt "0248 | KOTOKO UTSUGI"
+msgid "Forget about that..."
+msgstr ""
+
+#. 超絶怪しい花音っちの提案で、次の目的地が決まった。
+msgctxt "0249 | KOTOKO UTSUGI"
+msgid "It's decided. We'll go with Kanon's super\n"
+"suspicious idea for now."
+msgstr ""
+
