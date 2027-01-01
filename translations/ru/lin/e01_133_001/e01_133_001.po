@@ -1,0 +1,80 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:52\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e01_133_001/e01_133_001.po\n"
+"X-Crowdin-File-ID: 1615\n"
+
+#. や、やっと…言う事ききやがった…
+msgctxt "0001 | MASARU DAIMON"
+msgid "I-It finally...listened to me..."
+msgstr ""
+
+#. は、はは……あははははは…っ！
+msgctxt "0002 | MASARU DAIMON"
+msgid "Ha... Hahaha... Hahahahahaha!"
+msgstr ""
+
+#. もう…やめて…本当に…やめてよ…
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Stop it already! Please, please stop..."
+msgstr ""
+
+#. わたし達は…魔物なんかじゃないよ…
+#. あなた達に何もしないよ…
+msgctxt "0004 | KOMARU NAEGI"
+msgid "We're not Demons! We won't do anything to\n"
+"you guys. Please!"
+msgstr ""
+
+#. い、言っても無駄よ…
+#. こいつら…完全にイカれてるわ…
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Th-These kids are completely insane! Talking\n"
+"to them isn't going to accomplish anything!"
+msgstr ""
+
+#. <CLT 03>『生きる』<CLT>とか<CLT 03>『死ぬ』<CLT>って概念すら
+#. どうでも良くなってる時点で…もう末期よ。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "They don't even respect <CLT 03>life<CLT> and <CLT 03>death<CLT>\n"
+"anymore... They're beyond sanity entirely."
+msgstr ""
+
+#. ………………
+msgctxt "0007 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. お前らは…体もヒンソーだし…
+#. まだ完全な魔物にはなってねーみたいだけど…
+msgctxt "0008 | MASARU DAIMON"
+msgid "You guys, you... You look like you have lanky\n"
+"bodies, maybe you aren't...true Demons yet..."
+msgstr ""
+
+#. でも、もうすぐお前らは<CLT 03>“魔物”<CLT>になる。
+#. 空気が抜けたサッカーボールより最悪な<CLT 03>“魔物”<CLT>にな。
+msgctxt "0009 | MASARU DAIMON"
+msgid "But you're almost <CLT 03>Demons<CLT>. You're going to be\n"
+"just like the <CLT 03>Demons<CLT>, I can tell..."
+msgstr ""
+
+#. だから、その前にオレっちが退治してやるんだーい！
+msgctxt "0010 | MASARU DAIMON"
+msgid "And that's why I have to defeat you now,\n"
+"before you turn into one!"
+msgstr ""
+
