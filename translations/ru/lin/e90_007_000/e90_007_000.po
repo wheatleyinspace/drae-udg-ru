@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:02\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e90_007_000/e90_007_000.po\n"
+"X-Crowdin-File-ID: 2585\n"
+
+#. これで、やっと地下鉄に入れるね。
+msgctxt "0001 | KOMARU NAEGI"
+msgid "And with this, we can get into the subway!"
+msgstr ""
+
+#. ま、まだ…わからないわよ。
+#. それが地下鉄のシャッターの鍵とも限らないじゃない。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "W-We don't really know that... It might not\n"
+"open the shutter."
+msgstr ""
+
+#. 実は…ただの自転車の鍵だったりして。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "It could just be\n"
+"the key to some bicycle lock or something..."
+msgstr ""
+
+#. えっ…どうしよう。
+#. わたし自転車乗れないんだけど…
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Huh... Then what do I do? I don't even know\n"
+"how to ride a bike..."
+msgstr ""
+
+#. …そ、そういう問題じゃないわよ。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "...Oh... No, that's...not what I meant..."
+msgstr ""
+
+#. フン、もういいわ…
+#. とにかく…さっさと行って試してみるわよ。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "It's fine already, let's just hurry up and try\n"
+"it."
+msgstr ""
+
+#. …そうだね。
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Yeah, you're right."
+msgstr ""
+
