@@ -1,0 +1,163 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:54\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e03_031_000/e03_031_000.po\n"
+"X-Crowdin-File-ID: 1803\n"
+
+#. ひ、酷いよ…
+#. こんなの…酷過ぎるよ…
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Th-This is terrible...\n"
+"This is...so cruel..."
+msgstr ""
+
+#. ………………
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. …お前らのせいだぞ。
+msgctxt "0003 | ???"
+msgid "...This is your fault."
+msgstr ""
+
+#. …えっ？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. 今まで、この秘密基地だけは
+#. 絶対にバレないように注意してきたんだ。
+msgctxt "0005 | HAIJI TOUWA"
+msgid "This whole time I've been so careful keeping\n"
+"this place a secret."
+msgstr ""
+
+#. その為に、地上に出たいって連中を説得して、
+#. ずっとここに押しとどめてきた…
+msgctxt "0006 | HAIJI TOUWA"
+msgid "I convinced people to stay underground, stay\n"
+"hidden so they couldn't be followed..."
+msgstr ""
+
+#. それなのに…このザマだ。
+msgctxt "0007 | HAIJI TOUWA"
+msgid "But after all that...this happens."
+msgstr ""
+
+#. お前らのせいとしか考えられねー！
+#. お前らが、ガキ共をここに連れて来たんだ！
+msgctxt "0008 | HAIJI TOUWA"
+msgid "The only explanation is that they followed you.\n"
+"*You* brought them here!"
+msgstr ""
+
+#. わ、わたし達が…？
+msgctxt "0009 | KOMARU NAEGI"
+msgid "W-We did?"
+msgstr ""
+
+#. お前らは、未来機関に連絡を取った事で、
+#. ガキ共に目を付けられたんだろうな…
+msgctxt "0010 | HAIJI TOUWA"
+msgid "When you contacted Future Foundation, the kids\n"
+"must have honed in on you."
+msgstr ""
+
+#. そして、後をつけられてるのに気が付かねーで、
+#. 敵を連れてここに戻って来た…
+msgctxt "0011 | HAIJI TOUWA"
+msgid "They tailed you, and you brought them right\n"
+"back here!"
+msgstr ""
+
+#. 全部お前らのせいだッ！
+#. お前らが、ここのみんなを傷付けたんだッ！！
+msgctxt "0012 | HAIJI TOUWA"
+msgid "It's all your fault! You did this to all of us!"
+msgstr ""
+
+#. そ、そんな…わたしはそんなつもりじゃ…！
+msgctxt "0013 | KOMARU NAEGI"
+msgid "B-But that's not fair! I... I didn't\n"
+"*want* this to happen!"
+msgstr ""
+
+#. ま、待ってよ！
+#. ２人はボク達を守ってくれたんだよ！？
+msgctxt "0014 | SHIROKUMA"
+msgid "W-Wait! These two protected us, didn't they!?"
+msgstr ""
+
+#. そもそも…こいつらが戻って来なけりゃ、
+#. ここが襲われる事もなかったんだ…！
+msgctxt "0015 | HAIJI TOUWA"
+msgid "If they never came back here after their stupid\n"
+"mission, this place wouldn't have been ambushed!"
+msgstr ""
+
+#. い、言いがかりよ…！
+#. そんなの…ただの推測じゃない…！
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "Th-That's a baseless accusation! You're\n"
+"just making an assumption--"
+msgstr ""
+
+#. 推測でいいならもっと言ってやろうか。
+#. お前ら…ガキ共のスパイなんじゃねーのか？
+msgctxt "0017 | HAIJI TOUWA"
+msgid "Well, as long as I'm assuming, I guess I'll go one\n"
+"further and say you guys are spies for the kids!"
+msgstr ""
+
+#. ふっ、ふざけないで！
+#. そんな事して…なんの得があるって言うのよっ！
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "Th-That's not funny! What could we\n"
+"possibly gain from that!?"
+msgstr ""
+
+#. 確か…こんな昔話があったっけな。
+#. 鳥の一族と獣の一族が争ってる話だ。
+msgctxt "0019 | HAIJI TOUWA"
+msgid "I remember an old folk tale, about a war\n"
+"between birds and beasts."
+msgstr ""
+
+#. コウモリは、鳥の顔と獣の顔を使いわける事で、
+#. どちらにも付かず離れず器用に立ち回った…
+msgctxt "0020 | HAIJI TOUWA"
+msgid "By using the face of both bird and beast, the\n"
+"bat played both sides."
+msgstr ""
+
+#. だけど…最後には見透かされて、
+#. どちらの一族からも見離されるんだよ。
+msgctxt "0021 | HAIJI TOUWA"
+msgid "But because he couldn't get too close to either,\n"
+"in the end, the bat ends up alone."
+msgstr ""
+
+#. な、何が言いたいのよ…？
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "Wh-What are you trying to say?"
+msgstr ""
+
+#. お前らは鳥と獣の…どっちだろうな？
+msgctxt "0023 | HAIJI TOUWA"
+msgid "Bird or beast... I wonder which side you're on."
+msgstr ""
+
