@@ -1,0 +1,8 @@
+1
+00:00:14,103 --> 00:00:16,379
+This is bad... This bridge is gonna collapse!
+
+2
+00:00:20,758 --> 00:00:22,344
+Hurry! Let's go back!
+
