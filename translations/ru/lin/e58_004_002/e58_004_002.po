@@ -1,0 +1,63 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:00\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e58_004_002/e58_004_002.po\n"
+"X-Crowdin-File-ID: 2369\n"
+
+#. 来たのとは…逆に進めって言ってたわね。
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "He said to go the opposite way from\n"
+"where we came."
+msgstr ""
+
+#. 来た時と逆方向に進むんでしょ？
+#. あんた、アレな上に方向音痴なの？
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "We're supposed to head the opposite way,\n"
+"right? How bad is your sense of direction?"
+msgstr ""
+
+#. …アレって？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "...Pretty bad."
+msgstr ""
+
+#. あのハシゴを上がれば出られそうだよ？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Looks like we can get out if we climb\n"
+"that ladder."
+msgstr ""
+
+#. はぁ…久しぶりの地上ね。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Ahhh, finally, at long last..."
+msgstr ""
+
+#. きゃああ！　出たぁ！
+msgctxt "0006 | SHIROKUMA"
+msgid "Kyaaa! They're here!"
+msgstr ""
+
+#. どこ行くの…？　そっちじゃないわよ。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Where are you going? It's not that way."
+msgstr ""
+
+#. どこ行くの…？　そっちじゃないわよ。
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "Where are you going? It's not that way."
+msgstr ""
+
