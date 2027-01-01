@@ -1,0 +1,47 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:03\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_book/file_book-[0015]/file_book-[0015].po\n"
+"X-Crowdin-File-ID: 2635\n"
+
+#. 指揮者の４８時間
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "The Conductor's 48 Hours"
+msgstr ""
+
+#. 『指揮者の４８時間』
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "\"The Conductor's 48 Hours\""
+msgstr ""
+
+#. 彼女がタクトを振ると音が変わる。
+#. 天才指揮者として名をとどろかせる亜中踊利子。
+#. 英俊豪傑、眉目秀麗…
+#. 非の打ちどころのない才女として知られる彼女だが、
+#. 彼女には誰にも言えない秘密があった。
+#. 　
+#. 圧巻の音楽的な性描写――
+#. 被虐と加虐が紡ぐ淡い旋律――
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "Odoriko Anaka, famous as the genius conductor, is\n"
+"regarded by the world as perfect, talented,\n"
+"extraordinary, and beautiful...\n"
+"However, she has a secret that she keeps from\n"
+"them all...\n\n"
+"The pinnacle of lyrical sexual prose: a\n"
+"fluttering melody of suffering and sadism."
+msgstr ""
+
