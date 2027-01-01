@@ -1,0 +1,406 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:53\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e03_000_000/e03_000_000.po\n"
+"X-Crowdin-File-ID: 1739\n"
+
+#. お、お兄ちゃん…？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "M-Makoto!?"
+msgstr ""
+
+#. こまる…なのか？
+msgctxt "0002 | MAKOTO NAEGI"
+msgid "Komaru...is that really you?"
+msgstr ""
+
+#. やっぱりだ！　お兄ちゃんですよね！？
+#. 苗木誠さんですよね！？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "I knew it, you're... You're Makoto, right!?\n"
+"Mister Makoto Naegi, right!?"
+msgstr ""
+
+#. なんで、敬語になってんのよ…
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "...Mister?"
+msgstr ""
+
+#. こまる、無事だったんだな…
+#. 良かった…ずっと心配してたんだぞ…
+msgctxt "0005 | MAKOTO NAEGI"
+msgid "You're safe...\n"
+"I'm so relieved, I was worried the whole time..."
+msgstr ""
+
+#. こっちこそ…無事ならもっと早く知りたかったよ。
+#. だって…もう死んじゃってると思って…
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Same here... I wish I knew you were alright.\n"
+"I mean, I thought you had already died..."
+msgstr ""
+
+#. うわぁぁぁん！　お兄ちゃああああん！
+#. 生きてて良かったよぉぉぉ！
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Oooh Makotooo! I'm so glad you're alive!"
+msgstr ""
+
+#. ボクだって…そうだ。
+#. もう２度と会えないかもって思ってた…
+msgctxt "0008 | MAKOTO NAEGI"
+msgid "I'm glad too, Komaru. I thought...I'd never\n"
+"see you again..."
+msgstr ""
+
+#. でも、本当に良かったよ。
+#. こうやって、お前の無事がわかってさ。
+msgctxt "0009 | MAKOTO NAEGI"
+msgid "But I'm relieved to find out you're safe."
+msgstr ""
+
+#. う、うん…
+msgctxt "0010 | KOMARU NAEGI"
+msgid "Y-Yeah..."
+msgstr ""
+
+#. ねぇ…お父さんとお母さんは？
+#. お兄ちゃんと一緒なの？
+msgctxt "0011 | KOMARU NAEGI"
+msgid "Hey... What about Dad and Mom? Are they with you?"
+msgstr ""
+
+#. えっ？
+msgctxt "0012 | MAKOTO NAEGI"
+msgid "Huh?"
+msgstr ""
+
+#. そうか…こまるも知らないのか。
+#. もしかしたら…って思ってたんだけど。
+msgctxt "0013 | MAKOTO NAEGI"
+msgid "I see... Then you don't know, either. I was\n"
+"hoping that you would..."
+msgstr ""
+
+#. じゃあ…お兄ちゃんも知らないの！？
+#. そ、そんな…！
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Then...you don't know either!? B-But..."
+msgstr ""
+
+#. だ、大丈夫だって！
+#. 心配するな！　きっとどこかで元気でいるはずだよ！
+msgctxt "0015 | MAKOTO NAEGI"
+msgid "I-It's gonna be alright! Don't worry! I'm\n"
+"sure they're just fine, wherever they are!"
+msgstr ""
+
+#. でも…そんな確証なんてないでしょ…？
+msgctxt "0016 | KOMARU NAEGI"
+msgid "But...you have no proof of that... They\n"
+"could be..."
+msgstr ""
+
+#. 元気じゃないって確証もないだろ？
+#. だったら…今は希望を信じよう。
+msgctxt "0017 | MAKOTO NAEGI"
+msgid "There's no proof they're *not* okay either.\n"
+"So let's just believe in hope for now."
+msgstr ""
+
+#. う、うん…お兄ちゃんがそう言うなら…
+msgctxt "0018 | KOMARU NAEGI"
+msgid "Y-Yeah, if you say so..."
+msgstr ""
+
+#. あぁ、それでいいんだよ。
+msgctxt "0019 | MAKOTO NAEGI"
+msgid "Yeah, that's it."
+msgstr ""
+
+#. でも…なんか意外だな。
+#. お兄ちゃんがそんな事を言うなんてさ…
+msgctxt "0020 | KOMARU NAEGI"
+msgid "Heh, it's funny... I never thought I'd hear\n"
+"you say something like that."
+msgstr ""
+
+#. そ、そうか…？
+#. まぁ、前向きなのがボクの唯一の取り柄だしな。
+msgctxt "0021 | MAKOTO NAEGI"
+msgid "R-Really? Well, being positive is like...\n"
+"my only good point."
+msgstr ""
+
+#. それより…お前は今どこにいるんだよ？
+#. そこで何やってるんだ？
+msgctxt "0022 | MAKOTO NAEGI"
+msgid "But more importantly, where are you right now!?\n"
+"What's going on over there?"
+msgstr ""
+
+#. あぁ、わたしは塔和タワーって建物にいるんだけど、
+#. ここなら通信機が使えるって聞いて…
+msgctxt "0023 | KOMARU NAEGI"
+msgid "I'm at a building called Towa Tower. I was told\n"
+"I could use the communication device here..."
+msgstr ""
+
+#. …って、そうだよ！　どうしてお兄ちゃんなの！？
+msgctxt "0024 | KOMARU NAEGI"
+msgid "Wait, that reminds me... Why are *you*\n"
+"answering?"
+msgstr ""
+
+#. な、何がだよ…？
+msgctxt "0025 | MAKOTO NAEGI"
+msgid "Wh-What do you mean by that?"
+msgstr ""
+
+#. だって、わたしは未来機関に連絡したんだよ！？
+#. それなのに、どうしてお兄ちゃんが映ってるの！？
+msgctxt "0026 | KOMARU NAEGI"
+msgid "I mean, I called Future Foundation! Why are\n"
+"you the one who responded?"
+msgstr ""
+
+#. お前…もしかして知らないのか？
+msgctxt "0027 | MAKOTO NAEGI"
+msgid "You... You really don't know?"
+msgstr ""
+
+#. 知らないって…何を？
+msgctxt "0028 | KOMARU NAEGI"
+msgid "Don't know? About what?"
+msgstr ""
+
+#. ボクは今、未来機関にいるんだよ。
+#. 未来機関第十四支部…それがボクの所属なんだ。
+msgctxt "0029 | MAKOTO NAEGI"
+msgid "I'm with Future Foundation. Branch 14, that's\n"
+"my division."
+msgstr ""
+
+#. 腐川さん…？　そうなの？
+msgctxt "0030 | KOMARU NAEGI"
+msgid "Toko...is this true?"
+msgstr ""
+
+#. 腐川さん…って？
+#. えっ？　腐川さんがそこにいるのか？
+msgctxt "0031 | MAKOTO NAEGI"
+msgid "Toko...? Wait, what? Toko is there with you!?"
+msgstr ""
+
+#. チッ…
+msgctxt "0032 | TOUKO FUKAWA"
+msgid "Tch..."
+msgstr ""
+
+#. な、何よ…文句あるの？
+msgctxt "0033 | TOUKO FUKAWA"
+msgid "Wh-What, you got a problem with that!?"
+msgstr ""
+
+#. 文句って言うか…急にいなくなるから、
+#. みんな心配してたんだよ？
+msgctxt "0034 | MAKOTO NAEGI"
+msgid "You disappeared! Everyone was so worried\n"
+"about you!"
+msgstr ""
+
+#. 何が心配よ…どうせ研究生如きがいなくなったところで
+#. 誰も困らないクセに…
+msgctxt "0035 | TOUKO FUKAWA"
+msgid "Tch, \"worried\"... Like anyone would actually\n"
+"care if an intern went missing."
+msgstr ""
+
+#. だ、大体…白夜様が行くって言ってるのに、
+#. あたしだけ残る訳ないじゃない…常識で考えなさいよ。
+msgctxt "0036 | TOUKO FUKAWA"
+msgid "You know I would never stay behind on a mission\n"
+"like this, especially with Master going!"
+msgstr ""
+
+#. それで勝手に付いてっちゃったんだね。
+#. まぁ、そんな事だろうと思ってたけどさ…
+msgctxt "0037 | MAKOTO NAEGI"
+msgid "So you tagged along without orders... Well, I\n"
+"figured that was pretty much what happened."
+msgstr ""
+
+#. ちょ、ちょっと待って！
+#. えっ？　お兄ちゃんと腐川さんって知り合いなの！？
+msgctxt "0038 | KOMARU NAEGI"
+msgid "W-Wait, hold on! You two know each other!?"
+msgstr ""
+
+#. じゃあ、腐川さんが最初に会った時から
+#. わたしを知ってたのも、そういう事なのっ！？
+msgctxt "0039 | KOMARU NAEGI"
+msgid "That's why Toko knew about me from\n"
+"the beginning?"
+msgstr ""
+
+#. お前…何も聞かされてなかったのか？
+msgctxt "0040 | MAKOTO NAEGI"
+msgid "Yeah, she...didn't tell you that?"
+msgstr ""
+
+#. 言ってなかった…っけ？
+msgctxt "0041 | TOUKO FUKAWA"
+msgid "Oh, sorry, did I not?"
+msgstr ""
+
+#. 聞いてないよ！　全力で聞いてないっ！
+msgctxt "0042 | KOMARU NAEGI"
+msgid "No! You very much didn't!"
+msgstr ""
+
+#. まぁ…腐川さんらしいって言えば、
+#. 腐川さんらしい…ね。
+msgctxt "0043 | MAKOTO NAEGI"
+msgid "Yeah, that sounds like Toko."
+msgstr ""
+
+#. けど、こまるが腐川さんと一緒だって知って、
+#. ちょっと安心したよ。
+msgctxt "0044 | MAKOTO NAEGI"
+msgid "Anyway, I'm glad you two are together."
+msgstr ""
+
+#. あ、あんたの妹が１人じゃ不安だって泣き叫ぶから、
+#. 仕方なく一緒にいてやってるだけよ…
+msgctxt "0045 | TOUKO FUKAWA"
+msgid "I-I'm just with her because I have no choice.\n"
+"Your whiny little sister bawls when she's alone..."
+msgstr ""
+
+#. まぁ、ベビーシッターみたいなもんね。
+#. 白夜様との未来に備えての予行練習よ。
+msgctxt "0046 | TOUKO FUKAWA"
+msgid "So basically I'm just a babysitter. I guess this\n"
+"will prepare me for my future with Master..."
+msgstr ""
+
+#. な、泣き叫んではないよ！
+#. 本当だって、お兄ちゃん！
+msgctxt "0047 | KOMARU NAEGI"
+msgid "H-Hey! I wasn't bawling! Don't listen to\n"
+"her, Makoto!"
+msgstr ""
+
+#. それで…その十神クンは？
+msgctxt "0048 | MAKOTO NAEGI"
+msgid "So...where is Byakuya?"
+msgstr ""
+
+#. 白夜様は…無事よ。
+#. 無事は無事なんだけど…敵に捕まってるわ。
+msgctxt "0049 | TOUKO FUKAWA"
+msgid "Master is...safe. Safe, but...captured by\n"
+"the enemy."
+msgstr ""
+
+#. やっぱり…そうだったんだね。
+#. 未来機関にもその情報は入ってきたけど…
+msgctxt "0050 | MAKOTO NAEGI"
+msgid "Just as I thought. Future Foundation's\n"
+"intel said as much."
+msgstr ""
+
+#. 信じられないな。
+#. あの十神クンが敵に捕まるなんて。
+msgctxt "0051 | MAKOTO NAEGI"
+msgid "I just didn't believe it. I mean, Byakuya?\n"
+"Captured!?"
+msgstr ""
+
+#. きっと…卑怯な手で不意を突かれたのよ。
+#. そうでなきゃ…あの白夜様が捕まるはずないもの。
+msgctxt "0052 | TOUKO FUKAWA"
+msgid "He was p-probably taken by surprise by some\n"
+"fiendish cowards! There's no other way..."
+msgstr ""
+
+#. ううっ…十神家の御曹司ともあろうお方が、
+#. 人質なんていう噛ませ犬ポジションにされるなんて…！
+msgctxt "0053 | TOUKO FUKAWA"
+msgid "Ugh, the son of the noble Togami family brought\n"
+"to the position of a mere *hostage*..."
+msgstr ""
+
+#. どうやら…事態はかなり深刻みたいだね。
+msgctxt "0054 | MAKOTO NAEGI"
+msgid "Sounds like the situation is pretty serious."
+msgstr ""
+
+#. 世界崩壊レベルの深刻っぷりよ…
+#. だって<CLT 03>“超高校級の御曹司”<CLT>の危機なのよ？
+msgctxt "0055 | TOUKO FUKAWA"
+msgid "So serious the world is gonna collapse! The\n"
+"<CLT 03>Ultimate Affluent Progeny<CLT> is in danger!"
+msgstr ""
+
+#. 超高校級…？
+msgctxt "0056 | KOMARU NAEGI"
+msgid "Ultimate...?"
+msgstr ""
+
+#. あぁ、ボクや十神クンや腐川さんは、
+#. みんな<CLT 03>『希望ヶ峰学園』<CLT>の同級生で…
+msgctxt "0057 | MAKOTO NAEGI"
+msgid "Oh yeah, Byakuya, Toko, and I were all\n"
+"classmates at <CLT 03>Hope's Peak Academy<CLT>."
+msgstr ""
+
+#. …って、その話も聞いてないのか。
+msgctxt "0058 | MAKOTO NAEGI"
+msgid "...Wait... You... You didn't know *that*, either?"
+msgstr ""
+
+#. …うん、聞いてないよ。
+msgctxt "0059 | KOMARU NAEGI"
+msgid "...No, I didn't."
+msgstr ""
+
+#. べ、別にいいじゃない！
+#. 今から…お兄様が教えてくれるんだから！
+msgctxt "0060 | TOUKO FUKAWA"
+msgid "W-Well, now's the time for your brother\n"
+"to explain it!"
+msgstr ""
+
+#. ほら、せいぜいブラコンぶりを発揮して、
+#. ただでさえ薄いキャラを補強するチャンスよ！
+msgctxt "0061 | TOUKO FUKAWA"
+msgid "Here's your chance. Now you can show off your\n"
+"utter lack of presence with your brother complex!"
+msgstr ""
+
+#. だから、ブラコンじゃないって！
+msgctxt "0062 | KOMARU NAEGI"
+msgid "I-I do not have a brother complex!"
+msgstr ""
+
+#. ただ…同級生って言っても、
+#. ボクらは普通の同級生って訳じゃないんだ。
+msgctxt "0063 | MAKOTO NAEGI"
+msgid "I don't really know where to start... We\n"
+"weren't just regular \"classmates\"..."
+msgstr ""
+
