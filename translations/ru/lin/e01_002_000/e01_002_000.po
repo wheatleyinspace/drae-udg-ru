@@ -1,0 +1,136 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:50\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e01_002_000/e01_002_000.po\n"
+"X-Crowdin-File-ID: 1493\n"
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>It's time for a tutorial!<CLT>"
+msgstr ""
+
+#. <CLT 03>△ボタン<CLT><CLT 06>を押すと、<CLT>
+#. <CLT 06>ジェノサイダー翔と交代することができます。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "<CLT 06>If you press the<CLT> <CLT 03>△ button<CLT><CLT 06>, you will<CLT>\n"
+"<CLT 06>switch with Genocide Jack.<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｙボタン<CLT><CLT 06>を押すと、<CLT>
+#. <CLT 06>ジェノサイダー翔と交代することができます。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 06>If you press the<CLT> <CLT 03>Ｙ button<CLT><CLT 06>, you will<CLT>\n"
+"<CLT 06>switch with Genocide Jack.<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｃキー<CLT><CLT 06>を押すと、<CLT>
+#. <CLT 06>ジェノサイダー翔と交代することができます。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "<CLT 06>If you press the<CLT> <CLT 03>C Key<CLT><CLT 06>, you will<CLT>\n"
+"<CLT 06>switch with Genocide Jack.<CLT>"
+msgstr ""
+
+#. <CLT 06>ジェノサイダー翔はダメージを受けない上、<CLT>
+#. <CLT 06>強力な攻撃でモノクマを蹴散らすことができます！<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "<CLT 06>Not only does she not take damage, but she<CLT>\n"
+"<CLT 06>uses super strong attacks as well!<CLT>"
+msgstr ""
+
+#. <CLT 03>□ボタン<CLT><CLT 06>で攻撃、<CLT><CLT 03>×ボタン<CLT><CLT 06>で回避。<CLT>
+#. <CLT 03>□ボタン<CLT><CLT 06>を押し続けると、必殺技を放ちます。@@@<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "<CLT 06>Press<CLT> <CLT 03>□ button<CLT> <CLT 06>to attack and<CLT> <CLT 03>× button<CLT> \n"
+"<CLT 06>to evade. Hold<CLT> <CLT 03>□ button<CLT> <CLT 06>for a special skill.<CLT>"
+msgstr ""
+
+#. <CLT 03>□ボタン<CLT><CLT 06>で攻撃、<CLT><CLT 03>×ボタン<CLT><CLT 06>で回避。<CLT>
+#. <CLT 03>□ボタン<CLT><CLT 06>を押し続けると、必殺技を放ちます。<CLT>
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "<CLT 06>Press<CLT> <CLT 03>□ button<CLT> <CLT 06>to attack and<CLT> <CLT 03>○ button<CLT> \n"
+"<CLT 06>to evade. Hold<CLT> <CLT 03>□ button<CLT> <CLT 06>for a special skill.<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｘボタン<CLT><CLT 06>で攻撃、<CLT><CLT 03>Ａボタン<CLT><CLT 06>で回避。<CLT>
+#. <CLT 03>Ｘボタン<CLT><CLT 06>を押し続けると、必殺技を放ちます。<CLT>
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "<CLT 06>Press<CLT> <CLT 03>Ｘ button<CLT> <CLT 06>to attack and<CLT> <CLT 03>B button<CLT> \n"
+"<CLT 06>to evade. Hold<CLT> <CLT 03>Ｘ button<CLT> <CLT 06>for a special skill.<CLT>"
+msgstr ""
+
+#. <CLT 03>左クリック<CLT><CLT 06>で攻撃、<CLT><CLT 03>Shiftキー<CLT><CLT 06>で回避。<CLT>
+#. <CLT 03>マウス左ボタン<CLT><CLT 06>を押し続けると、必殺技を放ちます。<CLT>
+msgctxt "0009 | EMPTY SPEAKER"
+msgid "<CLT 06>Press<CLT> <CLT 03>Left mouse button<CLT> <CLT 06>to attack and<CLT> <CLT 03>Shift Key<CLT> \n"
+"<CLT 06>to evade. Hold<CLT> <CLT 03>Left mouse button<CLT> <CLT 06>for a special skill.<CLT>"
+msgstr ""
+
+#. <CLT 06>さらに、<CLT><CLT 03>Ｌ２ボタン<CLT><CLT 06>で敵を注目した状態で…<CLT>
+msgctxt "0010 | EMPTY SPEAKER"
+msgid "<CLT 06>Also, you can focus on enemies with the<CLT>\n"
+"<CLT 03>L2 button<CLT> <CLT 06>and...<CLT>"
+msgstr ""
+
+#. <CLT 06>さらに、<CLT><CLT 03>ＬＴボタン<CLT><CLT 06>で敵を注目した状態で…<CLT>
+msgctxt "0011 | EMPTY SPEAKER"
+msgid "<CLT 06>Also, you can focus on enemies with the<CLT>\n"
+"<CLT 03>LT button<CLT> <CLT 06>and...<CLT>"
+msgstr ""
+
+#. <CLT 06>さらに、<CLT><CLT 03>マウス右ボタン<CLT><CLT 06>で敵を注目した状態で…<CLT>
+msgctxt "0012 | EMPTY SPEAKER"
+msgid "<CLT 06>Also, you can focus on enemies with the<CLT>\n"
+"<CLT 03>Right mouse button<CLT> <CLT 06>and...<CLT>"
+msgstr ""
+
+#. <CLT 03>○ボタン<CLT><CLT 06>か<CLT>
+#. <CLT 03>△ボタン<CLT><CLT 06>を押せば、@@@<CLT>
+msgctxt "0013 | EMPTY SPEAKER"
+msgid "<CLT 06>If you press either the<CLT> <CLT 03>○ button<CLT> \n"
+"<CLT 06>or the<CLT> <CLT 03>△ button<CLT><CLT 06>,<CLT>"
+msgstr ""
+
+#. <CLT 03>○ボタン<CLT><CLT 06>か<CLT>
+#. <CLT 03>△ボタン<CLT><CLT 06>を押せば、<CLT>
+msgctxt "0014 | EMPTY SPEAKER"
+msgid "<CLT 06>If you press either the<CLT> <CLT 03>× button<CLT> \n"
+"<CLT 06>or the<CLT> <CLT 03>△ button<CLT><CLT 06>,<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｂボタン<CLT><CLT 06>か<CLT>
+#. <CLT 03>Ｙボタン<CLT><CLT 06>を押せば、<CLT>
+msgctxt "0015 | EMPTY SPEAKER"
+msgid "<CLT 06>If you press either the<CLT> <CLT 03>A button<CLT> \n"
+"<CLT 06>or the<CLT> <CLT 03>Ｙ button<CLT><CLT 06>,<CLT>"
+msgstr ""
+
+#. <CLT 03>SPACEキー<CLT><CLT 06>か<CLT>
+#. <CLT 03>Ctrlキー<CLT><CLT 06>を押せば、<CLT>
+msgctxt "0016 | EMPTY SPEAKER"
+msgid "<CLT 06>If you press either the<CLT> <CLT 03>SPACE Key<CLT> \n"
+"<CLT 06>or the<CLT> <CLT 03>Ctrl Key<CLT><CLT 06>,<CLT>"
+msgstr ""
+
+#. <CLT 06>強力なチョッキンフィーバー！<CLT>
+msgctxt "0017 | EMPTY SPEAKER"
+msgid "<CLT 06>you can unleash the super powerful Slash Lust!<CLT>"
+msgstr ""
+
+#. <CLT 06>是非とも実際にお試し下さいませ。<CLT>
+msgctxt "0018 | EMPTY SPEAKER"
+msgid "<CLT 06>Feel free to try it out!<CLT>"
+msgstr ""
+
