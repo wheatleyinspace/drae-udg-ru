@@ -1,0 +1,694 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:50\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e00_020_000/e00_020_000.po\n"
+"X-Crowdin-File-ID: 1473\n"
+
+#. あ…えっと…
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Uh...um...uh..."
+msgstr ""
+
+#. あ、そっかー。
+#. お姉ちゃんは、モナカ達の事知らないんだっけー。
+msgctxt "0002 | ???"
+msgid "Oh, that's right. Big Sis doesn't know us yet."
+msgstr ""
+
+#. じゃあ、まずは自己紹介から始めないと
+#. なりませんなー！
+msgctxt "0003 | ???"
+msgid "Well, I guess we should start with introductions!"
+msgstr ""
+
+#. …んじゃ、リーダーのオレっちからだな！
+msgctxt "0004 | ???"
+msgid "Alright! Let's start with me, the leader!"
+msgstr ""
+
+#. オレっちは<CLT 03>“希望の戦士”<CLT>のリーダー、
+#. <CLT 03>“勇者”<CLT>大門大だーい！
+msgctxt "0005 | MASARU DAIMON"
+msgid "I'm the leader of the <CLT 03>Warriors of Hope<CLT>! <CLT 03>Hero<CLT>\n"
+"class, Masaru Daimon!"
+msgstr ""
+
+#. 毎日ごきげん！　元気１００点！
+#. 得意科目は体育の<CLT 03>“超小学生級の体育の時間”<CLT>でいっ！
+msgctxt "0006 | MASARU DAIMON"
+msgid "I always give 100 percent! My favorite class was\n"
+"Gym, so they called me <CLT 03>Li'l Ultimate P.E.<CLT>!"
+msgstr ""
+
+#. えへ…勇者でリーダーで<CLT 03>“超小学生級の体育の時間”<CLT>か。
+#. 自分で言って痺れちまうなー。
+msgctxt "0007 | MASARU DAIMON"
+msgid "Aha! A Hero, the leader, and the <CLT 03>Li'l Ultimate<CLT>\n"
+"<CLT 03>P.E.<CLT>! I even impress myself!"
+msgstr ""
+
+#. <CLT 03>“リーダー”<CLT>を連呼し過ぎだぞ…
+#. 本物のリーダーなら、どっしり構えてるモンだ。
+msgctxt "0008 | ???"
+msgid "Hmpf. You're far too boastful to be a <CLT 03>leader<CLT>. A\n"
+"true leader is calm and dignified."
+msgstr ""
+
+#. オレっちは、本物のリーダーだーい！
+#. みんなでそう決めたろー！
+msgctxt "0009 | MASARU DAIMON"
+msgid "But I am the leader! We all agreed on it!"
+msgstr ""
+
+#. …ジャンケンで勝っただけですけどね。
+msgctxt "0010 | ???"
+msgid "All he did was win Rock-Paper-Scissors..."
+msgstr ""
+
+#. それでも、リーダーはリーダーだいッ！
+#. オレッちがリーダーなんだーい！！
+msgctxt "0011 | MASARU DAIMON"
+msgid "Doesn't matter! I'm still the leader! I won\n"
+"so I'm the leader! The leadeeer!"
+msgstr ""
+
+#. わかった、わかった。
+#. じゃあ、次は僕の自己紹介だな。
+msgctxt "0012 | ???"
+msgid "Fine, fine. You're the leader. Now allow me to\n"
+"introduce myself."
+msgstr ""
+
+#. 僕は<CLT 03>“賢者”<CLT>新月渚だ。
+#. こいつらの副リーダーをやっている。
+msgctxt "0013 | NAGISA SHINGETSU"
+msgid "I am the <CLT 03>Sage<CLT>, Nagisa Shingetsu. I am the vice\n"
+"leader, of sorts."
+msgstr ""
+
+#. 希望ヶ峰学園付属小学校時代は、
+#. <CLT 03>“超小学生級の社会の時間”<CLT>って呼ばれていたな。
+msgctxt "0014 | NAGISA SHINGETSU"
+msgid "During my time at Hope's Peak Elementary, I was\n"
+"known as <CLT 03>Li'l Ultimate Social Studies<CLT>."
+msgstr ""
+
+#. えっ？　希望ヶ峰学園って…あの希望ヶ峰学園！？
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Huh? Hope's Peak? ...You mean...that Hope's Peak!?"
+msgstr ""
+
+#. …それが、なんだ？
+msgctxt "0016 | NAGISA SHINGETSU"
+msgid "Hm? Why should that surprise you?"
+msgstr ""
+
+#. あ…付属小学校があったなんて知らなかったから…
+msgctxt "0017 | KOMARU NAEGI"
+msgid "I... I didn't know there was an elementary school\n"
+"affiliated with the academy..."
+msgstr ""
+
+#. …フン、無知な女だ。
+msgctxt "0018 | NAGISA SHINGETSU"
+msgid "Hmpf. Such an ignorant woman."
+msgstr ""
+
+#. で、次は誰だ？　蛇太郎か？
+msgctxt "0019 | NAGISA SHINGETSU"
+msgid "Anyway... Who's next? Perhaps Jataro?"
+msgstr ""
+
+#. あ、ちょっと待って…
+#. その前に…自己紹介の練習してもいい？
+msgctxt "0020 | ???"
+msgid "Ah, wait! Before I go, can I practice introducing\n"
+"myself?"
+msgstr ""
+
+#. えーっと…何を言うんだっけな？
+#. 名前は<CLT 03>“僧侶”<CLT>煙蛇太郎で…
+msgctxt "0021 | JATARO KEMURI"
+msgid "Um... What was I gonna say...? Uh, I'm the\n"
+"<CLT 03>Priest<CLT>, Jataro Kemuri..."
+msgstr ""
+
+#. 得意科目は図工で<CLT 03>“超小学生級の図工の時間”<CLT>だろ？
+#. じゃあ、次だな。
+msgctxt "0022 | NAGISA SHINGETSU"
+msgid "And you specialized in arts and crafts, making\n"
+"you <CLT 03>Li'l Ultimate Art<CLT>, correct? Moving on..."
+msgstr ""
+
+#. あぁ、言っちゃった。
+#. 僕が言おうとした事…全部言っちゃったよぉ。
+msgctxt "0023 | JATARO KEMURI"
+msgid "Awww... You said what I was gonna say...\n"
+"The whole thiiing..."
+msgstr ""
+
+#. ううっ…なんだか、お胸がザワザワして痒いな。
+#. 内側から掻きむしりたいよぉ。
+msgctxt "0024 | JATARO KEMURI"
+msgid "Ugh... My chest itches... I wish I could scratch\n"
+"it raw, reach inside and scrape my nails on it..."
+msgstr ""
+
+#. 蛇太郎くんの話は、いつも長過ぎですね。
+msgctxt "0025 | ???"
+msgid "Your speeches are always too long..."
+msgstr ""
+
+#. ゾウの鼻も長過ぎですけれど、
+#. それを言ったら、キリンの首も長過ぎです。
+msgctxt "0026 | ???"
+msgid "It's like how an elephant's nose is so long...\n"
+"But then again, giraffe necks are long too."
+msgstr ""
+
+#. 後は、飛行機の待ち時間も長過ぎますし、
+#. ゴールデンウィークも長過ぎで…
+msgctxt "0027 | ???"
+msgid "And also, waiting for a plane takes too long,\n"
+"and Spring Break is too long..."
+msgstr ""
+
+#. あ、あの…
+msgctxt "0028 | KOMARU NAEGI"
+msgid "U-Um..."
+msgstr ""
+
+#. とにかく、蛇太郎くんの事は気にしないでください。
+#. 彼は鍵っ子なんです…精神的な意味で。
+msgctxt "0029 | ???"
+msgid "Well, anyway, don't worry about Jataro. He's a\n"
+"latchkey kid. It made him a bit mental."
+msgstr ""
+
+#. でも、私は鍵っ子って嫌いじゃないですよ。
+#. 何か秘められた力とか…ありそうじゃないですか。
+msgctxt "0030 | ???"
+msgid "It's not that I dislike latchkey kids, though.\n"
+"Some kids say they have magical powers!"
+msgstr ""
+
+#. ほら、異世界系の物語に巻き込まれそうで、
+#. ワクワクしますよね？
+msgctxt "0031 | ???"
+msgid "Isn't that awesome? You might get caught inside\n"
+"a magical parallel universe!"
+msgstr ""
+
+#. あ、申し遅れました。
+#. 私は<CLT 03>“戦士”<CLT>を担当しています空木言子と申します。
+msgctxt "0032 | KOTOKO UTSUGI"
+msgid "Oh, sorry for the late introduction! My name's\n"
+"Kotoko Utsugi, and I play the role of <CLT 03>Fighter<CLT>."
+msgstr ""
+
+#. <CLT 03>“超小学生級の学芸会の時間”<CLT>と呼ばれていましたが、
+#. それは捨てた過去なので、割愛しますね。
+msgctxt "0033 | KOTOKO UTSUGI"
+msgid "I was called <CLT 03>Li'l Ultimate Drama<CLT>, but that was\n"
+"a long time ago, so I'll leave that part out."
+msgstr ""
+
+#. 好きな食べ物は、剥いてある栗です。
+msgctxt "0034 | KOTOKO UTSUGI"
+msgid "My favorite food is peeled chestnuts."
+msgstr ""
+
+#. 嫌いな食べ物は、剥いてない栗です。
+msgctxt "0035 | KOTOKO UTSUGI"
+msgid "My least favorite food is unpeeled chestnuts."
+msgstr ""
+
+#. きゃはー！　どっちも栗なんて意外ですかー！？
+msgctxt "0036 | KOTOKO UTSUGI"
+msgid "Kyahaa! Aren't you surprised? They're both\n"
+"chestnuts!"
+msgstr ""
+
+#. あ…えっと…
+msgctxt "0037 | KOMARU NAEGI"
+msgid "Uh...um...uh..."
+msgstr ""
+
+#. 意外と言えば、なーんと！
+#. カンガルーって後ろにジャンプできないんですって！
+msgctxt "0038 | KOTOKO UTSUGI"
+msgid "And hey, did you know!? Kangaroos can jump\n"
+"backwards!"
+msgstr ""
+
+#. それとそれとっ！
+#. これまた意外な事にヘビには耳が…
+msgctxt "0039 | KOTOKO UTSUGI"
+msgid "And, and! And believe it or not, snakes\n"
+"have ears! Ewww!"
+msgstr ""
+
+#. もう、いいだろ…
+#. じゃあ、最後はモナカちゃんだよ。
+msgctxt "0040 | NAGISA SHINGETSU"
+msgid "Yes, yes, that's all very nice. Our next\n"
+"introduction is Monaca."
+msgstr ""
+
+#. うん、わかったー。
+msgctxt "0041 | MONACA"
+msgid "Okies!"
+msgstr ""
+
+#. モナカはねー、
+#. <CLT 03>“魔法使い”<CLT>なんだよー。
+msgctxt "0042 | MONACA"
+msgid "Monaca is a <CLT 03>Mage<CLT>."
+msgstr ""
+
+#. それとねー、小学校に通ってた時は、
+#. <CLT 03>“超小学生級の学活の時間”<CLT>って呼ばれてたんだー。
+msgctxt "0043 | MONACA"
+msgid "And when I attended elementary school, I was\n"
+"called the <CLT 03>Li'l Ultimate Homeroom<CLT>."
+msgstr ""
+
+#. 学活はぁ…お姉ちゃんにも馴染みのある言葉で言うと、
+#. ホームルームかな？
+msgctxt "0044 | MONACA"
+msgid "I'm sure you're familiar with it, right?\n"
+"Homeroom?"
+msgstr ""
+
+#. モナカは、みんなで意見を交換し合う
+#. 学活の時間が大好きなのじゃー。
+msgctxt "0045 | MONACA"
+msgid "Monaca just loves Homeroom! The first hour of\n"
+"the day when we can share our thoughts..."
+msgstr ""
+
+#. だから<CLT 03>“希望の戦士”<CLT>でも、
+#. ムードメーカー役をやってるんだー。
+msgctxt "0046 | MONACA"
+msgid "And that is why, even in the <CLT 03>Warriors of Hope<CLT>,\n"
+"I'm the life of the party!"
+msgstr ""
+
+#. …あ、お姉ちゃんって<CLT 03>“希望の戦士”<CLT>の事は、
+#. 知ってるんだっけ？
+msgctxt "0047 | MONACA"
+msgid "Ah, but... You are familiar with the <CLT 03>Warriors<CLT>\n"
+"<CLT 03>of Hope<CLT>?"
+msgstr ""
+
+#. …う、ううん。
+msgctxt "0048 | KOMARU NAEGI"
+msgid "N-No..."
+msgstr ""
+
+#. <CLT 03>“希望の戦士”<CLT>は世界を<CLT 03>“魔物”<CLT>から救う救世主です。
+#. どうです？　素晴らしいでしょう？
+msgctxt "0049 | KOTOKO UTSUGI"
+msgid "The <CLT 03>Warriors of Hope<CLT> are heroes who save the\n"
+"world from <CLT 03>Demons<CLT>. Isn't that amazing?"
+msgstr ""
+
+#. 一緒に魔物退治に励むパーティーなんだけど…
+#. ボクちんは嫌われてるから、半分仲間外れなんだ。
+msgctxt "0050 | JATARO KEMURI"
+msgid "We're a party of heroes that hunt down Demons...\n"
+"But nobody really wants me in the group..."
+msgstr ""
+
+#. で、オレっちはそのリーダーだ！
+#. つまり、この街で１番エラい支配者様なんだゾ！
+msgctxt "0051 | MASARU DAIMON"
+msgid "And I'm the party leader! Which makes me the\n"
+"number one king of this town!"
+msgstr ""
+
+#. あ、あのさ…魔物とか支配者って…
+#. キミ達ふざけてるんだよね？
+msgctxt "0052 | KOMARU NAEGI"
+msgid "U-Um... You... You kids are just joking,\n"
+"right? With demons and kings..."
+msgstr ""
+
+#. …ふざける？
+msgctxt "0053 | NAGISA SHINGETSU"
+msgid "Joking...around?"
+msgstr ""
+
+#. だって…キミ達は子供でしょ？
+#. 子供なんかが支配者って…
+msgctxt "0054 | KOMARU NAEGI"
+msgid "I mean you guys are just kids, right? For a\n"
+"bunch of kids to be doing this kind of stuff..."
+msgstr ""
+
+#. …子供<CLT 03>“なんか”<CLT>？
+msgctxt "0055 | NAGISA SHINGETSU"
+msgid "\"<CLT 03>Just<CLT> kids\"..."
+msgstr ""
+
+#. …えっ？
+msgctxt "0056 | KOMARU NAEGI"
+msgid "Huh?"
+msgstr ""
+
+#. あーあ…これはもう<CLT 03>『あーあ』<CLT>としか
+#. 言いようがありませんね。
+msgctxt "0057 | KOTOKO UTSUGI"
+msgid "Awww... That's the only thing I can say, just\n"
+"\"<CLT 03>awww<CLT>\"..."
+msgstr ""
+
+#. <CLT 03>“なりかけ”<CLT>だからどうかと思ってましたけど…
+#. どうやら、もう立派な<CLT 03>“魔物”<CLT>みたいですね。
+msgctxt "0058 | KOTOKO UTSUGI"
+msgid "Since you're an <CLT 03>About-to-Be<CLT>, we were thinking...\n"
+"Well, doesn't matter. You're clearly a <CLT 03>Demon<CLT>."
+msgstr ""
+
+#. いいか…オトナもコドモも関係ないぞ。
+#. 力があれば、そんな順列は簡単にひっくり返るんだ。
+msgctxt "0059 | NAGISA SHINGETSU"
+msgid "Adults, children... The power structure remains\n"
+"the same. The subjects have merely been switched."
+msgstr ""
+
+#. <CLT 03>『僕らのモノクマ』<CLT>を使えば、
+#. お前なんか、あっという間にグッチャグチャだぞ。
+msgctxt "0060 | NAGISA SHINGETSU"
+msgid "With <CLT 03>our Monokumas<CLT>, you'll be nothing\n"
+"more than a squashed bug beneath our feet."
+msgstr ""
+
+#. グチャグチャって…わかる？
+#. 全身細切れ肉で飛び出した内臓がソーセージみたいに…
+msgctxt "0061 | JATARO KEMURI"
+msgid "Splattered like the sound of bloody chopped meat,\n"
+"intestines falling out of you like sausages..."
+msgstr ""
+
+#. およしなさいな、蛇太郎くん。
+#. その手の残酷発言は安く見られますよ。
+msgctxt "0062 | KOTOKO UTSUGI"
+msgid "Oh, stop that, Jataro! If you say it like that,\n"
+"she'll think we're joking."
+msgstr ""
+
+#. え…<CLT 03>『僕らのモノクマ』<CLT>…？
+#. じゃあ、あのモノクマを操ってるのって…
+msgctxt "0063 | KOMARU NAEGI"
+msgid "Huh? \"<CLT 03>Our Monokumas<CLT>\"? So the ones controlling\n"
+"those Monokumas out there are..."
+msgstr ""
+
+#. そうだいっ！　すっげいだろー！
+#. モノクマは、オレっち達の言いなりなんだぜー！
+msgctxt "0064 | MASARU DAIMON"
+msgid "That's right! Isn't it so cool!? The Monokumas\n"
+"obey any order we give 'em!"
+msgstr ""
+
+#. …モナカちゃんの<CLT 03>“魔法”<CLT>のお陰でな。
+msgctxt "0065 | NAGISA SHINGETSU"
+msgid "All thanks to Monaca's <CLT 03>magic<CLT>."
+msgstr ""
+
+#. さっすが、オレっちが率いるチームの魔法使いだぜ！
+#. 魔法陣がなくても、魔法を使えるなんてなー！
+msgctxt "0066 | MASARU DAIMON"
+msgid "Yeah, that's our Mage! She can use magic\n"
+"even without magic circles!"
+msgstr ""
+
+#. えへへっ、みんなありがとー。
+msgctxt "0067 | MONACA"
+msgid "Hehehe, thank you everyone, you're so nice!"
+msgstr ""
+
+#. きゃー、モナカちゃんの笑顔は可愛いですねー。
+#. メープルシロップをかけて、食べてしまいたいでーす。
+msgctxt "0068 | KOTOKO UTSUGI"
+msgid "Kyaaa! Monaca's smile is sooo adorbs! Oh, I just\n"
+"wanna smother you in syrup and eat you uuup!"
+msgstr ""
+
+#. そ、それが本当なら…すぐにこんな事やめてよ！
+msgctxt "0069 | KOMARU NAEGI"
+msgid "N-No! Stop it! Stop!"
+msgstr ""
+
+#. やめるって…何を？
+msgctxt "0070 | JATARO KEMURI"
+msgid "Stop? Which part?"
+msgstr ""
+
+#. だから…あんな残酷な事やめてよ！
+msgctxt "0071 | KOMARU NAEGI"
+msgid "If what you're saying is true, please,\n"
+"stop all of this!"
+msgstr ""
+
+#. …やめる訳ないだろう。
+#. 少なくとも、楽園が完成するまではな…
+msgctxt "0072 | NAGISA SHINGETSU"
+msgid "We will not. We will never stop until we've\n"
+"completed our paradise..."
+msgstr ""
+
+#. …楽園？
+msgctxt "0073 | KOMARU NAEGI"
+msgid "Paradise...?"
+msgstr ""
+
+#. んー？　放送聞いてなかったのー？
+#. コドモ達のコドモ達によるコドモ達の為の楽園だよー。
+msgctxt "0074 | MONACA"
+msgid "Oh? You didn't hear our address? A paradise made\n"
+"of children, by children, for children!"
+msgstr ""
+
+#. オレっち達は、この街のオトナを全員ぶっ殺して、
+#. コドモだけの平和な楽園を作るんだーい！
+msgctxt "0075 | MASARU DAIMON"
+msgid "We're gonna kill all the adults in this town and\n"
+"make a paradise just for kids!"
+msgstr ""
+
+#. どうだいっ、すっげーだろ！
+#. 楽園には、学校も宿題もないんだゾー！
+msgctxt "0076 | MASARU DAIMON"
+msgid "Isn't it awesome!? No school or homework in\n"
+"paradise, woo hoo!"
+msgstr ""
+
+#. なんで…オトナすぐ死んでしまうん？
+msgctxt "0077 | JATARO KEMURI"
+msgid "Why must fireflies die so young...?"
+msgstr ""
+
+#. コドモだけの楽園なので、ロリコンもいなくなりますね。
+#. みんながロリコンとも言えますけど。
+msgctxt "0078 | KOTOKO UTSUGI"
+msgid "And since our paradise is for children only,\n"
+"there won't be any more pedophiles, either!"
+msgstr ""
+
+#. でもさぁ…アイスクリーム屋さんは残さない？
+#. アイスに罪はないんだし。
+msgctxt "0079 | JATARO KEMURI"
+msgid "But can we keep the ice cream store? The ice\n"
+"cream didn't do anything wrong..."
+msgstr ""
+
+#. な、何言ってるの…？
+#. あなた達が言ってる事…さっぱりわかんないよ。
+msgctxt "0080 | KOMARU NAEGI"
+msgid "Wh-What are you saying!? What're you\n"
+"talking about...? It doesn't make any sense!"
+msgstr ""
+
+#. むー…
+msgctxt "0081 | MONACA"
+msgid "Mmgh..."
+msgstr ""
+
+#. だー、かー、らー！
+#. わー、かー、らー、なー、くー、なー、いー、のー！
+msgctxt "0082 | MONACA"
+msgid "It! Doesn't! Have to! Make! Any! Sense!"
+msgstr ""
+
+#. そー、うー、いー、うー、こー、とー、なー、のー！
+msgctxt "0083 | MONACA"
+msgid "That's! All!"
+msgstr ""
+
+#. モナカがー、そうだってー、言ったらー！
+#. そー、うー、なー、のー！
+msgctxt "0084 | MONACA"
+msgid "If! Monaca! Wants! It! It! Happens! That's!\n"
+"How! It! Is!"
+msgstr ""
+
+#. た、大変だ！　モナカちゃんが怒っちゃったゾ！
+msgctxt "0085 | MASARU DAIMON"
+msgid "Uh-oh! Th-This is bad! Monaca's maaad!"
+msgstr ""
+
+#. だ、大丈夫だよ、モナカちゃん！
+#. 全部…僕らの思い描いた通りに進んでるから！
+msgctxt "0086 | NAGISA SHINGETSU"
+msgid "I-It's going to be alright, Monaca! Please, don't\n"
+"get upset... It's all going according to plan!"
+msgstr ""
+
+#. そうだよ！　モナカちゃんが言えば白い物も黒くなるし
+#. 犬だって猫になるし、それからえーっと…
+msgctxt "0087 | JATARO KEMURI"
+msgid "That's right! If Monaca says it, then white is\n"
+"black, cats are dogs, and, um... What else...?"
+msgstr ""
+
+#. だから…怒らないでください！
+#. いっぱいオトナを殺しますから…笑ってください！
+msgctxt "0088 | KOTOKO UTSUGI"
+msgid "Oh please, oh please don't get mad! We'll kill\n"
+"a lot of adults, see? So just smile, okay?"
+msgstr ""
+
+#. やいやい！　よくもモナカちゃんを怒らせたな！
+msgctxt "0089 | MASARU DAIMON"
+msgid "Hey! How dare you make Monaca mad!"
+msgstr ""
+
+#. もー、堪忍袋の緒が切れたゾー！
+#. お前は絶対に、リーダーのオレっちが狩ってやるからな！
+msgctxt "0090 | MASARU DAIMON"
+msgid "That's the last straw! As the leader,\n"
+"I'm gonna hunt you down!"
+msgstr ""
+
+#. か、狩る…？
+msgctxt "0091 | KOMARU NAEGI"
+msgid "H-Hunt?"
+msgstr ""
+
+#. これから僕達はゲームを始めるんだ。
+#. お前は、そのゲームで僕達と対戦するんだよ。
+msgctxt "0092 | NAGISA SHINGETSU"
+msgid "Let us play a game. You will be our Demon prey."
+msgstr ""
+
+#. えへへ～、凄いゲームなんだよ。
+#. 神ゲー、間違いなしなんだ。
+msgctxt "0093 | JATARO KEMURI"
+msgid "It's a reallyyy fun game, a godly game..."
+msgstr ""
+
+#. なにしろ、モナカちゃん考案ですからね。
+msgctxt "0094 | KOTOKO UTSUGI"
+msgid "It was Monaca's idea, after all!"
+msgstr ""
+
+#. えっへん、そのゲームの名は…
+msgctxt "0095 | MASARU DAIMON"
+msgid "And the name of the game iiis..."
+msgstr ""
+
+#. じゃんじゃじゃーん！
+#. <CLT 03>『デモンズハンティング』<CLT>だーい！
+msgctxt "0096 | MASARU DAIMON"
+msgid "Taaadaaa! <CLT 03>Demon Hunting<CLT>!"
+msgstr ""
+
+#. <CLT 03>『デモンズハンティング』<CLT>とは、
+#. <CLT 03>“ターゲット”<CLT>になった、魔物達を塔和シティーに放ち…
+msgctxt "0097 | MASARU DAIMON"
+msgid "<CLT 03>Demon Hunting<CLT> is a game where you release\n"
+"Demons into Towa City... They're the <CLT 03>Targets<CLT>!"
+msgstr ""
+
+#. <CLT 03>“希望の戦士”<CLT>の誰が最初にそれを狩るかを競う、
+#. 激アツのゲームなのだ！
+msgctxt "0098 | MASARU DAIMON"
+msgid "It's a super fun game where the <CLT 03>Warriors of<CLT>\n"
+"<CLT 03>Hope<CLT> fight to see who takes down the Demon first!"
+msgstr ""
+
+#. うわー、楽しそうですー。
+#. さすがモナカちゃんの素敵アイデアでーす。
+msgctxt "0099 | KOTOKO UTSUGI"
+msgid "Wooow, that sounds super fun! And our\n"
+"very own Monaca came up with it!"
+msgstr ""
+
+#. ね？　楽しみですね、モナカちゃん？
+#. だから…もうご機嫌直してくれますよね？
+msgctxt "0100 | KOTOKO UTSUGI"
+msgid "See, Monaca? We're going to play our special\n"
+"game! No need to be upset now, right?"
+msgstr ""
+
+#. むー…
+msgctxt "0101 | MONACA"
+msgid "Mmgh..."
+msgstr ""
+
+#. うーんっ、楽しみだねー！
+#. やろう、やろう！　早くやろうよー！
+msgctxt "0102 | MONACA"
+msgid "Yes, yes! So exciting! Let's do it! Come on,\n"
+"hurry up and let's do it!"
+msgstr ""
+
+#. ま、まさか…そのターゲットって…
+msgctxt "0103 | KOMARU NAEGI"
+msgid "N-No... By Target, you mean..."
+msgstr ""
+
+#. …おい、さっさと準備しろ。
+msgctxt "0104 | NAGISA SHINGETSU"
+msgid "You, hurry up and prepare the device."
+msgstr ""
+
+#. な、何これ…！？
+msgctxt "0105 | KOMARU NAEGI"
+msgid "Wh-What is this!?"
+msgstr ""
+
+#. この腕輪は、ゲームの<CLT 03>“ターゲット”<CLT>に配られる
+#. 特注品なんだ。
+msgctxt "0106 | SERVANT"
+msgid "This wristband is a custom-made device given\n"
+"to the <CLT 03>Targets<CLT> of the game."
+msgstr ""
+
+#. あ、無理に外そうとしない方がいいよ。
+#. 変にいじったりすると…ボンッてなるから。
+msgctxt "0107 | SERVANT"
+msgid "It would be best if you didn't try to remove it.\n"
+"Any tampering with it, and you'll go \"boom.\""
+msgstr ""
+
+#. …ボンって！？
+msgctxt "0108 | KOMARU NAEGI"
+msgid "Boom!?"
+msgstr ""
+
