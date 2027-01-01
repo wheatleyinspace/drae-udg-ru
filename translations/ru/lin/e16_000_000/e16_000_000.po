@@ -1,0 +1,109 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e16_000_000/e16_000_000.po\n"
+"X-Crowdin-File-ID: 2165\n"
+
+#. この人…死んでるんだよね…？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "H-He's...dead...right?"
+msgstr ""
+
+#. い、いちいち見てわかる事を聞くんじゃないわよっ！
+#. あんたの頭には杏仁豆腐が詰まってんの！？
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "W-Well obviously! You can't tell just by\n"
+"looking!? What are you, dense?"
+msgstr ""
+
+#. ど、どうしたの？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Wh-What're you doing...?"
+msgstr ""
+
+#. み、見ない様にしてるのよ、死体を！
+#. あたしは…血が苦手なのッ！
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "I-I'm trying not to look at the body! I...\n"
+"I have a fear of blood!"
+msgstr ""
+
+#. …そ、そうなんだ。
+#. 血が苦手って…意外だね。
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Oh... You with a fear of blood... Didn't\n"
+"expect that..."
+msgstr ""
+
+#. 何よ…もう１つの人格は殺人鬼のクセに、
+#. ぶりっ子するなとでも言うつもり？
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "What? I'm not allowed to have a girly side just\n"
+"because my other personality is a serial killer?"
+msgstr ""
+
+#. そ、そんな失礼な事は思ってないよ！
+msgctxt "0007 | KOMARU NAEGI"
+msgid "I-I wasn't trying to be insulting!"
+msgstr ""
+
+#. でも、苦手なんだったら、
+#. 近寄らないで離れてた方がいいんじゃない？
+msgctxt "0008 | KOMARU NAEGI"
+msgid "But if you're afraid, shouldn't you just\n"
+"stay away from it?"
+msgstr ""
+
+#. そうも言ってられないのよ。
+#. あたしは血が苦手なのを克服しないといけないの。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "I can't just keep saying I'm afraid. I need to\n"
+"overcome my fear of blood."
+msgstr ""
+
+#. だって人間は成長してこそ、
+#. 生きている意味があるんだもの。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "After all, you gain meaning in life\n"
+"through personal growth."
+msgstr ""
+
+#. い、意外とポジティブなんだね…
+msgctxt "0011 | KOMARU NAEGI"
+msgid "Th-That's a surprisingly positive outlook..."
+msgstr ""
+
+#. 意外とって…あんたは大概失礼ね…
+#. 確かに…今のは白夜様の受け売りだけど…
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "Surprisingly? I thought you said you didn't want\n"
+"to be insulting. But I was just repeating Master."
+msgstr ""
+
+#. ああっ！　それにしてもイヤだわ！
+#. 血の匂いだけで卒倒しそう！
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "Ah, I just can't stand it! Just the *smell*\n"
+"of blood is enough to make me faint!"
+msgstr ""
+
+#. 白夜様に言われなかったら、
+#. 成長なんてまっぴらごめんなのに…！
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "If Master wants, I'll give up on that whole\n"
+"personal growth thing!"
+msgstr ""
+
