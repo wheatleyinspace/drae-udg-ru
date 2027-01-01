@@ -1,0 +1,86 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:52\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e02_052_001/e02_052_001.po\n"
+"X-Crowdin-File-ID: 1673\n"
+
+#. あの…怪我してるんですか？
+#. 大丈夫ですか？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Um, are you hurt? Are you okay?"
+msgstr ""
+
+#. 酷い傷でしょう…子供達にやられたのよ。
+msgctxt "0002 | ADULT B"
+msgid "Ah, it's pretty bad, don't you think? The kids\n"
+"did it."
+msgstr ""
+
+#. けど、シロクマさんが体を張って助けてくれなければ、
+#. きっと今頃は…
+msgctxt "0003 | ADULT B"
+msgid "If Shirokuma hadn't been there to save me,\n"
+"I would have been..."
+msgstr ""
+
+#. 体を張ってって…あいつが？
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "He risked his life? Shirokuma?"
+msgstr ""
+
+#. シロクマさんは私達の恩人よ！
+#. 彼がいなければ、ここのみんなは殺されていたわ！
+msgctxt "0005 | ADULT B"
+msgid "Shirokuma saved our lives! If he weren't around,\n"
+"everyone here would be dead by now."
+msgstr ""
+
+#. 彼の傷付いた体を見たでしょう？
+#. あれは全部…私達を助けてくれた時に負った傷なのよ。
+msgctxt "0006 | ADULT B"
+msgid "You saw his wounds, right? He got those\n"
+"trying to help us all."
+msgstr ""
+
+#. 彼には…感謝してもし切れないわ。
+msgctxt "0007 | ADULT B"
+msgid "I can't thank him enough..."
+msgstr ""
+
+#. フン…モノクマなんかに感謝ねぇ…
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "Hmph, actually thanking a Monokuma..."
+msgstr ""
+
+#. や、やめてっ！
+#. 彼を他のモノクマなんかと一緒にしないでっ！
+msgctxt "0009 | ADULT B"
+msgid "Don't do that! Don't lump him in with the\n"
+"other Monokumas!"
+msgstr ""
+
+#. 腐川さん…そんなにトゲトゲしなくっても。
+msgctxt "0010 | KOMARU NAEGI"
+msgid "Toko... You don't have to be so prickly."
+msgstr ""
+
+#. あたしは…真実を言っただけじゃない…
+#. 言いたい事も言えないなんて…どんな世の中よ。
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "I just said how I feel! Jeez, what kind of\n"
+"world is this?"
+msgstr ""
+
