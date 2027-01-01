@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:57\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e05_112_001/e05_112_001.po\n"
+"X-Crowdin-File-ID: 2065\n"
+
+#. あのデカブツ…あたし達を狙ってるみたいね。
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "That thing... Looks like it's targeting us."
+msgstr ""
+
+#. て言うより…あたし達が持ってる
+#. コントローラーを狙ってるのかしら…
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Or maybe it's aiming for the controller..."
+msgstr ""
+
+#. で…どうするの？
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "What should we do?"
+msgstr ""
+
+#. ………………
+msgctxt "0004 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. ……戦う。
+msgctxt "0005 | KOMARU NAEGI"
+msgid "...Fight."
+msgstr ""
+
+#. ……戦うよ。
+msgctxt "0006 | KOMARU NAEGI"
+msgid "I'll fight."
+msgstr ""
+
+#. だって…どっちも守るって決めたんだもん！
+msgctxt "0007 | KOMARU NAEGI"
+msgid "I've decided. I'll fight to protect everyone!"
+msgstr ""
+
+#. …腐川さん、手伝ってくれる？
+msgctxt "0008 | KOMARU NAEGI"
+msgid "...Toko... Will you help me?"
+msgstr ""
+
+#. ………………
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. 当たり前じゃない…
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "Isn't it obvious?"
+msgstr ""
+
+#. 友達が友達を助けるのは…当たり前よ。
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "It's normal for friends to help each other."
+msgstr ""
+
