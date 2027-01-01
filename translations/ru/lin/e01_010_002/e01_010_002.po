@@ -1,0 +1,64 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:51\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e01_010_002/e01_010_002.po\n"
+"X-Crowdin-File-ID: 1511\n"
+
+#. どっちに行けば…出られるのかな？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Which way to get out of here?"
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "<CLT 06>It's time for another tutorial!<CLT>"
+msgstr ""
+
+#. <CLT 06>ダメージを受けて<CLT><CLT 03>ハートがなくなる<CLT><CLT 06>と、<CLT>
+#. <CLT 03>「緊急回避」<CLT><CLT 06>イベントが発生します。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 06>If you receive damage and<CLT> <CLT 03>lose your last<CLT> \n"
+"<CLT 03>heart, \"Despair Time\"<CLT> <CLT 06>will trigger.<CLT>"
+msgstr ""
+
+#. <CLT 06>この時<CLT><CLT 03>△ボタン<CLT><CLT 06>を押すと、<CLT>
+#. <CLT 03>腐川がスタンガンでモノクマを攻撃し助けてくれます<CLT><CLT 06>。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "<CLT 06>Press the<CLT> <CLT 03>△ button<CLT> <CLT 06>at the right time.<CLT> <CLT 03>Toko<CLT> <CLT 03>will attack Monokuma with her stun gun<CLT> <CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>この時<CLT><CLT 03>Ｙボタン<CLT><CLT 06>を押すと、<CLT>
+#. <CLT 03>腐川がスタンガンでモノクマを攻撃し助けてくれます<CLT><CLT 06>。<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "<CLT 06>Press the<CLT> <CLT 03>Ｙ button<CLT> <CLT 06>at the right time.<CLT> <CLT 03>Toko<CLT> <CLT 03>will attack Monokuma with her stun gun<CLT> <CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>この時<CLT><CLT 03>Ｃキー<CLT><CLT 06>を押すと、<CLT>
+#. <CLT 03>腐川がスタンガンでモノクマを攻撃し助けてくれます<CLT><CLT 06>。<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "<CLT 06>Press the<CLT> <CLT 03>C Key<CLT> <CLT 06>at the right time.<CLT> <CLT 03>Toko<CLT> <CLT 03>will attack Monokuma with her stun gun<CLT> <CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>ただし、<CLT><CLT 03>スタンガンのバッテリーを１つ消費<CLT><CLT 06>します。<CLT>
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "<CLT 06>However, you will<CLT> <CLT 03>lose 1 stun gun battery<CLT> <CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>ダメージを受けすぎないように注意しましょう!<CLT>
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "<CLT 06>Be careful not to take too much damage!<CLT>"
+msgstr ""
+
