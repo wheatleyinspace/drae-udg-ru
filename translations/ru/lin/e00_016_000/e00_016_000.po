@@ -1,0 +1,63 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:50\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e00_016_000/e00_016_000.po\n"
+"X-Crowdin-File-ID: 1467\n"
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>Time for another tutorial!<CLT>"
+msgstr ""
+
+#. <CLT 03>『ウゴケ』<CLT><CLT 06>を手に入れたようでございますね。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "<CLT 06>Looks like you have obtained<CLT> <CLT 03>Move<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>『ウゴケ』<CLT><CLT 06>は様々な機械を、<CLT>
+#. <CLT 06>強制的に動かすことができるコトダマです。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 03>Move<CLT> <CLT 06>is a Truth Bullet that can activate<CLT>\n"
+"<CLT 06>some machines with superpowered hacking magic.<CLT>"
+msgstr ""
+
+#. <CLT 06>まずは、赤いランプの電源盤に、<CLT>
+#. <CLT 06>当ててみて下さいませ。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "<CLT 06>Try it on that power panel with the red light.<CLT>"
+msgstr ""
+
+#. <CLT 06>繰り返し恐縮ですが…<CLT>
+#. <CLT 06>コトダマは<CLT><CLT 03>□ボタン<CLT><CLT 06>で切替えでございます。<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "<CLT 06>Oh, and I know you probably remember, but...<CLT>\n"
+"<CLT 06>You can press the<CLT> <CLT 03>□ button<CLT> <CLT 06>to change ammo.<CLT>"
+msgstr ""
+
+#. <CLT 06>繰り返し恐縮ですが…<CLT>
+#. <CLT 06>コトダマは<CLT><CLT 03>Ｘボタン<CLT><CLT 06>で切替えでございます。<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "<CLT 06>Oh, and I know you probably remember, but...<CLT>\n"
+"<CLT 06>You can press the<CLT> <CLT 03>X button<CLT> <CLT 06>to change ammo.<CLT>"
+msgstr ""
+
+#. <CLT 06>繰り返し恐縮ですが…<CLT>
+#. <CLT 06>コトダマは<CLT><CLT 03>Ｆキー<CLT><CLT 06>で切替えでございます。<CLT>
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "<CLT 06>Oh, and I know you probably remember, but...<CLT>\n"
+"<CLT 06>You can press the<CLT> <CLT 03>F Key<CLT> <CLT 06>to change ammo.<CLT>"
+msgstr ""
+
