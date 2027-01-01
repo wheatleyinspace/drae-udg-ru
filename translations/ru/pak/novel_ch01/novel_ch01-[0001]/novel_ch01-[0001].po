@@ -1,0 +1,934 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:04\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/novel_ch01/novel_ch01-[0001]/novel_ch01-[0001].po\n"
+"X-Crowdin-File-ID: 2791\n"
+
+#. 「ここだったら、当分は見つからないでしょ」
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "\"Come on. They won't find us here.\""
+msgstr ""
+
+#. オフィス街のビルとビルの間、細い路地の先にある売り
+#. 地で、ＪＫと共に足を止める。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "The girl and I stop at a vacant lot just through\n"
+"the narrow alleyway."
+msgstr ""
+
+#. 「あの狭さの道だったら、モノクマは入って来れないは
+#. ずだからさ」
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "\"Monokumas shouldn't be able to fit through\n"
+"the narrow space.\""
+msgstr ""
+
+#. 確かに路地の横幅は５０センチほどで、モノクマの図体
+#. でここまで追ってくるのは不可能だ。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "She's right, the alley isn't wide. It would be\n"
+"impossible for Monokumas to get through there."
+msgstr ""
+
+#. いや、そんなことより、このＪＫは一体なんなんだ？
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "But more importantly, just who the hell\n"
+"is this chick?"
+msgstr ""
+
+#. 栗色のボブヘアでギャルっぽい化粧、２０そこそこで速
+#. 攻子供を産んで地元に帰りそうな雰囲気――
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "Chestnut-colored bob hair. Thick make-up. Looks\n"
+"like the type to have a kid at 21."
+msgstr ""
+
+#. とは裏腹に…ＪＫは２０分近く走ったというのに、呼吸
+#. の１つも乱れていない。
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "But surprisingly, she isn't out of breath at all,\n"
+"even though we've been running for 20 minutes."
+msgstr ""
+
+#. ハッキング銃でモノクマをバラしたのもそうだし、一般
+#. 人だと考えるのはどうにも難しい。
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "And her skill with that gun, blasting a Monokuma\n"
+"apart like that... She's a special one."
+msgstr ""
+
+#. まあ、何はともあれ――
+msgctxt "0009 | EMPTY SPEAKER"
+msgid "Well, in any case..."
+msgstr ""
+
+#. 「た、たぁ…すかったべ…」
+msgctxt "0010 | EMPTY SPEAKER"
+msgid "\"I-I'm...saved...\""
+msgstr ""
+
+#. もしもＪＫに先導してもらえなかったら、数十回は死ん
+#. でいた。
+msgctxt "0011 | EMPTY SPEAKER"
+msgid "If she didn't show up, I would have died about\n"
+"10 times already."
+msgstr ""
+
+#. だって、ここに辿りつくまでに、計３０体以上のモノク
+#. マを見た。
+msgctxt "0012 | EMPTY SPEAKER"
+msgid "I mean, as we were running here, I saw more\n"
+"than 30 Monokumas."
+msgstr ""
+
+#. 動きから察するに、あのモノクマはコロシアイ学園生活
+#. の学園長としてのそれじゃなくて、“あの事件”に投入
+#. された量産型なんだろうが――
+msgctxt "0013 | EMPTY SPEAKER"
+msgid "It seems like a production model designed for\n"
+"combat, not like the one at the school."
+msgstr ""
+
+#. 物騒なことには変わらねぇ。
+msgctxt "0014 | EMPTY SPEAKER"
+msgid "Still, it's unsettling."
+msgstr ""
+
+#. いくつもの死体を見た。
+msgctxt "0015 | EMPTY SPEAKER"
+msgid "I saw bodies."
+msgstr ""
+
+#. いくつもの死体が転がっていた。
+msgctxt "0016 | EMPTY SPEAKER"
+msgid "I saw bodies stacked up in the streets."
+msgstr ""
+
+#. どれも全身をズタズタに引き裂かれていて、そのグロテ
+#. スクな様相に、何度も吐いちまいそうになった。
+msgctxt "0017 | EMPTY SPEAKER"
+msgid "They were all slashed to pieces. I wanted to\n"
+"throw up so many times, seeing them like that."
+msgstr ""
+
+#. それに――
+msgctxt "0018 | EMPTY SPEAKER"
+msgid "And not just that..."
+msgstr ""
+
+#. 「モノクマもそうだけど、あのガキ共はなんなんだべ…」
+msgctxt "0019 | EMPTY SPEAKER"
+msgid "\"Not only Monokumas, what's with these kids!?\""
+msgstr ""
+
+#. ３体につき１人くらいの割合でだろうか。
+msgctxt "0020 | EMPTY SPEAKER"
+msgid "There's at least 1 kid running around for\n"
+"every 3 Monokumas."
+msgstr ""
+
+#. モノクマの側には珍妙なガキの姿があった。
+msgctxt "0021 | EMPTY SPEAKER"
+msgid "And the kids looked...weird."
+msgstr ""
+
+#. モノクマを模したヘルメットのようなものを被り、揃い
+#. の制服に身を包んだ奇妙なガキ。
+msgctxt "0022 | EMPTY SPEAKER"
+msgid "They're all wearing the same uniform, and they\n"
+"all have a Monokuma helmet on."
+msgstr ""
+
+#. 「確かにそれも気になるだろうけど、その前に自己紹介
+#. をしとくべきっしょ？」
+msgctxt "0023 | EMPTY SPEAKER"
+msgid "\"I'm sure you have questions for me, but for\n"
+"now, we should introduce ourselves.\""
+msgstr ""
+
+#. 「あー…確かに、それもそうだな」
+msgctxt "0024 | EMPTY SPEAKER"
+msgid "\"Uh, yeah, right. Totally.\""
+msgstr ""
+
+#. ここまで助けてもらっておいてなんだが…
+msgctxt "0025 | EMPTY SPEAKER"
+msgid "It's true, she did save me and all..."
+msgstr ""
+
+#. このＪＫの身元や立場がわからねぇ内は、こいつの言葉
+#. をおいそれと信用できねぇ。
+msgctxt "0026 | EMPTY SPEAKER"
+msgid "But until I find out more about this girl,\n"
+"I can't be so quick to trust her."
+msgstr ""
+
+#. <CLT 03>「じゃあ、まずは俺から――俺は葉隠康比呂ってんだ。
+#. ちょっとセクシーな、２０ウン歳のお兄さんだべ」<CLT>
+msgctxt "0027 | HIROKO HAGAKURE"
+msgid "<CLT 03>\"Now let's start with me. Name's Yasuhiro\n"
+"Hagakure. I'm a sexy, 20-somethin' guy.\"<CLT>"
+msgstr ""
+
+#. 「は？　ウン歳って結局何歳なの？」
+msgctxt "0028 | HIROKO HAGAKURE"
+msgid "\"Huh? 20-something? How old are you?\""
+msgstr ""
+
+#. 「わ、わざとぼかしてんだべ！　スピンオフで本編の気
+#. づかいを台無しにする訳にはいかねぇだろっ！」
+msgctxt "0029 | HIROKO HAGAKURE"
+msgid "\"I-I was being ambiguous on purpose! Don't want\n"
+"to ruin the main story's timeline...\""
+msgstr ""
+
+#. 「イマイチわかんないけど…じゃあ、その葉隠は、こん
+#. な所で何してたんだって話だよ。
+msgctxt "0030 | HIROKO HAGAKURE"
+msgid "\"Whatever that means... So what's a guy like\n"
+"you doing in a place like this?"
+msgstr ""
+
+#. 私が助けた時、電話ボックスみたいなのを担ごうとして
+#. たっしょ？」
+msgctxt "0031 | HIROKO HAGAKURE"
+msgid "When I saved you, you looked like you were\n"
+"trying to lift a payphone.\""
+msgstr ""
+
+#. 「お、大人には大人の事情があんだよ…！」
+msgctxt "0032 | HIROKO HAGAKURE"
+msgid "\"A-Adults have their reasons!\""
+msgstr ""
+
+#. ＪＫの目がぎろりと光る。
+msgctxt "0033 | HIROKO HAGAKURE"
+msgid "Her eyes gleam brightly."
+msgstr ""
+
+#. 「…盗もうとしてたとかじゃなくて？」
+msgctxt "0034 | HIROKO HAGAKURE"
+msgid "\"Oh, so you weren't trying to...steal?\""
+msgstr ""
+
+#. 「バッカお前！　未来機関の俺がそんな不届き千万なこ
+#. とするはずねぇべ！
+msgctxt "0035 | HIROKO HAGAKURE"
+msgid "\"N-No way! A member of Future Foundation\n"
+"would never do something so fiendish!"
+msgstr ""
+
+#. 泥棒なんかしたら、末代までお釈迦様に呪われちまう
+#. ぞ！」
+msgctxt "0036 | HIROKO HAGAKURE"
+msgid "If I were to try something like that, I'd be\n"
+"cursed by the heavens for eternity!\""
+msgstr ""
+
+#. 「お釈迦様は人を呪ったりはしないでしょ――
+msgctxt "0037 | HIROKO HAGAKURE"
+msgid "\"There's no way in Hell the heavens would curse\n"
+"people..."
+msgstr ""
+
+#. って！　え！？　何！？　今なんて言ったの！？」
+msgctxt "0038 | HIROKO HAGAKURE"
+msgid "Wait, what? What did you say!?\""
+msgstr ""
+
+#. 「だから、お釈迦様に呪われちまうぞって」
+msgctxt "0039 | HIROKO HAGAKURE"
+msgid "\"...I'd get cursed by the heavens?\""
+msgstr ""
+
+#. 「そうじゃなくって！　その前！」
+msgctxt "0040 | HIROKO HAGAKURE"
+msgid "\"No, before that!\""
+msgstr ""
+
+#. 「えーっと、俺が未来機関に所属してるってことか？」
+msgctxt "0041 | HIROKO HAGAKURE"
+msgid "\"Um... I'm in Future Foundation?\""
+msgstr ""
+
+#. 「そう！　それ！　未来機関ってマジ！？」
+msgctxt "0042 | HIROKO HAGAKURE"
+msgid "\"That! Were you being serious!? You're\n"
+"actually with them!?\""
+msgstr ""
+
+#. 何をそんなに驚くことがあるのだろうか…
+msgctxt "0043 | HIROKO HAGAKURE"
+msgid "Why is she so surprised...?"
+msgstr ""
+
+#. って、あ、そうか。
+msgctxt "0044 | HIROKO HAGAKURE"
+msgid "Oh, wait, I get it."
+msgstr ""
+
+#. ファンとか？
+msgctxt "0045 | HIROKO HAGAKURE"
+msgid "She must be some kind of fangirl."
+msgstr ""
+
+#. 世界を絶望から立ち直らせるために、奮起している俺達
+#. に憧れてる？
+msgctxt "0046 | HIROKO HAGAKURE"
+msgid "She must admire us for our efforts to heroically\n"
+"fight the despair..."
+msgstr ""
+
+#. ならばと俺は、なるだけ恰好をつけて答える。
+msgctxt "0047 | HIROKO HAGAKURE"
+msgid "If that's the case, I try to keep it cool\n"
+"and answer..."
+msgstr ""
+
+#. 「いかにも！　俺は未来機関の最終兵器、葉隠康比呂だ
+#. べ！
+msgctxt "0048 | HIROKO HAGAKURE"
+msgid "\"Sure am! I'm Yasuhiro Hagakure! Future\n"
+"Foundation's ultimate weapon!"
+msgstr ""
+
+#. 俺がここに来たのも未来機関としての任務のためで、
+#. 決して金目の物を盗もうなんて、ゲスい目的があったか
+#. らじゃねぇべ！」
+msgctxt "0049 | HIROKO HAGAKURE"
+msgid "I'm here on official Future Foundation business.\n"
+"Not to steal valuables...or anything!\""
+msgstr ""
+
+#. ズバン！
+msgctxt "0050 | HIROKO HAGAKURE"
+msgid "Bam!"
+msgstr ""
+
+#. 決まった…！
+msgctxt "0051 | HIROKO HAGAKURE"
+msgid "Nailed it!"
+msgstr ""
+
+#. これでＪＫは、俺のファンとしてこれからの一生を過ご
+#. すだろう。
+msgctxt "0052 | HIROKO HAGAKURE"
+msgid "After that, this high school girl is gonna\n"
+"be my lifelong fan."
+msgstr ""
+
+#. どんなもんだいとＪＫを窺うが――
+msgctxt "0053 | HIROKO HAGAKURE"
+msgid "I give the girl a flirty glimpse to show off..."
+msgstr ""
+
+#. あり？
+msgctxt "0054 | HIROKO HAGAKURE"
+msgid "But what's this?"
+msgstr ""
+
+#. 「……………」
+msgctxt "0055 | HIROKO HAGAKURE"
+msgid "\"...\""
+msgstr ""
+
+#. ＪＫはとても冷たい表情で、なんの言葉も返してこない。
+msgctxt "0056 | HIROKO HAGAKURE"
+msgid "The girl just stares with a cold expression,\n"
+"not saying a word."
+msgstr ""
+
+#. 焦点の定まらない目には、何故か軽蔑の色まで浮かんで
+#. いるような…
+msgctxt "0057 | HIROKO HAGAKURE"
+msgid "From her look, I feel like there's hatred there."
+msgstr ""
+
+#. もしや！　俺が泥棒を働こうとしていたのに気づかれち
+#. まった！？
+msgctxt "0058 | HIROKO HAGAKURE"
+msgid "Could it be!? Did she figure out I was actually\n"
+"here to steal stuff!?"
+msgstr ""
+
+#. 未来機関で泥棒という振り幅に、こいつマジかよと引い
+#. てんのか！？
+msgctxt "0059 | HIROKO HAGAKURE"
+msgid "Is she disgusted by my filthy lie!? Caught\n"
+"red-handed as a Future Foundation member and thief?"
+msgstr ""
+
+#. そんな風に勘ぐりながらビビっていると、ＪＫは焦点の
+#. 合わない目のまま口を開く。
+msgctxt "0060 | HIROKO HAGAKURE"
+msgid "As I was standing there, freaking out, the girl\n"
+"opens her mouth to speak, still staring."
+msgstr ""
+
+#. 「ちょべりばだ…」
+msgctxt "0061 | HIROKO HAGAKURE"
+msgid "\"Wack...\""
+msgstr ""
+
+#. …は？
+msgctxt "0062 | HIROKO HAGAKURE"
+msgid "...Seriously?"
+msgstr ""
+
+#. 「ちょべりばとか言って、激ダサだべ」
+msgctxt "0063 | HIROKO HAGAKURE"
+msgid "\"Wow, 'wack'? That old 90's slang is\n"
+"pretty lame...\""
+msgstr ""
+
+#. ついつい、そんな感想が漏れちまう。
+msgctxt "0064 | HIROKO HAGAKURE"
+msgid "I say, before I can stop myself."
+msgstr ""
+
+#. だって、マジで十何年ぶりに聞いたんじゃねぇか？
+msgctxt "0065 | HIROKO HAGAKURE"
+msgid "I mean, in my defense, it has been like, 10 years\n"
+"since anyone has used that word nonironically."
+msgstr ""
+
+#. ザ・死語だ。ＭＨ５。マジで滅びて５年は経つ。
+msgctxt "0066 | HIROKO HAGAKURE"
+msgid "Totally dead language. Went extinct like 5\n"
+"years ago."
+msgstr ""
+
+#. つか『ちょべりば』ってどんな意味だっけな？
+msgctxt "0067 | HIROKO HAGAKURE"
+msgid "What did \"wack\" even mean?"
+msgstr ""
+
+#. 確か…超ベリーバッド？　で合ってるか？
+msgctxt "0068 | HIROKO HAGAKURE"
+msgid "It was something like...\"bad,\" or \"awful,\" right?"
+msgstr ""
+
+#. この時勢に『ちょべりば』とか言えちまう感性が、超ベ
+#. リーバッドだべ。
+msgctxt "0069 | HIROKO HAGAKURE"
+msgid "So this is the kind of girl who can use the\n"
+"word \"wack\" in all seriousness, huh? Alright..."
+msgstr ""
+
+#. 俺がそんな失礼な感想を抱いていると、ＪＫは今まで定
+#. まらなかった視線を俺に固定し、そのまま瞳に潤いを溜
+#. めた。
+msgctxt "0070 | HIROKO HAGAKURE"
+msgid "As I'm thinking about this, the girl locks her\n"
+"eyes on to me. They start filling with tears."
+msgstr ""
+
+#. 下まつ毛にぷるぷると涙が溜まって、あと１度の瞬きで
+#. 溢れちまうのが、ありありとわかる。
+msgctxt "0071 | HIROKO HAGAKURE"
+msgid "Tears lined her long eyelashes. The droplets looked\n"
+"like they would fall off with just one more blink."
+msgstr ""
+
+#. はぁぁっ！？
+msgctxt "0072 | HIROKO HAGAKURE"
+msgid "Huh!?"
+msgstr ""
+
+#. なんで泣きそうなんだ！？
+msgctxt "0073 | HIROKO HAGAKURE"
+msgid "Why is she gonna cry!?"
+msgstr ""
+
+#. 「わ、悪かった！　謝る！　別に『ちょべりば』はダサ
+#. くねぇべ！」
+msgctxt "0074 | HIROKO HAGAKURE"
+msgid "\"S-Sorry! I didn't mean it! 'Wack' isn't such\n"
+"a lame word!\""
+msgstr ""
+
+#. このＪＫの身体能力はダテじゃねぇ…
+msgctxt "0075 | HIROKO HAGAKURE"
+msgid "This girl's physical skills are no joke."
+msgstr ""
+
+#. ラブコメマンガみたいに踵落としなんかを喰らおうもの
+#. なら、無事では済まねぇに決まってる。
+msgctxt "0076 | HIROKO HAGAKURE"
+msgid "I'm not in the mood to get a roundhouse kick to the\n"
+"face like in some romance anime. So I apologize."
+msgstr ""
+
+#. 腰を９０度に曲げて頭を下げる。
+msgctxt "0077 | HIROKO HAGAKURE"
+msgid "I lower my head, bowing a full 90 degrees."
+msgstr ""
+
+#. 「すみませんでしたぁっ！」
+msgctxt "0078 | HIROKO HAGAKURE"
+msgid "\"I'm terribly sorry!\""
+msgstr ""
+
+#. しかし、ＪＫは首を横に振る。
+msgctxt "0079 | HIROKO HAGAKURE"
+msgid "But she just shakes her head."
+msgstr ""
+
+#. 「ううん、そうじゃないし…」
+msgctxt "0080 | HIROKO HAGAKURE"
+msgid "\"No, it's not that...\""
+msgstr ""
+
+#. 「じゃあ、なんで泣きそうなんだ？」
+msgctxt "0081 | HIROKO HAGAKURE"
+msgid "\"Then...why are you about to cry?\""
+msgstr ""
+
+#. 「泣きそうっていうか…」
+msgctxt "0082 | HIROKO HAGAKURE"
+msgid "\"Like...\""
+msgstr ""
+
+#. 「っていうかなんだべ」
+msgctxt "0083 | HIROKO HAGAKURE"
+msgid "\"Like...what?\""
+msgstr ""
+
+#. 「…………」
+msgctxt "0084 | HIROKO HAGAKURE"
+msgid "\"...\""
+msgstr ""
+
+#. 数秒の沈黙を敷いてから、やはりＪＫは声をあげて泣い
+#. た。
+msgctxt "0085 | HIROKO HAGAKURE"
+msgid "I saw it coming. After a few seconds of silence,\n"
+"the high schooler cries as loud as she can."
+msgstr ""
+
+#. 「おうええええええええええええええええええええええ
+#. ええええええん！」
+msgctxt "0086 | HIROKO HAGAKURE"
+msgid "\"Waaaaaaaaaaaah!\""
+msgstr ""
+
+#. 「…………」
+msgctxt "0087 | HIROKO HAGAKURE"
+msgid "\"...\""
+msgstr ""
+
+#. オイオイ、訳わかんねぇぞ…
+msgctxt "0088 | HIROKO HAGAKURE"
+msgid "Okay, what the hell is going on here?"
+msgstr ""
+
+#. しかし、このＪＫを放置して、俺だけがヘリに戻る訳に
+#. もいかねぇ。
+msgctxt "0089 | HIROKO HAGAKURE"
+msgid "I can't just leave this girl alone, and not\n"
+"take her back to the helicopter with me."
+msgstr ""
+
+#. っていうかそもそも、モノクマがうようよしてるこんな
+#. 街の中、俺１人で戻れる訳がねぇ。
+msgctxt "0090 | HIROKO HAGAKURE"
+msgid "Besides, with Monokumas stalking the place, I can't\n"
+"make it back by myself."
+msgstr ""
+
+#. ＪＫが泣き止むのを棒立ちで待ち続けた。
+msgctxt "0091 | HIROKO HAGAKURE"
+msgid "I just waited, standing up straight now, for\n"
+"the girl to stop crying."
+msgstr ""
+
+#. １０分ほどで、鼻をすんすんと鳴らせて、ようやっとＪ
+#. Ｋは落ち着いた。
+msgctxt "0092 | HIROKO HAGAKURE"
+msgid "After a solid 10 minutes, the girl calmed down,\n"
+"sniffling."
+msgstr ""
+
+#. 「うぅっ…ごめん、もう大丈夫だからぁ…」
+msgctxt "0093 | HIROKO HAGAKURE"
+msgid "\"Ugh... Sorry. I'm alright now...\""
+msgstr ""
+
+#. …一体お前の中で何が起こったんだ？
+msgctxt "0094 | HIROKO HAGAKURE"
+msgid "...Just what in the world is going on\n"
+"inside you, girl?"
+msgstr ""
+
+#. そんな風に尋ねたい気持ちもなくはなかったが、もう一
+#. 度地雷を踏んじまうとこだった。
+msgctxt "0095 | HIROKO HAGAKURE"
+msgid "I kinda want to just straight-up ask her, but I\n"
+"don't want to step on a land mine again."
+msgstr ""
+
+#. ぐっと胸の中に押し留めた。
+msgctxt "0096 | HIROKO HAGAKURE"
+msgid "I hold my thoughts back."
+msgstr ""
+
+#. 「そう言えば、俺はまだお前の自己紹介を聞いてねぇぞ。
+msgctxt "0097 | HIROKO HAGAKURE"
+msgid "\"Anyway... You still haven't \n"
+"told me your name."
+msgstr ""
+
+#. お前は一体どこのどいつなんだ？　モノクマから助けて
+#. くれたっつーことは、悪い奴ではねぇんだろうけど」
+msgctxt "0098 | HIROKO HAGAKURE"
+msgid "Who are you? If you saved me from that Monokuma,\n"
+"I know you can't be a bad guy.\""
+msgstr ""
+
+#. ＪＫはほんのさっきまでの大泣きがウソだったかのよう
+#. に、けろりとした顔で答えた。
+msgctxt "0099 | HIROKO HAGAKURE"
+msgid "Like her bawling just a second ago was an act,\n"
+"she answers as if nothing happened."
+msgstr ""
+
+#. 「私は仲島花音。仲良しアイランドの仲島に、花の音で
+#. 花音。しがない野球部のジャーマネだよ」
+msgctxt "0100 | HIROKO HAGAKURE"
+msgid "\"Kanon Nakajima. Name means something like 'sound\n"
+"of flowers, fiend's island.' I'm an anagermay.\""
+msgstr ""
+
+#. 「…ジャーマネ？　国名かなんかか？」
+msgctxt "0101 | HIROKO HAGAKURE"
+msgid "\"...Anagermay? Anna Germaine?\""
+msgstr ""
+
+#. 「いやいや、どう考えてもマネージャーのことでしょ。
+#. 常識だよ？」
+msgctxt "0102 | HIROKO HAGAKURE"
+msgid "\"No, no, no... 'anagermay' is Pig Latin. I'm a\n"
+"manager.\""
+msgstr ""
+
+#. 「俺はそんな常識は知らねぇべ…」
+msgctxt "0103 | HIROKO HAGAKURE"
+msgid "\"You lost me...\""
+msgstr ""
+
+#. いや、そんなことより――
+msgctxt "0104 | HIROKO HAGAKURE"
+msgid "But more importantly..."
+msgstr ""
+
+#. 「マネージャー？　そんな平和な肩書のＪＫが、こんな
+#. とこで何してんだ？」
+msgctxt "0105 | HIROKO HAGAKURE"
+msgid "\"A manager? What would a high school girl with a\n"
+"title like that be doing in a place like this?\""
+msgstr ""
+
+#. 「どうして私がこんなところにいるか…そんなの、私の
+#. 方が聞きたいし…」
+msgctxt "0106 | HIROKO HAGAKURE"
+msgid "\"Why I'm here? I wish I knew myself...\""
+msgstr ""
+
+#. これまた大きなため息を１つついて、花音っちは冗談み
+#. たいな話を語った。
+msgctxt "0107 | HIROKO HAGAKURE"
+msgid "She lets out a sigh and says something that\n"
+"makes me think she's joking."
+msgstr ""
+
+#. 花音っちはここ１年半の間、訳もわからずこの周辺のマ
+#. ンションに監禁されていたが、今日の昼過ぎ――
+msgctxt "0108 | HIROKO HAGAKURE"
+msgid "She tells me she was imprisoned in some apartment\n"
+"around here for over a year and a half. Then..."
+msgstr ""
+
+#. 何者かによって廊下側からドアがブチ破られて、ようやく
+#. 監禁終了かと思ったら、ドアを破ったのはモノクマで――
+msgctxt "0109 | HIROKO HAGAKURE"
+msgid "The door gets busted in, and just when she thinks\n"
+"she's saved, in walks a Monokuma."
+msgstr ""
+
+#. モノクマは有無も言わさずに、花音っちを殺そうと襲い
+#. かかってきて――
+msgctxt "0110 | HIROKO HAGAKURE"
+msgid "Without explanation, Monokuma tries to kill her."
+msgstr ""
+
+#. たまたまモノクマの襲来と同じタイミングでマンション
+#. に来ていた未来機関が、モノクマをやっつけてくれて――
+msgctxt "0111 | HIROKO HAGAKURE"
+msgid "Future Foundation happened to be there at the\n"
+"same time, so they took care of the bear for her."
+msgstr ""
+
+#. 未来機関と一緒に塔和シティから逃げる手はずに決まっ
+#. たが――
+msgctxt "0112 | HIROKO HAGAKURE"
+msgid "And even though Future Foundation was supposed\n"
+"to help her escape..."
+msgstr ""
+
+#. しかし、モノクマのさらなる襲撃によって、未来機関と
+#. 離れ離れになっちまって――
+msgctxt "0113 | HIROKO HAGAKURE"
+msgid "Somehow, the Monokumas managed to split them\n"
+"up, and she got separated."
+msgstr ""
+
+#. そこをモノクマと子供に囲まれて、再び拉致られて、
+#. モノクマと鬼ごっこみたいなテストを受けさせられて――
+msgctxt "0114 | HIROKO HAGAKURE"
+msgid "She got surrounded by Monokumas and some kids,\n"
+"kidnapped, and then given some kind of test..."
+msgstr ""
+
+#. それをクリアすると訳のわからない腕輪を嵌められて、
+#. これまた再び街にリリースされて――
+msgctxt "0115 | HIROKO HAGAKURE"
+msgid "When she passed it, they put some wristband on her,\n"
+"and then released her into the city."
+msgstr ""
+
+#. どうやら子供達はこの街に自分達だけの楽園を作るため
+#. に、モノクマを使ってテロを起こしているっぽくて――
+msgctxt "0116 | HIROKO HAGAKURE"
+msgid "It seems the children are using the Monokumas to\n"
+"try to build some kind of \"paradise\" just for them."
+msgstr ""
+
+#. で、今――
+msgctxt "0117 | HIROKO HAGAKURE"
+msgid "And now, here we are..."
+msgstr ""
+
+#. と、そういう訳らしい。
+msgctxt "0118 | HIROKO HAGAKURE"
+msgid "That's the gist of it."
+msgstr ""
+
+#. １年半の間監禁されていたということは、おそらく花音っ
+#. ちはコロシアイ学園生活に参加させられた誰かの身内――
+msgctxt "0119 | HIROKO HAGAKURE"
+msgid "Because she was imprisoned here, I assume that she\n"
+"must be a relative of someone from my old school..."
+msgstr ""
+
+#. つまりは要救助民なんだろうが、それ以外のことはさっ
+#. ぱりわかんねぇ。
+msgctxt "0120 | HIROKO HAGAKURE"
+msgid "Meaning, she's probably a Captive. But other than\n"
+"that, I don't know anything else."
+msgstr ""
+
+#. 子供のテロとか革命とか、フィクションにしたってふざ
+#. けてんだろ。
+msgctxt "0121 | HIROKO HAGAKURE"
+msgid "Things like children causing terrorism, a\n"
+"revolution...if it's a joke, it's not funny."
+msgstr ""
+
+#. 「…冗談だべ？」
+msgctxt "0122 | HIROKO HAGAKURE"
+msgid "\"You're kidding me, right?\""
+msgstr ""
+
+#. 「私が冗談を言うように見える？」
+msgctxt "0123 | HIROKO HAGAKURE"
+msgid "\"Do I look like I'm jerking you around?\""
+msgstr ""
+
+#. 花音っちが真っすぐな瞳で俺を見つめる。
+msgctxt "0124 | HIROKO HAGAKURE"
+msgid "Kanon looks at me with unwavering eyes."
+msgstr ""
+
+#. 花音っちの風貌は今風っていうか、一昔前のギャル風で、
+#. なんだか浮ついた印象を受けるが…
+msgctxt "0125 | HIROKO HAGAKURE"
+msgid "The way she looks... She gives off a very 90's,\n"
+"out-of-place vibe."
+msgstr ""
+
+#. しかし、花音っちの目には冗談を言っているような雰囲
+#. 気は見当たらねぇ。
+msgctxt "0126 | HIROKO HAGAKURE"
+msgid "But I don't see anything that makes me think\n"
+"she's not dead serious."
+msgstr ""
+
+#. 「…じゃあ、そのハッキング銃はどうしたんだ？」
+msgctxt "0127 | HIROKO HAGAKURE"
+msgid "\"Then how did you get that Hacking Gun?\""
+msgstr ""
+
+#. 「あぁ、殺されちゃった未来機関の人から拝借したの」
+msgctxt "0128 | HIROKO HAGAKURE"
+msgid "\"I borrowed it from a Future Foundation\n"
+"agent who was killed.\""
+msgstr ""
+
+#. ――殺されちゃった？
+msgctxt "0129 | HIROKO HAGAKURE"
+msgid "...Killed?"
+msgstr ""
+
+#. 「…だから冗談だろって」
+msgctxt "0130 | HIROKO HAGAKURE"
+msgid "\"...You can't be serious.\""
+msgstr ""
+
+#. 「だから私は冗談なんか言わないし。さっき言ったっ
+#. しょ？　モノクマの襲撃で未来機関の人とはぐれちゃっ
+#. たって」
+msgctxt "0131 | HIROKO HAGAKURE"
+msgid "\"I'm not kidding! I told you. I got separated\n"
+"from the others when the Monokumas attacked.\""
+msgstr ""
+
+#. 「殺されたとは聞いてねぇぞっ！」
+msgctxt "0132 | HIROKO HAGAKURE"
+msgid "\"I didn't know they got killed!\""
+msgstr ""
+
+#. 「気ぃ使って黙ってたに決まってんじゃん！」
+msgctxt "0133 | HIROKO HAGAKURE"
+msgid "\"Well obviously I was trying to have some\n"
+"tact, and didn't mention it!\""
+msgstr ""
+
+#. 「…………」
+msgctxt "0134 | HIROKO HAGAKURE"
+msgid "\"...\""
+msgstr ""
+
+#. マンションに来た未来機関と言うのは、十神っち達本部
+#. 隊のことのはずだ。
+msgctxt "0135 | HIROKO HAGAKURE"
+msgid "The Future Foundation agents who went into that\n"
+"building... Byakuya was with them."
+msgstr ""
+
+#. …十神っちは無事だろうか。
+msgctxt "0136 | HIROKO HAGAKURE"
+msgid "...I wonder if he's safe."
+msgstr ""
+
+#. 「そう言えばだけど、葉隠も未来機関なんでしょ？
+#. なんで他の人達とマンションに来なかった訳？」
+msgctxt "0137 | HIROKO HAGAKURE"
+msgid "\"And hey, you're also from Future Foundation,\n"
+"right? Why weren't you with the others?\""
+msgstr ""
+
+#. 「ああ、俺は――俺達は予備部隊なんだべ」
+msgctxt "0138 | HIROKO HAGAKURE"
+msgid "\"Oh I...am...in a...reserve squad.\""
+msgstr ""
+
+#. 「予備部隊？」
+msgctxt "0139 | HIROKO HAGAKURE"
+msgid "\"A reserve squad?\""
+msgstr ""
+
+#. 「本部隊に何かがあったときのために編成された、まあ、
+#. オマケみたいな部隊だな。
+msgctxt "0140 | HIROKO HAGAKURE"
+msgid "\"It's like a bonus squad that was formed to go in\n"
+"if something happened to the main force...\""
+msgstr ""
+
+#. 今回の本部隊の任務は、どっかのマンションからあった
+#. 救助要請に応えるなんてちっぽけなモンだったから、俺
+#. ら予備部隊はどこまでも気が抜けてたんだが――
+msgctxt "0141 | HIROKO HAGAKURE"
+msgid "The mission was so small, just responding to a\n"
+"tip, that our team was pretty relaxed about it..."
+msgstr ""
+
+#. どうにも、そんな平和な話じゃなかったみたいだべ…」
+msgctxt "0142 | HIROKO HAGAKURE"
+msgid "But I guess it wasn't so simple."
+msgstr ""
+
+#. もしかすっと…“あの事件”が関係してんのか？
+msgctxt "0143 | HIROKO HAGAKURE"
+msgid "Could it be...? Does this have something\n"
+"to do with \"that incident\"?"
+msgstr ""
+
+#. しかし“あの事件”は終わったんじゃなかったのか？
+msgctxt "0144 | HIROKO HAGAKURE"
+msgid "But isn't that all in the past by now?"
+msgstr ""
+
+#. 一体何が起こってんだべ…
+msgctxt "0145 | HIROKO HAGAKURE"
+msgid "What in the world is going on...?"
+msgstr ""
+
+#. 花音っちに尋ねても、知らないよと素っ気ない返答。
+msgctxt "0146 | HIROKO HAGAKURE"
+msgid "I ask Kanon, but she quickly tells me\n"
+"she knows nothing."
+msgstr ""
+
+#. ああ、家に帰りてぇ。
+msgctxt "0147 | HIROKO HAGAKURE"
+msgid "Man, I wanna go home..."
+msgstr ""
+
+#. 何も知らない顔をして、オーパーツの整備をしてぇ…
+msgctxt "0148 | HIROKO HAGAKURE"
+msgid "I just wanna put my hands up, forget everything,\n"
+"and go watch some shows about OOPArts..."
+msgstr ""
+
+#. なんて言ってる場合じゃねぇ！
+msgctxt "0149 | HIROKO HAGAKURE"
+msgid "But now's not the time to think stuff like that!"
+msgstr ""
+
+#. 「とりあえず、予備部隊のヘリが停泊しているビルまで
+#. 一緒に戻るべ」
+msgctxt "0150 | HIROKO HAGAKURE"
+msgid "\"For now, let's head back to the building\n"
+"where our helicopter is waiting.\""
+msgstr ""
+
+#. 不本意にもＪＫに助けられちまったけど…
+msgctxt "0151 | HIROKO HAGAKURE"
+msgid "I may have just been saved by some random\n"
+"high school girl..."
+msgstr ""
+
+#. 俺は未来機関１４支部所属、葉隠康比呂。
+msgctxt "0152 | HIROKO HAGAKURE"
+msgid "But I'm still Future Foundation. 14th Branch.\n"
+"Yasuhiro Hagakure."
+msgstr ""
+
+#. いつまでもギャグ要員ではいられねぇべ！
+msgctxt "0153 | HIROKO HAGAKURE"
+msgid "I can't be the comic relief side character forever!"
+msgstr ""
+
