@@ -1,0 +1,111 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/bnd/item.po\n"
+"X-Crowdin-File-ID: 2595\n"
+"Language-Team: Russian\n"
+"Language: ru_RU\n"
+"PO-Revision-Date: 2027-01-01 19:02\n"
+
+#. ポーション（イチゴ味）
+msgctxt "0002"
+msgid "Potion (Strawberry flavor)"
+msgstr ""
+
+#. バッテリー
+msgctxt "0006"
+msgid "Battery"
+msgstr ""
+
+#. 『コワレロ』
+msgctxt "0010"
+msgid "Break"
+msgstr ""
+
+#. 『オドレ』
+msgctxt "0014"
+msgid "Dance"
+msgstr ""
+
+#. 『フキトベ』
+msgctxt "0018"
+msgid "Knockback"
+msgstr ""
+
+#. 『シビレロ』
+msgctxt "0022"
+msgid "Paralyze"
+msgstr ""
+
+#. 『モエロ』
+msgctxt "0026"
+msgid "Burn"
+msgstr ""
+
+#. 『ツナガレ』
+msgctxt "0030"
+msgid "Link"
+msgstr ""
+
+#. 『カンサツ』
+msgctxt "0034"
+msgid "Detect"
+msgstr ""
+
+#. 『ウゴケ』
+msgctxt "0038"
+msgid "Move"
+msgstr ""
+
+#. ハズレ
+msgctxt "0042"
+msgid "Miss"
+msgstr ""
+
+#. コトダマ
+msgctxt "0046"
+msgid "Truth Bullet"
+msgstr ""
+
+#. コトダマ
+msgctxt "0050"
+msgid "Truth Bullet"
+msgstr ""
+
+#. コトダマ
+msgctxt "0054"
+msgid "Truth Bullet"
+msgstr ""
+
+#. ファイル
+msgctxt "0058"
+msgid "File"
+msgstr ""
+
+#. メダル
+msgctxt "0062"
+msgid "Coin"
+msgstr ""
+
+#. メダル
+msgctxt "0066"
+msgid "Coin"
+msgstr ""
+
+#. メダル
+msgctxt "0070"
+msgid "Coin"
+msgstr ""
+
+#. スキル
+msgctxt "0074"
+msgid "Skill"
+msgstr ""
+
