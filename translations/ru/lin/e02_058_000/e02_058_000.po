@@ -1,0 +1,171 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:53\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e02_058_000/e02_058_000.po\n"
+"X-Crowdin-File-ID: 1697\n"
+
+#. 何…あれ…？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "What...is that?"
+msgstr ""
+
+#. だ、誰か助けてやってくれ！
+#. あれは…ワシの妻なんだっ！
+msgctxt "0002 | ADULT D"
+msgid "S-Someone, help! That's my wife!"
+msgstr ""
+
+#. お、落ち着いてください！
+msgctxt "0003 | ADULT E"
+msgid "P-Please calm down!"
+msgstr ""
+
+#. こ、こんなモン見せられて、
+#. 落ち着いていられるかよっ！！
+msgctxt "0004 | ADULT F"
+msgid "I can't! I can't just stay calm looking\n"
+"at this!"
+msgstr ""
+
+#. これは罠だ！　俺達をあぶり出そうとしてるんだ！
+#. ガキ共の小細工に乗ってどうするっ！
+msgctxt "0005 | ADULT G"
+msgid "This is a trap! They're just trying to flush\n"
+"us out. Why fall for their cheap tricks?"
+msgstr ""
+
+#. 何か…あったのかな？
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Did something happen?"
+msgstr ""
+
+#. …キミ達は見ない方がいいよ。
+msgctxt "0007 | SHIROKUMA"
+msgid "...It might be better if you guys didn't look."
+msgstr ""
+
+#. …は？　なんでよ？
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "...Huh? Why?"
+msgstr ""
+
+#. ここに逃げて来たからって…
+#. 助かった訳じゃないんだよ。
+msgctxt "0009 | SHIROKUMA"
+msgid "Just because the adults managed to make their\n"
+"way here... It doesn't mean they're \"saved.\""
+msgstr ""
+
+#. 暴走するコドモをなんとかしない限り…
+#. ここにいるオトナには、未来も希望もないんだ。
+msgctxt "0010 | SHIROKUMA"
+msgid "As long as we're helpless against the children,\n"
+"there will be no future for the adults here."
+msgstr ""
+
+#. けど…キミ達がそこまで気にする必要はないよ。
+#. 今は自分の事で精一杯だろうしね。
+msgctxt "0011 | SHIROKUMA"
+msgid "But, there's no need for you guys to worry about\n"
+"that! I'm sure you're already troubled enough..."
+msgstr ""
+
+#. じゃあ…そうするわ…
+#. どうせ、ロクなもんじゃなさそうだし…
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "Then I won't think about it. W-Won't do\n"
+"any good anyway..."
+msgstr ""
+
+#. それより…さっきはゴメンね。
+#. まさか、灰慈クンがあんな風になるとは思わなくて…
+msgctxt "0013 | SHIROKUMA"
+msgid "And...sorry about earlier. I never thought\n"
+"Haiji would react like that..."
+msgstr ""
+
+#. なんか…未来機関を嫌ってるみたいだったね？
+msgctxt "0014 | KOMARU NAEGI"
+msgid "It seems as if he hates Future Foundation."
+msgstr ""
+
+#. ど、どうだっていいわよ…
+#. こっちだって…負け犬なんかに興味ないし。
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Wh-Who cares? I'm not interested in those\n"
+"who are beneath me."
+msgstr ""
+
+#. それで…出口はあっちでいいのよね？
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "Anyway... The exit's over there, right?"
+msgstr ""
+
+#. え？　もう行っちゃうの？
+#. 今日は泊まってったらいいのに。
+msgctxt "0017 | SHIROKUMA"
+msgid "Huh? Leaving already? You should at\n"
+"least stay the night."
+msgstr ""
+
+#. こ、こんな掃き溜めに泊まるくらいなら…
+#. モノクマに抱かれた方がまだマシよ。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "I-If I had to spend a night in this dump, I\n"
+"would rather leap into the arms of a Monokuma."
+msgstr ""
+
+#. それは…言い過ぎじゃない？
+msgctxt "0019 | KOMARU NAEGI"
+msgid "Aren't you being a bit too dramatic...?"
+msgstr ""
+
+#. きっと…こいつら寝込みを襲う気なのよ。
+#. 寝顔ショットを晒して…あたし達を笑い物にする気よ。
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "They're probably planning to attack us while we\n"
+"sleep. Or take funny pictures of our sleepy faces!"
+msgstr ""
+
+#. えっ！？　寝顔ショットはマズイよ！
+msgctxt "0021 | KOMARU NAEGI"
+msgid "Oh no! A sleeping face shot *would* be bad!"
+msgstr ""
+
+#. だけど…地上はもう夜だよ？
+#. 地下となると余計に暗いし…危ないんじゃないかな？
+msgctxt "0022 | SHIROKUMA"
+msgid "But it's already nighttime. And underground,\n"
+"it's going to be even darker..."
+msgstr ""
+
+#. …えっ？　く、暗いの？
+msgctxt "0023 | TOUKO FUKAWA"
+msgid "Huh!? D-Dark already?"
+msgstr ""
+
+#. し、仕方ないわね…
+#. そこまで言うなら…一晩だけよ。
+msgctxt "0024 | TOUKO FUKAWA"
+msgid "I-I guess I've got no choice... If you insist.\n"
+"Just for one night."
+msgstr ""
+
+#. ………………
+msgctxt "0025 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
