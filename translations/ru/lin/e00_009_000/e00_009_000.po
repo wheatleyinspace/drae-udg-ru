@@ -1,0 +1,171 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:50\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e00_009_000/e00_009_000.po\n"
+"X-Crowdin-File-ID: 1459\n"
+
+#. <CLT 04>今から１年半とちょっと前…<CLT>
+#. <CLT 04>世界を一変させた<CLT><CLT 03>“ある事件”<CLT><CLT 04>が起きた。<CLT>
+msgctxt "0001 | KOMARU NAEGI"
+msgid "<CLT 04>Around a year and a half ago... A<CLT>\n"
+"<CLT 03>certain incident<CLT> <CLT 04>completely changed the world.<CLT>"
+msgstr ""
+
+#. <CLT 04>その事件の発端となったのは、<CLT>
+#. <CLT 04>ある学校で起きた学生運動だった…らしい。<CLT>
+msgctxt "0002 | KOMARU NAEGI"
+msgid "<CLT 04>Apparently, the origin of the incident was<CLT>\n"
+"<CLT 04>a student movement at a certain school...<CLT>"
+msgstr ""
+
+#. <CLT 04>でも、舞台となった学校が隠ぺいしたせいで<CLT>
+#. <CLT 04>世間がそれに気付いた頃にはもう手遅れだった。<CLT>
+msgctxt "0003 | KOMARU NAEGI"
+msgid "<CLT 04>But the school covered it up, so it was too<CLT>\n"
+"<CLT 04>late when the world finally realized...<CLT>"
+msgstr ""
+
+#. <CLT 04>それは、あらゆる地域を巻き込んだ<CLT>
+#. <CLT 04>深刻かつ甚大な事件へと変わっていった。<CLT>
+msgctxt "0004 | KOMARU NAEGI"
+msgid "<CLT 04>It grew out of control, becoming a monster<CLT>\n"
+"<CLT 04>that swallowed the entire world.<CLT>"
+msgstr ""
+
+#. <CLT 04>そもそも、それは単なる学生運動なんかじゃ<CLT>
+#. <CLT 04>なかったんだ。<CLT>
+msgctxt "0005 | KOMARU NAEGI"
+msgid "<CLT 04>It couldn't have just been some riot or student<CLT>\n"
+"<CLT 04>protest. It had to be something far deeper.<CLT>"
+msgstr ""
+
+#. <CLT 04>当たり前だ…だって、それが始まったのは、<CLT>
+#. <CLT 04>あの<CLT><CLT 03>“希望ヶ峰学園”<CLT><CLT 04>だったんだから…<CLT>
+msgctxt "0006 | KOMARU NAEGI"
+msgid "<CLT 04>That much should be obvious... It did come from<CLT>\n"
+"<CLT 03>Hope's Peak Academy<CLT><CLT 04>, after all.<CLT>"
+msgstr ""
+
+#. <CLT 04>やがて、その事件は規模と形を変えながら、<CLT>
+#. <CLT 04>世界を絶望へと叩き落す事態へと発展していった。<CLT>
+msgctxt "0007 | KOMARU NAEGI"
+msgid "<CLT 04>Eventually, the incident grew so much in strength<CLT>\n"
+"<CLT 04>and scale that it threw the world into despair.<CLT>"
+msgstr ""
+
+#. <CLT 04>窃盗、放火、傷害、殺人、<CLT>
+#. <CLT 04>あらゆる犯罪の発生率が跳ね上がり…<CLT>
+msgctxt "0008 | KOMARU NAEGI"
+msgid "<CLT 04>Theft, arson, brutality, murder...<CLT>\n"
+"<CLT 04>The violent crime rate went off the charts.<CLT>"
+msgstr ""
+
+#. <CLT 04>その復讐とでもいうべき事件がさらに多発し、<CLT>
+#. <CLT 04>犯罪の発生率を跳ね上げた。<CLT>
+msgctxt "0009 | KOMARU NAEGI"
+msgid "<CLT 04>Violence spawned revenge, which fueled more<CLT>\n"
+"<CLT 04>violence, driving the crime rate even higher.<CLT>"
+msgstr ""
+
+#. <CLT 04>そして、事態は事件を超えて、<CLT>
+#. <CLT 04>宗教も政治も関係ない、戦争の為の戦争が勃発し…<CLT>
+msgctxt "0010 | KOMARU NAEGI"
+msgid "<CLT 04>Before long, a global war broke out. A war not<CLT>\n"
+"<CLT 04>for land or ideals, but only for the sake of war.<CLT>"
+msgstr ""
+
+#. <CLT 04>…世界は、絶望に染め上げられた。<CLT>
+msgctxt "0011 | KOMARU NAEGI"
+msgid "<CLT 04>A war that tainted the world with despair.<CLT>"
+msgstr ""
+
+#. <CLT 04>だけど、そんな事になってもまだ、<CLT>
+#. <CLT 04>わたしは自分の世界に、絶対的な信頼を置いていた。<CLT>
+msgctxt "0012 | KOMARU NAEGI"
+msgid "<CLT 04>But even with all this evil and chaos, I had<CLT>\n"
+"<CLT 04>complete faith in my world.<CLT>"
+msgstr ""
+
+#. <CLT 04>落下していく感覚を味わいながらも、<CLT>
+#. <CLT 04>まだ大丈夫…まだ大丈夫…と信じ込んでいた。<CLT>
+msgctxt "0013 | KOMARU NAEGI"
+msgid "<CLT 04>And even when it felt like I was falling, I kept<CLT>\n"
+"<CLT 04>believing. \"It's still okay, it's alright...\"<CLT>"
+msgstr ""
+
+#. <CLT 04>直後、どんな事件に巻き込まれたのかわからないけど、<CLT>
+#. <CLT 04>わたしのクラスメートが７人死んだ。<CLT>
+msgctxt "0014 | KOMARU NAEGI"
+msgid "<CLT 04>Then, I found out that 7 of my classmates had<CLT>\n"
+"<CLT 04>died suspiciously. I fell further still.<CLT>"
+msgstr ""
+
+#. <CLT 04>それでも、わたしは自分に言い聞かせ続けていた。<CLT>
+#. <CLT 04>まだ大丈夫…まだ大丈夫…って。<CLT>
+msgctxt "0015 | KOMARU NAEGI"
+msgid "<CLT 04>But even then, I kept telling myself,<CLT>\n"
+"<CLT 04>\"It's all going to be fine, don't be afraid...\"<CLT>"
+msgstr ""
+
+#. <CLT 04>何もかもが手遅れだと気付いたのは、<CLT>
+#. <CLT 04>わたしがすでに地面に叩き付けられた後の事だった。<CLT>
+msgctxt "0016 | KOMARU NAEGI"
+msgid "<CLT 04>But the realization that it was too late came to<CLT>\n"
+"<CLT 04>me like the ground rushing up to break my fall.<CLT>"
+msgstr ""
+
+#. <CLT 04>見ず知らずの男達が家に乗り込んできて、<CLT>
+#. <CLT 04>わたしは家族と引き離され…<CLT>
+msgctxt "0017 | KOMARU NAEGI"
+msgid "<CLT 04>A group of men I had never seen before broke<CLT>\n"
+"<CLT 04>into my house and separated me from my family.<CLT>"
+msgstr ""
+
+#. <CLT 04>それまでのわたしの世界はあっけなく崩れ去り、<CLT>
+#. <CLT 04>すべてがすっかり様変わりしてしまった。<CLT>
+msgctxt "0018 | KOMARU NAEGI"
+msgid "<CLT 04>The world I had been living in up to that moment<CLT>\n"
+"<CLT 04>collapsed. Everything changed.<CLT>"
+msgstr ""
+
+#. <CLT 04>そして、あの異常で理不尽な監禁生活が始まって、<CLT>
+#. <CLT 04>１年半が過ぎた…<CLT>
+msgctxt "0019 | KOMARU NAEGI"
+msgid "<CLT 04>And since that horrible and unjust imprisonment,<CLT>\n"
+"<CLT 04>a year and a half passed...<CLT>"
+msgstr ""
+
+#. <CLT 04>高校生になったわたしは、そんな絶望を受け入れて、<CLT>
+#. <CLT 04>この監禁生活にもすっかり慣れた…はずだったのに…<CLT>
+msgctxt "0020 | KOMARU NAEGI"
+msgid "<CLT 04>I was supposed to be a normal high school girl,<CLT>\n"
+"<CLT 04>but instead I became a complacent prisoner.<CLT>"
+msgstr ""
+
+#. <CLT 04>その絶望の終わりに待ち受けていたのは、<CLT>
+#. <CLT 04>それ以上の絶望だった。<CLT>
+msgctxt "0021 | KOMARU NAEGI"
+msgid "<CLT 04>And what was waiting for me at the end of that<CLT>\n"
+"<CLT 04>despair was a despair even deeper, even worse.<CLT>"
+msgstr ""
+
+#. <CLT 04>やっぱり…希望なんて持つもんじゃないんだって、<CLT>
+#. <CLT 04>今わたしは改めて思い知らされている…<CLT>
+msgctxt "0022 | KOMARU NAEGI"
+msgid "<CLT 04>There's no use in keeping hope.<CLT>\n"
+"<CLT 04>That's what I was forced to realize once again...<CLT>"
+msgstr ""
+
