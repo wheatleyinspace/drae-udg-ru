@@ -1,0 +1,189 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:54\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e04_048_000/e04_048_000.po\n"
+"X-Crowdin-File-ID: 1853\n"
+
+#. あーあ…気を失っちゃったみたいだね。
+msgctxt "0001 | SERVANT"
+msgid "Ah... She lost consciousness."
+msgstr ""
+
+#. ………………
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. 腐川…さん…
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Toko..."
+msgstr ""
+
+#. あ、そう…気を失ってたのね…
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Oh...I lost consciousness..."
+msgstr ""
+
+#. じゃあ…あたしは負けたんだ…
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "That means... I must have lost."
+msgstr ""
+
+#. だ、だったら…もうあたしはあんたを止められない。
+#. さっさと…逃げればいいじゃない…
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "I-If that's the case, I can't stop you now.\n"
+"Hurry up and run..."
+msgstr ""
+
+#. ………………
+msgctxt "0007 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. な、何してんのよ…
+#. 早く逃げないと…今度こそ力ずくで…
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "Wh-What are you doing!? If you don't hurry, next\n"
+"time I really will take you by force."
+msgstr ""
+
+#. …わざとでしょ？
+msgctxt "0009 | KOMARU NAEGI"
+msgid "...You did it on purpose, didn't you?"
+msgstr ""
+
+#. 腐川さん…わざと負けたんでしょ？
+msgctxt "0010 | KOMARU NAEGI"
+msgid "You lost on purpose."
+msgstr ""
+
+#. …え？
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "...Huh?"
+msgstr ""
+
+#. わたしを逃がしてくれる為に…わざと負けたんでしょ？
+msgctxt "0012 | KOMARU NAEGI"
+msgid "You lost on purpose, so you can let me go. Right?"
+msgstr ""
+
+#. わたしに酷い事言ったり…
+#. 問答無用に襲い掛かって来たのも…わざとなんでしょ？
+msgctxt "0013 | KOMARU NAEGI"
+msgid "Saying cruel things to me, and attacking me\n"
+"without warning... It was an act, wasn't it?"
+msgstr ""
+
+#. わたしが腐川さんを置いて行く事を…
+#. 悩まないようにする為なんでしょ？
+msgctxt "0014 | KOMARU NAEGI"
+msgid "So that I wouldn't hesitate to leave you here."
+msgstr ""
+
+#. な、何言ってんのよ…
+#. なんで…あたしがそんな事を…
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Wh-What are you talking about? Why would\n"
+"you think that?"
+msgstr ""
+
+#. バカにしないでよっ！
+#. 腐川さんがもっと強い事くらい知ってる！
+msgctxt "0016 | KOMARU NAEGI"
+msgid "Don't treat me like an idiot! I already\n"
+"know you're much stronger than I am!"
+msgstr ""
+
+#. だって…ずっと一緒だったんだよ！
+msgctxt "0017 | KOMARU NAEGI"
+msgid "We've been together all this time!"
+msgstr ""
+
+#. ………………
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. 腐川さん…どうして？
+msgctxt "0019 | KOMARU NAEGI"
+msgid "Toko... Why?"
+msgstr ""
+
+#. ………………
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. あ、あのままだったら…
+#. あんた、ずっと迷ったまま動けなかったでしょ…
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "I-If things stayed the same, you never would have\n"
+"made a move, would you?"
+msgstr ""
+
+#. 今までだって…いつもあたしに決めさせて…
+#. 自分じゃ決められなかったじゃない…
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "You always made me decide. You didn't do\n"
+"anything on your own."
+msgstr ""
+
+#. それで…きっかけを作ってくれようとしたの？
+msgctxt "0023 | KOMARU NAEGI"
+msgid "So you...wanted to give me a chance...?"
+msgstr ""
+
+#. あたしだって…あんたとずっと一緒だったのよ。
+#. あんたの事ぐらい…わかってるわよ…
+msgctxt "0024 | TOUKO FUKAWA"
+msgid "I was with you all this time, y'know. I...\n"
+"I know you well, too..."
+msgstr ""
+
+#. それに…あんな頭のおかしいヤツの言いなりなんて
+#. 虫唾が走って仕方ないのよ…
+msgctxt "0025 | TOUKO FUKAWA"
+msgid "And also, listening to this crazy idiot's orders\n"
+"just makes my skin crawl..."
+msgstr ""
+
+#. な、何が<CLT 03>“希望”<CLT>よ…
+#. あんたが言うと…気持ち悪い事この上ないわよ。
+msgctxt "0026 | TOUKO FUKAWA"
+msgid "<CLT 03>\"Hope\"<CLT>... It sounds disgusting when\n"
+"you say it."
+msgstr ""
+
+#. ボクが気持ち悪いのは仕方ないとして…
+#. 腐川さんはそれでいいの？
+msgctxt "0027 | SERVANT"
+msgid "Well, that is completely understandable.\n"
+"But are you really okay with this...?"
+msgstr ""
+
+#. こまるさんが逃げちゃったら、
+#. もう人質の命は保障できなくなるんだよ？
+msgctxt "0028 | SERVANT"
+msgid "If Miss Komaru runs away, the safety of the hostage\n"
+"cannot be guaranteed..."
+msgstr ""
+
+#. ………………
+msgctxt "0029 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
