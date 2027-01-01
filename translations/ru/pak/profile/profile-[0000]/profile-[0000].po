@@ -1,0 +1,71 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:05\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/profile/profile-[0000]/profile-[0000].po\n"
+"X-Crowdin-File-ID: 2815\n"
+
+#. ５月３１日
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "May-31"
+msgstr ""
+
+#. Ａ型
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Blood Type A"
+msgstr ""
+
+#. １６３ｃｍ
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "5'4\""
+msgstr ""
+
+#. ４９ｋｇ
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "108 lbs"
+msgstr ""
+
+#. ８４ｃｍ
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "33\""
+msgstr ""
+
+#. 少女マンガ
+#. トレンドもの
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "Girl's Manga\n"
+"Whatever's trending"
+msgstr ""
+
+#. 雷
+#. 梅雨
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "Lightning\n"
+"Rainy season"
+msgstr ""
+
+#. “超高校級の希望”の苗木誠を兄に持つ
+#. “普通の少女”。これと言った才能は持っ
+#. ていない。“人類史上最大最悪の絶望的
+#. 事件”をきっかけに、１年半の間、塔和
+#. シティのマンションに監禁されていた。
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "A \"normal girl,\" little sister to the\n"
+"\"Ultimate Hope\" Makoto Naegi. Doesn't\n"
+"have any special talents. Has been\n"
+"imprisoned in a Towa City apartment\n"
+"for a year and a half."
+msgstr ""
+
