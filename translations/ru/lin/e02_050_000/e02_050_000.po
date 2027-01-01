@@ -1,0 +1,79 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:52\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e02_050_000/e02_050_000.po\n"
+"X-Crowdin-File-ID: 1667\n"
+
+#. 着いた、ここだよ。
+msgctxt "0001 | SHIROKUMA"
+msgid "And here we are."
+msgstr ""
+
+#. ど、どこに秘密基地があるのよ？
+#. やっぱり…あたし達を騙したのね！
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Th-There's supposed to be a secret base *here*?\n"
+"I knew it, you tricked us!"
+msgstr ""
+
+#. おまる、もう遠慮する事ないわよっ！
+#. さっさと…撃っちゃいなさい！
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Omaru, don't hold back! Shoot this traitor!"
+msgstr ""
+
+#. ち、違うよ！
+#. このハシゴの上が秘密基地になってるんだ！
+msgctxt "0004 | SHIROKUMA"
+msgid "N-No! You're wrong! The secret base is\n"
+"up here when you climb the ladder!"
+msgstr ""
+
+#. ほら、一緒に来て。
+msgctxt "0005 | SHIROKUMA"
+msgid "C'mon, follow me."
+msgstr ""
+
+#. ………………
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. な、何してんのよ…！
+#. 先にハシゴを上るのは…あんたの役目でしょ？
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Wh-What do you think you're doing!? You have\n"
+"to climb the ladder first!"
+msgstr ""
+
+#. …え？　そうなの？
+msgctxt "0008 | KOMARU NAEGI"
+msgid "...Huh? Why's that?"
+msgstr ""
+
+#. たとえ同性だろうと、他人に下着を見られるくらいなら
+#. 死んだ方がマシよ。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "We might both be girls, but I'd die if you\n"
+"saw my underwear!"
+msgstr ""
+
+#. そういう事なら…もし見えても言わないでおくね。
+msgctxt "0010 | KOMARU NAEGI"
+msgid "Well then, even if I see them on accident, I'll\n"
+"be sure not to tell you!"
+msgstr ""
+
