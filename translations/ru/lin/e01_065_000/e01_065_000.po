@@ -1,0 +1,304 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:51\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e01_065_000/e01_065_000.po\n"
+"X-Crowdin-File-ID: 1551\n"
+
+#. 後は…この橋を渡るだけだね。
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Yes! All we gotta do now is cross the bridge!"
+msgstr ""
+
+#. 腐川さん、やったね！
+#. わたし達もう少しで助かるんだよ！
+msgctxt "0002 | KOMARU NAEGI"
+msgid "We did it, Toko! Just a little more! We're\n"
+"going to be alright!"
+msgstr ""
+
+#. そう…上手くいくかしら…
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "I wonder...if it will really end this easily..."
+msgstr ""
+
+#. …え？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. い、嫌な予感がするのよ…
+#. この橋は…そこはかとなく危険な香りが…
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "I-I have a bad feeling about this... This bridge\n"
+"has...a dangerous scent..."
+msgstr ""
+
+#. おーい！　そこの２人ー！！
+msgctxt "0006 | ???"
+msgid "Heeey! You two girls over there!"
+msgstr ""
+
+#. あんたら…ガキ達の仲間じゃなさそうだな。
+msgctxt "0007 | ???"
+msgid "You guys don't look like you're with those kids..."
+msgstr ""
+
+#. つー事は、オレの仲間か？
+#. そうなんだよな？　なっ？　なっ？
+msgctxt "0008 | ???"
+msgid "That means...you're on my side, right? Right?"
+msgstr ""
+
+#. …えっ？　あ、うん。
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Huh? Uh...yeah."
+msgstr ""
+
+#. やっぱ、そっか！　やったよやった！
+#. 歓喜だよ、大歓喜だよ！！
+msgctxt "0010 | ???"
+msgid "I knew it! Yes! Oh, this is fantastic!"
+msgstr ""
+
+#. あー、久しぶりにまともな人間と会えた！
+#. オレ、超嬉しい！
+msgctxt "0011 | ???"
+msgid "Man, it's been forever since I've seen a\n"
+"normal person! I'm so happy!"
+msgstr ""
+
+#. こういう…しれっと異性に触れちゃうタイプが
+#. １番苦手なのよね…
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "I hate this kind of guy... Just walkin' up\n"
+"and talking to a girl like it was nothing!"
+msgstr ""
+
+#. あ、そろそろ…手いいかな？
+msgctxt "0013 | KOMARU NAEGI"
+msgid "Ah... I think this handshake is over now..."
+msgstr ""
+
+#. ………………
+msgctxt "0014 | ???"
+msgid "..."
+msgstr ""
+
+#. ちょ、ちょっと…いつまで手を握ってるのよ…
+#. アイドル握手会の悪質ファンじゃあるまいし…
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "H-Hey! How much longer are you gonna hold her\n"
+"hand!? You're like a creepy fan meeting an idol!"
+msgstr ""
+
+#. そうじゃなくってさ…この腕輪って…
+msgctxt "0016 | ???"
+msgid "No! It's not like that... It's just, this\n"
+"wristband..."
+msgstr ""
+
+#. もしかして…キミもあの<CLT 03>“希望の戦士”<CLT>とかいう
+#. 子供達に捕まったとか？
+msgctxt "0017 | ???"
+msgid "Could it be...? Were you also captured by those\n"
+"kids who call themselves the <CLT 03>Warriors of Hope<CLT>?"
+msgstr ""
+
+#. …えっ？
+msgctxt "0018 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. それで…ゲームとか言われて、
+#. 街にほっぽり出されたんだろ！？
+msgctxt "0019 | ???"
+msgid "And then you got thrown out here, and told it was\n"
+"part of some game, right?"
+msgstr ""
+
+#. いや…ほらっ、オレもっ！
+msgctxt "0020 | ???"
+msgid "Well, look! Me too!"
+msgstr ""
+
+#. あっ、その腕輪っ！
+msgctxt "0021 | KOMARU NAEGI"
+msgid "Ah, that wristband!"
+msgstr ""
+
+#. あー、良かったぁ…
+msgctxt "0022 | ???"
+msgid "Oh, this is great!"
+msgstr ""
+
+#. いや、良くはねーんだけどさぁ、
+#. ただ１人でどうしようって途方に暮れてたから…
+msgctxt "0023 | ???"
+msgid "Well, not...completely great. I'm already at my\n"
+"wit's end trying to figure out what to do..."
+msgstr ""
+
+#. 同じ境遇のヤツに会えてホッとしたって言うか…
+#. いや、ホッとしちゃマズイんだけどな。
+msgctxt "0024 | ???"
+msgid "I guess I was just so relieved to see someone in\n"
+"the same spot I'm in. Still...could be better."
+msgstr ""
+
+#. あ、でも…わかるかも。
+#. わたしも１人じゃないってわかって少し安心したし。
+msgctxt "0025 | KOMARU NAEGI"
+msgid "I sorta understand. I'm also a little glad to\n"
+"know that I'm not alone in this situation."
+msgstr ""
+
+#. …だよな！？　そうだよな！？
+msgctxt "0026 | ???"
+msgid "Right!? Right!?"
+msgstr ""
+
+#. あっ！　そう言えば自己紹介がまだだったな！
+#. オレ、朝日奈悠太ってんだ。
+msgctxt "0027 | YUUTA ASAHINA"
+msgid "Oh, that reminds me, I never told you my name!\n"
+"I'm Yuta Asahina!"
+msgstr ""
+
+#. …ッ！
+msgctxt "0028 | TOUKO FUKAWA"
+msgid "Ah!"
+msgstr ""
+
+#. わたしは苗木こまる。
+#. よろしくね、朝日奈くん。
+msgctxt "0029 | KOMARU NAEGI"
+msgid "I'm Komaru Naegi. Nice to meet you, Yuta."
+msgstr ""
+
+#. なるほどね…
+#. なえぎ…こまる…っと。
+msgctxt "0030 | YUUTA ASAHINA"
+msgid "Okay... Komaru...Naegi..."
+msgstr ""
+
+#. …何してんの？
+msgctxt "0031 | KOMARU NAEGI"
+msgid "...What're you doing?"
+msgstr ""
+
+#. ん？　知らねーのか？
+#. 名前覚える時は、３回手の平に名前書くといいんだぜ。
+msgctxt "0032 | YUUTA ASAHINA"
+msgid "Oh, this? If you wanna really remember a name,\n"
+"write it down on your palm three times."
+msgstr ""
+
+#. そうなんだ…初めて聞いたよ。
+msgctxt "0033 | KOMARU NAEGI"
+msgid "Oh, I see. I've never heard of that."
+msgstr ""
+
+#. けど、マジで心強いぜ。
+#. 一緒に協力できる仲間がいてくれてさ。
+msgctxt "0034 | YUUTA ASAHINA"
+msgid "Ah, but seriously, it is so reassuring to finally\n"
+"have a friend to work together with!"
+msgstr ""
+
+#. なぁ、ところでさ…
+#. さっきから怖い顔で睨んでるあの人は？
+msgctxt "0035 | YUUTA ASAHINA"
+msgid "Oh, hey, by the way... Who's this? She's been, um,\n"
+"glaring at me this whole time..."
+msgstr ""
+
+#. ………………
+msgctxt "0036 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. あぁ、この人は腐川さんだよ。
+#. 腐川冬子さんって言って…
+msgctxt "0037 | KOMARU NAEGI"
+msgid "Oh, this is Toko. Toko Fukawa."
+msgstr ""
+
+#. い、いいわよ…今更紹介しなくたって…
+#. どうせ、あたしはのけ者でしょ…
+msgctxt "0038 | TOUKO FUKAWA"
+msgid "I-It's fine, you don't have to make introductions\n"
+"like this... Not for an outcast like me."
+msgstr ""
+
+#. …けど、初対面でさかってる場合かしらね？
+msgctxt "0039 | TOUKO FUKAWA"
+msgid "Listen to you two, going on like you're lovers\n"
+"already! And you j-just met!"
+msgstr ""
+
+#. そ、そんなんじゃないって！
+msgctxt "0040 | KOMARU NAEGI"
+msgid "I-It's not like that!"
+msgstr ""
+
+#. けど、確かにその通りかもな。
+#. 喜ぶのは、この街から出た後でだ。
+msgctxt "0041 | YUUTA ASAHINA"
+msgid "Well, come on, I'm sure we'd all be happier\n"
+"on that side of the bridge."
+msgstr ""
+
+#. じゃあ、さっさとあの橋を渡って、
+#. こんな街とはオサラバしようぜ！
+msgctxt "0042 | YUUTA ASAHINA"
+msgid "Now let's hurry up and get out of this town!"
+msgstr ""
+
+#. 腐川さん、わたし達も行こう！
+msgctxt "0043 | KOMARU NAEGI"
+msgid "Toko, we should go too!"
+msgstr ""
+
+#. ………………
+msgctxt "0044 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. …どうしたの？
+msgctxt "0045 | KOMARU NAEGI"
+msgid "What is it?"
+msgstr ""
+
+#. だから…言ってるじゃない。
+#. い、嫌な予感がするって…
+msgctxt "0046 | TOUKO FUKAWA"
+msgid "Like I said... I-I don't like it. I have a\n"
+"very bad feeling about this..."
+msgstr ""
+
+#. …考え過ぎだって。
+#. ほら、急がないと朝日奈君が行っちゃうよ。
+msgctxt "0047 | KOMARU NAEGI"
+msgid "Oh, you're just being paranoid! Come on, if we\n"
+"don't hurry, Yuta will leave us behind!"
+msgstr ""
+
+#. ちょ、ちょっと！
+#. あんた勝手に…ま、待ちなさいよぉ！
+msgctxt "0048 | TOUKO FUKAWA"
+msgid "H-Hey, don't just run off! Hold on!"
+msgstr ""
+
