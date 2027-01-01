@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: draeudg-RU\n"
 "Report-Msgid-Bugs-To: your_email\n"
 "POT-Creation-Date: 10.12.2026\n"
-"PO-Revision-Date: 2027-01-01 18:50\n"
+"PO-Revision-Date: 2027-01-01 19:47\n"
 "Last-Translator: \n"
 "Language-Team: Russian\n"
 "Language: ru\n"
@@ -22,121 +22,131 @@ msgstr ""
 msgctxt "0001 | BYAKUYA TOGAMI"
 msgid "What a surprise... I never expected you to\n"
 "be this good..."
-msgstr ""
+msgstr "Надо же... Никогда не ожидал,\n"
+"что ты окажешься так хороша..."
 
 #. いいか、お前は一生俺の傍にいろ！
 #. 離れる事は許さんぞ、これは命令だ！
 msgctxt "0002 | BYAKUYA TOGAMI"
 msgid "Listen up! Stay by my side, and I'll protect you\n"
 "for the rest of your life! That's an order!"
-msgstr ""
+msgstr "Слушай сюда! Будь рядом, и я буду защищать\n"
+"тебя всю оставшуюся жизнь! Это приказ!"
 
 #. お前は犬で、俺がご主人様だ。
 #. お前に拒否権なんてないんだよ。
 msgctxt "0003 | BYAKUYA TOGAMI"
 msgid "You are the dog, and I am the master! You\n"
 "have no right to decline."
-msgstr ""
+msgstr "Ты — пёс, а я — твой хозяин! У тебя нет права\n"
+"отказываться."
 
 #. スキル『採集家』獲得
 msgctxt "0004 | BYAKUYA TOGAMI"
 msgid "Obtained skill \"Gatherer.\""
-msgstr ""
+msgstr "Получен навык «Собиратель»."
 
 #. モノクマメダル５００枚獲得
 msgctxt "0005 | BYAKUYA TOGAMI"
 msgid "Obtained 500 Monocoins."
-msgstr ""
+msgstr "Получено 500 мономонет."
 
 #. よく頑張ったな…
 #. とりあえず褒めておいてやるよ。
 msgctxt "0006 | BYAKUYA TOGAMI"
 msgid "You did well... I guess you've earned some\n"
 "praise, for now."
-msgstr ""
+msgstr "Ты хорошо справилась... Думаю, ты заслужила\n"
+"немного похвалы."
 
 #. 特別に、これからも俺の側にいる事を、
 #. 許可してやろう…
 msgctxt "0007 | BYAKUYA TOGAMI"
 msgid "From here on... I'll allow you to stay by my side."
-msgstr ""
+msgstr "С этого момента... Я позволю тебе быть рядом со мной."
 
 #. モノクマメダル３００枚獲得
 msgctxt "0008 | BYAKUYA TOGAMI"
 msgid "Obtained 300 Monocoins."
-msgstr ""
+msgstr "Получено 300 мономонет."
 
 #. まぁ、豚の割には良くやった方だが…
 #. それにしても不思議だな。
 msgctxt "0009 | BYAKUYA TOGAMI"
 msgid "Well, you did fine for a pig I guess. But\n"
 "it is a little strange..."
-msgstr ""
+msgstr "Что ж, полагаю, для свиньи ты справилась \n"
+"неплохо. Но это довольно странно."
 
 #. …お前はなぜ生きているんだ？
 #. 自己嫌悪で死にたくならないのか？
 msgctxt "0010 | BYAKUYA TOGAMI"
 msgid "Why haven't you killed yourself yet, pig?\n"
 "Don't you just want to die from embarrassment?"
-msgstr ""
+msgstr "Почему ты ещё не покончила с собой, свинья?\n"
+"Неужели тебе не хочется сгореть со стыда?"
 
 #. モノクマメダル１００枚獲得
 msgctxt "0011 | BYAKUYA TOGAMI"
 msgid "Obtained 100 Monocoins."
-msgstr ""
+msgstr "Получено 100 мономонет."
 
 #. この汚物めが…！
 #. 全身をアルコールで洗って出直してこい…！
 msgctxt "0012 | BYAKUYA TOGAMI"
 msgid "Filth! Take a bath in some bleach before you\n"
 "dare approach me again!"
-msgstr ""
+msgstr "Ничтожество! Сначала отмойся в хлорке,\n"
+"прежде чем сметь ко мне подходить!"
 
 #. モノクマメダル５０枚獲得
 msgctxt "0013 | BYAKUYA TOGAMI"
 msgid "Obtained 50 Monocoins."
-msgstr ""
+msgstr "Получено 50 мономонет."
 
 #. 素晴らしい、想定以上の働きだ。
 msgctxt "0014 | BYAKUYA TOGAMI"
 msgid "Amazing. Far beyond even my expectations..."
-msgstr ""
+msgstr "Поразительно. Это превзошло даже мои ожидания..."
 
 #. よし、決めたぞ。
 #. 俺はお前と共に十神家を復興させる。
 msgctxt "0015 | BYAKUYA TOGAMI"
 msgid "Alright, I've decided. I will restore the\n"
 "glorious Togami family with you."
-msgstr ""
+msgstr "Решено. Я возрожу славный род \n"
+"Тогами вместе с тобой."
 
 #. まずは薬指のサイズを教えろ。
 #. 少しは見られる指にしてやるよ。
 msgctxt "0016 | BYAKUYA TOGAMI"
 msgid "But first, tell me... What is the size of your\n"
 "ring finger? A ring would look good on you..."
-msgstr ""
+msgstr "Но сперва скажи мне размер своего безымянного пальца... \n"
+"Кольцо тебе бы очень пошло..."
 
 #. スキル『注目の肉体』獲得
 msgctxt "0017 | BYAKUYA TOGAMI"
 msgid "Obtained skill \"Star Body.\""
-msgstr ""
+msgstr "Получен навык «Звёздное тело»."
 
 #. モノクマメダル５００枚獲得
 msgctxt "0018 | BYAKUYA TOGAMI"
 msgid "Obtained 500 Monocoins."
-msgstr ""
+msgstr "Получено 500 мономонет."
 
 #. フッ、お前ならこのくらいはできると思っていたぞ。
 #. この俺が認めた女なんだ…当然だろう。
 msgctxt "0019 | BYAKUYA TOGAMI"
 msgid "Hm, I figured you'd be able to do this well.\n"
 "As expected of the woman I...acknowledge."
-msgstr ""
+msgstr "Хм, я не сомневался, что тебе это по силам. \n"
+"Впрочем, меньшего от женщины, которую я... признаю, я и не ждал."
 
 #. モノクマメダル３００枚獲得
 msgctxt "0020 | BYAKUYA TOGAMI"
 msgid "Obtained 300 Monocoins."
-msgstr ""
+msgstr "Получено 300 мономонет."
 
 #. フン…まだまだだな。
 #. お前の俺への想いはそんなものか？
@@ -155,7 +165,7 @@ msgstr ""
 #. モノクマメダル１００枚獲得
 msgctxt "0023 | BYAKUYA TOGAMI"
 msgid "Obtained 100 Monocoins."
-msgstr ""
+msgstr "Получено 100 мономонет."
 
 #. まったく、使えんヤツだ…
 #. ペットボトルのフタの方がまだ使い勝手がある。
@@ -174,7 +184,7 @@ msgstr ""
 #. モノクマメダル５０枚獲得
 msgctxt "0026 | BYAKUYA TOGAMI"
 msgid "Obtained 50 Monocoins."
-msgstr ""
+msgstr "Получено 50 мономонет."
 
 #. さすが…俺が命を預けた女だ。
 #. お前を信じたのは間違いではなかったな。
@@ -203,7 +213,7 @@ msgstr ""
 #. モノクマメダル５００枚獲得
 msgctxt "0031 | BYAKUYA TOGAMI"
 msgid "Obtained 500 Monocoins."
-msgstr ""
+msgstr "Получено 500 мономонет."
 
 #. なかなか良い身のこなしだったぞ…
 #. まるで猫みたいじゃないか。
