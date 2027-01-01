@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:00\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e60_002_002/e60_002_002.po\n"
+"X-Crowdin-File-ID: 2379\n"
+
+#. 試しに…あれを動かしてみれば？
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "Why don't we give moving that a try?"
+msgstr ""
+
+#. わぁ、凄い！　ホログラムだ！
+#. 見て！　凄いよ、腐川さん！
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Wow, amazing! A hologram! Look, Toko!\n"
+"Holograms!"
+msgstr ""
+
+#. はしゃぎ過ぎよ…ガキじゃあるまいし。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Jeez, you're awfully excited... Calm down, woman."
+msgstr ""
+
+#. ビビってないで…あの変な装置を動かしてみなさいよ。
+#. 使えるかどうか確認よ。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Stop cowering and try moving that thing.\n"
+"See if you can use it or not."
+msgstr ""
+
+#. まんまとホログラムに釣られてるわね…
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Looks like they're hooked on that thing."
+msgstr ""
+
+#. 盾のヤツは背中の方から攻撃すればいいのよね…？
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "You gotta attack the shield one from behind."
+msgstr ""
+
