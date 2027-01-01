@@ -1,0 +1,182 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e17_016_000/e17_016_000.po\n"
+"X-Crowdin-File-ID: 2231\n"
+
+#. あんたって<CLT 03>“あの事件”<CLT>が大きくなる頃にはもう、
+#. マンションに拉致られてたのよね？
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "You were abducted around the time <CLT 03>the incident<CLT>\n"
+"was escalating, right?"
+msgstr ""
+
+#. <CLT 03>“あの事件”<CLT>を体験してないって考えていいの？
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "So can I assume that you haven't really\n"
+"experienced <CLT 03>that incident<CLT>?"
+msgstr ""
+
+#. でも、わたしが拉致される前にはもう、
+#. 世界はかなり滅茶苦茶になってたよ。
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Well, by the time I was abducted, the world\n"
+"was already pretty messed up."
+msgstr ""
+
+#. 犯罪の発生率は上がってたし、戦争も始まってたし、
+#. それに、クラスメートが７人も死んじゃって…
+msgctxt "0004 | KOMARU NAEGI"
+msgid "The crime rate was high, the war had started...\n"
+"7 of my classmates had died..."
+msgstr ""
+
+#. …<CLT 03>“絶望”<CLT>に殺されたって事？
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "...Do you mean they were killed by <CLT 03>despair<CLT>?"
+msgstr ""
+
+#. 本当は死んだかどうかもわからないんだけど…
+#. ある日一斉に、７人が行方不明になっちゃったんだ。
+msgctxt "0006 | KOMARU NAEGI"
+msgid "I'm not really sure if they died, but one day,\n"
+"all 7 of them went missing."
+msgstr ""
+
+#. それからしばらくして、
+#. ３５本の指が学校に送りつけられてきて…
+msgctxt "0007 | KOMARU NAEGI"
+msgid "And a little while after...someone mailed a\n"
+"package to the school... 35 fingers were inside."
+msgstr ""
+
+#. ちょ、ちょっと笑えない話ね…
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "Th-That's horrible..."
+msgstr ""
+
+#. 結局その子たちは見つからなくって…
+#. やっぱり、生きてるはずがないよね…
+msgctxt "0009 | KOMARU NAEGI"
+msgid "They never ended up finding them... There's\n"
+"no way they're still alive."
+msgstr ""
+
+#. ………………
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. そんな経験があるからかな…ちょっと不安なんだ。
+#. お父さんとお母さん、ちゃんと無事かなって。
+msgctxt "0011 | KOMARU NAEGI"
+msgid "Because I went through that... I'm worried\n"
+"about my parents..."
+msgstr ""
+
+#. あんたのお兄様だったら、
+#. こう言うんじゃないの？
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "If your brother were here, I'm sure he'd\n"
+"say something like this:"
+msgstr ""
+
+#. 希望を失っちゃダメだ…って。
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "\"Do not lose hope.\""
+msgstr ""
+
+#. 希望…
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Hope..."
+msgstr ""
+
+#. そうだよね！　チェコちゃんもお父さんもお母さんも、
+#. 死んだって決まった訳じゃないもんね！
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Yeah, you're right! It's not like I know for\n"
+"sure Checko or my parents are dead!"
+msgstr ""
+
+#. …チェコちゃん？
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "...Checko?"
+msgstr ""
+
+#. あぁ、その友達だよ。
+#. 千恵子って名前だったから。
+msgctxt "0017 | KOMARU NAEGI"
+msgid "Oh, my friend who disappeared. Her name\n"
+"was Chieko."
+msgstr ""
+
+#. へぇ、やけに馴れ馴れしく呼ぶのね。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "Oh, you had a nickname for her."
+msgstr ""
+
+#. うん、それは、まぁ、友達だからね。
+msgctxt "0019 | KOMARU NAEGI"
+msgid "Yeah, she was a pretty close friend, after all."
+msgstr ""
+
+#. …はーん、友達のチェコちゃんねぇ。
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "...Your friend...Checko..."
+msgstr ""
+
+#. もしかして、嫉妬してるの？
+msgctxt "0021 | KOMARU NAEGI"
+msgid "Are you...jealous?"
+msgstr ""
+
+#. なっ！　ふざけんじゃないわよ！
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "What!? Of course not! Don't even think it!"
+msgstr ""
+
+#. なんであんたみたいなブラコン魂に、
+#. 嫉妬しなきゃいけないのよ！
+msgctxt "0023 | TOUKO FUKAWA"
+msgid "Why would I be jealous of a girl with a\n"
+"big brother complex like you!"
+msgstr ""
+
+#. だからブラコンじゃないってば！
+msgctxt "0024 | KOMARU NAEGI"
+msgid "I told you, I don't have a big brother complex!"
+msgstr ""
+
+#. 実はあたしに隠しているだけで、
+#. <CLT 03>『おにたん、すちー』<CLT>が口癖かもしれないじゃない。
+msgctxt "0025 | TOUKO FUKAWA"
+msgid "I'm sure you're just hiding it from me. Your\n"
+"favorite thing to say is <CLT 03>\"I wuv you big bro.\"<CLT>"
+msgstr ""
+
+#. 食事をぜんぶ口移しで行っている可能性だって、
+#. 捨てきれないわ。
+msgctxt "0026 | TOUKO FUKAWA"
+msgid "I also can't abandon the idea that you\n"
+"two eat all your food by mouth-to-mouth..."
+msgstr ""
+
+#. もうっ、それはブラコンの域を超えちゃってるよ！
+msgctxt "0027 | KOMARU NAEGI"
+msgid "Jeez, that's *way* past a big brother\n"
+"complex at that point!"
+msgstr ""
+
