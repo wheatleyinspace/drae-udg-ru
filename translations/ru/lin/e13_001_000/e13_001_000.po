@@ -1,0 +1,130 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:57\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e13_001_000/e13_001_000.po\n"
+"X-Crowdin-File-ID: 2111\n"
+
+#. こんなヤツまでこの街に…こいつはぶったまげたね。
+msgctxt "0001 | HIROKO HAGAKURE"
+msgid "Well I'll be damned! I never thought this\n"
+"guy would be in town."
+msgstr ""
+
+#. もしかして、知り合いなんですか？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Do you know him?"
+msgstr ""
+
+#. いや、そうじゃなくて…
+#. ほら、ここに書いてあるだろ？
+msgctxt "0003 | HIROKO HAGAKURE"
+msgid "Nah, it's not like that. Look, read this."
+msgstr ""
+
+#. これが本当だとしたら、
+#. こいつの父親は元総理大臣だってさ。
+msgctxt "0004 | HIROKO HAGAKURE"
+msgid "If this is true, this guy's father is the\n"
+"former Prime Minister."
+msgstr ""
+
+#. どうせ…ガキが適当に書いただけでしょ…
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "I bet those brats just made that up..."
+msgstr ""
+
+#. ２人とも覚えてないの？
+#. 現に石丸寅之助って総理大臣がいたでしょ？
+msgctxt "0006 | HIROKO HAGAKURE"
+msgid "You two don't remember? There really was a Prime\n"
+"Minister named Toranosuke Ishimaru."
+msgstr ""
+
+#. 最終学歴が高卒にも関わらず、
+#. 総理大臣まで登りつめた天才だよ。
+msgctxt "0007 | HIROKO HAGAKURE"
+msgid "He was a genius, but didn't do well in school.\n"
+"Despite that, he became the Prime Minister."
+msgstr ""
+
+#. でも、最後には自分の才能に溺れちゃったのか、
+#. 汚職事件を起こして失脚しちゃったんだ。
+msgctxt "0008 | HIROKO HAGAKURE"
+msgid "But in the end...a scandal ruined him. Probably\n"
+"smothered by his own talent."
+msgstr ""
+
+#. <CLT 03>“あいつ”<CLT>がマジメ馬鹿だったのと、
+#. なんだか関係ありそうね…
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "That could be why <CLT 03>he<CLT> was such an\n"
+"uptight idiot..."
+msgstr ""
+
+#. でも、肝心なのは本人の石丸高秋だよ。
+#. こいつの事も少しだけ聞いた事があるよ…
+msgctxt "0010 | HIROKO HAGAKURE"
+msgid "But the problem is Takaaki Ishimaru. I heard\n"
+"about him a little too..."
+msgstr ""
+
+#. 犯罪者の息子が警察官なんて許されるのかって、
+#. 一時期少しだけ騒がれてたから。
+msgctxt "0011 | HIROKO HAGAKURE"
+msgid "There was a big stir about him being a cop,\n"
+"after his dad got caught. Folks wanted him fired."
+msgstr ""
+
+#. その上、ガキのテロに巻き込まれるだなんて…
+#. こいつはどれだけついてないのよ。
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "And now to top it off, he gets caught\n"
+"up in this hunt... How unlucky can one guy be?"
+msgstr ""
+
+#. せめて無事だといいんだけど…
+msgctxt "0013 | KOMARU NAEGI"
+msgid "I hope he's safe, at least..."
+msgstr ""
+
+#. 警察関係者っていうのがシャクだけど
+#. まぁ、そんな事を言ってる場合でもないか。
+msgctxt "0014 | HIROKO HAGAKURE"
+msgid "I feel for him, even if he is 5-O. But that's\n"
+"neither here nor there."
+msgstr ""
+
+#. 場所は塔和科学記念館だね。
+#. オーケー、とっとと助けを向かわせるよ。
+msgctxt "0015 | HIROKO HAGAKURE"
+msgid "Towa Science Memorial, huh? Alright, I'll\n"
+"send rescue guys right away."
+msgstr ""
+
+#. お願いします。
+#. きっと１人ですっごく不安だと思うんです。
+msgctxt "0016 | KOMARU NAEGI"
+msgid "We'll leave it to you. I'm sure he's afraid,\n"
+"being all by himself..."
+msgstr ""
+
+#. 大丈夫、任せときな…文字通りひと肌脱いで、
+#. 大人パワーを炸裂させるからさ。
+msgctxt "0017 | HIROKO HAGAKURE"
+msgid "Leave it to me. I'd give him the shirt off my\n"
+"back if he wanted, and with *my* charm..."
+msgstr ""
+
