@@ -1,0 +1,167 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:56\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e05_092_000/e05_092_000.po\n"
+"X-Crowdin-File-ID: 2029\n"
+
+#. た、立った！　モナカが立ったーーーーッ！
+msgctxt "0001 | KUROKUMA"
+msgid "Huh? She stood up! Monaca is standing!"
+msgstr ""
+
+#. 今の…灰慈が言った方が良かったのに。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Huh... I thought that's Haiji's line..."
+msgstr ""
+
+#. やっぱり…立てるんだね。
+#. キミは足が不自由じゃなかったんだね。
+msgctxt "0003 | KOMARU NAEGI"
+msgid "I knew it... You can stand...\n"
+"Your legs aren't paralyzed..."
+msgstr ""
+
+#. ………………
+msgctxt "0004 | MONACA"
+msgid "..."
+msgstr ""
+
+#. …あれー、ホントだー！
+msgctxt "0005 | MONACA"
+msgid "...Oh!? Would you look at that,\n"
+"you're totally right!"
+msgstr ""
+
+#. 最初からそうだったんでしょ？
+#. ずっと、足が不自由なフリをしてただけなんでしょ？
+msgctxt "0006 | KOMARU NAEGI"
+msgid "And you were like that from the beginning, right?\n"
+"You just pretended to be disabled."
+msgstr ""
+
+#. あー、さてはお姉ちゃん…
+#. モナカの秘密の部屋を見たなー。
+msgctxt "0007 | MONACA"
+msgid "Ah, don't tell me... You saw my\n"
+"secret room, didn't you?"
+msgstr ""
+
+#. やっぱり…あの部屋ってそうだったんだね。
+msgctxt "0008 | KOMARU NAEGI"
+msgid "So that *was* your room..."
+msgstr ""
+
+#. あなたと江ノ島さんが並んだ写真が飾ってあったから、
+#. きっとそうだと思ったけど…
+msgctxt "0009 | KOMARU NAEGI"
+msgid "I saw the photo of you and Junko,\n"
+"so I figured that was your room..."
+msgstr ""
+
+#. だからこそ、変だと思ったんだよ。
+msgctxt "0010 | KOMARU NAEGI"
+msgid "But something didn't add up."
+msgstr ""
+
+#. だって、あの隠し部屋に行くには、
+#. あの長いハシゴを上らないといけないのに…
+msgctxt "0011 | KOMARU NAEGI"
+msgid "To even get to that room, you have to\n"
+"climb up a ladder."
+msgstr ""
+
+#. 足の悪いあなたが、
+#. そんな所に隠し部屋を作る訳ないもんね。
+msgctxt "0012 | KOMARU NAEGI"
+msgid "There's no way you would make a place like\n"
+"that your room if your legs were disabled."
+msgstr ""
+
+#. ふーん、それで気付いたんだね。
+#. 本当はモナカの足が悪くないんじゃないかって。
+msgctxt "0013 | MONACA"
+msgid "I see, so that's how you figured it out..."
+msgstr ""
+
+#. うふふっ、お姉ちゃんってバカっぽい顔の割に、
+#. 頭いいんだねー。
+msgctxt "0014 | MONACA"
+msgid "Ufufu, you might have a stupid-looking face,\n"
+"but you sure are pretty smart."
+msgstr ""
+
+#. でも、なんで…足が悪いフリなんかしてたの？
+msgctxt "0015 | KOMARU NAEGI"
+msgid "But why pretend that you're disabled?"
+msgstr ""
+
+#. だってー、可哀想な子供って最強でしょ？
+msgctxt "0016 | MONACA"
+msgid "Because pitiful children are the\n"
+"most powerful, don't you think?"
+msgstr ""
+
+#. …え？
+msgctxt "0017 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. モナカね…複雑な家庭事情のせいで、
+#. 家の中にもずっと居場所がなかったんだ。
+msgctxt "0018 | MONACA"
+msgid "Monaca's home life was terrible... She didn't\n"
+"feel like she belonged there."
+msgstr ""
+
+#. なのに、パパやお兄ちゃん以上に優秀なもんだから、
+#. ますます疎まれて虐められちゃって…
+msgctxt "0019 | MONACA"
+msgid "But Monaca was more brilliant than her brother\n"
+"or her father, and they hated her for it..."
+msgstr ""
+
+#. それでね、どうすればいいか悩んでた時に、
+#. 思い付いたんだー。
+msgctxt "0020 | MONACA"
+msgid "But then, I thought of a way I could counter\n"
+"their neglect and cruelty..."
+msgstr ""
+
+#. そうだ…可哀想な子供になって、
+#. 同情されればいいんだーって。
+msgctxt "0021 | MONACA"
+msgid "All I had to do was become a pitiful figure...\n"
+"Then, I would have the whole world's sympathy."
+msgstr ""
+
+#. ………………
+msgctxt "0022 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. 車イス生活は不自由だったけど、
+#. お陰でモナカは色んなものを手に入れられたよ。
+msgctxt "0023 | MONACA"
+msgid "The wheelchair was inconvenient, of course, but\n"
+"thanks to the act, I acquired much..."
+msgstr ""
+
+#. モナカを可哀想な仲間だと思って寄ってきた
+#. <CLT 03>“希望の戦士”<CLT>もそうだし…
+msgctxt "0024 | MONACA"
+msgid "I even acquired the <CLT 03>Warriors of Hope<CLT>..."
+msgstr ""
+
