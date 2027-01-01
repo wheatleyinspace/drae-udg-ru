@@ -1,0 +1,93 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 大人の手記１
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Memoirs of Adult 1"
+msgstr ""
+
+#. ○月×日――
+#. シロクマさんが３人の新人を連れて来た。
+#. 嬉しく思うと同時に…怖い。
+#. 　
+#. 地上では何人の大人が殺されただろう。
+#. 助けられなかったのは何人だろう。
+#. 　
+#. どれだけの死体が転がってるんだろう…
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"○/×—\n"
+"Shirokuma brought in 3 new people. I feel happy,\n"
+"but at the same time...scared.\n"
+"\n"
+"I wonder how many adults are killed above\n"
+"ground. How many of them got saved?\n"
+"\n"
+"How many bodies are lying there...?"
+msgstr ""
+
+#. ○月△日――
+#. 新入りの叫び声のせいで、眠れない日々が続く。
+#. 　
+#. 聞くに、友人が子供に殺された光景を毎晩夢に見て、
+#. 自分でも気付かずに叫んでしまうらしい。
+#. 　
+#. その気持ちはわからなくない。
+#. 咎める事はできない。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"○/△— \n"
+"Thanks to the newbie's screaming,\n"
+"sleepless nights continue.\n"
+"\n"
+"From what I can tell, in his dream, his friend\n"
+"gets killed by kids, and he screams out.\n"
+"\n"
+"I can kind of understand how he feels.\n"
+"I can't blame him."
+msgstr ""
+
+#. ○月□日――
+#. ついに、新人が壊れた。
+#. いい大人が、まるで生まれたての赤ん坊のように
+#. なってしまった…
+#. 　
+#. 悪夢に…いや、子供達に負けたのだ。
+#. 　
+#. その光景を見て思い知らされる。
+#. ここに隠れたところで逃げ切れた訳じゃないんだ。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"○/□—\n"
+"The newbie finally broke.\n"
+"Even though he's a grown adult, he ended up\n"
+"acting like a newborn baby...\n"
+"\n"
+"He lost against his nightmares. To the kids.\n"
+"\n"
+"Looking at the scenery forces me to realize\n"
+"that, even though I'm here, I couldn't run."
+msgstr ""
+
+#. 新人が連れて来られる度に私達の絶望は増していく。
+#. 逃げる事も忘れる事もできない…
+msgctxt "0005 | EMPTY SPEAKER"
+msgid ""
+"Every time a newbie is brought in, my despair\n"
+"increases. I can't even run, nor forget..."
+msgstr ""
+
+#. きっと…私達は子供に殺される。
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "The children will kill us all."
+msgstr ""

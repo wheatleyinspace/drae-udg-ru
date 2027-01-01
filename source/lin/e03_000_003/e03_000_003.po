@@ -1,0 +1,105 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. な、何っ！？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Wh-What!?"
+msgstr ""
+
+#. と、閉じ込めるつもりね！
+#. さっさと…ここから出るわよ！
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"They're going to trap us! W-We gotta hurry\n"
+"and get out of here!"
+msgstr ""
+
+#. で、でも…お兄ちゃんとの話がまだ…
+msgctxt "0003 | KOMARU NAEGI"
+msgid "B-But I haven't finished talking to my brother!"
+msgstr ""
+
+#. もう通信できないわよ！
+#. それに…何回話したって一緒よ！
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"We can't get through anymore! And it doesn't\n"
+"matter anyway, no matter how much you talk!"
+msgstr ""
+
+#. 白夜様が捕らわれている限り、
+#. 未来機関はこの街には来られないのっ！
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"As long as Master is in their custody, Future\n"
+"Foundation can not come to this town!"
+msgstr ""
+
+#. だけど…お兄ちゃんなら…
+msgctxt "0006 | KOMARU NAEGI"
+msgid "But...if it's Makoto..."
+msgstr ""
+
+#. な、何っ！？　停電！？
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Wh-What!? Blackout!?"
+msgstr ""
+
+#. ………………
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. ま、まままま、真っ暗ぁっ！
+#. ななな、何が…どうなってんのぉぉぉぉっ！
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"P-P-P-Pitch black! Wh-Wh-Wh-What is going\n"
+"on now!?"
+msgstr ""
+
+#. 腐川さんっ、落ち着いて！
+msgctxt "0010 | KOMARU NAEGI"
+msgid "Toko, calm down! Don't panic!"
+msgstr ""
+
+#. お、落ち着いてるわよ！
+#. むしろ深呼吸のし過ぎで体が風船になって浮くかもね！
+msgctxt "0011 | TOUKO FUKAWA"
+msgid ""
+"I-I am calm! I-I've just been taking too many\n"
+"deep breaths, that's it! Just...lightheaded!"
+msgstr ""
+
+#. …完全にパニックだ！
+msgctxt "0012 | KOMARU NAEGI"
+msgid "...Yeah, she's panicking."
+msgstr ""
+
+#. いいから…早くここから出るわよ！　早くしないと…
+#. あんたの頬っぺたをガムみたいに伸ばすわよっ！
+msgctxt "0013 | TOUKO FUKAWA"
+msgid ""
+"It's fine! We just gotta get out of here! Hurry\n"
+"or I'll stretch your cheeks out like rubber!"
+msgstr ""
+
+#. ………………
+msgctxt "0014 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. わ、わかったよ…
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Got it..."
+msgstr ""

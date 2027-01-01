@@ -1,0 +1,49 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 霊能探偵ネコピと竜宮の使い
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Spiritual Detective Nekopi"
+msgstr ""
+
+#. 『霊能探偵ネコピと竜宮の使い』
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"\"Spiritual Detective Nekopi and\n"
+"the Ghost of the Dragon Palace\""
+msgstr ""
+
+#. 見えざるものが見える女子高生・ネコピの元に、
+#. 怪しげな依頼が舞い込む。
+#. 『ご主人様に魚の幽霊が見えないようにして下さい』
+#. 街では４階建てのビルばかりを狙った
+#. 連続爆破事件が起こっていて…
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"Nekopi, a high school girl who can see things that\n"
+"cannot be seen by others, receives a strange\n"
+"request. \"Please make it so that Master can no\n"
+"longer see the ghosts of fish...\"\n"
+"Meanwhile, in the city, a fugitive serial bomber\n"
+"keeps targeting the 4th floor of buildings..."
+msgstr ""
+
+#. 夜野トバリ君との恋愛も急展開！
+#. あの世とこの世を繋ぐ、戸惑いシリーズ第４巻！
+#. 終わりの始まりへの道が、今開かれる！
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"And then there's the romance of Tobari Yano!\n"
+"The 4th volume of the Hesitation series that\n"
+"connects this world and the world to come!"
+msgstr ""

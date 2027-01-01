@@ -1,0 +1,67 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ２月２９日
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Feb-29"
+msgstr ""
+
+#. Ｏ型
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Blood Type O"
+msgstr ""
+
+#. １３０ｃｍ
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "4'3\""
+msgstr ""
+
+#. ３０ｋｇ
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "66 lbs"
+msgstr ""
+
+#. ５４ｃｍ
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "21\""
+msgstr ""
+
+#. 嫌ってくれる人
+#. ドラム型洗濯機
+msgctxt "0006 | EMPTY SPEAKER"
+msgid ""
+"Being hated\n"
+"Washing machines"
+msgstr ""
+
+#. 嫌ってくれない人
+#. 自分
+msgctxt "0007 | EMPTY SPEAKER"
+msgid ""
+"Being liked\n"
+"Himself"
+msgstr ""
+
+#. 希望の戦士で僧侶を担当している。図工
+#. にまつわる事ならなんでもござれの“超
+#. 小学生級の図工の時間”。自他ともに認
+#. める嫌われ者で、嫌われると安心する嫌
+#. われ星人。
+msgctxt "0008 | EMPTY SPEAKER"
+msgid ""
+"Priest of the Warriors of Hope. The\n"
+"\"Li'l Ultimate Art\" who can handle\n"
+"any arts and crafts. Acknowledges\n"
+"and encourages being greatly disliked\n"
+"by his friends and himself."
+msgstr ""

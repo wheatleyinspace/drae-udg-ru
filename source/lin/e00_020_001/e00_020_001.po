@@ -1,0 +1,362 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. じゃあ…これで準備完了だね。
+msgctxt "0001 | JATARO KEMURI"
+msgid "Okay then... Now we're ready."
+msgstr ""
+
+#. よっしゃー！　さっそく一狩りいこうぜー！
+msgctxt "0002 | MASARU DAIMON"
+msgid "Alright! Let's go hunting!"
+msgstr ""
+
+#. ちょ、ちょっと待ってよ…！
+#. これ…嘘だよね？
+msgctxt "0003 | KOMARU NAEGI"
+msgid ""
+"W-Wait! Wait, hold on! This is a prank, isn't it?\n"
+"You're just kidding around!"
+msgstr ""
+
+#. ここまでしておいて嘘な訳がないだろう。
+#. オトナなら、もっと賢い事言えよな…
+msgctxt "0004 | NAGISA SHINGETSU"
+msgid ""
+"You've seen what we've accomplished so far. This\n"
+"is no joke. For an adult, you sure are dense..."
+msgstr ""
+
+#. や、やめた方がいいって…
+#. わたしなんかじゃ、ゲームにならないよ。
+msgctxt "0005 | KOMARU NAEGI"
+msgid ""
+"N-No, you don't understand! I... I'd be no\n"
+"good at this game!"
+msgstr ""
+
+#. あんな街にほっぽり出されたら、
+#. きっと…すぐに死んじゃうし…
+msgctxt "0006 | KOMARU NAEGI"
+msgid ""
+"If you throw me into that town, I'd just\n"
+"get killed immediately! That's no fun, right?"
+msgstr ""
+
+#. あら、ご謙遜を…お姉さんは簡単には死にませんよ。
+#. さっきのテストだって、合格だったじゃないですか。
+msgctxt "0007 | KOTOKO UTSUGI"
+msgid ""
+"Oooh, so modest! But we know you don't die\n"
+"easy! You passed that test earlier!"
+msgstr ""
+
+#. そ、それはこの銃があったから…
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Th-That was only because I had this gun..."
+msgstr ""
+
+#. いやー、それにしても、
+#. さっきのテストは見事だったね！
+msgctxt "0009 | SERVANT"
+msgid "Anyway, that test was splendid!"
+msgstr ""
+
+#. モノクマの襲撃を見事にかわして、
+#. ここまで辿り着いちゃうなんて凄いよねー。
+msgctxt "0010 | SERVANT"
+msgid ""
+"It was amazing how you were able to evade those\n"
+"Monokumas and make it this far."
+msgstr ""
+
+#. さっきの…ボクのアドバイスのお陰かな？
+msgctxt "0011 | SERVANT"
+msgid ""
+"I guess it's all thanks to my advice\n"
+"from earlier, hm?"
+msgstr ""
+
+#. さっきの…アドバイス？
+msgctxt "0012 | KOMARU NAEGI"
+msgid "Advice...from earlier?"
+msgstr ""
+
+#. ただし<CLT 03>“みんな”<CLT>と会っても、
+#. 銃を返して貰った事はくれぐれも内緒にしておいてね。
+msgctxt "0013 | SERVANT"
+msgid ""
+"However, even after you meet <CLT 03>everyone<CLT>, be sure\n"
+"to keep that gun of yours a secret."
+msgstr ""
+
+#. 死にたくなかったら…さ。
+msgctxt "0014 | SERVANT"
+msgid "If you don't want to die, that is."
+msgstr ""
+
+#. あ…！
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Ah!"
+msgstr ""
+
+#. やいやい！　召使いのクセに、
+#. リーダーの許可なく喋ってんじゃねーゾ！
+msgctxt "0016 | MASARU DAIMON"
+msgid ""
+"Hey! No talking without the leader's permission!\n"
+"You're just a servant!"
+msgstr ""
+
+#. 次また勝手に喋ったら、
+#. 接着剤で、唇くっ付けちまうかんなー！
+msgctxt "0017 | MASARU DAIMON"
+msgid ""
+"Next time you talk without getting the okay from\n"
+"me, I'm gluing your mouth shut!"
+msgstr ""
+
+#. あはは、それは怖いなぁ。
+msgctxt "0018 | SERVANT"
+msgid "Ahaha, that is quite a scary thought."
+msgstr ""
+
+#. …んじゃ、とっとと始めちまうか！
+msgctxt "0019 | MASARU DAIMON"
+msgid "Well? Let's get on with it!"
+msgstr ""
+
+#. ど、どうして…なの…？
+msgctxt "0020 | KOMARU NAEGI"
+msgid "Wh-Why...?"
+msgstr ""
+
+#. …んー？
+msgctxt "0021 | MASARU DAIMON"
+msgid "...What?"
+msgstr ""
+
+#. どうして…こんな酷い事するの…？
+#. わたし…何も悪い事してないのに…
+msgctxt "0022 | KOMARU NAEGI"
+msgid ""
+"Why are you doing something so cruel? I\n"
+"didn't even do anything bad..."
+msgstr ""
+
+#. あははははははははははははははははははっ！
+msgctxt "0023 | WARRIOS OF HOPE"
+msgid "Ahahahahahaha!"
+msgstr ""
+
+#. あー、もーう！　お姉さん、面白過ぎですってー！
+#. はーん、笑い過ぎてほっぺが痛いでーす。
+msgctxt "0024 | KOTOKO UTSUGI"
+msgid ""
+"Oh geez, you're too funny! Ahaha, I'm laughing\n"
+"so hard my cheeks hurt!"
+msgstr ""
+
+#. ゲームは楽しいからやるに決まってんだろー！
+#. そんなの、当たり前じゃんかー！
+msgctxt "0025 | MASARU DAIMON"
+msgid "We play the games cuz they're fun, duh!"
+msgstr ""
+
+#. そ、そんな…理由で…？
+msgctxt "0026 | KOMARU NAEGI"
+msgid "Th-That's the only reason!?"
+msgstr ""
+
+#. あのね、お姉ちゃんの常識や経験を基準にして考えても
+#. 意味ないんだよー。
+msgctxt "0027 | MONACA"
+msgid ""
+"You're only surprised because you aren't used\n"
+"to this way of doing things."
+msgstr ""
+
+#. モナカ達は、そうなんだから仕方ないの。
+#. 楽しいからこれをやるの。
+msgctxt "0028 | MONACA"
+msgid ""
+"This is just what we like. We do it because\n"
+"it's fun."
+msgstr ""
+
+#. 本当に、ただそれだけなのじゃー！
+msgctxt "0029 | MONACA"
+msgid "And that truly is the only reason!"
+msgstr ""
+
+#. 物事に理由を求めるのはオトナのする事だ。
+#. 僕らコドモは、もっと純粋でいいんだよ。
+msgctxt "0030 | NAGISA SHINGETSU"
+msgid ""
+"Searching for meaning in the meaningless is for\n"
+"adults. Children are untainted by such futility."
+msgstr ""
+
+#. とは言え…本音を言うと、
+#. 僕はこんな遊びには反対なんだけどな。
+msgctxt "0031 | NAGISA SHINGETSU"
+msgid ""
+"But, to tell you the truth... I would rather\n"
+"not play this game."
+msgstr ""
+
+#. まだ楽園設立の為にやらなきゃならない事が
+#. 山積みなんだし…
+msgctxt "0032 | NAGISA SHINGETSU"
+msgid ""
+"There is still much work to be done to build our\n"
+"paradise, yet here we are, playing games..."
+msgstr ""
+
+#. だったら…やめない？
+msgctxt "0033 | KOMARU NAEGI"
+msgid "Then why? Why don't you stop?"
+msgstr ""
+
+#. そうはいかない…これはモナカちゃん提案のゲームだ。
+#. モナカちゃんがやりたいって言っているんだ。
+msgctxt "0034 | NAGISA SHINGETSU"
+msgid ""
+"We cannot do that. This is Monaca's game. She\n"
+"said she wants it done, so it will be done."
+msgstr ""
+
+#. モナカちゃんは、このチームのお姫様だからね。
+#. お姫様のお願いはみんなで叶えてあげないと。
+msgctxt "0035 | JATARO KEMURI"
+msgid ""
+"Monaca is the princess! Everyone on our team\n"
+"tries to grant the princess's wish..."
+msgstr ""
+
+#. モナカちゃんが好きな物は、
+#. 私もぜーんぶ大好きなんでーす！
+msgctxt "0036 | KOTOKO UTSUGI"
+msgid "And I looove what Monaca loves!"
+msgstr ""
+
+#. …そういう事だ。
+msgctxt "0037 | NAGISA SHINGETSU"
+msgid "So that's basically the situation."
+msgstr ""
+
+#. ありがとうね、新月くん。
+#. 本当は反対なのに…モナカの為に色々準備してくれて。
+msgctxt "0038 | MONACA"
+msgid ""
+"Thank you, Nagisa. Even though you're so busy,\n"
+"you did all this work for the sake of my game..."
+msgstr ""
+
+#. よーし、お礼に後で美味しいクッキーを
+#. 焼いてあげちゃうぞー。
+msgctxt "0039 | MONACA"
+msgid ""
+"I'll have to bake you some delicious cookies\n"
+"later as thanks!"
+msgstr ""
+
+#. …う、うん。ありがと。
+msgctxt "0040 | NAGISA SHINGETSU"
+msgid "...Y-Yeah. Thank you."
+msgstr ""
+
+#. あー、新月くんばっかりズルいー！
+#. 私もモナカちゃんのクッキー食べたいですー！
+msgctxt "0041 | KOTOKO UTSUGI"
+msgid ""
+"Awww! That's sooo not fair! I wanna eat\n"
+"Monaca's cookies too!"
+msgstr ""
+
+#. モナカちゃん、オレっちには！？
+#. リーダーのオレっちにもー！
+msgctxt "0042 | MASARU DAIMON"
+msgid "Hey, Monaca! What about me? The leader!"
+msgstr ""
+
+#. な、なんで…あなた達そんな風に笑ってられるの？
+#. 絶対におかしいって…普通じゃないよ…
+msgctxt "0043 | KOMARU NAEGI"
+msgid ""
+"Why? How can you kids just keep smiling like\n"
+"that? You're...you're not normal..."
+msgstr ""
+
+#. うーん、オトナから見たらそうかもしれないね。
+#. でもね…
+msgctxt "0044 | MONACA"
+msgid "Hm, of course an *adult* sees us as abnormal."
+msgstr ""
+
+#. でもでもー、でーもー！
+#. オトナのー、言い分とかー、どーでもーいいのー！
+msgctxt "0045 | MONACA"
+msgid "But! Who! Cares! What! Adults! Say!"
+msgstr ""
+
+#. それにね…苗木こまるさん。
+msgctxt "0046 | MONACA"
+msgid "Also, Komaru Naegi..."
+msgstr ""
+
+#. 今のあなたに、何かを選ぶ事なんてできないんだよ。
+#. あなたは、自分の進路なんて選べないの。
+msgctxt "0047 | MONACA"
+msgid ""
+"In your current situation, you don't have the\n"
+"right to say a thing. You cannot choose your path."
+msgstr ""
+
+#. だって…あなたがいる場所は道じゃないもん。
+msgctxt "0048 | MONACA"
+msgid ""
+"Because this place you're in? It isn't a path\n"
+"at all."
+msgstr ""
+
+#. …え？
+msgctxt "0049 | KOMARU NAEGI"
+msgid "...What?"
+msgstr ""
+
+#. あなたはとっくに奈落に落ちているんだよ。
+#. 足元にポッカリ開いた暗い穴に気付かなかった？
+msgctxt "0050 | MONACA"
+msgid ""
+"You are not on a path, you are falling into an\n"
+"abyss. A darkness gaping open beneath your feet."
+msgstr ""
+
+#. あなたはただ落ちていくだけ…
+#. ほら、自分が落ちる重力を感じるでしょう？
+msgctxt "0051 | MONACA"
+msgid ""
+"You are just going to fall and fall...\n"
+"Can't you feel the pull of gravity?"
+msgstr ""
+
+#. ど、どういう事…？
+msgctxt "0052 | KOMARU NAEGI"
+msgid "Wh-What do you mean?"
+msgstr ""
+
+#. つまり、こういう事だーい！
+msgctxt "0053 | MASARU DAIMON"
+msgid "She means *this*!"
+msgstr ""

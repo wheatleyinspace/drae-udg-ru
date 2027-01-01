@@ -1,0 +1,43 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 殺さない権利
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "The Right Not to Kill"
+msgstr ""
+
+#. 『殺さない権利』
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "\"The Right Not to Kill\""
+msgstr ""
+
+#. 夏も終わりにさしかかった８月、ある日の早朝――
+#. 定年退職前の駅員・タドの心臓が、
+#. １発の銃弾に撃ち抜かれた。
+#. それと時期を同じくして運命の恋に落ちた鉄道オタク・
+#. 田所修一は、タド殺しの謎に挑むことになるのだが…
+#. 本川越シリーズ第３弾！
+#. 　
+#. ――殺さない権利があるのは、
+#. 　　　　殺されない覚悟があるヤツだけだ。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"One early morning in August, station staff Tado,\n"
+"who's almost made it to retirement age, is shot\n"
+"through the heart. Around the same time, Shuichi\n"
+"Tadokoro, a train nerd, falls in love. He must\n"
+"solve the mystery of the Tado killing...\n"
+"The 3rd entry of the Honkawagoe Series!\n"
+"Only those with the right not to kill have the\n"
+"will to not be killed."
+msgstr ""

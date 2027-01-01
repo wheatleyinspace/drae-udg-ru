@@ -1,0 +1,62 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. …どうしたの？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "...What's wrong?"
+msgstr ""
+
+#. なんか…妙だと思わない？
+#. やっぱり、キナ臭いわ。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"Don't you think this is strange? It's just\n"
+"like I thought, this place is fishy..."
+msgstr ""
+
+#. ここを警備してるモノクマもそうだし…
+#. この工場で作られている<CLT 03>“何か”<CLT>も…
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"Monokumas guarding the place, <CLT 03>what<CLT> they're\n"
+"making at this factory..."
+msgstr ""
+
+#. おい、どうした？
+#. 基地にいるオトナ達が待ってるんだ。
+msgctxt "0004 | HAIJI TOUWA"
+msgid ""
+"Hey, what's the deal? The adults are all\n"
+"waiting for us back at base."
+msgstr ""
+
+#. さっさと<CLT 03>“奥の手”<CLT>を手に入れて…
+#. あいつらに希望を見せてやろうぜ。
+msgctxt "0005 | HAIJI TOUWA"
+msgid ""
+"Let's hurry up and get the <CLT 03>trump card<CLT>.\n"
+"I can finally show them hope..."
+msgstr ""
+
+#. 腐川さん…どうする？
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Toko... What do you think?"
+msgstr ""
+
+#. ここまで来たら…もう行くしかないわね。
+#. とにかく…あいつの言う<CLT 03>“希望”<CLT>を見届けるわよ。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid ""
+"We've come this far, there's no choice but\n"
+"to go for it. I'll be the judge of this <CLT 03>\"hope.\"<CLT>"
+msgstr ""

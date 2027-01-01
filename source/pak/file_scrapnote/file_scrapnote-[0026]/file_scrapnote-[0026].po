@@ -1,0 +1,68 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 最愛の息子
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "My Beloved Son"
+msgstr ""
+
+#. 学校へ送り出したはずの息子が、
+#. 訳のわからない被りモノをして昼過ぎに帰ってきた。
+#. なにかの冗談かと思った。
+#. どういうつもりか問いただして、
+#. 再び学校へと送りだそうとすると…
+#. 息子の背後からモノクマが襲いかかってきた。
+#. 私は間一髪のところでそれを避けて、
+#. じたばたと暴れる息子を抱えてここに隠れた。
+#. ここに来るまでの間に、いくつかの事がわかった。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"I sent my son off to school this morning, and\n"
+"he came home this afternoon wearing some kind\n"
+"of helmet I couldn't figure out. I thought it\n"
+"was some kind of joke. When I asked him about\n"
+"it, a Monokuma showed up out of nowhere and\n"
+"attacked me. I dodged the attack by a hair,\n"
+"picked up my son, and brought him here to hide.\n"
+"On the way, I discovered several things."
+msgstr ""
+
+#. うちの息子だけじゃなかった。
+#. 街中の子供が訳のわからない被り物をして、
+#. モノクマを操って大人を殺して回っている。
+#. まるで息子は人間が変わってしまったようだ。
+#. 不気味に笑うばかりで、まともな言葉を話さない。
+#. 私を親だと認識しているかどうかも怪しい。
+#. 私を殺そうと企んでいるようにすら感じられる。
+#. 数年前に１度だけ、
+#. 息子に手を挙げてしまった事が頭をよぎる。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"It's not just my son. The children throughout\n"
+"the town are all wearing them, and they're\n"
+"killing the adults with Monokumas. It's as if\n"
+"my son changed into a completely different\n"
+"person. He just gives me a creepy laugh. I'm\n"
+"not even sure he recognizes me. I can tell he's\n"
+"planning to kill me.\n"
+"I remember the time I struck my son. Just once."
+msgstr ""
+
+#. しかし…私は息子を愛している。
+#. 息子にもその想いは伝わっているはずだ。
+#. 私を殺そうとしているだなんてありえない。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"But I love my son. I'm sure my son knows it.\n"
+"There's no way he would kill his own mother."
+msgstr ""

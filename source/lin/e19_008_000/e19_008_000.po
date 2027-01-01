@@ -1,0 +1,155 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. なんだろうこれ…
+#. <CLT 03>『殺すリスト』<CLT>って最悪な響きだけど…
+msgctxt "0001 | KOMARU NAEGI"
+msgid ""
+"What is this? <CLT 03>\"Hit List\"<CLT>...? That doesn't\n"
+"sound good."
+msgstr ""
+
+#. これは…
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "This is..."
+msgstr ""
+
+#. な、何かわかったの？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "D-Did you remember something?"
+msgstr ""
+
+#. これはガキ共の作ったモノでしょうね。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Yeah, it's probably something the brats made."
+msgstr ""
+
+#. あんたや水泳馬鹿みたいなターゲットを、
+#. 効率よく狩り殺す為のリストよ。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"A list made so that they can efficiently hunt\n"
+"and kill targets like you and that idiot swimmer."
+msgstr ""
+
+#. そ、そんな…！
+msgctxt "0006 | KOMARU NAEGI"
+msgid "B-But that's..."
+msgstr ""
+
+#. だってほら、見なさいよここ、
+#. <CLT 03>『生息予想地』<CLT>って書いてあるじゃない。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid ""
+"Take a look at this part. It says\n"
+"<CLT 03>\"Hunting Grounds\"<CLT>."
+msgstr ""
+
+#. あんたらを探してる人間なんて、
+#. 未来機関とガキ共の２つに１つ。
+msgctxt "0008 | TOUKO FUKAWA"
+msgid ""
+"There are only two groups looking for you.\n"
+"Future Foundation...and those damn brats."
+msgstr ""
+
+#. それに<CLT 03>『殺すリスト』<CLT>なんて馬鹿げた名前…
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "And with this stupid title, <CLT 03>Hit List<CLT>..."
+msgstr ""
+
+#. これはターゲットを効率よく狩る為に、
+#. ガキ共の作った物で間違いないわ。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "It's got to be those brats. They made this."
+msgstr ""
+
+#. でも…なんでそんな物が…
+msgctxt "0011 | KOMARU NAEGI"
+msgid "But why...? Why would something like this...?"
+msgstr ""
+
+#. 大人に配っているとも思えないし、
+#. ガキが落としたと考えるのが妥当でしょうね。
+msgctxt "0012 | TOUKO FUKAWA"
+msgid ""
+"Well I doubt they're passing this list around to\n"
+"the adults, so some brat must have dropped it."
+msgstr ""
+
+#. やっぱり…監禁されていたのは全員…
+msgctxt "0013 | TOUKO FUKAWA"
+msgid ""
+"Just as I thought, the ones who were\n"
+"imprisoned were all..."
+msgstr ""
+
+#. うん？　何かわかったの？
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Hm? Do you know something?"
+msgstr ""
+
+#. わ、わからなくはないけど、説明すると長くなるわ。
+#. 時期を見計らって教えるわよ。
+msgctxt "0015 | TOUKO FUKAWA"
+msgid ""
+"I-I kind of understand it, but it will take a\n"
+"while to explain. I'll let you know soon..."
+msgstr ""
+
+#. 気になるけど…長話をしてる場合じゃないもんね。
+msgctxt "0016 | KOMARU NAEGI"
+msgid "...Okay, if you say so..."
+msgstr ""
+
+#. じ、自分のいる場所がバレてるかもって、
+#. 早くこの人に教えてあげなきゃ。
+msgctxt "0017 | KOMARU NAEGI"
+msgid ""
+"If that's the case, we have to hurry and tell\n"
+"this person! The children know where they are!"
+msgstr ""
+
+#. いや、今は自分の命の方が大切でしょ。
+#. 良心が痛むのはわかるけど、状況も状況だわ。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid ""
+"Your life is more important than that right now.\n"
+"I understand how you feel, but we have to go on."
+msgstr ""
+
+#. 会う機会があったら教える。
+#. そのくらいのスタンスでいるべきよ。
+msgctxt "0019 | TOUKO FUKAWA"
+msgid ""
+"If we run into them, we'll let them know then.\n"
+"That's how we have to handle this for now."
+msgstr ""
+
+#. でも…いいのかな…
+msgctxt "0020 | KOMARU NAEGI"
+msgid "I-Is that really okay...?"
+msgstr ""
+
+#. <CLT 03>“いい”<CLT><CLT 03>“悪い”<CLT>じゃないわ…しょうがないのよ。
+msgctxt "0021 | TOUKO FUKAWA"
+msgid ""
+"Don't think of it in terms of <CLT 03>\"good\"<CLT> or\n"
+"<CLT 03>\"bad\"<CLT>... It is what it is..."
+msgstr ""
+
+#. そ、そっか…
+#. しょうがない…よね…
+msgctxt "0022 | KOMARU NAEGI"
+msgid "I-I see... It is what it is..."
+msgstr ""

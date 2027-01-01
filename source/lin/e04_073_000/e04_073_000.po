@@ -1,0 +1,232 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ………………
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. 秘密基地に行くには…
+#. どこか、下水道に入れる場所を探さないとね。
+msgctxt "0002 | KOMARU NAEGI"
+msgid ""
+"To find the base, we have to find somewhere\n"
+"we can get into the sewer."
+msgstr ""
+
+#. ねぇ、こまる…
+#. その前に、ちょっと確認しておきたいんだけど…
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"Hey, Komaru... Before we do that, there's\n"
+"something I want to know..."
+msgstr ""
+
+#. …ん？　確認って？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Hm? What about?"
+msgstr ""
+
+#. え、えっと…あんた…
+#. あたしの事…と、友達って言ったわよね？
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "U-Um...you said...I'm...your friend?"
+msgstr ""
+
+#. 言ったけど…急にどうしたの？
+msgctxt "0006 | KOMARU NAEGI"
+msgid "I did say that. Why do you ask?"
+msgstr ""
+
+#. で、でもね…色々考えたんだけど…
+#. やっぱり、あたしにとっての１番は…白夜様なの。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid ""
+"B-But, I've been thinking it over, and I have to\n"
+"tell you, my number one is still Master."
+msgstr ""
+
+#. あ、うん…？
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Um...okay?"
+msgstr ""
+
+#. そ、そういうのって…マズイわよね…
+#. 他に…大事な人がいるのに…
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"But something like that... That's no good, right?\n"
+"Thinking you're...not as important as someone?"
+msgstr ""
+
+#. あのさ、腐川さん…友達って知ってる？
+msgctxt "0010 | KOMARU NAEGI"
+msgid "Toko... Do you know what friends are?"
+msgstr ""
+
+#. バ、バカにするんじゃないわよぉ！
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "D-Don't patronize me!"
+msgstr ""
+
+#. 毎晩、メールとか電話で恋愛相談して、
+#. 休日には甘い物を食べに行って…
+msgctxt "0012 | TOUKO FUKAWA"
+msgid ""
+"It's a relationship where people talk about love,\n"
+"and go eat sweets together on weekends..."
+msgstr ""
+
+#. どちらかに恋人ができたら疎遠になって…
+#. まぁしょうがないかって大目に見る関係でしょ！？
+msgctxt "0013 | TOUKO FUKAWA"
+msgid ""
+"Become estranged when one of them gets a lover...\n"
+"Then, they learn to move past it, and have a--"
+msgstr ""
+
+#. ま、間違ってない気もするけど…
+#. 友達っていうのは…もっとこう…
+msgctxt "0014 | KOMARU NAEGI"
+msgid ""
+"W-Well, that's kinda right, but... Friends are\n"
+"more like..."
+msgstr ""
+
+#. な、何よっ…？
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Wh-What?"
+msgstr ""
+
+#. うーん…やっぱ、わかんないや。
+msgctxt "0016 | KOMARU NAEGI"
+msgid "...Never mind. I dunno."
+msgstr ""
+
+#. 何よ、それ…！
+#. 今のあたしの期待を返してよっ！
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "What the hell!? Talk to me, here!"
+msgstr ""
+
+#. まぁ、そんなに意識しなくていいんじゃないかな？
+#. 今まで通りで問題ないよ。
+msgctxt "0018 | KOMARU NAEGI"
+msgid ""
+"Well, I don't think you have to really define\n"
+"it right now...just act like you normally do."
+msgstr ""
+
+#. で、でも…今まで通りってだけだと…
+#. なんか…実感湧かないって言うか…
+msgctxt "0019 | TOUKO FUKAWA"
+msgid ""
+"B-But...that's just... It's hard for me to\n"
+"accept it. I-It doesn't...feel real."
+msgstr ""
+
+#. め、面倒臭い？
+#. 今のあたしって…面倒臭い女？
+msgctxt "0020 | TOUKO FUKAWA"
+msgid ""
+"A-Am I annoying, Komaru? The way I am now...\n"
+"Don't I annoy you? I-I couldn't be friends..."
+msgstr ""
+
+#. だったら…冬子ちゃんって呼んでもいい？
+msgctxt "0021 | KOMARU NAEGI"
+msgid ""
+"Well, how about this...? Can I\n"
+"call you \"Toki\"?"
+msgstr ""
+
+#. …誰、そいつ？
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "...Who the hell is that?"
+msgstr ""
+
+#. 自分の下の名前でしょ！？
+msgctxt "0023 | KOMARU NAEGI"
+msgid "It'll be your nickname!"
+msgstr ""
+
+#. あぁ、失念してたわ…命名された時以来、
+#. 下の名前で呼ばれた事なかったから…
+msgctxt "0024 | TOUKO FUKAWA"
+msgid ""
+"Oh... I... I've never been called by\n"
+"a nickname before... Well, other than insults..."
+msgstr ""
+
+#. …物心つく以前の話だね。
+msgctxt "0025 | KOMARU NAEGI"
+msgid "Never? Not even as a kid?"
+msgstr ""
+
+#. まぁ…とりあえず、改めてよろしくね！
+#. 冬子ちゃん！
+msgctxt "0026 | KOMARU NAEGI"
+msgid "Well...I hope we get along together, Toki!"
+msgstr ""
+
+#. …うぅうぅうぅっ！！
+msgctxt "0027 | TOUKO FUKAWA"
+msgid "...Ugh."
+msgstr ""
+
+#. どうしたの？　冬子ちゃん？
+msgctxt "0028 | KOMARU NAEGI"
+msgid "What happened, Toki? Are you okay, Toki?"
+msgstr ""
+
+#. だ、大丈夫よ…あたしは耐える！
+#. 友達になる為の…儀式だもの！
+msgctxt "0029 | TOUKO FUKAWA"
+msgid ""
+"Gah...i-it's fine... I will withstand it! I will\n"
+"go through this horrible friendship ritual!"
+msgstr ""
+
+#. さぁ、もう一度呼んでみなさい！
+#. あたしは逃げないわよ…！
+msgctxt "0030 | TOUKO FUKAWA"
+msgid ""
+"Now, say it again! Say it one more time!\n"
+"I will not retreat!"
+msgstr ""
+
+#. …冬子ちゃん。
+msgctxt "0031 | KOMARU NAEGI"
+msgid "...Toki."
+msgstr ""
+
+#. うぐっ…うぐぅぅぅぅぅぅ…っ！
+#. ま、まだまだぁーーーっ！！
+msgctxt "0032 | TOUKO FUKAWA"
+msgid "Ugh! N-No! No, it's... It's too much!"
+msgstr ""
+
+#. やっぱり…今まで通り<CLT 03>『腐川さん』<CLT>にしておくよ。
+#. 急に意識して変えるのも変だし…
+msgctxt "0033 | KOMARU NAEGI"
+msgid ""
+"...Never mind. I'm just gonna call\n"
+"you <CLT 03>\"Toko\"<CLT> again."
+msgstr ""
+
+#. そ、そうね…いきなり刺激が強過ぎたわ。
+msgctxt "0034 | TOUKO FUKAWA"
+msgid ""
+"Y-Yes, thank you. The friendship was far\n"
+"too intense..."
+msgstr ""

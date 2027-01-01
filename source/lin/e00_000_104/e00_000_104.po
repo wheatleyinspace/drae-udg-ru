@@ -1,0 +1,1896 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>It's time for a tutorial!<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｌ２ボタン<CLT><CLT 06>を押すと、ハッキング銃を構えます。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you press the<CLT> <CLT 03>L2 button<CLT><CLT 06>, you ready<CLT>\n"
+"<CLT 06>the Hacking Gun.<CLT>"
+msgstr ""
+
+#. <CLT 03>ＬＴボタン<CLT><CLT 06>を押すと、ハッキング銃を構えます。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you press the<CLT> <CLT 03>LT button<CLT><CLT 06>, you ready<CLT>\n"
+"<CLT 06>the Hacking Gun.<CLT>"
+msgstr ""
+
+#. <CLT 03>マウス右ボタン<CLT><CLT 06>を押すと、ハッキング銃を構えます。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you press the<CLT> <CLT 03>Right mouse button<CLT><CLT 06>, you ready<CLT>\n"
+"<CLT 06>the Hacking Gun.<CLT>"
+msgstr ""
+
+#. <CLT 03>右スティック<CLT><CLT 06>を動かすことで、<CLT>
+#. <CLT 06>照準を合わせる事ができます。<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "<CLT 06>The<CLT> <CLT 03>right stick<CLT> <CLT 06>focuses the reticle.<CLT>"
+msgstr ""
+
+#. <CLT 03>右スティック<CLT><CLT 06>を動かすことで、<CLT>
+#. <CLT 06>照準を合わせる事ができます。<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "<CLT 06>The<CLT> <CLT 03>right stick<CLT> <CLT 06>focuses the reticle.<CLT>"
+msgstr ""
+
+#. <CLT 03>マウス<CLT><CLT 06>を動かすことで、<CLT>
+#. <CLT 06>照準を合わせる事ができます。<CLT>
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "<CLT 06>The<CLT> <CLT 03>Mouse<CLT> <CLT 06>focuses the reticle.<CLT>"
+msgstr ""
+
+#. <CLT 06>構えた状態で<CLT><CLT 03>Ｒ２ボタン<CLT><CLT 06>を押すと、<CLT>
+#. <CLT 06>コトダマを発射します。<CLT>
+msgctxt "0008 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you press the<CLT> <CLT 03>R2 button<CLT> <CLT 06>with the gun<CLT>\n"
+"<CLT 06>out, you fire the Truth Bullet.<CLT>"
+msgstr ""
+
+#. <CLT 06>構えた状態で<CLT><CLT 03>ＲＴボタン<CLT><CLT 06>を押すと、<CLT>
+#. <CLT 06>コトダマを発射します。<CLT>
+msgctxt "0009 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you press the<CLT> <CLT 03>RT button<CLT> <CLT 06>with the gun<CLT>\n"
+"<CLT 06>out, you fire the Truth Bullet.<CLT>"
+msgstr ""
+
+#. <CLT 06>構えた状態で<CLT><CLT 03>マウス左ボタン<CLT><CLT 06>を押すと、<CLT>
+#. <CLT 06>コトダマを発射します。<CLT>
+msgctxt "0010 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you press the<CLT> <CLT 03>Left mouse button<CLT> <CLT 06>with the gun<CLT>\n"
+"<CLT 06>out, you fire the Truth Bullet.<CLT>"
+msgstr ""
+
+#. <CLT 03>□ボタン<CLT><CLT 06>を押すとコトダマメニューが開き、<CLT>
+msgctxt "0011 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Pressing the<CLT> <CLT 03>□ button<CLT> <CLT 06>opens the<CLT>\n"
+"<CLT 06>Truth Bullets Selection Screen.<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｘボタン<CLT><CLT 06>を押すとコトダマメニューが開き、<CLT>
+msgctxt "0012 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Pressing the<CLT> <CLT 03>X button<CLT> <CLT 06>opens the<CLT>\n"
+"<CLT 06>Truth Bullets Selection Screen.<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｆキー<CLT><CLT 06>を押すとコトダマメニューが開き、<CLT>
+msgctxt "0013 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Pressing the<CLT> <CLT 03>F Key<CLT> <CLT 06>opens the<CLT>\n"
+"<CLT 06>Truth Bullets Selection Screen.<CLT>"
+msgstr ""
+
+#. <CLT 03>方向キー<CLT><CLT 06>で選ぶ事で、<CLT>
+#. <CLT 06>コトダマを切り替えられます。<CLT>
+msgctxt "0014 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>You can switch Truth Bullets<CLT>\n"
+"<CLT 06>by using the<CLT> <CLT 06>directional buttons<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>方向パッド<CLT><CLT 06>で選ぶ事で、<CLT>
+#. <CLT 06>コトダマを切り替えられます。<CLT>
+msgctxt "0015 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>You can switch Truth Bullets<CLT>\n"
+"<CLT 06>by using the<CLT> <CLT 06>directional pad<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>１～８キー<CLT><CLT 06>で選ぶ事で、<CLT>
+#. <CLT 06>コトダマを切り替えられます。<CLT>
+msgctxt "0016 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>You can switch Truth Bullets<CLT>\n"
+"<CLT 06>by using the<CLT> <CLT 06>1 to 8 Key<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>コトダマの切り替えはメニューを開かずに、<CLT>
+#. <CLT 03>方向キー<CLT><CLT 06>のみで行う事もできます。<CLT>
+msgctxt "0017 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>You can also switch Truth Bullets outside the<CLT>\n"
+"<CLT 06>menu with the<CLT> <CLT 03>directional buttons<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>コトダマの切り替えはメニューを開かずに、<CLT>
+#. <CLT 03>方向パッド<CLT><CLT 06>のみで行う事もできます。<CLT>
+msgctxt "0018 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>You can also switch Truth Bullets outside the<CLT>\n"
+"<CLT 06>menu with the<CLT> <CLT 03>directional buttons<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>コトダマの切り替えはメニューを開かずに、<CLT>
+#. <CLT 03>１～８キー<CLT><CLT 06>のみで行う事もできます。<CLT>
+msgctxt "0019 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>You can also switch Truth Bullets outside the<CLT>\n"
+"<CLT 06>menu with the<CLT> <CLT 03>1 to 8 Key<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>モノクマ<CLT><CLT 06>を相手に、<CLT>
+#. <CLT 06>色とりどりのコトダマをお試し下さいませ。<CLT>
+msgctxt "0020 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Try using all the multicolored Truth Bullets<CLT>\n"
+"<CLT 06>against the<CLT> <CLT 06>Monokumas.<CLT>"
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0021 | EMPTY SPEAKER"
+msgid "<CLT 06>Time for another tutorial!<CLT>"
+msgstr ""
+
+#. <CLT 03>『ウゴケ』<CLT><CLT 06>を手に入れたようでございますね。<CLT>
+msgctxt "0022 | EMPTY SPEAKER"
+msgid "<CLT 06>Looks like you have obtained<CLT> <CLT 03>Move<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>『ウゴケ』<CLT><CLT 06>は様々な機械を、<CLT>
+#. <CLT 06>強制的に動かすことができるコトダマです。<CLT>
+msgctxt "0023 | EMPTY SPEAKER"
+msgid ""
+"<CLT 03>Move<CLT> <CLT 06>is a Truth Bullet that can activate<CLT>\n"
+"<CLT 06>some machines with superpowered hacking magic.<CLT>"
+msgstr ""
+
+#. <CLT 06>まずは、赤いランプの電源盤に、<CLT>
+#. <CLT 06>当ててみて下さいませ。<CLT>
+msgctxt "0024 | EMPTY SPEAKER"
+msgid "<CLT 06>Try it on that power panel with the red light.<CLT>"
+msgstr ""
+
+#. <CLT 06>繰り返し恐縮ですが…<CLT>
+#. <CLT 06>コトダマは<CLT><CLT 03>□ボタン<CLT><CLT 06>で切替えでございます。<CLT>
+msgctxt "0025 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Oh, and I know you probably remember, but...<CLT>\n"
+"<CLT 06>You can press the<CLT> <CLT 03>□ button<CLT> <CLT 06>to change ammo.<CLT>"
+msgstr ""
+
+#. <CLT 06>繰り返し恐縮ですが…<CLT>
+#. <CLT 06>コトダマは<CLT><CLT 03>Ｘボタン<CLT><CLT 06>で切替えでございます。<CLT>
+msgctxt "0026 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Oh, and I know you probably remember, but...<CLT>\n"
+"<CLT 06>You can press the<CLT> <CLT 03>X button<CLT> <CLT 06>to change ammo.<CLT>"
+msgstr ""
+
+#. <CLT 06>繰り返し恐縮ですが…<CLT>
+#. <CLT 06>コトダマは<CLT><CLT 03>Ｆキー<CLT><CLT 06>で切替えでございます。<CLT>
+msgctxt "0027 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Oh, and I know you probably remember, but...<CLT>\n"
+"<CLT 06>You can press the<CLT> <CLT 03>F Key<CLT> <CLT 06>to change ammo.<CLT>"
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0028 | EMPTY SPEAKER"
+msgid "<CLT 06>Time for another tutorial!<CLT>"
+msgstr ""
+
+#. <CLT 06>ハッキング銃の扱いに慣れてきたあなた様に、<CLT>
+#. <CLT 06>上級テクニックをご紹介させていただきます。<CLT>
+msgctxt "0029 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Now that you've put in some time with the<CLT>\n"
+"<CLT 06>Hacking Gun, let me tell you something...<CLT>"
+msgstr ""
+
+#. <CLT 06>赤く光る左目は、<CLT>
+#. <CLT 06>モノクマ共通の弱点となっており…<CLT>
+msgctxt "0030 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>The red left eye is a weak point for<CLT>\n"
+"<CLT 06>all Monokumas...<CLT>"
+msgstr ""
+
+#. <CLT 06>弱点に<CLT><CLT 03>『コワレロ』<CLT><CLT 06>を当てると、<CLT>
+#. <CLT 06>ほとんどのモノクマを一撃で破壊する事ができます！<CLT>
+msgctxt "0031 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Shoot that weak point with<CLT> <CLT 03>Break<CLT><CLT 06>,<CLT>\n"
+"<CLT 06>and most Monokumas go down in one shot!<CLT>"
+msgstr ""
+
+#. <CLT 06>しかも！　弱点にヒットさせた次の<CLT><CLT 03>『コワレロ』<CLT><CLT 06>は<CLT>
+#. <CLT 06>自動的に強化され、パワーショットとなります。<CLT>
+msgctxt "0032 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Plus, after you hit a weak spot,<CLT> <CLT 03>Break<CLT>\n"
+"<CLT 06>ammo will give you one power shot!<CLT>"
+msgstr ""
+
+#. <CLT 06>こちらも通常の<CLT><CLT 03>『コワレロ』<CLT><CLT 06>とは一線を画す、<CLT>
+#. <CLT 06>とても強力な一撃となっております。<CLT>
+msgctxt "0033 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>It's one hell of a shot, one that's way<CLT>\n"
+"<CLT 06>stronger than the regular<CLT> <CLT 03>Break<CLT> <CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>一石二鳥とは正にこの事！<CLT>
+msgctxt "0034 | EMPTY SPEAKER"
+msgid "<CLT 06>Now that's killing two birds with one stone!<CLT>"
+msgstr ""
+
+#. <CLT 06>余裕のある際は、<CLT>
+#. <CLT 06>弱点を狙ってみてはいかがでしょうか？<CLT>
+msgctxt "0035 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you think you're so hot, why not<CLT>\n"
+"<CLT 06>try aiming for the weak point?<CLT>"
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0036 | EMPTY SPEAKER"
+msgid "<CLT 06>It's time for a tutorial!<CLT>"
+msgstr ""
+
+#. <CLT 03>△ボタン<CLT><CLT 06>を押すと、<CLT>
+#. <CLT 06>ジェノサイダー翔と交代することができます。<CLT>
+msgctxt "0037 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you press the<CLT> <CLT 03>△ button<CLT><CLT 06>, you will<CLT>\n"
+"<CLT 06>switch with Genocide Jack.<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｙボタン<CLT><CLT 06>を押すと、<CLT>
+#. <CLT 06>ジェノサイダー翔と交代することができます。<CLT>
+msgctxt "0038 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you press the<CLT> <CLT 03>Y button<CLT><CLT 06>, you will<CLT>\n"
+"<CLT 06>switch with Genocide Jack.<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｃキー<CLT><CLT 06>を押すと、<CLT>
+#. <CLT 06>ジェノサイダー翔と交代することができます。<CLT>
+msgctxt "0039 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you press the<CLT> <CLT 03>C Key<CLT><CLT 06>, you will<CLT>\n"
+"<CLT 06>switch with Genocide Jack.<CLT>"
+msgstr ""
+
+#. <CLT 06>ジェノサイダー翔はダメージを受けない上、<CLT>
+#. <CLT 06>強力な攻撃でモノクマを蹴散らすことができます！<CLT>
+msgctxt "0040 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Not only does she not take damage, but she<CLT>\n"
+"<CLT 06>uses super strong attacks as well!<CLT>"
+msgstr ""
+
+#. <CLT 03>□ボタン<CLT><CLT 06>で攻撃、<CLT><CLT 03>×ボタン<CLT><CLT 06>で回避。<CLT>
+#. <CLT 03>□ボタン<CLT><CLT 06>を押し続けると、必殺技を放ちます。@@@<CLT>
+msgctxt "0041 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Press<CLT> <CLT 03>□ button<CLT> <CLT 06>to attack and<CLT> <CLT 03>× button<CLT> \n"
+"<CLT 06>to evade. Hold<CLT> <CLT 03>□ button<CLT> <CLT 06>for a special skill.<CLT>"
+msgstr ""
+
+#. <CLT 03>□ボタン<CLT><CLT 06>で攻撃、<CLT><CLT 03>×ボタン<CLT><CLT 06>で回避。<CLT>
+#. <CLT 03>□ボタン<CLT><CLT 06>を押し続けると、必殺技を放ちます。<CLT>
+msgctxt "0042 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Press<CLT> <CLT 03>□ button<CLT> <CLT 06>to attack and<CLT> <CLT 03>○ button<CLT> \n"
+"<CLT 06>to evade. Hold<CLT> <CLT 03>□ button<CLT> <CLT 06>for a special skill.<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｘボタン<CLT><CLT 06>で攻撃、<CLT><CLT 03>Ａボタン<CLT><CLT 06>で回避。<CLT>
+#. <CLT 03>Ｘボタン<CLT><CLT 06>を押し続けると、必殺技を放ちます。<CLT>
+msgctxt "0043 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Press<CLT> <CLT 03>X button<CLT> <CLT 06>to attack and<CLT> <CLT 03>B button<CLT> \n"
+"<CLT 06>to evade. Hold<CLT> <CLT 03>X button<CLT> <CLT 06>for a special skill.<CLT>"
+msgstr ""
+
+#. <CLT 03>左クリック<CLT><CLT 06>で攻撃、<CLT><CLT 03>Shiftキー<CLT><CLT 06>で回避。<CLT>
+#. <CLT 03>マウス左ボタン<CLT><CLT 06>を押し続けると、必殺技を放ちます。<CLT>
+msgctxt "0044 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Press<CLT> <CLT 03>Left mouse button<CLT> <CLT 06>to attack and<CLT> <CLT 03>Shift Key<CLT> \n"
+"<CLT 06>to evade. Hold<CLT> <CLT 03>Left mouse button<CLT> <CLT 06>for a special skill.<CLT>"
+msgstr ""
+
+#. <CLT 06>さらに、<CLT><CLT 03>Ｌ２ボタン<CLT><CLT 06>で敵を注目した状態で…<CLT>
+msgctxt "0045 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Also, you can focus on enemies with the<CLT>\n"
+"<CLT 03>L2 button<CLT> <CLT 06>and...<CLT>"
+msgstr ""
+
+#. <CLT 06>さらに、<CLT><CLT 03>ＬＴボタン<CLT><CLT 06>で敵を注目した状態で…<CLT>
+msgctxt "0046 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Also, you can focus on enemies with the<CLT>\n"
+"<CLT 03>LT button<CLT> <CLT 06>and...<CLT>"
+msgstr ""
+
+#. <CLT 06>さらに、<CLT><CLT 03>マウス右ボタン<CLT><CLT 06>で敵を注目した状態で…<CLT>
+msgctxt "0047 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Also, you can focus on enemies with the<CLT>\n"
+"<CLT 03>Right mouse button<CLT> <CLT 06>and...<CLT>"
+msgstr ""
+
+#. <CLT 03>○ボタン<CLT><CLT 06>か<CLT>
+#. <CLT 03>△ボタン<CLT><CLT 06>を押せば、@@@<CLT>
+msgctxt "0048 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you press either the<CLT> <CLT 03>○ button<CLT> \n"
+"<CLT 06>or the<CLT> <CLT 03>△ button<CLT><CLT 06>,<CLT>"
+msgstr ""
+
+#. <CLT 03>○ボタン<CLT><CLT 06>か<CLT>
+#. <CLT 03>△ボタン<CLT><CLT 06>を押せば、<CLT>
+msgctxt "0049 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you press either the<CLT> <CLT 03>× button<CLT> \n"
+"<CLT 06>or the<CLT> <CLT 03>△ button<CLT><CLT 06>,<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｂボタン<CLT><CLT 06>か<CLT>
+#. <CLT 03>Ｙボタン<CLT><CLT 06>を押せば、<CLT>
+msgctxt "0050 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you press either the<CLT> <CLT 03>A button<CLT> \n"
+"<CLT 06>or the<CLT> <CLT 03>Y button<CLT><CLT 06>,<CLT>"
+msgstr ""
+
+#. <CLT 03>SPACEキー<CLT><CLT 06>か<CLT>
+#. <CLT 03>Ctrlキー<CLT><CLT 06>を押せば、<CLT>
+msgctxt "0051 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you press either the<CLT> <CLT 03>SPACE Key<CLT> \n"
+"<CLT 06>or the<CLT> <CLT 03>Ctrl Key<CLT><CLT 06>,<CLT>"
+msgstr ""
+
+#. <CLT 06>強力なチョッキンフィーバー！<CLT>
+msgctxt "0052 | EMPTY SPEAKER"
+msgid "<CLT 06>you can unleash the super powerful Slash Lust!<CLT>"
+msgstr ""
+
+#. <CLT 06>是非とも実際にお試し下さいませ。<CLT>
+msgctxt "0053 | EMPTY SPEAKER"
+msgid "<CLT 06>Feel free to try it out!<CLT>"
+msgstr ""
+
+#. <CLT 06>ジェノサイダー翔での戦いはいかがでしたか？<CLT>
+msgctxt "0054 | EMPTY SPEAKER"
+msgid "<CLT 06>So how did you like using Genocide Jack?<CLT>"
+msgstr ""
+
+#. <CLT 06>おっと、言い忘れていましたが、<CLT>
+#. <CLT 06>本来ジェノサイダー翔の使用には時間制限がございます。<CLT>
+msgctxt "0055 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Oops, I forgot to mention...<CLT>\n"
+"<CLT 06>There's a time limit for using Genocide Jack.<CLT>"
+msgstr ""
+
+#. <CLT 06>こちら画面左上のバッテリーを消費しきると、<CLT>
+#. <CLT 06>自動的に腐川の人格に戻ってしまうのです。<CLT>
+msgctxt "0056 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Use up the batteries in the top left of the<CLT>\n"
+"<CLT 06>screen, and you automatically revert to Toko.<CLT>"
+msgstr ""
+
+#. <CLT 06>また、チョッキンフィーバーも、<CLT>
+#. <CLT 06>無尽蔵に使える訳ではございません。<CLT>
+msgctxt "0057 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Also, you can't just use Slash Lust<CLT>\n"
+"<CLT 06>limitlessly.<CLT>"
+msgstr ""
+
+#. <CLT 06>画面右下のフィーバーゲージを溜める事で、<CLT>
+#. <CLT 06>初めて発動可能状態となります。<CLT>
+msgctxt "0058 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Charge the Lust Gauge on the bottom right,<CLT>\n"
+"<CLT 06>and when it's full you can use Slash Lust!<CLT>"
+msgstr ""
+
+#. <CLT 06>フィーバーゲージは、ジェノサイダー翔で<CLT>
+#. <CLT 06>敵を倒すことで溜まります。<CLT>
+msgctxt "0059 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>The Lust Gauge fills up when Genocide Jack<CLT>\n"
+"<CLT 06>defeats enemies.<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｌ２＋△ボタン<CLT><CLT 06>で、１ゲージ消費の単体攻撃。<CLT>
+#. <CLT 03>Ｌ２＋○ボタン<CLT><CLT 06>で、３ゲージ消費の複数攻撃となります。@@@<CLT>
+msgctxt "0060 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Do a single, 1 gauge attack with<CLT> <CLT 03>L2 + △ button<CLT>\n"
+"<CLT 06>and a 3 gauge combo move with<CLT> <CLT 03>L2 + ○ button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｌ２＋△ボタン<CLT><CLT 06>で、１ゲージ消費の単体攻撃。<CLT>
+#. <CLT 03>Ｌ２＋○ボタン<CLT><CLT 06>で、３ゲージ消費の複数攻撃となります。<CLT>
+msgctxt "0061 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Do a single, 1 gauge attack with<CLT> <CLT 03>L2 + △ button<CLT>\n"
+"<CLT 06>and a 3 gauge combo move with<CLT> <CLT 03>L2 + × button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>ＬＴ＋Ｙボタン<CLT><CLT 06>で、１ゲージ消費の単体攻撃。<CLT>
+#. <CLT 03>ＬＴ＋Ｂボタン<CLT><CLT 06>で、３ゲージ消費の複数攻撃となります。<CLT>
+msgctxt "0062 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Do a single, 1 gauge attack with<CLT> <CLT 03>LT + Y button<CLT>\n"
+"<CLT 06>and a 3 gauge combo move with<CLT> <CLT 03>LT + A button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>マウス右ボタン＋SPACEキー<CLT><CLT 06>で、１ゲージ消費の単体攻撃。<CLT>
+#. <CLT 03>マウス右ボタン＋Ctrlキー<CLT><CLT 06>で、３ゲージ消費の複数攻撃となります。<CLT>
+msgctxt "0063 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Do a single, 1 gauge attack with<CLT> <CLT 03>Right mouse button + SPACE Key<CLT>\n"
+"<CLT 06>and a 3 gauge combo move with<CLT> <CLT 03>Right mouse button + Ctrl Key<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>△ボタン<CLT><CLT 06>でいつでもこまるに戻れますので、<CLT>
+#. <CLT 06>上手に節電して、戦いを有利に進めましょう。<CLT>
+msgctxt "0064 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>You can go back to Komaru with<CLT> <CLT 03>△ button<CLT>\n"
+"<CLT 06>at any time, so be smart during battle!<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｙボタン<CLT><CLT 06>でいつでもこまるに戻れますので、<CLT>
+#. <CLT 06>上手に節電して、戦いを有利に進めましょう。<CLT>
+msgctxt "0065 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>You can go back to Komaru with<CLT> <CLT 03>Y button<CLT>\n"
+"<CLT 06>at any time, so be smart during battle!<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｃキー<CLT><CLT 06>でいつでもこまるに戻れますので、<CLT>
+#. <CLT 06>上手に節電して、戦いを有利に進めましょう。<CLT>
+msgctxt "0066 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>You can go back to Komaru with<CLT> <CLT 03>C Key<CLT>\n"
+"<CLT 06>at any time, so be smart during battle!<CLT>"
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0067 | EMPTY SPEAKER"
+msgid "<CLT 06>Time for a tutorial!<CLT>"
+msgstr ""
+
+#. <CLT 06>既にお気づきかと思いますが、<CLT>
+#. <CLT 06>コトダマは所持している弾数分しか撃てません。<CLT>
+msgctxt "0068 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>I'm sure a smart gamer like you already knows,<CLT>\n"
+"<CLT 06>but Truth Bullets are a limited resource.<CLT>"
+msgstr ""
+
+#. <CLT 03>『ウゴケ』<CLT><CLT 06>や一部のコトダマは例外ですが…<CLT>
+#. <CLT 06>例外を気にしてもしょうがないのは世の常であります。<CLT>
+msgctxt "0069 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>But, there are exceptions like<CLT> <CLT 03>\"Move\"<CLT><CLT 06>.<CLT>\n"
+"<CLT 06>But worrying about exceptions is no way to live.<CLT>"
+msgstr ""
+
+#. <CLT 06>弾は目の前にあるアイテムボックスや、<CLT>
+#. <CLT 06>モノクマを倒すと落とすそれを拾う事で補給できます。<CLT>
+msgctxt "0070 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Truth Bullets are replenished with item boxes,<CLT>\n"
+"<CLT 06>or by picking up the ones dropped by Monokumas.<CLT>"
+msgstr ""
+
+#. <CLT 06>アイテムは弾以外にも、体力回復のハート、<CLT>
+#. <CLT 06>ジェノサイダー翔用のバッテリー等をご用意。<CLT>
+msgctxt "0071 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Other than bullets, you might find hearts to<CLT>\n"
+"<CLT 06>heal HP, or batteries for Genocide Jack.<CLT>"
+msgstr ""
+
+#. <CLT 06>アイテムを上手に補給して、<CLT>
+#. <CLT 06>ゲームを有利にお進め下さい。<CLT>
+msgctxt "0072 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Resupply yourself skillfully so you don't find<CLT>\n"
+"<CLT 06>yourself full of one item but empty of another!<CLT>"
+msgstr ""
+
+#. <CLT 06>さて、チュートリアルのお時間です。<CLT>
+msgctxt "0073 | EMPTY SPEAKER"
+msgid "<CLT 06>Danganronpa: Another Tutorial!<CLT>"
+msgstr ""
+
+#. <CLT 06>子供達が放ったらかしたあのゲーム機は、<CLT>
+#. <CLT 06>ただのゲーム機ではございません。<CLT>
+msgctxt "0074 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>That arcade machine those kids just left<CLT>\n"
+"<CLT 06>ain't no normal arcade machine.<CLT>"
+msgstr ""
+
+#. <CLT 06>なんと、隣の部屋の<CLT><CLT 03>“監視カメラ”<CLT><CLT 06>と<CLT>
+#. <CLT 06>連動しているのです！<CLT>
+msgctxt "0075 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>It actually displays the<CLT> \n"
+"<CLT 03>surveillance camera<CLT> <CLT 06>in the next room!<CLT>"
+msgstr ""
+
+#. <CLT 06>子供達はそれで隣の部屋のモノクマを操って、<CLT>
+#. <CLT 06>リアルなゲームを楽しんでいたようです。<CLT>
+msgctxt "0076 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>The kids use the controls to work the<CLT> \n"
+"<CLT 06>Monokumas in that room. Just like a video game!<CLT>"
+msgstr ""
+
+#. <CLT 06>恐怖！　これぞゲーム脳！<CLT>
+msgctxt "0077 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Oh, the horror! This is the life of<CLT>\n"
+"<CLT 06>a game brain!<CLT>"
+msgstr ""
+
+#. <CLT 06>という訳で、このゲーム機が置かれている部屋には、<CLT>
+#. <CLT 06>必ず<CLT><CLT 03>『攻略法』<CLT><CLT 06>が用意されています。<CLT>
+msgctxt "0078 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Anyways, there's always a<CLT> <CLT 03>strategy<CLT> \n"
+"<CLT 06>for rooms with a nearby arcade machine.<CLT>"
+msgstr ""
+
+#. <CLT 06>隣の部屋も、一見すると<CLT>
+#. <CLT 06>モノクマがウジャウジャしている危険な部屋ですが…<CLT>
+msgctxt "0079 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>At first glance, the room next door looks<CLT> \n"
+"<CLT 06>dangerous with all those Monokumas around...<CLT>"
+msgstr ""
+
+#. <CLT 06>あるルートを通ると、<CLT>
+#. <CLT 06>モノクマに気付かれる事なく進む事ができるのです。<CLT>
+msgctxt "0080 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>But if you use a certain route, you can<CLT> \n"
+"<CLT 06>get past without getting caught.<CLT>"
+msgstr ""
+
+#. <CLT 06>では、実際にゲーム機に<CLT><CLT 03>『ウゴケ』<CLT><CLT 06>を当てて、<CLT>
+#. <CLT 06>隣の部屋の様子を見てみましょう。<CLT>
+msgctxt "0081 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Now then, try shooting<CLT> <CLT 03>Move<CLT> <CLT 06>at the<CLT>\n"
+"<CLT 06>arcade machine, then check next door!<CLT>"
+msgstr ""
+
+#. <CLT 06>モノクマに見つからないルートはわかりましたか？<CLT>
+msgctxt "0082 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Did you figure out the best route for<CLT>\n"
+"<CLT 06>getting past those Monokumas?<CLT>"
+msgstr ""
+
+#. <CLT 06>ゲーム機の映像は、<CLT>
+#. <CLT 03>Ｌ１ボタン<CLT><CLT 06>を押すと、再度見る事ができます。<CLT>
+msgctxt "0083 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>By pressing the<CLT> <CLT 03>L1 button<CLT><CLT 06>, you can<CLT>\n"
+"<CLT 06>see the arcade machine's video again.<CLT>"
+msgstr ""
+
+#. <CLT 06>ゲーム機の映像は、<CLT>
+#. <CLT 03>ＬＢボタン<CLT><CLT 06>を押すと、再度見る事ができます。<CLT>
+msgctxt "0084 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>By pressing the<CLT> <CLT 03>LB button<CLT><CLT 06>, you can<CLT>\n"
+"<CLT 06>see the arcade machine's video again.<CLT>"
+msgstr ""
+
+#. <CLT 06>ゲーム機の映像は、<CLT>
+#. <CLT 03>Ｆ１キー<CLT><CLT 06>を押すと、再度見る事ができます。<CLT>
+msgctxt "0085 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>By pressing the<CLT> <CLT 03>F1 Key<CLT><CLT 06>, you can<CLT>\n"
+"<CLT 06>see the arcade machine's video again.<CLT>"
+msgstr ""
+
+#. <CLT 06>ただし、確認中は無防備になるのでご注意を！<CLT>
+msgctxt "0086 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>But, this will leave you vulnerable, so<CLT>\n"
+"<CLT 06>be very careful!<CLT>"
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0087 | EMPTY SPEAKER"
+msgid "<CLT 06>It's time for a tutorial!<CLT>"
+msgstr ""
+
+#. <CLT 06>ここでは戦いを有利に進める為のプチ必需品、<CLT>
+#. <CLT 06>スキルについてご紹介させていただきます。<CLT>
+msgctxt "0088 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>I'd like to introduce some small necessities-<CLT> \n"
+"<CLT 06>skills that'll turn the battle in your favor.<CLT>"
+msgstr ""
+
+#. <CLT 06>まずは、<CLT><CLT 03>ＯＰＴＩＯＮＳボタン<CLT><CLT 06>でメニュー画面を表示し、<CLT>
+#. <CLT 03>Ｌ２／Ｒ２ボタン<CLT><CLT 06>でスキル画面に切り替えましょう。<CLT>
+msgctxt "0089 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>First, bring up the menu with<CLT> <CLT 03>OPTIONS button<CLT>\n"
+"<CLT 06>and switch to the skill screen with<CLT> <CLT 03>L2/R2 button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>まずは、<CLT><CLT 03>ＳＴＡＲＴボタン<CLT><CLT 06>でメニュー画面を表示し、<CLT>
+#. <CLT 03>ＬＴ／ＲＴボタン<CLT><CLT 06>でスキル画面に切り替えましょう。<CLT>
+msgctxt "0090 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>First, bring up the menu with<CLT> <CLT 03>START button<CLT>\n"
+"<CLT 06>and switch to the skill screen with<CLT> <CLT 03>LT/RT<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>まずは、<CLT><CLT 03>Escキー<CLT><CLT 06>でメニュー画面を表示し、<CLT>
+#. <CLT 03>Ｚキー／Ｘキー<CLT><CLT 06>でスキル画面に切り替えましょう。<CLT>
+msgctxt "0091 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>First, bring up the menu with<CLT> <CLT 03>Esc Key<CLT>\n"
+"<CLT 06>and switch to the skill screen with<CLT> <CLT 03>Z Key/X Key<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>方向キー<CLT><CLT 06>でスキルの選択を、<CLT>
+#. <CLT 03>○ボタン<CLT><CLT 06>でスキルの着脱を行う事ができます。@@@<CLT>
+msgctxt "0092 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Choose skills using the<CLT> <CLT 03>directional buttons<CLT>\n"
+"<CLT 06>and attach / detach with the <CLT> <CLT 03>○ button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>方向キー<CLT><CLT 06>でスキルの選択を、<CLT>
+#. <CLT 03>○ボタン<CLT><CLT 06>でスキルの着脱を行う事ができます。<CLT>
+msgctxt "0093 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Choose skills using the<CLT> <CLT 03>directional buttons<CLT>\n"
+"<CLT 06>and attach / detach with the <CLT> <CLT 03>× button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>方向パッド<CLT><CLT 06>でスキルの選択を、<CLT>
+#. <CLT 03>Ａボタン<CLT><CLT 06>でスキルの着脱を行う事ができます。<CLT>
+msgctxt "0094 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Choose skills using the<CLT> <CLT 03>directional buttons<CLT>\n"
+"<CLT 06>and attach / detach with the <CLT> <CLT 03>A button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>Ａ、Ｓ、Ｗ、Ｄキー<CLT><CLT 06>でスキルの選択を、<CLT>
+#. <CLT 03>Ｅキー<CLT><CLT 06>でスキルの着脱を行う事ができます。<CLT>
+msgctxt "0095 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Choose skills using the<CLT> <CLT 03>A,S,W,D Key<CLT>\n"
+"<CLT 06>and attach / detach with the <CLT> <CLT 03>E Key<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>ななな、なんと！　あなた様は現時点ですでに、<CLT>
+#. <CLT 06>スキルを１つお持ちいただいているようです！<CLT>
+msgctxt "0096 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>S-S-Surprise! It appears you already have<CLT>\n"
+"<CLT 06>one skill! Hooray!<CLT>"
+msgstr ""
+
+#. <CLT 06>こちらのスキルを装着しますと、<CLT>
+#. <CLT 06>ターゲットを自動的にロックできるようになります。<CLT>
+msgctxt "0097 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you attach this skill, you'll be able to<CLT>\n"
+"<CLT 06>automatically lock on to the target.<CLT>"
+msgstr ""
+
+#. <CLT 06>スキルは街中に配置された参考書を獲得する事で、<CLT>
+#. <CLT 06>身につけることができます。<CLT>
+msgctxt "0098 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>By finding reference books around<CLT>\n"
+"<CLT 06>town, you can get new skills.<CLT>"
+msgstr ""
+
+#. <CLT 06>装着を忘れずに、戦いを有利に進めましょう。<CLT>
+msgctxt "0099 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Don't forget to attach them to turn the<CLT>\n"
+"<CLT 06>tides of war!<CLT>"
+msgstr ""
+
+#. <CLT 06>ちなみに、スキルの装着には、<CLT>
+#. <CLT 03>スキルポイント<CLT><CLT 06>が必要となりますが…<CLT>
+msgctxt "0100 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>By the way, attaching skills would require<CLT> \n"
+"<CLT 03>skill points<CLT><CLT 06>...<CLT>"
+msgstr ""
+
+#. <CLT 06>このスキルポイントは、<CLT>
+#. <CLT 06>こまるが<CLT><CLT 03>レベルアップ<CLT><CLT 06>すると増えていきます。<CLT>
+msgctxt "0101 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Skill points increase when Komaru<CLT>\n"
+"<CLT 03>levels up<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>…ありがちですね。<CLT>
+msgctxt "0102 | EMPTY SPEAKER"
+msgid "<CLT 06>Pretty standard stuff.<CLT>"
+msgstr ""
+
+#. <CLT 06>さぁ、いっぱいモノクマを倒して、<CLT>
+#. <CLT 06>どんどんレベルアップしましょう！<CLT>
+msgctxt "0103 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Now then, defeat a lot of Monokumas<CLT>\n"
+"<CLT 06>and level up quick!<CLT>"
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0104 | EMPTY SPEAKER"
+msgid "<CLT 06>Time for a tutorial.<CLT>"
+msgstr ""
+
+#. <CLT 06>目の前にございますのは、子供達に人気の玩具販売機、<CLT>
+#. <CLT 06>通称モノモノマシーンでございます。<CLT>
+msgctxt "0105 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>This right here is a toy vending machine<CLT>\n"
+"<CLT 06>popular with the kids, the MonoMono Machine.<CLT>"
+msgstr ""
+
+#. <CLT 06>こちらのマシーンは、<CLT><CLT 03>『ウゴケ』<CLT><CLT 06>を当てる事で、<CLT>
+#. <CLT 06>１度だけ無料で回すことができるようになっております。<CLT>
+msgctxt "0106 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>By shooting<CLT> <CLT 03>Move<CLT> <CLT 06>at this machine,<CLT> \n"
+"<CLT 06>you can spin it for free just once.<CLT>"
+msgstr ""
+
+#. <CLT 06>タダより怖いモノはない…<CLT>
+#. <CLT 06>なんて事が無いと良いですね。<CLT>
+msgctxt "0107 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>There's nothing scarier than free things...<CLT>\n"
+"<CLT 06>...I sure hope nothing bad happens.<CLT>"
+msgstr ""
+
+#. <CLT 06>戦いに役立つアイテムが出てきますので、<CLT>
+#. <CLT 06>積極的に活用していきましょう。<CLT>
+msgctxt "0108 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Items that might be useful in battle will<CLT>\n"
+"<CLT 06>drop, so use it whenever you see one.<CLT>"
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0109 | EMPTY SPEAKER"
+msgid "<CLT 06>Tutorial time!<CLT>"
+msgstr ""
+
+#. <CLT 06>以前のゲーム機部屋では、<CLT>
+#. <CLT 06>敵に見つからずに進む事が<CLT><CLT 03>『攻略条件』<CLT><CLT 06>でしたが…<CLT>
+msgctxt "0110 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>That last room's<CLT> <CLT 03>clear requirement<CLT>\n"
+"<CLT 06>was to get past without getting caught.<CLT>"
+msgstr ""
+
+#. <CLT 06>ここから先の全てのゲーム機部屋では、<CLT>
+#. <CLT 06>全ての敵を倒す事が<CLT><CLT 03>『攻略条件』<CLT><CLT 06>となっております。<CLT>
+msgctxt "0111 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>But from now on, arcade machine room<CLT> \n"
+"<CLT 03>clear requirements<CLT> <CLT 06>will be: kill all enemies.<CLT>"
+msgstr ""
+
+#. <CLT 06>全ての敵を倒しますと、道を塞ぐ壁が消え、
+#. <CLT 06>先に進むことができるようになるという段取りです。<CLT>
+msgctxt "0112 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>After destroying all the enemies, the wall in<CLT> \n"
+"<CLT 06>your way will disappear, so you can move on.<CLT>"
+msgstr ""
+
+#. <CLT 06>全てのゲーム機部屋には、敵に見つからずに、<CLT>
+#. <CLT 06>効率的に敵を全滅させる<CLT><CLT 03>『攻略法』<CLT><CLT 06>が存在します。<CLT>
+msgctxt "0113 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>All arcade machine rooms have<CLT> <CLT 03>strategies<CLT> \n"
+"<CLT 06>that can destroy all the enemies at once.<CLT>"
+msgstr ""
+
+#. <CLT 06>今回の部屋では、ボンバーモノクマを適切な場所で倒すと、<CLT>
+#. <CLT 06>少ない弾で他の敵もろとも一掃できるようになっております。<CLT>
+msgctxt "0114 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>This one is made to clear in 1 shot by sniping<CLT> \n"
+"<CLT 06>Bomber Monokuma at the right spot.<CLT>"
+msgstr ""
+
+#. <CLT 06>もちろん、ジェノサイダーで敵を一掃しても、<CLT>
+#. <CLT 06>扉を塞ぐ壁は消えますが…<CLT>
+msgctxt "0115 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Of course, you could just clear them all<CLT> \n"
+"<CLT 06>with Genocide Jack, but...<CLT>"
+msgstr ""
+
+#. <CLT 06>あまりスマートではない故に、<CLT>
+#. <CLT 06>多用しますと<CLT><CLT 03>“あの方”<CLT><CLT 06>の評価に響くかもしれません…<CLT>
+msgctxt "0116 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you use it too much, it might affect how<CLT> \n"
+"<CLT 03>that being<CLT> <CLT 06>judges you...<CLT>"
+msgstr ""
+
+#. <CLT 06>画面左上に表示されていますのは、<CLT>
+#. <CLT 06>その部屋をスマートに攻略するヒントでございます。<CLT>
+msgctxt "0117 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>At the top left of the screen is a<CLT>\n"
+"<CLT 06>hint for clearing the room.<CLT>"
+msgstr ""
+
+#. <CLT 06>画面右上に見えますのは、それらのみを使って攻略すると、<CLT>
+#. <CLT 03>“あの方”<CLT><CLT 06>から高評価が貰えるコトダマです。<CLT>
+msgctxt "0118 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Only use the ammo at the top right of the screen,<CLT>\n"
+"<CLT 06>and<CLT> <CLT 03>that being<CLT> <CLT 06>will be impressed.<CLT>"
+msgstr ""
+
+#. <CLT 06>え、<CLT><CLT 03>“あの方”<CLT><CLT 06>とは？　ですか？<CLT>
+#. <CLT 06>あなた様の愛してやまない<CLT><CLT 03>“あの方”<CLT><CLT 06>でございますよ。<CLT>
+msgctxt "0119 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Huh? Who is<CLT> <CLT 03>\"that being\"<CLT> <CLT 06>you say? It's<CLT> \n"
+"<CLT 03>\"that being\"<CLT> <CLT 06>who loves you deeply...<CLT>"
+msgstr ""
+
+#. <CLT 06>まあ、とにもかくにも…<CLT>
+msgctxt "0120 | EMPTY SPEAKER"
+msgid "<CLT 06>Well, anyways...<CLT>"
+msgstr ""
+
+#. <CLT 06>まずは<CLT><CLT 03>『攻略法』<CLT><CLT 06>を模索するのが、<CLT>
+#. <CLT 06>あなた様にも、あなた様の脳年齢にも最善かと…<CLT>
+msgctxt "0121 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>I believe looking for the<CLT> <CLT 03>strategy<CLT> \n"
+"<CLT 06>is the best thing for you smart people to try.<CLT>"
+msgstr ""
+
+#. <CLT 06>………………<CLT>
+msgctxt "0122 | EMPTY SPEAKER"
+msgid "<CLT 06>...<CLT>"
+msgstr ""
+
+#. <CLT 06>あぁ、そうでございます。<CLT>
+#. <CLT 06>もし何かがあって手詰まりを感じましたら…<CLT>
+msgctxt "0123 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Oh, I almost forgot! If something happens,<CLT>\n"
+"<CLT 06>and you feel like you're stuck...<CLT>"
+msgstr ""
+
+#. <CLT 03>『メニュー』<CLT><CLT 06>から、<CLT>
+#. <CLT 03>『リトライ』<CLT><CLT 06>を<CLT><CLT 06>選んで下さいませ。<CLT>
+msgctxt "0124 | EMPTY SPEAKER"
+msgid "<CLT 06>Please choose<CLT> <CLT 03>Retry<CLT> <CLT 06>from the<CLT> <CLT 03>Menu<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>ただ、<CLT><CLT 03>『リトライ』<CLT><CLT 06>を使いますと、<CLT>
+#. <CLT 03>“あの方”<CLT><CLT 06>の評価に響きますので、くれぐれもご注意を…<CLT>
+msgctxt "0125 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>But, using<CLT> <CLT 03>Retry<CLT> <CLT 06>affects<CLT> \n"
+"<CLT 03>that being<CLT><CLT 06>'s review, so play wisely...<CLT>"
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0126 | EMPTY SPEAKER"
+msgid "<CLT 06>It's time for a tutorial.<CLT>"
+msgstr ""
+
+#. <CLT 06>ここではモノクマメダルを使って、<CLT>
+#. <CLT 06>デコダマの購入、ハサミの強化を行う事ができます。<CLT>
+msgctxt "0127 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Here, you use Monocoins to purchase Bling<CLT>\n"
+"<CLT 06>Bullets and boosts for your scissors.<CLT>"
+msgstr ""
+
+#. <CLT 06>まずは、デコダマの購入から、
+#. <CLT 06>ご説明させていただきます。<CLT>
+msgctxt "0128 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>First off, let me explain purchasing<CLT>\n"
+"<CLT 06>Bling Bullets.<CLT>"
+msgstr ""
+
+#. <CLT 06>ここでは、デコダマを購入する事ができます。<CLT>
+msgctxt "0129 | EMPTY SPEAKER"
+msgid "<CLT 06>Here, you can purchase Bling Bullets.<CLT>"
+msgstr ""
+
+#. <CLT 06>デコダマとは、コトダマに装着する事で<CLT>
+#. <CLT 06>性能強化が行える追加プログラムです。<CLT>
+msgctxt "0130 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Think of Bling Bullets as special add-on<CLT>\n"
+"<CLT 06>effects that attach to Truth Bullets.<CLT>"
+msgstr ""
+
+#. <CLT 06>何を買えば良いか迷ってしまう、そんなあなた様には<CLT>
+#. <CLT 06>冠マークのついた商品がオススメとなっております。<CLT>
+msgctxt "0131 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you're overwhelmed by all the choices,<CLT>\n"
+"<CLT 06>the items with crown marks are a good buy.<CLT>"
+msgstr ""
+
+#. <CLT 06>新しいデコダマは随時入荷されますので、<CLT>
+#. <CLT 06>定期的にショップを覗いて下さいませ。<CLT>
+msgctxt "0132 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>New Bling Bullets arrive occasionally, so<CLT>\n"
+"<CLT 06>be sure to check in periodically.<CLT>"
+msgstr ""
+
+#. <CLT 06>デコダマは<CLT><CLT 03>ＯＰＴＩＯＮＳボタン<CLT><CLT 06>のメニューの中にある<CLT>
+#. <CLT 06>コトダマ画面で脱着できます。<CLT>
+msgctxt "0133 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Bling Bullets can be attached in the Truth<CLT>\n"
+"<CLT 06>Bullets screen in the menu with the<CLT> <CLT 03>OPTIONS button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>デコダマは<CLT><CLT 03>ＳＴＡＲＴボタン<CLT><CLT 06>のメニューの中にある<CLT>
+#. <CLT 06>コトダマ画面で脱着できます。<CLT>
+msgctxt "0134 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Bling Bullets can be attached in the Truth<CLT>\n"
+"<CLT 06>Bullets screen in the menu with the<CLT> <CLT 03>START button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>デコダマは<CLT><CLT 03>Ｅｓｃキー<CLT><CLT 06>のメニューの中にある<CLT>
+#. <CLT 06>コトダマ画面で脱着できます。<CLT>
+msgctxt "0135 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Bling Bullets can be attached in the Truth<CLT>\n"
+"<CLT 06>Bullets screen in the menu with the<CLT> <CLT 03>Esc Key<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>デコダマを脱着したいコトダマを選択した上で、<CLT>
+#. <CLT 06>対象のデコダマをお選び下さい。<CLT>
+msgctxt "0136 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>After selecting a Truth Bullet, choose<CLT>\n"
+"<CLT 06>the Bling Bullet you want to attach.<CLT>"
+msgstr ""
+
+#. <CLT 06>１つのコトダマにつき、<CLT>
+#. <CLT 06>２つまでのデコダマを装着することができます。<CLT>
+msgctxt "0137 | EMPTY SPEAKER"
+msgid "<CLT 06>Each Truth Bullet can take 2 Bling Bullets.<CLT>"
+msgstr ""
+
+#. <CLT 06>組み合わせによっては、特別な効果を発揮する物も<CLT>
+#. <CLT 06>あるとかないとか…<CLT>
+msgctxt "0138 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>I've heard that, depending on the combination,<CLT>\n"
+"<CLT 06>you can activate a super special effect!<CLT>"
+msgstr ""
+
+#. <CLT 06>色んな組み合わせを試して、<CLT>
+#. <CLT 06>あなた様だけのコトダマをお作り下さいませ。<CLT>
+msgctxt "0139 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Try out various combinations to make the<CLT>\n"
+"<CLT 06>ultimate blinged-up Truth Bullet.<CLT>"
+msgstr ""
+
+#. <CLT 06>さて、次はハサミ強化について、<CLT>
+#. <CLT 06>ご説明させていただきます。<CLT>
+msgctxt "0140 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Now that that's out of the way, let's talk<CLT>\n"
+"<CLT 06>about boosting the scissors next.<CLT>"
+msgstr ""
+
+#. <CLT 06>ここではジェノサイダー翔が使用する、<CLT>
+#. <CLT 06>ハサミの強化を行う事ができます。<CLT>
+msgctxt "0141 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Here, you can increase the effectiveness of<CLT>\n"
+"<CLT 06>the scissors Genocide Jack uses.<CLT>"
+msgstr ""
+
+#. <CLT 06>一口にハサミ強化と申しましても、<CLT>
+#. <CLT 06>様々な切り口の項目をご用意しております。<CLT>
+msgctxt "0142 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Lucky for you, we've prepared a few different<CLT>\n"
+"<CLT 06>kinds of boosts for the scissors.<CLT>"
+msgstr ""
+
+#. <CLT 06>風の吹くまま、気の向くまま、<CLT>
+#. <CLT 06>ごゆるりとご検討下さい。<CLT>
+msgctxt "0143 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>However the wind may blow, you need not worry.<CLT>\n"
+"<CLT 06>Take as much time as you need to decide.<CLT>"
+msgstr ""
+
+#. <CLT 06>ハサミ強化はデコダマと異なり、<CLT>
+#. <CLT 06>装着の必要はありません。<CLT>
+msgctxt "0144 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Unlike Bling Bullets, scissor boosts<CLT>\n"
+"<CLT 06>do not need to be attached.<CLT>"
+msgstr ""
+
+#. <CLT 06>ここで強化した結果が、自動的に反映されます。<CLT>
+#. <CLT 06>ゆとり世代にも優しいシステムなのでございます。<CLT>
+msgctxt "0145 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>When you buy a boost, it's automatically<CLT>\n"
+"<CLT 06>applied. Perfect for the laid back generation.<CLT>"
+msgstr ""
+
+#. <CLT 06>これで、チュートリアルは以上となります。<CLT>
+msgctxt "0146 | EMPTY SPEAKER"
+msgid "<CLT 06>And that concludes this tutorial.<CLT>"
+msgstr ""
+
+#. <CLT 06>ご自由にショッピングをお楽しみ下さいませ。<CLT>
+msgctxt "0147 | EMPTY SPEAKER"
+msgid "<CLT 06>Enjoy the shop!<CLT>"
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0148 | EMPTY SPEAKER"
+msgid "<CLT 06>Time for a tutorial!<CLT>"
+msgstr ""
+
+#. <CLT 03>『オドレ』<CLT><CLT 06>を手に入れたようでございますね。<CLT>
+#. <CLT 03>『オドレ』<CLT><CLT 06>はモノクマを強制的に踊らせるコトダマです。<CLT>
+msgctxt "0149 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>It appears you have obtained<CLT> <CLT 03>Dance<CLT><CLT 06>.<CLT>\n"
+"<CLT 03>Dance<CLT> <CLT 06>is another kind of Truth Bullet.<CLT>"
+msgstr ""
+
+#. <CLT 06>踊っている最中のモノクマは、<CLT>
+#. <CLT 06>移動も攻撃もできません。<CLT>
+msgctxt "0150 | EMPTY SPEAKER"
+msgid "<CLT 06>Enemies hit with it can't move or attack.<CLT>"
+msgstr ""
+
+#. <CLT 06>つまりは赤子も同然なのでございます。<CLT>
+msgctxt "0151 | EMPTY SPEAKER"
+msgid "<CLT 06>In other words, they're weak as a baby!<CLT>"
+msgstr ""
+
+#. <CLT 06>これだけでも十分に強力なコトダマですが、<CLT>
+#. <CLT 06>サイレンモノクマに当てた際には、なんと更なる効果が！<CLT>
+msgctxt "0152 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>It's a powerful Truth Bullet, but it's even<CLT>\n"
+"<CLT 06>more effective against Siren Monokumas!<CLT>"
+msgstr ""
+
+#. <CLT 06>周囲のモノクマが、<CLT>
+#. <CLT 03>『オドレ』<CLT><CLT 06>で発動したサイレンに集まってくるのです！<CLT>
+msgctxt "0153 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Nearby Monokumas will be drawn to the<CLT>\n"
+"<CLT 06>Siren hit by<CLT> <CLT 03>Dance<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>これらの効果と電気自動車を組み合わせると…<CLT>
+msgctxt "0154 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Now, throw a fast-moving electric car into<CLT>\n"
+"<CLT 06>that party...<CLT>"
+msgstr ""
+
+#. <CLT 06>これ以降は、あなた様の手でお試し下さい。<CLT>
+msgctxt "0155 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Well, I'll let you figure out what<CLT>\n"
+"<CLT 06>happens after that.<CLT>"
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0156 | EMPTY SPEAKER"
+msgid "<CLT 06>And now, a tutorial.<CLT>"
+msgstr ""
+
+#. <CLT 06>さも当然のごとく、浮かんでいるあの物体Ｘは、<CLT>
+#. <CLT 06>ミチビキＵＦＯと呼ばれる物です。<CLT>
+msgctxt "0157 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>That object floating above you as if it's<CLT>\n"
+"<CLT 06>always been there is called a Guiding UFO.<CLT>"
+msgstr ""
+
+#. <CLT 06>あちらのＵＦＯは<CLT><CLT 03>『ウゴケ』<CLT><CLT 06>を当てることで、<CLT>
+#. <CLT 06>あなた様を進むべき道に導いてくれる友邦なのです。<CLT>
+msgctxt "0158 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>It's your friendly ally that will guide you<CLT> \n"
+"<CLT 06>by shooting<CLT> <CLT 03>Move<CLT> <CLT 06>at it.<CLT>"
+msgstr ""
+
+#. <CLT 06>聞くは一時の恥、聞かぬは一生の恥、<CLT>
+#. <CLT 06>道に迷った際は、是非ともお役立てください。<CLT>
+msgctxt "0159 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Asking for directions is embarrassing, but<CLT>\n"
+"<CLT 06>getting lost is more embarrassing. So use it!<CLT>"
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0160 | EMPTY SPEAKER"
+msgid "<CLT 06>Another tutorial for you.<CLT>"
+msgstr ""
+
+#. <CLT 03>『カンサツ』<CLT><CLT 06>を手に入れたようでございますね。<CLT>
+msgctxt "0161 | EMPTY SPEAKER"
+msgid "<CLT 06>Looks like you picked up<CLT> <CLT 03>Detect<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>『カンサツ』<CLT><CLT 06>は肉眼では見えない物を照らし出す、<CLT>
+#. <CLT 06>今までのコトダマとは趣旨の違った１品です。<CLT>
+msgctxt "0162 | EMPTY SPEAKER"
+msgid ""
+"<CLT 03>Detect<CLT> <CLT 06>is a type of Truth Bullet that<CLT>\n"
+"<CLT 06>reveals things invisible to the naked eye.<CLT>"
+msgstr ""
+
+#. <CLT 06>肉眼で見えない物と言っても、<CLT>
+#. <CLT 06>愛や勇気や友達が見える訳ではございません。<CLT>
+msgctxt "0163 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>But not stuff like love or inner demons...<CLT>\n"
+"<CLT 06>That's not what it's for.<CLT>"
+msgstr ""
+
+#. <CLT 06>たとえば、子供が特殊なペンキで書いた落書き。<CLT>
+msgctxt "0164 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Anyway, check out the graffiti art<CLT>\n"
+"<CLT 06>the kids made with the special type of paint.<CLT>"
+msgstr ""
+
+#. <CLT 06>普段は見えないそれも、<CLT><CLT 03>『カンサツ』<CLT><CLT 06>を<CLT>
+#. <CLT 06>照射することで視認できるようになるのでございます。<CLT>
+msgctxt "0165 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Things hitherto unseen can be viewed with<CLT>\n"
+"<CLT 06>your own eyes using<CLT> <CLT 03>Detect<CLT><CLT 06>!<CLT>"
+msgstr ""
+
+#. <CLT 06>嘘だペテンだと石を投げる前に、<CLT>
+#. <CLT 06>肖像画に、<CLT><CLT 03>『カンサツ』<CLT><CLT 06>照射してみて下さいませ。<CLT>
+msgctxt "0166 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Now before you get all angry and call me a<CLT>\n"
+"<CLT 06>liar, shine<CLT> <CLT 03>Detect<CLT> <CLT 06>onto the portrait.<CLT>"
+msgstr ""
+
+#. <CLT 06>本物の落書きを見せてあげますよ。<CLT>
+msgctxt "0167 | EMPTY SPEAKER"
+msgid "<CLT 06>Now this is what real graffiti art is about.<CLT>"
+msgstr ""
+
+#. <CLT 06>ちなみに、子供達の落書きがある場所には、<CLT>
+#. <CLT 06>ペンキの缶が転がっております。<CLT>
+msgctxt "0168 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>By the way, paint cans are seen in places<CLT>\n"
+"<CLT 06>where the kids have made graffiti.<CLT>"
+msgstr ""
+
+#. <CLT 06>影あるところに光あり。<CLT>
+#. <CLT 06>ペンキの缶あるところに落書きありなのでございます。<CLT>
+msgctxt "0169 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Where there is shadow, there is light.<CLT>\n"
+"<CLT 06>Where there are paint cans, there is graffiti.<CLT>"
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0170 | EMPTY SPEAKER"
+msgid "<CLT 06>Tutorial time!<CLT>"
+msgstr ""
+
+#. <CLT 06>先ほど手に入れられました<CLT><CLT 03>『カンサツ』<CLT><CLT 06>の、<CLT>
+#. <CLT 06>もう１つの活用方法をご紹介させていだだきます。<CLT>
+msgctxt "0171 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Allow me to introduce another way to use<CLT> \n"
+"<CLT 03>Detect<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>こちらの謎のキラキラを見つけましたら、<CLT>
+#. <CLT 03>『カンサツ』<CLT><CLT 06>の光を照射し続けて下さいませ。<CLT>
+msgctxt "0172 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you find this mysterious sparkle, try using<CLT>\n"
+"<CLT 03>Detect<CLT> <CLT 06>continuously on it.<CLT>"
+msgstr ""
+
+#. <CLT 06>ステキなアイツに会えるはずでございます。<CLT>
+msgctxt "0173 | EMPTY SPEAKER"
+msgid "<CLT 06>Then, you get to see your favorite li'l kids!<CLT>"
+msgstr ""
+
+#. <CLT 06>こちらのキラキラは、<CLT>
+#. <CLT 06>各章に５つずつ隠されております。<CLT>
+msgctxt "0174 | EMPTY SPEAKER"
+msgid "<CLT 06>There are 5 sparkles hidden in each chapter.<CLT>"
+msgstr ""
+
+#. <CLT 06>シャレシャレなあなた様のご趣味に合えば、<CLT>
+#. <CLT 06>収集してみるのも一興かもしれません…<CLT>
+msgctxt "0175 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>It would be super fun to try to collect them<CLT>\n"
+"<CLT 06>all, right? All the cool kids are doing it.<CLT>"
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0176 | EMPTY SPEAKER"
+msgid "<CLT 06>It's tutorial time!<CLT>"
+msgstr ""
+
+#. <CLT 03>『フキトベ』<CLT><CLT 06>を手に入れたようでございますね。<CLT>
+msgctxt "0177 | EMPTY SPEAKER"
+msgid "<CLT 06>Looks like you have obtained<CLT> <CLT 03>Knockback<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>『フキトベ』<CLT><CLT 06>は文字通り、<CLT>
+#. <CLT 06>モノクマを吹き飛ばすことのできるコトダマです。<CLT>
+msgctxt "0178 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>As you might have guessed,<CLT> <CLT 03>Knockback<CLT> \n"
+"<CLT 06>can knock back Monokumas.<CLT>"
+msgstr ""
+
+#. <CLT 06>射程距離は短く、威力も決して高いとは言えませんが…<CLT>
+#. <CLT 06>それを補って余るほどの特殊効果がございます。<CLT>
+msgctxt "0179 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>It's short range and doesn't do damage, but<CLT>\n"
+"<CLT 06>its effect more than makes up for that.<CLT>"
+msgstr ""
+
+#. <CLT 06>邪魔くさいガードモノクマの盾を引っぺがしたり…<CLT>
+msgctxt "0180 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Like removing the shields of the<CLT>\n"
+"<CLT 06>Guard Monokumas...<CLT>"
+msgstr ""
+
+#. <CLT 06>ボンバーモノクマの背負う爆弾を本体ごと吹き飛ばし、<CLT>
+#. <CLT 06>落下時点で自爆させることができるのでございます。<CLT>
+msgctxt "0181 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Or knocking back a Bomber Monokuma to make him<CLT>\n"
+"<CLT 06>self-destruct where he lands.<CLT>"
+msgstr ""
+
+#. <CLT 06>あなた様の工夫次第で、<CLT>
+#. <CLT 06>強力な効果を発揮するコトダマとなっております。<CLT>
+msgctxt "0182 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you use it right, this Truth Bullet<CLT>\n"
+"<CLT 06>can have some really powerful effects.<CLT>"
+msgstr ""
+
+#. <CLT 06>様々なモノクマに使い、<CLT>
+#. <CLT 06>その効果を実感下さい。<CLT>
+msgctxt "0183 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Use it on the various Monokumas to learn more<CLT>\n"
+"<CLT 06>about its effects firsthand.<CLT>"
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0184 | EMPTY SPEAKER"
+msgid "<CLT 06>Another tutorial for ya.<CLT>"
+msgstr ""
+
+#. <CLT 06>こちらの装置は、塔和の技術を結集して作られた<CLT>
+#. <CLT 06>ホログラムＴＶとなっております。<CLT>
+msgctxt "0185 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>This device is a Hologram Projector TV<CLT>\n"
+"<CLT 06>built by scavenging Towa's technology.<CLT>"
+msgstr ""
+
+#. <CLT 06>子供によって改造されているのでしょうか、<CLT>
+#. <CLT 06>電源を入れると子供の映像が浮かびあがります。<CLT>
+msgctxt "0186 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you turn it on, a video of a child will<CLT>\n"
+"<CLT 06>appear. Perhaps the kids modified it...<CLT>"
+msgstr ""
+
+#. <CLT 06>モノクマも現代技術の進歩に興味津々のようで、<CLT>
+#. <CLT 06>テレビに子供達が映ると、我を忘れて駆け寄ってきます。<CLT>
+msgctxt "0187 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>It appears the Monokumas love modern<CLT>\n"
+"<CLT 06>technology, because they are drawn to it.<CLT>"
+msgstr ""
+
+#. <CLT 06>しかしこちらのテレビ、音声は発しませんので、<CLT>
+#. <CLT 06>テレビが視界に入っているモノクマしか反応しません。<CLT>
+msgctxt "0188 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>But this unit doesn't emit any sound, so<CLT>\n"
+"<CLT 06>only enemies who can see it will react to it.<CLT>"
+msgstr ""
+
+#. <CLT 06>この特性を活用することで、<CLT>
+#. <CLT 06>あっさり敵を一網打尽にできるかも知れません。<CLT>
+msgctxt "0189 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>By utilizing this special ability, I bet you<CLT>\n"
+"<CLT 06>can wipe out the enemy in one blow!<CLT>"
+msgstr ""
+
+#. <CLT 06>なお、ご承知のこととは思いますが、<CLT>
+#. <CLT 06>テレビの電源は<CLT><CLT 03>『ウゴケ』<CLT><CLT 06>で入れることができます。<CLT>
+msgctxt "0190 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>And if you haven't already figured this out,<CLT>\n"
+"<CLT 06>turn it on with<CLT> <CLT 03>Move<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>上手に活用して、ゲームを有利にお進め下さいませ。<CLT>
+msgctxt "0191 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Use these Hologram TVs skillfully to<CLT>\n"
+"<CLT 06>progress forward!<CLT>"
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0192 | EMPTY SPEAKER"
+msgid "<CLT 06>It's time for a tutorial.<CLT>"
+msgstr ""
+
+#. <CLT 03>『フキトベ』<CLT><CLT 06>について、補足させていただきます。<CLT>
+msgctxt "0193 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>So let me tell you a little more about<CLT>\n"
+"<CLT 03>Knockback<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>先ほど登場しましたボールモノクマにも、<CLT>
+#. <CLT 03>『フキトベ』<CLT><CLT 06>は大変有効でございます。<CLT>
+msgctxt "0194 | EMPTY SPEAKER"
+msgid ""
+"<CLT 03>Knockback<CLT> <CLT 06>is also effective against<CLT>\n"
+"<CLT 06>the Ball Monokumas that appeared earlier.<CLT>"
+msgstr ""
+
+#. <CLT 06>吹き飛んだボールモノクマはコロコロコロコロ…<CLT>
+#. <CLT 06>爆破するまで転がり続けるのです。<CLT>
+msgctxt "0195 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Ball Monokumas that're knocked back roll,<CLT>\n"
+"<CLT 06>and they keep rollin' until they go boom!<CLT>"
+msgstr ""
+
+#. <CLT 06>更に！　転がるボールモノクマは、<CLT>
+#. <CLT 06>進路上のすべての敵を蹴散らしてくれます！<CLT>
+msgctxt "0196 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Also! Rolling Ball Monokumas can wipe out all<CLT>\n"
+"<CLT 06>enemies in their path!<CLT>"
+msgstr ""
+
+#. <CLT 06>しかし、そう上手い話ばかりではございません。<CLT>
+msgctxt "0197 | EMPTY SPEAKER"
+msgid "<CLT 06>However, life is not that easy.<CLT>"
+msgstr ""
+
+#. <CLT 06>ボールモノクマが手足を出している時は、<CLT>
+#. <CLT 06>踏ん張られてしまい<CLT><CLT 03>『フキトベ』<CLT><CLT 06>が効きません。<CLT>
+msgctxt "0198 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>While the Ball Monokumas have their limbs out,<CLT>\n"
+"<CLT 03>Knockback<CLT> <CLT 06>won't work.<CLT>"
+msgstr ""
+
+#. <CLT 06>困りましたね…<CLT>
+#. <CLT 06>そんな時は<CLT><CLT 03>『オドレ』<CLT><CLT 06>をご活用下さい。<CLT>
+msgctxt "0199 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Doesn't that suck? In those circumstances, I'd<CLT>\n"
+"<CLT 06>use<CLT> <CLT 03>Dance<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>手足を引っ込めて踊っている最中に<CLT><CLT 03>『フキトベ』<CLT><CLT 06>を撃てば、<CLT>
+#. <CLT 06>踏ん張られることはありません。<CLT>
+msgctxt "0200 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you shoot<CLT> <CLT 03>Knockback<CLT> <CLT 06>while it's<CLT> \n"
+"<CLT 06>dancing, they'll get blown back for sure!<CLT>"
+msgstr ""
+
+#. <CLT 06>ぜひともお試し下さいませ。<CLT>
+msgctxt "0201 | EMPTY SPEAKER"
+msgid "<CLT 06>Try it out!<CLT>"
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0202 | EMPTY SPEAKER"
+msgid "<CLT 06>It's time for a tutorial once again!<CLT>"
+msgstr ""
+
+#. <CLT 06>こちらはたくさんのビーストモノクマがうろつく、<CLT>
+#. <CLT 06>非常にデンジャラスな部屋となっております。<CLT>
+msgctxt "0203 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Now this is a really dangerous room, with<CLT>\n"
+"<CLT 06>lots of Beast Monokumas lurking around.<CLT>"
+msgstr ""
+
+#. <CLT 06>どうやらビーストモノクマは、<CLT>
+#. <CLT 06>子供の歌で操られているようです…困りましたね…<CLT>
+msgctxt "0204 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>It appears the Beast Monokumas are controlled<CLT>\n"
+"<CLT 06>by the children's song... That's troubling.<CLT>"
+msgstr ""
+
+#. <CLT 06>しかし！　ここで逆転の発想！<CLT>
+msgctxt "0205 | EMPTY SPEAKER"
+msgid "<CLT 06>But don't be afraid!<CLT>"
+msgstr ""
+
+#. <CLT 06>歌っている子供さえ見つけ出せば、<CLT>
+#. <CLT 06>全ビーストモノクマを無力化することができるのです！<CLT>
+msgctxt "0206 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>As long as you can find the singing child,<CLT>\n"
+"<CLT 06>you can disable all the Beast Monokumas.<CLT>"
+msgstr ""
+
+#. <CLT 06>モノクマを模したアイアンメイデン…<CLT>
+#. <CLT 06>その名もモノクマメイデンの中に、子供は隠れています。<CLT>
+msgctxt "0207 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>The Iron Maiden shaped like a Monokuma, AKA<CLT>\n"
+"<CLT 06>Monokuma Maiden, is where the child is hiding.<CLT>"
+msgstr ""
+
+#. <CLT 06>しかし、子供が入っている正解は１つだけ…！<CLT>
+#. <CLT 06>それ以外を開けると、ビーストモノクマが飛び出してきます！<CLT>
+msgctxt "0208 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>However, choose the wrong one...<CLT>\n"
+"<CLT 06>And you'll get jumped by a Beast Monokuma!<CLT>"
+msgstr ""
+
+#. <CLT 06>部屋を徘徊するビーストモノクマに見つからないよう、<CLT>
+#. <CLT 06>正解のメイデンをお探し下さい。<CLT>
+msgctxt "0209 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>So look for the correct Maiden while you try<CLT>\n"
+"<CLT 06>to avoid the roaming Beast Monokumas.<CLT>"
+msgstr ""
+
+#. <CLT 06>ビーストモノクマは一定の法則で移動していますので、<CLT>
+#. <CLT 06>例のゲーム機で、動きを見極めるのが得策かと…<CLT>
+msgctxt "0210 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Beast Monokumas move in an specific pattern,<CLT>\n"
+"<CLT 06>so it would be a good idea to figure that out.<CLT>"
+msgstr ""
+
+#. <CLT 06>また、正解のメイデンの探索には、<CLT>
+#. <CLT 06>子供の歌声を頼りにするとよいでしょう。<CLT>
+msgctxt "0211 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Also, when you're looking for the right one,<CLT>\n"
+"<CLT 06>you should trust the kid's singing voice.<CLT>"
+msgstr ""
+
+#. <CLT 06>歌声を視覚化したガイドもございますので、<CLT>
+#. <CLT 06>音声が出せない際にご活用下さい。<CLT>
+msgctxt "0212 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>There's also a visual guide that will give<CLT>\n"
+"<CLT 06>you a good idea of where the singer is.<CLT>"
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0213 | EMPTY SPEAKER"
+msgid "<CLT 06>It's time for a tutorial.<CLT>"
+msgstr ""
+
+#. <CLT 03>『シビレロ』<CLT><CLT 06>を手に入れたようでございますね。<CLT>
+msgctxt "0214 | EMPTY SPEAKER"
+msgid "<CLT 06>It appears you have obtained<CLT> <CLT 03>Paralyze<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>『シビレロ』<CLT><CLT 06>はモノクマの電気系統をショートさせ、<CLT>
+#. <CLT 06>大ダメージを与えるコトダマです。<CLT>
+msgctxt "0215 | EMPTY SPEAKER"
+msgid ""
+"<CLT 03>Paralyze<CLT> <CLT 06>is a Truth Bullet that shorts out<CLT>\n"
+"<CLT 06>Monokumas' electrical systems.<CLT>"
+msgstr ""
+
+#. <CLT 06>更に！　<CLT><CLT 03>『シビレロ』<CLT><CLT 06>を受けた敵はその場で放電し、<CLT>
+#. <CLT 06>周囲の敵にダメージを与えます！<CLT>
+msgctxt "0216 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Also, enemies hit by that ammo discharge<CLT>\n"
+"<CLT 06>electricity, damaging nearby enemies!<CLT>"
+msgstr ""
+
+#. <CLT 06>更に更に！　放電中の敵の足元が水たまりの場合…<CLT>
+msgctxt "0217 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>And to top it off, if the enemy happens to be<CLT>\n"
+"<CLT 06>standing in water...<CLT>"
+msgstr ""
+
+#. <CLT 06>水たまり全体に電撃が走り、<CLT>
+#. <CLT 06>その上にいる全ての敵にダメージを与えます！！<CLT>
+msgctxt "0218 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>The electricity will damage all enemies<CLT>\n"
+"<CLT 06>touching the water!<CLT>"
+msgstr ""
+
+#. <CLT 06>この法則を上手に利用して、<CLT>
+#. <CLT 06>敵を一網打尽にしてみてはいかがでしょうか。<CLT>
+msgctxt "0219 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>You understand science, right? Go on, give<CLT>\n"
+"<CLT 06>it a try! Wipe them all out in one shot!<CLT>"
+msgstr ""
+
+#. <CLT 06>お取り込み中のところ申し訳ございません。<CLT>
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0220 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Sorry to disturb you while you're um...busy...<CLT>\n"
+"<CLT 06>It's time for a tutorial.<CLT>"
+msgstr ""
+
+#. <CLT 06>こちらの触手、<CLT><CLT 03>方向キー<CLT><CLT 06>で選択した後に<CLT>
+#. <CLT 03>○ボタン<CLT><CLT 06>で撃退することができます。@@@<CLT>
+msgctxt "0221 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>You can fight away the tentacles with the<CLT>\n"
+"<CLT 03>○ button<CLT> <CLT 06>and the<CLT> <CLT 03>directional buttons<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>こちらの触手、<CLT><CLT 03>方向キー<CLT><CLT 06>で選択した後に<CLT>
+#. <CLT 03>○ボタン<CLT><CLT 06>で撃退することができます。<CLT>
+msgctxt "0222 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>You can fight away the tentacles with the<CLT>\n"
+"<CLT 03>× button<CLT> <CLT 06>and the<CLT> <CLT 03>directional buttons<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>こちらの触手、<CLT><CLT 03>方向パッド<CLT><CLT 06>で選択した後に<CLT>
+#. <CLT 03>Ｂボタン<CLT><CLT 06>で撃退することができます。<CLT>
+msgctxt "0223 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>You can fight away the tentacles with the<CLT>\n"
+"<CLT 03>A button<CLT> <CLT 06>and the<CLT> <CLT 03>directional buttons<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>こちらの触手、<CLT><CLT 03>マウス<CLT><CLT 06>で選択した後に<CLT>
+#. <CLT 03>左クリック<CLT><CLT 06>で撃退することができます。<CLT>
+msgctxt "0224 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>You can fight away the tentacles with the<CLT>\n"
+"<CLT 03>Left mouse button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>また、触手は画面外からも襲ってきますので、<CLT>
+#. <CLT 03>右スティック<CLT><CLT 06>で画面表示箇所の切替えを。<CLT>
+msgctxt "0225 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Tentacles will also attack from outside the screen. Use the<CLT>\n"
+"<CLT 03>right stick<CLT> <CLT 06>to switch the display.<CLT>"
+msgstr ""
+
+#. <CLT 06>また、触手は画面外からも襲ってきますので、<CLT>
+#. <CLT 03>右スティック<CLT><CLT 06>で画面表示箇所の切替えを。<CLT>
+msgctxt "0226 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Tentacles will also attack from outside the screen. Use the<CLT>\n"
+"<CLT 03>right stick<CLT> <CLT 06>to switch the display.<CLT>"
+msgstr ""
+
+#. <CLT 06>また、触手は画面外からも襲ってきますので、<CLT>
+#. <CLT 03>Ｗ、Ｓキー<CLT><CLT 06>で画面表示箇所の切替えを。<CLT>
+msgctxt "0227 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Tentacles will also attack from outside the screen. Use<CLT>\n"
+"<CLT 03>W and S Key<CLT> <CLT 06>to switch the display.<CLT>"
+msgstr ""
+
+#. <CLT 06>触手に触れられ続けていると、<CLT>
+#. <CLT 06>こまるのアレを示すハートが溜まっていきます。<CLT>
+msgctxt "0228 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Letting Komaru get groped increases the heart<CLT>\n"
+"<CLT 06>meter. You know what that represents, right?<CLT>"
+msgstr ""
+
+#. <CLT 06>最大まで溜まると、<CLT>
+#. <CLT 06>ゲームオーバーとなってしまいますので…<CLT>
+msgctxt "0229 | EMPTY SPEAKER"
+msgid "<CLT 06>If it fills all the way, it's game over...<CLT>"
+msgstr ""
+
+#. <CLT 06>そこのところをご留意いただいた上で、<CLT>
+#. <CLT 06>色んな意味でお楽しみくださいませ。<CLT>
+msgctxt "0230 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>So enjoy yourself, but y'know...<CLT> \n"
+"<CLT 06>Keep that in mind.<CLT>"
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0231 | EMPTY SPEAKER"
+msgid "<CLT 06>It's not too late for a tutorial!<CLT>"
+msgstr ""
+
+#. <CLT 03>『モエロ』<CLT><CLT 06>を手に入れたようでございますね。<CLT>
+msgctxt "0232 | EMPTY SPEAKER"
+msgid "<CLT 06>It appears you have obtained<CLT> <CLT 03>Burn<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>『モエロ』<CLT><CLT 06>はモノクマの電機回路を焼き切り、<CLT>
+#. <CLT 06>発火させる事でダメージを与えるコトダマです。<CLT>
+msgctxt "0233 | EMPTY SPEAKER"
+msgid ""
+"<CLT 03>Burn<CLT> <CLT 06>is a Truth Bullet that, y'know,<CLT>\n"
+"<CLT 06>burns off Monokuma's generator device.<CLT>"
+msgstr ""
+
+#. <CLT 06>他のコトダマと比べて連射性能が高く、<CLT>
+#. <CLT 06>素早い動きの敵を狙うのに非常に適しております。<CLT>
+msgctxt "0234 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>It has a high rate of fire, so it's perfect<CLT>\n"
+"<CLT 06>for shooting at enemies who move swiftly.<CLT>"
+msgstr ""
+
+#. <CLT 06>素早い敵。あのビーストモノクマを相手取るのに、<CLT>
+#. <CLT 06>ウルトラ向いているのでございます。<CLT>
+msgctxt "0235 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>It's downright awesome against<CLT>\n"
+"<CLT 06>those Beast Monokumas.<CLT>"
+msgstr ""
+
+#. <CLT 06>その他にも、猛スピードで向かってくる敵なんかがいれば、<CLT>
+#. <CLT 06>そいつにもとても有効かと…<CLT>
+msgctxt "0236 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>I think it would also be really good against<CLT>\n"
+"<CLT 06>enemies who are running straight at you...<CLT>"
+msgstr ""
+
+#. <CLT 06>ぜひともお試し下さいませ。<CLT>
+msgctxt "0237 | EMPTY SPEAKER"
+msgid "<CLT 06>Go try it out!<CLT>"
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0238 | EMPTY SPEAKER"
+msgid "<CLT 06>Time for a tutorial.<CLT>"
+msgstr ""
+
+#. <CLT 03>『ツナガレ』<CLT><CLT 06>を手に入れたようでございますね。<CLT>
+msgctxt "0239 | EMPTY SPEAKER"
+msgid "<CLT 06>Looks like you picked up<CLT> <CLT 03>Link<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>『ツナガレ』<CLT><CLT 06>は対象の操作系統を乗っ取ることで、<CLT>
+#. <CLT 06>モノクマを自由自在に操れてしまうコトダマです。<CLT>
+msgctxt "0240 | EMPTY SPEAKER"
+msgid ""
+"<CLT 03>Link<CLT> <CLT 06>is a Truth Bullet that can control<CLT>\n"
+"<CLT 06>Monokumas by taking over their cyberbrains.<CLT>"
+msgstr ""
+
+#. <CLT 06>戦闘にはあまり向きませんが、<CLT>
+#. <CLT 06>使い方次第では、あなた様の大きな力となります。<CLT>
+msgctxt "0241 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>It's not really fit for combat, but that<CLT>\n"
+"<CLT 06>doesn't mean you can't put it to good use.<CLT>"
+msgstr ""
+
+#. <CLT 06>例えば、ボンバーモノクマを壁まで移動させて壊せば、<CLT>
+#. <CLT 06>壁を破壊し、新たな道を切り開くことができます。<CLT>
+msgctxt "0242 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>For example, you can link that Bomber Monokuma<CLT>\n"
+"<CLT 06>and then use to break open the wall.<CLT>"
+msgstr ""
+
+#. <CLT 06>なお、<CLT><CLT 03>『ツナガレ』<CLT><CLT 06>状態は<CLT>
+#. <CLT 03>△ボタン<CLT><CLT 06>で解除となります。<CLT>
+msgctxt "0243 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Also, you can release a<CLT> <CLT 03>Link<CLT>\n"
+"<CLT 06>with the<CLT> <CLT 03>△ button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>なお、<CLT><CLT 03>『ツナガレ』<CLT><CLT 06>状態は<CLT>
+#. <CLT 03>Ｙボタン<CLT><CLT 06>で解除となります。<CLT>
+msgctxt "0244 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Also, you can release a<CLT> <CLT 03>Link<CLT>\n"
+"<CLT 06>with the<CLT> <CLT 03>Y button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>なお、<CLT><CLT 03>『ツナガレ』<CLT><CLT 06>状態は<CLT>
+#. <CLT 03>Ｃキー<CLT><CLT 06>で解除となります。<CLT>
+msgctxt "0245 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Also, you can release a<CLT> <CLT 03>Link<CLT>\n"
+"<CLT 06>with the<CLT> <CLT 03>C Key<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>使い道は無限大ですので、色々お試し下さいませ。<CLT>
+msgctxt "0246 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Now your \"Hacking Gun\" can actually hack<CLT>\n"
+"<CLT 06>things! Use it lots!<CLT>"
+msgstr ""
+
+#. <CLT 06>絶体絶命の際に恐縮ですが、
+#. チュートリアルのお時間です。<CLT>
+msgctxt "0247 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Sorry to trouble you during such a perilous time,\n"
+"but it's time for a brief tutorial.<CLT>"
+msgstr ""
+
+#. <CLT 06>ハートが無くなりそうになると、
+#. 敵がトドメの攻撃をしてくることがあります。<CLT>
+msgctxt "0248 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>When your health is about to run out, the\n"
+"enemy might come at you with a final attack.<CLT>"
+msgstr ""
+
+#. <CLT 06>この時、画面のようなゼツボウタイムがスタート！<CLT>
+msgctxt "0249 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>When this happens, Despair Time begins, just\n"
+"like what you see here!<CLT>"
+msgstr ""
+
+#. <CLT 06>収縮する白いサークルを、
+#. △ボタンを押して黄色エリアで止められれば…<CLT>
+msgctxt "0250 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you can stop the shrinking white circle right\n"
+"on the yellow area with the △ button...<CLT>"
+msgstr ""
+
+#. <CLT 06>収縮する白いサークルを、
+#. Ｙボタンを押して黄色エリアで止められれば…<CLT>
+msgctxt "0251 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you can stop the shrinking white circle right\n"
+"on the yellow area with the Y button...<CLT>"
+msgstr ""
+
+#. <CLT 06>収縮する白いサークルを、
+#. Ｃキーを押して黄色エリアで止められれば…<CLT>
+msgctxt "0252 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you can stop the shrinking white circle right\n"
+"on the yellow area with the C Key...<CLT>"
+msgstr ""
+
+#. <CLT 06>バッテリーを１つ消費して、
+#. 腐川がスタンガンで敵を攻撃し助けてくれます。<CLT>
+msgctxt "0253 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Toko will save you by attacking the enemy with\n"
+"her stun gun, which uses up 1 battery.<CLT>"
+msgstr ""
+
+#. <CLT 06>さらに、青色エリアで止めることができれば、
+#. なんとバッテリー消費がゼロに！<CLT>
+msgctxt "0254 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>But, if you can stop in the blue area...\n"
+"Surprise! She won't use up any battery!<CLT>"
+msgstr ""
+
+#. <CLT 06>自信のある方は、
+#. 狙ってみては、いかがでしょうか？<CLT>
+msgctxt "0255 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>For the more confident players out there, why\n"
+"don't you try aiming for the blue area?<CLT>"
+msgstr ""
+
+#. <CLT 06>なお、バッテリーが１つ未満の時は、
+#. 青色エリアしかございませんので、ご注意を…<CLT>
+msgctxt "0256 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Furthermore, if you have less than 1 battery,\n"
+"there will only be a blue area, so be careful...<CLT>"
+msgstr ""
+
+#. <CLT 06>では、このテキストを送られますと、ゲーム再開です。
+#. 気を引き締めて、ご挑戦下さいませ。<CLT>
+msgctxt "0257 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Now then, if you have finished reading this text,\n"
+"you can continue the game. Brace yourself!<CLT>"
+msgstr ""

@@ -1,0 +1,196 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. あの、大丈夫ですか？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Um, are you alright?"
+msgstr ""
+
+#. ひぃっ！
+msgctxt "0002 | ADULT"
+msgid "Eeek!"
+msgstr ""
+
+#. こ、こここ、ここ、子供っ…！　子供か！？
+msgctxt "0003 | ADULT"
+msgid "A, A-A, A-A-A-A kid! Are you a kid!?"
+msgstr ""
+
+#. ち、違います！　わたし達も子供に狙われてるんです！
+#. むしろ…仲間ですよ！
+msgctxt "0004 | KOMARU NAEGI"
+msgid ""
+"N-No, I'm not! We're being attacked by the\n"
+"children too! I'm on your side!"
+msgstr ""
+
+#. そ、そうか…すまん…
+msgctxt "0005 | ADULT"
+msgid "I-I see... I'm sorry..."
+msgstr ""
+
+#. だが、このくらい気を張ってないと、
+#. あいつらに殺されてしまう…
+msgctxt "0006 | ADULT"
+msgid ""
+"I have to always have my guard up, y'know? Or\n"
+"else I'll end up dead..."
+msgstr ""
+
+#. 自分でも情けなく思うよ…
+#. 怯えて逃げ隠れるしか、生きる術がないなんてな…
+msgctxt "0007 | ADULT"
+msgid ""
+"I know it's pathetic... Surviving by running\n"
+"and hiding like a coward."
+msgstr ""
+
+#. あんたは…１人でここまで逃げてきたの？
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "You...ran all the way here by yourself?"
+msgstr ""
+
+#. いや、初めは家族４人で逃げていたんだけどな…
+#. あっという間に僕だけになってしまった…
+msgctxt "0009 | ADULT"
+msgid ""
+"...No. At first, it was my whole family with me,\n"
+"but... Now I'm the only one."
+msgstr ""
+
+#. 父母と妻はモノクマの餌食に…うぅっ…
+msgctxt "0010 | ADULT"
+msgid ""
+"My parents and my wife all ended up \n"
+"prey to those Monokumas..."
+msgstr ""
+
+#. あの…良かったら一緒に逃げませんか？
+#. １人でいるよりは、その…気も紛れると思いますし。
+msgctxt "0011 | KOMARU NAEGI"
+msgid ""
+"Um, if you want... Do you want to come with us?\n"
+"I'm sure it will be better than running alone..."
+msgstr ""
+
+#. 悪いけど遠慮しておくよ…
+#. モノクマにやられて右足の腱がいっちまったんだ。
+msgctxt "0012 | ADULT"
+msgid ""
+"Tempting offer, but I'm sorry, I can't. My right\n"
+"leg's torn up from a Monokuma."
+msgstr ""
+
+#. 片足で逃げる訳にもいかないだろう。
+msgctxt "0013 | ADULT"
+msgid "I can't run with just one leg."
+msgstr ""
+
+#. だったら…肩を貸します。
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Then...I'll lend you my shoulder..."
+msgstr ""
+
+#. …いいんだ。惨めに家族を死なせた上、
+#. 他人の君達に迷惑をかける訳にはいかない。
+msgctxt "0015 | ADULT"
+msgid ""
+"No, it's fine. I already let my family down... I\n"
+"can't bring harm to two strangers..."
+msgstr ""
+
+#. でも…
+msgctxt "0016 | KOMARU NAEGI"
+msgid "But..."
+msgstr ""
+
+#. いいって言ってるじゃない。
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "He said it's fine."
+msgstr ""
+
+#. 今だってギリギリなのに、
+#. 足の悪い大人を庇いながら進むのは不可能よ。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid ""
+"We're barely moving fast enough as it is, we\n"
+"can't protect an adult with a bad leg, too."
+msgstr ""
+
+#. この大人にしたって、
+#. 隠れている方がまだ生き残れる可能性は高いわ。
+msgctxt "0019 | TOUKO FUKAWA"
+msgid ""
+"He has a better chance of surviving if\n"
+"he hides somewhere by himself."
+msgstr ""
+
+#. あぁ、気遣いはありがたいが、そういう事だ。
+msgctxt "0020 | ADULT"
+msgid ""
+"Yeah... She's right. Thanks for your concern,\n"
+"but she's absolutely right."
+msgstr ""
+
+#. ………………
+msgctxt "0021 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. …そういう事なら…はい。
+msgctxt "0022 | KOMARU NAEGI"
+msgid "...Well, if that's the case... Okay."
+msgstr ""
+
+#. ………………
+msgctxt "0023 | ADULT"
+msgid "..."
+msgstr "..."
+
+#. うぅっ…
+msgctxt "0024 | ADULT"
+msgid "Ugh..."
+msgstr ""
+
+#. うぅうぅっ…うぅぅっ…
+msgctxt "0025 | ADULT"
+msgid "*sob*... *sob*..."
+msgstr ""
+
+#. ど、どうしたのよ急に…
+msgctxt "0026 | TOUKO FUKAWA"
+msgid "Wh-What's this out of nowhere?"
+msgstr ""
+
+#. ぶ、無様に家族を死なせてしまって…
+#. 君らみたいな女の子にまで気を使わせて…
+msgctxt "0027 | ADULT"
+msgid ""
+"I let my family die, right in front of my eyes...\n"
+"And now I'm making 2 young girls pity me..."
+msgstr ""
+
+#. 情けない…情けなくてしょうがないんだ…
+msgctxt "0028 | ADULT"
+msgid "I'm pathetic... *sniff* Just so pathetic..."
+msgstr ""
+
+#. ………………
+msgctxt "0029 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. ………………
+msgctxt "0030 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."

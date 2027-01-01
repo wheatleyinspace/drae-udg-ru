@@ -1,0 +1,168 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. え…？　嘘…？
+#. モナカ…負けちゃったの…？
+msgctxt "0001 | MONACA"
+msgid "Huh? You're kidding me... Monaca...lost?"
+msgstr ""
+
+#. わかったなら…大人しく諦めなさい。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"That's right. Now be a good little girl\n"
+"and just give up."
+msgstr ""
+
+#. 嫌だ…嫌だよぉ…
+msgctxt "0003 | MONACA"
+msgid "No... Nooo..."
+msgstr ""
+
+#. モナカ…殺されちゃうの？
+#. まだ死にたくないよぉ…
+msgctxt "0004 | MONACA"
+msgid ""
+"Is Monaca gonna be killed? I don't\n"
+"wanna die..."
+msgstr ""
+
+#. 殺す訳ないじゃん！　何言ってんの！？
+msgctxt "0005 | KOMARU NAEGI"
+msgid "No, there's no way I'd kill you! Of course not!"
+msgstr ""
+
+#. ただし…そのコントローラーを渡さなかったら、
+#. かなり酷い目に遭うわよ！
+msgctxt "0006 | TOUKO FUKAWA"
+msgid ""
+"But...if you don't hand over that controller,\n"
+"it will *not* be pleasant."
+msgstr ""
+
+#. ダ、ダメ…このコントローラーはダメだよ。
+#. これが壊されたら…モナカの計画が終わっちゃう。
+msgctxt "0007 | MONACA"
+msgid ""
+"N-No, that's no good... If this controller is\n"
+"destroyed, Monaca's plan will fail..."
+msgstr ""
+
+#. そうしたら…もうモナカは
+#. ２代目になれなくなっちゃうよぉ。
+msgctxt "0008 | MONACA"
+msgid ""
+"And if that happens, Monaca can no\n"
+"longer be The Successor..."
+msgstr ""
+
+#. いいから…さっさと渡さないと、
+#. あんたの尻を安物のチキンみたいにぶっ叩くわよ。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"That's enough. Just hurry up and hand it over,\n"
+"or I swear I will spank you good!"
+msgstr ""
+
+#. うぅっ…わ、わかったよぉ。
+msgctxt "0010 | MONACA"
+msgid "Ugh... F-Fine..."
+msgstr ""
+
+#. これを壊せばモノクマは止まって…
+#. 子供達の洗脳も解けるんだよね？
+msgctxt "0011 | KOMARU NAEGI"
+msgid ""
+"If I break this, the Monokumas stop... And the\n"
+"brainwashing helmets will deactivate, right?"
+msgstr ""
+
+#. ひとまず…この街の暴動は止められるわね。
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "And then this uprising will be over."
+msgstr ""
+
+#. でも…意外にあっさりだね。
+#. 本当にこんなんでいいのかな？
+msgctxt "0013 | KOMARU NAEGI"
+msgid ""
+"But that was... Well, it was kinda easy. Is\n"
+"it really okay?"
+msgstr ""
+
+#. フン、ラーメンとクライマックスは
+#. あっさりの方がいいのよ…
+msgctxt "0014 | TOUKO FUKAWA"
+msgid ""
+"Hmph, ramen broth and climaxes should\n"
+"always be light."
+msgstr ""
+
+#. それとも…衝撃的な絶望の連続に翻弄されつつ、
+#. それでも立ち上がる…みたいな結末が良かった？
+msgctxt "0015 | TOUKO FUKAWA"
+msgid ""
+"Or would you prefer an ending that has us getting\n"
+"beaten up and thrown from one despair to another?"
+msgstr ""
+
+#. …あんたの兄さんみたいに。
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "...Just like your older brother."
+msgstr ""
+
+#. そ、そういう訳じゃないけど…
+msgctxt "0017 | KOMARU NAEGI"
+msgid "I don't want that, but..."
+msgstr ""
+
+#. 大体ねぇ…本当のハッピーエンドは
+#. 捕らわれた白夜様を助けてからよ。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid ""
+"Well, you're forgetting, the *real* happy\n"
+"ending comes after we rescue Master!"
+msgstr ""
+
+#. だから…さっさと終わらせるわよ。
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "So let's hurry up and end this."
+msgstr ""
+
+#. ………………
+msgctxt "0020 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. あ、あのさ…本当に壊していいんだよね？
+msgctxt "0021 | KOMARU NAEGI"
+msgid "U-Um, it's...really okay to break this, right?"
+msgstr ""
+
+#. いいに決まってるじゃない…
+#. だって…モノクマも止まって洗脳も解けるのよ？
+msgctxt "0022 | TOUKO FUKAWA"
+msgid ""
+"It's obviously okay! You can stop the Monokumas\n"
+"*and* the brainwash gets lifted!"
+msgstr ""
+
+#. そう…だよね…
+msgctxt "0023 | KOMARU NAEGI"
+msgid "...Right..."
+msgstr ""
+
+#. ………………
+msgctxt "0024 | MONACA"
+msgid "..."
+msgstr "..."

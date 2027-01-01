@@ -1,0 +1,272 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. JAPANESE LINE NOT FOUND
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "[EMPTY_LINE]"
+msgstr "[EMPTY_LINE]"
+
+#. …１番！　…１番……なのよ…！
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "This is it... *This* is number 1."
+msgstr ""
+
+#. １番って何が！？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "What do you mean number 1?"
+msgstr ""
+
+#. 数ある下らない本の中でも、
+#. ライトノベルってヤツが１番嫌いなのよッ！
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"Of all the books in the world, this refuse known\n"
+"as light novels is my number 1 most hated thing!"
+msgstr ""
+
+#. いや、１つだけ訂正するわ…
+#. ライトノベルなんて本じゃない！　ただの紙の束よ！
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"No, I take it back. Light novels shouldn't even be\n"
+"counted as books! They're literally waste paper!"
+msgstr ""
+
+#. お尻を拭くには固すぎる…メモをするには文字が邪魔…
+#. この世で１番の資源の無駄遣いが、ライトノベルよ！
+msgctxt "0006 | TOUKO FUKAWA"
+msgid ""
+"No, not even! I wouldn't wipe my ass with this.\n"
+"Light novels are the worst waste of paper ever."
+msgstr ""
+
+#. …わたしも読まないからわからないけど、
+#. 面白いヤツもあるんじゃない？
+msgctxt "0007 | KOMARU NAEGI"
+msgid ""
+"...Well I obviously don't read them either... But\n"
+"surely some of them aren't so bad?"
+msgstr ""
+
+#. ほら、嫌いだと思ってた食べ物も、
+#. 新鮮なのを食べたら美味しかったりするし…
+msgctxt "0008 | KOMARU NAEGI"
+msgid ""
+"They say that tastes grow over time, so maybe\n"
+"if you give it another shot...?"
+msgstr ""
+
+#. あったとしても、なかった事にしてやるわ！
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"You couldn't *pay me* to give light novels\n"
+"another shot."
+msgstr ""
+
+#. 徹底した嫌いっぷりだね…
+msgctxt "0010 | KOMARU NAEGI"
+msgid "That's a pretty thorough hatred you have there..."
+msgstr ""
+
+#. でも、あんたもライトノベルを読まないのね。
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "You said you don't read them either, right?"
+msgstr ""
+
+#. 初めてあんたの事を、
+#. 哺乳類として認めてやってもいいと思ったわ。
+msgctxt "0012 | TOUKO FUKAWA"
+msgid ""
+"That makes me think that maybe, for the first\n"
+"time, I can see you as a human being."
+msgstr ""
+
+#. い、今まではなんだと認識してたの！?
+msgctxt "0013 | KOMARU NAEGI"
+msgid "Wh-What did you see me as before!?"
+msgstr ""
+
+#. で、あんたはどんな文学をたしなむ訳？
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "So, what kind of literature do you fancy?"
+msgstr ""
+
+#. 写実？　表現？　ロマン？
+#. まさかその顔で古典主義なんて言わないわよね。
+msgctxt "0015 | TOUKO FUKAWA"
+msgid ""
+"Post-modernism? Romanticism? You better not tell\n"
+"me you like Victorian novels with a straight face."
+msgstr ""
+
+#. そういう難しそうなのはさっぱりで…
+#. わたしはもっぱら、少女マンガかな。
+msgctxt "0016 | KOMARU NAEGI"
+msgid ""
+"Um, I don't really know how it's classified...\n"
+"I'm really just into manga..."
+msgstr ""
+
+#. マンガってあんた！
+#. 文学どころか小説ですらないじゃない！
+msgctxt "0017 | TOUKO FUKAWA"
+msgid ""
+"Manga!? That's not literature, it's not\n"
+"even a novel!"
+msgstr ""
+
+#. でも、少女マンガにも色々あるし、
+#. 腐川さんも読んでみたらいいんじゃない？
+msgctxt "0018 | KOMARU NAEGI"
+msgid ""
+"Well, it's a *graphic* novel... And there's tons\n"
+"of different kinds! You should try reading one."
+msgstr ""
+
+#. あんな紙芝居くずれ…
+#. あたしが読むはずないじゃないの。
+msgctxt "0019 | TOUKO FUKAWA"
+msgid ""
+"Collaborations from failed storyboard artists and\n"
+"English major dropouts? No thanks."
+msgstr ""
+
+#. 少女マンガなんて、ライトノベルと同じく…
+#. いや、それ以上に資源の無駄だわ。
+msgctxt "0020 | TOUKO FUKAWA"
+msgid ""
+"Manga's a waste of resources too, just like\n"
+"light novels. Maybe worse."
+msgstr ""
+
+#. わ、わたしの事は、
+#. いくらでもバカにしていいよ！
+msgctxt "0021 | KOMARU NAEGI"
+msgid "H-Hey! You can make fun of *me* all you want!"
+msgstr ""
+
+#. でも、少女マンガの事をバカにしたら、
+#. さすがの腐川さんでも、えーっと…許さないよ！
+msgctxt "0022 | KOMARU NAEGI"
+msgid ""
+"But if you make fun of manga, you've crossed\n"
+"the line! I won't forgive you!"
+msgstr ""
+
+#. …何をいきなり熱くなってるのよ。
+msgctxt "0023 | TOUKO FUKAWA"
+msgid "...Where did all this passion come from?"
+msgstr ""
+
+#. だって少女マンガは、私の唯一の趣味って言うか、
+#. 人より読んでるのが結構な自慢って言うか…
+msgctxt "0024 | KOMARU NAEGI"
+msgid ""
+"Well, I mean... Reading manga is like, my only\n"
+"hobby. I'm proud of the fact I'm well-read..."
+msgstr ""
+
+#. 腐川さんも嫌でしょ？
+#. 大事な物をバカにされたら。
+msgctxt "0025 | KOMARU NAEGI"
+msgid ""
+"You don't like it when people make fun of stuff\n"
+"*you* think is important, right?"
+msgstr ""
+
+#. あたしの小説とあんたの紙芝居を、
+#. 同じ次元で語るんじゃないわよ！
+msgctxt "0026 | TOUKO FUKAWA"
+msgid ""
+"Don't you *dare* talk about novels and your little\n"
+"picture books as if they're on the same level!"
+msgstr ""
+
+#. それに、どうせ人より読んでるって言っても、
+#. あんたの事だから週に１冊とかでしょ？
+msgctxt "0027 | TOUKO FUKAWA"
+msgid ""
+"And you say you're more well-read than others. I\n"
+"bet that means you only read like 1 a week!"
+msgstr ""
+
+#. 自称オタクなのが透けて見えるわ。
+msgctxt "0028 | TOUKO FUKAWA"
+msgid ""
+"I see through you, you're just a\n"
+"self-declared otaku."
+msgstr ""
+
+#. じょ、女子高生にしたら週１は多い方だよ！
+#. お小遣い制だから仕方ないし…
+msgctxt "0029 | KOMARU NAEGI"
+msgid ""
+"F-For a high school girl, 1 a week is a lot! I\n"
+"have to buy them with my allowance, after all..."
+msgstr ""
+
+#. それに大事なのは量じゃなくて質だもん！
+#. どれだけ愛があるかだもん！
+msgctxt "0030 | KOMARU NAEGI"
+msgid ""
+"And what's important is the quality, not the\n"
+"quantity! It's about your love of the medium!"
+msgstr ""
+
+#. なんだ、やっぱり図星じゃない。
+#. きっと、あんたの無意識がセーブをかけてるのよ。
+msgctxt "0031 | TOUKO FUKAWA"
+msgid ""
+"You know what I think? I think your mind is trying\n"
+"to protect itself from that garbage."
+msgstr ""
+
+#. 週に２冊もクソマンガは読めないって。
+#. だから週１止まりなんだわ。
+msgctxt "0032 | TOUKO FUKAWA"
+msgid ""
+"You're subconsciously only allowing yourself to\n"
+"read 1 a week. 2 would probably kill you."
+msgstr ""
+
+#. うぅっ、悔しい…！
+#. 少女マンガをコケにされて悔しいよ…！
+msgctxt "0033 | KOMARU NAEGI"
+msgid ""
+"Ugh, you're so frustrating! No one makes\n"
+"fun of manga!"
+msgstr ""
+
+#. わたしが沢山読んでなかったばっかりに！
+#. わたしが古本は買わない主義だったばっかりに…！
+msgctxt "0034 | KOMARU NAEGI"
+msgid ""
+"And making fun of me for not reading a lot of\n"
+"them!? Just because I refuse to buy used!?"
+msgstr ""
+
+#. どっちにしろ…クソマンガ愛なんて
+#. 気持ち悪いだけよ…
+msgctxt "0035 | TOUKO FUKAWA"
+msgid "Yeah... Your love of terrible manga is so gross."
+msgstr ""
+
+#. クソマンガじゃないってば！
+msgctxt "0036 | KOMARU NAEGI"
+msgid "They're not terrible!"
+msgstr ""
+
+#. …わかったわよ、本当に気持ち悪いわね。
+msgctxt "0037 | TOUKO FUKAWA"
+msgid "...Fine, but you're still gross."
+msgstr ""

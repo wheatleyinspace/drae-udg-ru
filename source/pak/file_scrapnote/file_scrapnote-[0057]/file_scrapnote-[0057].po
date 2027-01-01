@@ -1,0 +1,59 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 『犠牲者・行方不明者一覧』
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "\"List of Victims and Missing\""
+msgstr ""
+
+#. 『犠牲者一覧』
+#. 　
+#. 石井さゆり、沼高美里、恩田正氏、西沢広行、橋勝久、
+#. 酒井御助、塚田美和子、鹿手袋季衣、原田弘、甲斐豊…
+#. …
+#. …
+#. …
+#. …
+#. …
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"\"List of Victims\"\n"
+"\n"
+"Sayuri Ishii, Misato Numataka, Masashi Onda,\n"
+"Hiroyuki Nishizawa, Katsuhisa Hashi, Tasuke Sakai, \n"
+"Miwako Tsukada, Toshie Shikatebukuro, Hiroshi Harada, \n"
+"Yutaka Kai...\n"
+"...\n"
+"..."
+msgstr ""
+
+#. 『行方不明者一覧』
+#. 　
+#. 石沢法氏、河内巡利、前川夢音、寺尾恵子、野麻良平、
+#. 歌関詩男、谷正義三、菅達麻紀、案岸玉見、基井言分…
+#. …
+#. …
+#. …
+#. …
+#. …
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"\"List of Missing\"\n"
+"\n"
+"Hoshi Ishizawa, Meguri Kawauchi, Yunon Maekawa,\n"
+"Keiko Terao, Ryohei Noma, Shio Kakan, Gizo Tanisho, \n"
+"Maki Kanda, Tamami Minegishi, Motoi Genbun...\n"
+"...\n"
+"...\n"
+"..."
+msgstr ""

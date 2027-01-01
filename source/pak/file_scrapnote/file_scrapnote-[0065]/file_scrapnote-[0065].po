@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ここがイヤだよ、魔物ちゃん
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "This is what I hate about you, Demon-chan"
+msgstr ""
+
+#. 年をとる事はオンボロへと近づく事で、それなのになん
+#. で魔物は『年を取れば取るほど偉い』とかいう自分にお
+#. 得なルールを採用しちゃってるんですかー？　なんで魔
+#. 物が終わってるかって謎の根本はそこにある気がします
+#. です。オンボロならオンボロらしく、ビカビカのぼく達
+#. に生まれた時からひれ伏していればいいのだよおほほ。
+#. そしたら楽園計画をやる必要もない……いや、違いま
+#. す。やっぱひれ伏されてもダーメダメー！
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"Getting old means you're getting close to being\n"
+"completely worn out. But Demons keep saying things\n"
+"like you should respect your elders? Like being\n"
+"older makes you superior?\n"
+"I feel like they're causing their own downfall.\n"
+"If they're old and worn out, they should act like\n"
+"it and bow down to the sparkly new youth. And if\n"
+"that happened, we wouldn't have to do this\n"
+"paradise plan. Well, actually, we still would!"
+msgstr ""
+
+#. どんだけゴキブリちゃんがカワイイポーズを取っても、
+#. 殺さなくちゃいけないのは変わりませんしー。ぼくらに
+#. 害があるからっていうのはオモチのロンロンですけど、
+#. そんな正しい理由をすっぱ抜いても、魔物は殺すべきな
+#. のよーん。そういう本能なのほほほ。もうそういう風に
+#. ぼく達の心と脳みそにはインプットされちゃってるの。
+#. うんちとちんちんが無条件におもしろいのとごいっしょ
+#. デショデショー？
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"No matter how cute cockroach-chan looks bowing\n"
+"down, you gotta kill them. It's super obvious\n"
+"they're harmful, but even if they weren't they\n"
+"still deserve to be killed. It's instinct! It's\n"
+"put into our hearts and brains! Like the same\n"
+"way we think poopoo and weewees are funny,\n"
+"right?"
+msgstr ""

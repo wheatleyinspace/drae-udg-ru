@@ -1,0 +1,46 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ひ、ひぃぃぃぃぃぃ…光がっ、光がーーーっ！！
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "Eeek! The light, the liiight!"
+msgstr ""
+
+#. 苦しいのっ！？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Are you okay...?"
+msgstr ""
+
+#. 嬉しいのよぉ！
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "No, I'm just happy!"
+msgstr ""
+
+#. …紛らわしいよ。
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Well, you didn't have to scream about it!"
+msgstr ""
+
+#. でもさ…外に出て来たのはいいけど、
+#. こんな高い所で…どうする？
+msgctxt "0005 | KOMARU NAEGI"
+msgid ""
+"But still, it's good that we're finally outside,\n"
+"but now what do we do?"
+msgstr ""
+
+#. き、きっと…どこかに下りる方法があるはずよ。
+#. あたしは…信じてるわ。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "I-I'm sure there's a way to get down..."
+msgstr ""

@@ -1,0 +1,77 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. あれ？　いないや…
+#. いつもはここにいるんだけどなぁ。
+msgctxt "0001 | SHIROKUMA"
+msgid ""
+"Huh? He's not here...\n"
+"He's usually here, though."
+msgstr ""
+
+#. いないって…誰が？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Who's not here?"
+msgstr ""
+
+#. ここのリーダーだよ。
+#. ２人に紹介しようと思ったんだけど…
+msgctxt "0003 | SHIROKUMA"
+msgid ""
+"The leader of the Resistance. I wanted to\n"
+"introduce you guys to him."
+msgstr ""
+
+#. ちょっと、ここで待っててくれる？
+#. すぐに戻って来ると思うからさ。
+msgctxt "0004 | SHIROKUMA"
+msgid ""
+"Can you wait here a little while? I'm sure\n"
+"he'll be back soon."
+msgstr ""
+
+#. リーダーって…どうせ長老みたいなジジイでしょ。
+#. フン、期待なんかしないわよ。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"Leader? He's probably some old geezer who thinks\n"
+"he can run the show. I won't hold my breath."
+msgstr ""
+
+#. こんな所のリーダーなんてタカが知れてるもの。
+#. 絶対…ヘッポコくそジジイに決まってるわ…
+msgctxt "0006 | TOUKO FUKAWA"
+msgid ""
+"What kind of leader would a pitiful place\n"
+"like this even have? Definitely a useless old man."
+msgstr ""
+
+#. 本当に優秀な人間なら…優秀な組織の上に立つはずよ。
+#. 白夜様のようにね…
+msgctxt "0007 | TOUKO FUKAWA"
+msgid ""
+"If he really is a superior man, he would be in a\n"
+"superior organization. Just like Master..."
+msgstr ""
+
+#. おまるも…期待しない方がいいわよ…
+msgctxt "0008 | TOUKO FUKAWA"
+msgid ""
+"And you shouldn't have high expectations\n"
+"either, Omaru."
+msgstr ""
+
+#. 期待って…なんの期待？
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Expectations...? What kind of expectations?"
+msgstr ""

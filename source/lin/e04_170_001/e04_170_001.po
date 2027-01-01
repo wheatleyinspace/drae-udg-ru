@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ここに暗証番号を入れて、
+#. サーチライトを止めるんだ。
+msgctxt "0001 | HAIJI TOUWA"
+msgid ""
+"We put the password in here to stop\n"
+"the lasers."
+msgstr ""
+
+#. そんなのわかりっこないじゃない。
+#. どうしろっていうのよ…
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"B-But there's no way we could possibly\n"
+"know what it is..."
+msgstr ""
+
+#. 手掛かりを探すしかねぇって言ってるだろ。
+msgctxt "0003 | HAIJI TOUWA"
+msgid ""
+"We've got to look for a hint, there's no\n"
+"other way."
+msgstr ""
+
+#. 一通り調べたら俺に教えろ。
+#. 何か思いつくかもしれねぇ。
+msgctxt "0004 | HAIJI TOUWA"
+msgid ""
+"After getting a good look around, let me know.\n"
+"Maybe I can think of something..."
+msgstr ""
+
+#. ヘタレの癖にオラオラ系とか、
+#. 完全にかませ犬ポジションね…
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"I don't really expect a punk like you to\n"
+"come up with a bright idea, but thanks anyway."
+msgstr ""

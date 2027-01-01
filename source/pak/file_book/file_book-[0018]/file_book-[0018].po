@@ -1,0 +1,37 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 紐の青みの癒えぬ谷
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Blue Thread from the Scarred Mountain"
+msgstr ""
+
+#. 『紐の青みの癒えぬ谷』
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "\"Blue Thread from the Scarred Mountain\""
+msgstr ""
+
+#. 谷の奥深くの村に住む私は、床のきしむ台所で、
+#. 薄い布団の中で、いつだってあなたの夢を見る。
+#. 　
+#. 『磯の香りの消えぬ間に』で、
+#. その名を轟かせた腐川冬子　待望の最新作
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"As I live here in the village deep down in the\n"
+"mountains, I dream about you every night on my\n"
+"thin futon on the creaking kitchen floor.\n"
+"\n"
+"From the author of \"So Lingers the Ocean,\"\n"
+"Toko Fukawa's long-awaited new novel."
+msgstr ""

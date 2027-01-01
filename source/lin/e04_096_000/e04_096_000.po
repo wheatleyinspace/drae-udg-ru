@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ………………
+msgctxt "0001 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. ねぇ、腐川さん…
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Hey, Toko..."
+msgstr ""
+
+#. …何よ？
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "...What?"
+msgstr ""
+
+#. わたし達…何度も下水道を行き来してるけど、
+#. 大丈夫かな？
+msgctxt "0004 | KOMARU NAEGI"
+msgid ""
+"We've been walking around this sewer so long...\n"
+"Do you think it'll be okay?"
+msgstr ""
+
+#. 大丈夫って…何が？
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "What do you mean?"
+msgstr ""
+
+#. 匂いとか染み付いちゃってない？
+#. さすがに、体の匂いが気に…
+msgctxt "0006 | KOMARU NAEGI"
+msgid ""
+"Like, is this smell gonna stick to me? I'm\n"
+"starting to worry I'll never get it off..."
+msgstr ""
+
+#. …あ、ごめんっ！
+#. 腐川さんに<CLT 03>『匂い』<CLT>の話題は禁句だったね！
+msgctxt "0007 | KOMARU NAEGI"
+msgid ""
+"...Ah, sorry! You don't want me to talk\n"
+"about <CLT 03>smells<CLT>, do you?"
+msgstr ""
+
+#. 禁じてないわよ！　逆に失礼じゃない！
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "No, it's just rude!"
+msgstr ""

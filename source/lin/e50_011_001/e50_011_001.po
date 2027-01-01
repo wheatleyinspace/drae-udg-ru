@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 連中に気付かれないように…逃げるわよ。
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "We've gotta hurry, we don't want to be caught..."
+msgstr ""
+
+#. ジェノサイダーに変身してはいけません
+msgctxt "0002 | SYSTEM/CHOICE"
+msgid "You cannot transform to Genocide right now."
+msgstr ""
+
+#. リトライ
+msgctxt "0003 | SYSTEM/CHOICE"
+msgid "Retry"
+msgstr ""
+
+#. ウジャウジャいるわね…
+#. いちいち相手にするより…逃げた方が良さそうね。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"There's a lot of them lurking around... Instead\n"
+"of fighting, it might be better to run."
+msgstr ""
+
+#. あのゲーム機を撃てばいいんだよね？
+msgctxt "0005 | KOMARU NAEGI"
+msgid "All I gotta do is shoot the arcade machine, right?"
+msgstr ""
+
+#. ツカエルコトダマ以外を使用しました
+msgctxt "0006 | SYSTEM/CHOICE"
+msgid "You used restricted Truth Bullet ammo."
+msgstr ""
+
+#. リトライ
+msgctxt "0007 | SYSTEM/CHOICE"
+msgid "Retry"
+msgstr ""
+
+#. モノクマに見つかってしまいました
+msgctxt "0008 | SYSTEM/CHOICE"
+msgid "You got caught by Monokumas."
+msgstr ""
+
+#. リトライ
+msgctxt "0009 | SYSTEM/CHOICE"
+msgid "Retry"
+msgstr ""
+
+#. モノクマを倒してしまいました
+msgctxt "0010 | SYSTEM/CHOICE"
+msgid "You defeated the Monokumas."
+msgstr ""
+
+#. リトライ
+msgctxt "0011 | SYSTEM/CHOICE"
+msgid "Retry"
+msgstr ""
+
+#. な、何やってんのよぉ…！
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "Wh-What're you doing!?"
+msgstr ""

@@ -1,0 +1,132 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. い、いきなり…な、なんなの！？
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "Wh-What is this?"
+msgstr ""
+
+#. あの子…わたしを逃がそうとしてくれた子だよね…？
+msgctxt "0002 | KOMARU NAEGI"
+msgid ""
+"That kid... He's the one who wanted to\n"
+"let us go, right?"
+msgstr ""
+
+#. ………………
+msgctxt "0003 | NAGISA SHINGETSU"
+msgid "..."
+msgstr "..."
+
+#. 見つけ…たぞ……魔物共……
+msgctxt "0004 | NAGISA SHINGETSU"
+msgid "Found you... Demons..."
+msgstr ""
+
+#. こんな所に…こんな物を隠してたなんてな…
+msgctxt "0005 | NAGISA SHINGETSU"
+msgid ""
+"I can't believe it... Hiding something like\n"
+"this..."
+msgstr ""
+
+#. まさか<CLT 03>“あいつ”<CLT>からここの事を聞いたのか？
+#. 自分に操縦権がねーなら…いっそ壊しちまえって…
+msgctxt "0006 | HAIJI TOUWA"
+msgid ""
+"Let me guess, did <CLT 03>she<CLT> tell you about this? If\n"
+"she can't control it, she wants you to destroy it?"
+msgstr ""
+
+#. クソッ、そうはさせるかよ…！
+#. こいつは…オレらがやっと手に入れた希望なんだ！
+msgctxt "0007 | HAIJI TOUWA"
+msgid ""
+"Well, I won't let it happen! This is the\n"
+"hope we've finally got for ourselves..."
+msgstr ""
+
+#. こ、こんな物で…僕の楽園を潰そうったって…
+#. そうはさせないぞ…
+msgctxt "0008 | NAGISA SHINGETSU"
+msgid ""
+"You want to crush our paradise...with\n"
+"something like this... I won't let you..."
+msgstr ""
+
+#. みんな…<CLT 03>“希望の戦士”<CLT>に期待してるんだ…
+#. 僕に…期待してくれてるんだ…
+msgctxt "0009 | NAGISA SHINGETSU"
+msgid ""
+"Everyone expects so much of the\n"
+"<CLT 03>Warriors of Hope<CLT>... And of me..."
+msgstr ""
+
+#. みんなの期待に応える為にもッ！
+#. 僕は絶対に楽園を完成させなくちゃいけないんだッ！！
+msgctxt "0010 | NAGISA SHINGETSU"
+msgid ""
+"To meet these expectations, I have to\n"
+"build Paradise all by myself!"
+msgstr ""
+
+#. だからぁ…もっと僕に期待してくれよぉ！
+msgctxt "0011 | NAGISA SHINGETSU"
+msgid "So expect more of me!"
+msgstr ""
+
+#. ちゃんとちゃんともっともっと頑張るからさぁ！
+#. だから僕を見捨てないでよぉ！
+msgctxt "0012 | NAGISA SHINGETSU"
+msgid ""
+"I'll work harder! I'll do it, anything,\n"
+"just please don't abandon me..."
+msgstr ""
+
+#. お父さんもお母さんもジュンコお姉ちゃんもぉ！
+#. モナカちゃんもぉぉぉぉ！！
+msgctxt "0013 | NAGISA SHINGETSU"
+msgid "Father... Mother... Big Sis Junko! Monaca!"
+msgstr ""
+
+#. もっともっともっともっとぉ！
+#. 僕にぃ！　期待してくれよぉぉぉぉぉ！
+msgctxt "0014 | NAGISA SHINGETSU"
+msgid "More, more, more! Expect more from me!"
+msgstr ""
+
+#. な、なんだよこいつ…
+#. 完全に…ぶっ壊れちまってんじゃねーか…！
+msgctxt "0015 | HAIJI TOUWA"
+msgid ""
+"Wh-What's wrong with him!? He's\n"
+"batshit crazy!"
+msgstr ""
+
+#. なんで…あんな事に…？
+msgctxt "0016 | KOMARU NAEGI"
+msgid "How did he get like this...?"
+msgstr ""
+
+#. 僕ならやれる…僕はやれるんだッ！
+#. だって…僕は<CLT 03>“希望の戦士”<CLT>で１番のロボット使いだ！
+msgctxt "0017 | NAGISA SHINGETSU"
+msgid ""
+"I can do it... I can really do it... Because\n"
+"out of all the <CLT 03>Warriors of Hope<CLT>..."
+msgstr ""
+
+#. 僕がっ！　１番ロボットを上手く使えるんだーーーーッ！！
+msgctxt "0018 | NAGISA SHINGETSU"
+msgid "I'm the best at controlling these robots!"
+msgstr ""

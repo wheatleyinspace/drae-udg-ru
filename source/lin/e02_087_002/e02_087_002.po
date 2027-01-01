@@ -1,0 +1,429 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ねぇ、お姉ちゃん達はどうして
+#. こんな所に逃げて来ちゃったの？
+msgctxt "0001 | JATARO KEMURI"
+msgid "Um, hey. Why'd you guys run here?"
+msgstr ""
+
+#. 高い所に行けば、
+#. ボクちんから逃げられると思ったの？
+msgctxt "0002 | JATARO KEMURI"
+msgid ""
+"Did you think you could escape if you went\n"
+"somewhere reaaal high up?"
+msgstr ""
+
+#. だけどね…お姉ちゃん達がどこに逃げても
+#. ダメなんだよ。
+msgctxt "0003 | JATARO KEMURI"
+msgid ""
+"But... No matter where you run, it's\n"
+"pointless..."
+msgstr ""
+
+#. ボクちんから逃げれば逃げるほど、
+#. むしろ、お姉ちゃん達はボクちんに近付いているんだ。
+msgctxt "0004 | JATARO KEMURI"
+msgid "The more you run from me, the closer you get."
+msgstr ""
+
+#. だって…地球は丸いんだもーん。
+msgctxt "0005 | JATARO KEMURI"
+msgid "Cuz...the world is rooound, right?"
+msgstr ""
+
+#. やっぱり…待ち伏せしてたのね。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "I knew it... You were waiting for us."
+msgstr ""
+
+#. で、ボクちんみたいなヤツに待ち伏せされるのは
+#. どんな気分ですかな？
+msgctxt "0007 | JATARO KEMURI"
+msgid ""
+"So? How'd it feel to have someone waiting\n"
+"for you?"
+msgstr ""
+
+#. ますます気持ち悪くなった？
+#. ますますボクちんが嫌いになった？
+msgctxt "0008 | JATARO KEMURI"
+msgid ""
+"Were you even more grossed out? Or, or maybe...\n"
+"Do you hate me even more now?"
+msgstr ""
+
+#. だ、だから言ってるじゃない…
+#. とっくに大っ嫌いだって！
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "L-Like I said, I already hate you enough!"
+msgstr ""
+
+#. ううん、それは嘘だよ。
+msgctxt "0010 | JATARO KEMURI"
+msgid "No, that's a lie."
+msgstr ""
+
+#. 本当に忌み嫌ってるモノを見る時のオトナの目は、
+#. そんなモンじゃないからね。
+msgctxt "0011 | JATARO KEMURI"
+msgid ""
+"When adults look at things they truly hate...\n"
+"Their eyes are not weak like that."
+msgstr ""
+
+#. 生まれてからずっとその目で見られてきたボクちんには
+#. ちゃーんとわかるんだよ。
+msgctxt "0012 | JATARO KEMURI"
+msgid ""
+"I know it. I've seen those eyes since the\n"
+"day I was born."
+msgstr ""
+
+#. さては…あんたが顔を隠してるのは、
+#. そのトラウマが原因とか？
+msgctxt "0013 | TOUKO FUKAWA"
+msgid ""
+"Don't tell me, the reason you hide your\n"
+"face is because of some trauma or something?"
+msgstr ""
+
+#. ま、どうでもいい話だけど…
+#. そこまで言われると、ちょっとだけ気になるわね。
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "Well, not that it matters. I'm just...curious."
+msgstr ""
+
+#. あんたが…どれだけ醜い顔をしてるのか。
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "...About how horrible your face looks."
+msgstr ""
+
+#. ダ、ダメだよ！　それだけは絶対にダメだって！
+msgctxt "0016 | JATARO KEMURI"
+msgid "N-No, you can't see! Anything but that!"
+msgstr ""
+
+#. だって、ボクちんの顔を見たら、
+#. お姉ちゃんの目ん玉はドロドロに腐っちゃうんだよ！？
+msgctxt "0017 | JATARO KEMURI"
+msgid ""
+"If you see my face, your eyeballs are\n"
+"gonna rot off!"
+msgstr ""
+
+#. また…訳わかんない事言い出したわね…！
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "There you go, making no sense again..."
+msgstr ""
+
+#. 違う！　本当なんだって！
+#. 本当に腐っちゃうんだってば！
+msgctxt "0019 | JATARO KEMURI"
+msgid ""
+"No, you're wrong! It's the truth! They're\n"
+"really gonna burn right off!"
+msgstr ""
+
+#. だって…腐らなかったら、
+#. なんの為に、ボクちんはこの覆面を被せられてたの？
+msgctxt "0020 | JATARO KEMURI"
+msgid ""
+"I-If they don't, then... Then why did\n"
+"she force me to wear this mask?"
+msgstr ""
+
+#. こんな息苦しい覆面を毎日ずっと被せられてたの？
+#. 目が腐るからって言われたんだよ？
+msgctxt "0021 | JATARO KEMURI"
+msgid ""
+"Why was I forced to wear this stuffy mask\n"
+"every single day!?"
+msgstr ""
+
+#. ………………
+msgctxt "0022 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. ボクちんはそれくらい醜いんだよ。
+#. この地球上の誰よりも…醜くて醜いんだ。
+msgctxt "0023 | JATARO KEMURI"
+msgid ""
+"I'm just that horrible... I'm just so ugly\n"
+"and hated... More than anyone else on Earth."
+msgstr ""
+
+#. きっと生まれた時に医者が引っ張り過ぎたせいで、
+#. 頭が変な形にねじ曲がっちゃったんだね。
+msgctxt "0024 | JATARO KEMURI"
+msgid ""
+"I bet my head just got really twisted cuz the\n"
+"doctor pulled too hard when I was born..."
+msgstr ""
+
+#. そんで、毛穴が潰れて髪の毛もまばらになって、
+#. 顔の皮膚も引っ張られて不自然に歪んだんだ。
+msgctxt "0025 | JATARO KEMURI"
+msgid ""
+"And then, my skin pores got all crushed, and my\n"
+"hair got ripped, and my face got pulled..."
+msgstr ""
+
+#. ただれた耳の肉は壁にこびりついたヘドロみたいに
+#. 汚らしくぶら下がってる有様で…
+msgctxt "0026 | JATARO KEMURI"
+msgid ""
+"And my ears are just barely sticking to my face,\n"
+"like meatloaf thrown up onto a wall..."
+msgstr ""
+
+#. 唇は内側から大きくめくり上がって、
+#. 剥き出しになった歯ぐきは乾いて茶色に変色して…
+msgctxt "0027 | JATARO KEMURI"
+msgid ""
+"And my lips are inside-out, and my gums are\n"
+"dry and rotten and brown..."
+msgstr ""
+
+#. 鼻の所には梅干しみたいなシワシワの丸い肉の塊だけが
+#. ポツンと残ってる…
+msgctxt "0028 | JATARO KEMURI"
+msgid ""
+"And my nose is just a shriveled little\n"
+"lump of meat..."
+msgstr ""
+
+#. きっと、それくらい醜いんだよ！
+#. だから、ボクちんを人に見せるのが恥ずかしかったんだ！
+msgctxt "0029 | JATARO KEMURI"
+msgid ""
+"It must be horrible! That's why she was ashamed\n"
+"to show me to people!"
+msgstr ""
+
+#. ボクちんが言われた<CLT 03>『他の子とは違う外見』<CLT>って、
+#. そういう意味なんだよ…
+msgctxt "0030 | JATARO KEMURI"
+msgid ""
+"<CLT 03>\"You don't look like other kids.\"<CLT> That\n"
+"must be what she was talking about..."
+msgstr ""
+
+#. そんな醜い顔のボクちんを見たら…
+#. みんな…目が潰れて失神しちゃうはずだよ。
+msgctxt "0031 | JATARO KEMURI"
+msgid ""
+"If you see such an awful face, your eyeballs\n"
+"are gonna get crushed and you'll faint!"
+msgstr ""
+
+#. だから、ボクちんは間違ってないんだよ！
+#. 絶対に絶対に間違ってないんだ！
+msgctxt "0032 | JATARO KEMURI"
+msgid ""
+"So that's why I'm *not* wrong! I'm totally,\n"
+"totally right!"
+msgstr ""
+
+#. ちょっと触れただけで取り乱すあたり…
+#. やっぱり想像通りみたいね。
+msgctxt "0033 | TOUKO FUKAWA"
+msgid ""
+"Jeez, I just mentioned the subject and you\n"
+"totally went off the handle there..."
+msgstr ""
+
+#. 要は、あんたは復讐がしたいんでしょ…？
+#. 自分を苦しめた大人に。
+msgctxt "0034 | TOUKO FUKAWA"
+msgid ""
+"Meaning, you basically just want revenge\n"
+"against the adults who made you suffer, right?"
+msgstr ""
+
+#. …へ？
+msgctxt "0035 | JATARO KEMURI"
+msgid "...Huh?"
+msgstr ""
+
+#. あぁ、困ったなぁ…
+#. そんな風に誤解されちゃってるんだ。
+msgctxt "0036 | JATARO KEMURI"
+msgid "Oh. Oooh. Oh, I see, you're just mistaken..."
+msgstr ""
+
+#. そんなチャチな事じゃなくて、
+#. ボクらは世界を変える為に頑張ってるのになぁ。
+msgctxt "0037 | JATARO KEMURI"
+msgid ""
+"It's not something cheap and silly like that. We\n"
+"just want to change the world, that's all."
+msgstr ""
+
+#. ま、わからなくてもいいけどね。
+#. どうせ、ボクらの世界に<CLT 03>“魔物”<CLT>はいらないんだし。
+msgctxt "0038 | JATARO KEMURI"
+msgid ""
+"Well, you don't really hafta understand. <CLT 03>Demons<CLT>\n"
+"aren't needed in our world, anyway."
+msgstr ""
+
+#. けっこうけっこう、コケコッコー！
+#. ボクらはボクらだけでコドモだけの楽園を作るもーん！
+msgctxt "0039 | JATARO KEMURI"
+msgid ""
+"It's fine, fine, f-f-f-fine! We're going to make\n"
+"a kids-only paradise!"
+msgstr ""
+
+#. …えっ？　なんでブーイングなの！？
+msgctxt "0040 | JATARO KEMURI"
+msgid "...Huh? Why are you all booing?"
+msgstr ""
+
+#. ………………
+msgctxt "0041 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. 許せない…
+msgctxt "0042 | KOMARU NAEGI"
+msgid "Unforgiveable..."
+msgstr ""
+
+#. どんな理由があっても…関係ないよ…
+#. 大人とか子供とか…そんなの関係ない…
+msgctxt "0043 | KOMARU NAEGI"
+msgid ""
+"No matter what kind of reason you have, whether\n"
+"you're an adult or a child..."
+msgstr ""
+
+#. 人を…殺してるんだよ…
+#. たくさんの人を…簡単に…
+msgctxt "0044 | KOMARU NAEGI"
+msgid ""
+"You *killed* people. So many people... Like\n"
+"it was nothing."
+msgstr ""
+
+#. そんなの…絶対に許せないよっ！
+msgctxt "0045 | KOMARU NAEGI"
+msgid "And I'll never forgive that...ever!"
+msgstr ""
+
+#. それっ！　その目だよっ！
+#. ボクちんが憎くて気持ち悪くて仕方ないって目！
+msgctxt "0046 | JATARO KEMURI"
+msgid ""
+"That's it! Those are the eyes I was talking\n"
+"about! The eyes that just scream \"hatred\"!"
+msgstr ""
+
+#. えへへっ、お姉ちゃん…
+#. やっと、ボクちんの事を本気で嫌ってくれたね。
+msgctxt "0047 | JATARO KEMURI"
+msgid ""
+"Ehehe, Big Sis... Looks like you're finally\n"
+"disgusted by me for real..."
+msgstr ""
+
+#. ………………
+msgctxt "0048 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. でも、<CLT 03>“好き嫌い”<CLT>と<CLT 03>“善悪”<CLT>を一緒にするのは、
+#. どうかと思うなぁ。
+msgctxt "0049 | JATARO KEMURI"
+msgid ""
+"But I dunno about what you said, comparing\n"
+"<CLT 03>likes and dislikes<CLT> and <CLT 03>good and evil<CLT>."
+msgstr ""
+
+#. だって…ボクらは、
+#. 世界に平和をもたらそうとしているんだよ？
+msgctxt "0050 | JATARO KEMURI"
+msgid ""
+"I mean... We're trying to bring peace to\n"
+"the world, y'know?"
+msgstr ""
+
+#. だから、ボクらは何も悪くないんだ！
+#. どれだけ嫌われても、絶対に悪くないんだよっ！
+msgctxt "0051 | JATARO KEMURI"
+msgid ""
+"That's why there's nothing wrong with us. No\n"
+"matter how much you hate us, we aren't wrong!"
+msgstr ""
+
+#. 何…それ…！
+msgctxt "0052 | KOMARU NAEGI"
+msgid "What...are you...?"
+msgstr ""
+
+#. 簡単に人を殺して…
+#. それでも、笑ってられる人が悪くないなんて…
+msgctxt "0053 | KOMARU NAEGI"
+msgid ""
+"You kill people and laugh about it, and say\n"
+"that you aren't the ones in the wrong!?"
+msgstr ""
+
+#. …そんな事ある訳ないよっ！
+msgctxt "0054 | KOMARU NAEGI"
+msgid "Unforgiveable!"
+msgstr ""
+
+#. えっ？　あれっ？
+#. みんな…どうして敵に声援を送るのっ！？
+msgctxt "0055 | JATARO KEMURI"
+msgid ""
+"Huh? Whyyy? Why are you all cheering for\n"
+"the enemy?"
+msgstr ""
+
+#. あぁ…やっぱりボクちんは、
+#. コドモ達からも嫌われてたんだね…
+msgctxt "0056 | JATARO KEMURI"
+msgid ""
+"Oh. I guess it's that...I'm even hated by\n"
+"the kids, too..."
+msgstr ""
+
+#. ほら、やっぱりそうだよ。
+#. こんなに嫌われてる…
+msgctxt "0057 | JATARO KEMURI"
+msgid "See? They hate me, they really hate me..."
+msgstr ""
+
+#. …えへっ、嬉しーなー。
+msgctxt "0058 | JATARO KEMURI"
+msgid "...Ehe... I'm so happy."
+msgstr ""
+
+#. これだけ嫌われてたら、
+#. もう好かれようとする努力なんか意味ないから…
+msgctxt "0059 | JATARO KEMURI"
+msgid ""
+"If I'm hated this much, then there's no point in\n"
+"faking friendships and trying to be liked..."
+msgstr ""
+
+#. …好きなように、やれるもんねー。
+msgctxt "0060 | JATARO KEMURI"
+msgid "I'm free...to do anything I want."
+msgstr ""

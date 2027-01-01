@@ -1,0 +1,470 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. これ、どういう事…？
+#. モノクマが…モノクマを暴行してたの？
+msgctxt "0001 | KOMARU NAEGI"
+msgid ""
+"What does this mean? Monokumas beating up\n"
+"another Monokuma?"
+msgstr ""
+
+#. 驚きね…こんな低脳のロボットにも、
+#. 仲間割れがあったなんて…
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"That's surprising... I never figured robots would\n"
+"have internal discord..."
+msgstr ""
+
+#. ぷはぁ！　し、死ぬかと思ったぁ！
+msgctxt "0003 | ???"
+msgid "Puhaaa! I-I thought I was gonna die!"
+msgstr ""
+
+#. …ひいいいぃっ！
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Eeek!"
+msgstr ""
+
+#. しゃ、喋った！？
+msgctxt "0005 | KOMARU NAEGI"
+msgid "I-It talked!?"
+msgstr ""
+
+#. あっ、怖がらないで！
+#. 大丈夫、ボクは怪しいクマじゃないから！
+msgctxt "0006 | ???"
+msgid ""
+"Ah, don't be scared! It's okay, I'm not\n"
+"a particularly suspicious bear!"
+msgstr ""
+
+#. むしろ、優しいクマなんだよ。
+#. オセロでも隅っこは相手に取らせてあげるタイプだし…
+msgctxt "0007 | ???"
+msgid ""
+"I'm a nice bear! The kind of bear who would\n"
+"give my opponent the corner in Othello..."
+msgstr ""
+
+#. おまる…何してんの！
+#. さっさと、こいつを撃ち殺すのよ！
+msgctxt "0008 | TOUKO FUKAWA"
+msgid ""
+"Omaru, what are you doing!? Hurry up and\n"
+"shoot this thing!"
+msgstr ""
+
+#. う、うんっ！
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Y-Yeah!"
+msgstr ""
+
+#. ま、待ってー！　撃たないでー！
+#. 話せばわかるからーっ！
+msgctxt "0010 | ???"
+msgid ""
+"W-Waaait! Please, don't shoot me! I promise\n"
+"you'll understand if we just talk it out!"
+msgstr ""
+
+#. 話せばって…
+#. 大体、あんたなんで喋ってんのよ！？
+msgctxt "0011 | TOUKO FUKAWA"
+msgid ""
+"Talk? Why are you even talking in the first\n"
+"place!?"
+msgstr ""
+
+#. ボ、ボクにはＡＩが搭載されてるんだよ！
+#. だから…他のモノクマとは違うんだ！
+msgctxt "0012 | ???"
+msgid ""
+"I-I have an AI inside me! I'm different\n"
+"than the other Monokumas!"
+msgstr ""
+
+#. ＡＩって…人工知能？　それが…あんたに？
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "AI... Artificial Intelligence? It's inside you?"
+msgstr ""
+
+#. そう、ボクはちゃんと考えて行動してるんだ。
+#. だから無暗に暴れたりはしないよ。
+msgctxt "0014 | ???"
+msgid ""
+"That's right. I can think and reason. I won't\n"
+"run amok like those other bears."
+msgstr ""
+
+#. むしろ、みんなの味方なんだ。
+#. その証拠に…ほら、白いでしょ？
+msgctxt "0015 | ???"
+msgid "I'm your ally. Look, I'm all white, see?"
+msgstr ""
+
+#. えへへ…白いクマだから、
+#. 『シロクマ』って覚えて欲しいなぁ。
+msgctxt "0016 | SHIROKUMA"
+msgid ""
+"Ehehe... I'm a white bear, so I'd like\n"
+"to be called \"Shirokuma.\""
+msgstr ""
+
+#. なんか…意外と可愛いかも。
+msgctxt "0017 | KOMARU NAEGI"
+msgid "Y'know... It's kinda cute."
+msgstr ""
+
+#. か、簡単に騙されてんじゃないわよ！
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "D-Don't be fooled!"
+msgstr ""
+
+#. むしろ…白くて不自然じゃない！
+#. 米だけが盛られたカレー皿を見てる気分だわ！
+msgctxt "0019 | TOUKO FUKAWA"
+msgid ""
+"It's more unnatural if it's all white! It's like\n"
+"a curry plate without the curry!"
+msgstr ""
+
+#. そう言わずに仲良くしてよ。
+#. キレイなお姉さんとは、できるだけ仲良くしたいなぁ。
+msgctxt "0020 | SHIROKUMA"
+msgid ""
+"Don't say that! We can be friends. I wanna be\n"
+"friends with as many pretty ladies as possible."
+msgstr ""
+
+#. キ、キレイ…？
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "P-Pretty...?"
+msgstr ""
+
+#. フン、なるほどね。
+#. 怪しいヤツだけど…見る目だけはあるみたいね。
+msgctxt "0022 | TOUKO FUKAWA"
+msgid ""
+"Hmph. He may *look* suspicious, but I can see\n"
+"he has a pretty good eye."
+msgstr ""
+
+#. 腐川さんも…簡単に騙されてるね。
+msgctxt "0023 | KOMARU NAEGI"
+msgid "Toko gets easily fooled too, huh..."
+msgstr ""
+
+#. そうなんだ！　ボクには人を見る目があるんだよ！
+msgctxt "0024 | SHIROKUMA"
+msgid ""
+"That's right! I have a good eye for\n"
+"judging character."
+msgstr ""
+
+#. たとえば、その人の顔を見ただけで、
+#. 初キッスの日時を高確率で当てちゃったりとかね！
+msgctxt "0025 | SHIROKUMA"
+msgid ""
+"For example, just by looking at your face, I can\n"
+"guess the time and date of your first kiss!"
+msgstr ""
+
+#. えっ！？　そんな恐ろしい機能がっ！？
+msgctxt "0026 | TOUKO FUKAWA"
+msgid "Huh!? What a horrifying function!"
+msgstr ""
+
+#. 恐ろしい…の？
+msgctxt "0027 | KOMARU NAEGI"
+msgid "It's...horrifying?"
+msgstr ""
+
+#. だって…キスの日時がわかるなら、
+#. 初体験の日時だって…わかるはずでしょ？
+msgctxt "0028 | TOUKO FUKAWA"
+msgid ""
+"I mean, if you can tell that about the first kiss,\n"
+"then you should know...other firsts, right?"
+msgstr ""
+
+#. それを使えば…処女を装ってる卑劣な偽者を
+#. 容赦なく暴く事が可能じゃない！
+msgctxt "0029 | TOUKO FUKAWA"
+msgid ""
+"If he uses that power, he can mercilessly expose\n"
+"frauds who claim to be virgins!"
+msgstr ""
+
+#. …はあっ！？
+msgctxt "0030 | KOMARU NAEGI"
+msgid "...Huh!?"
+msgstr ""
+
+#. 女子力とはすなわち処女力よ…
+#. 故に、世の女どもは処女を装おうと必死なのよ。
+msgctxt "0031 | TOUKO FUKAWA"
+msgid ""
+"Girl power is mostly from virginity. This is why\n"
+"so many girls try so hard to be seen as virgins."
+msgstr ""
+
+#. けど…こいつの眼力があれば、
+#. そんなビジネス処女共の悪行を暴く事ができるわ！
+msgctxt "0032 | TOUKO FUKAWA"
+msgid ""
+"But if we have this one's power, we can uncover\n"
+"the misdeeds of those fraudulent career women!"
+msgstr ""
+
+#. こ、これは…間違いなく世界を変えられる力よっ！
+msgctxt "0033 | TOUKO FUKAWA"
+msgid ""
+"Th-There's no mistaking it... This power\n"
+"can change the world!"
+msgstr ""
+
+#. え、えーっと…まぁ、たとえばの話だからさ。
+msgctxt "0034 | SHIROKUMA"
+msgid "U-Uh... I was just giving an example..."
+msgstr ""
+
+#. それに…今はちょっと関係なさそうだしね。
+msgctxt "0035 | KOMARU NAEGI"
+msgid ""
+"And what does this have to do with our\n"
+"current situation anyway?"
+msgstr ""
+
+#. それも…そうね。
+#. ちょっと熱くなり過ぎたわ。
+msgctxt "0036 | TOUKO FUKAWA"
+msgid ""
+"I guess you're right... I got a little\n"
+"heated there..."
+msgstr ""
+
+#. ところで…キミ達はこんな所で何やってたの？
+msgctxt "0037 | SHIROKUMA"
+msgid ""
+"By the way...what are you guys doing\n"
+"in a place like this?"
+msgstr ""
+
+#. もー、ダメじゃないか！
+#. こんな危険な場所を、か弱い女子だけでウロつくなんて！
+msgctxt "0038 | SHIROKUMA"
+msgid ""
+"Fragile girls wandering around a dangerous\n"
+"place like this is a big no-no!"
+msgstr ""
+
+#. な、何よ…今度は説教？
+msgctxt "0039 | TOUKO FUKAWA"
+msgid "Wh-What? Are you going to lecture us now?"
+msgstr ""
+
+#. でも、しょうがないんだよ。
+#. だって、どこに逃げればいいかわからないんだもん。
+msgctxt "0040 | KOMARU NAEGI"
+msgid "It's not our fault, we don't know where to go."
+msgstr ""
+
+#. なるほどね…
+#. ２人は逃げ場をなくした漂流少女って訳だね。
+msgctxt "0041 | SHIROKUMA"
+msgid ""
+"I see... So you're drifters, girls driven\n"
+"into a corner with nowhere to run..."
+msgstr ""
+
+#. そういう事なら、ボクに任せてよ！
+#. ボクが２人を安全な場所まで連れてってあげる！
+msgctxt "0042 | SHIROKUMA"
+msgid ""
+"If that's the case, leave it to me! I can\n"
+"take you to a safe place!"
+msgstr ""
+
+#. …え？
+msgctxt "0043 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. 安全な場所なんて…あからさまに怪しいわね。
+#. 人さらいが使うセリフじゃない…
+msgctxt "0044 | TOUKO FUKAWA"
+msgid ""
+"A safe place? That's quite suspicious. It's\n"
+"something a kidnapper would say."
+msgstr ""
+
+#. きっと、２人は今まで色んな大変な目に遭って、
+#. それで誰も信じられなくなってるんだね。
+msgctxt "0045 | SHIROKUMA"
+msgid ""
+"You went through a lot up till now, so you have\n"
+"trouble trusting people. I understand."
+msgstr ""
+
+#. でも、世界には素晴らしい人もいっぱいいるんだよ！
+#. だから、悲観せずにもっと希望を持って生きようよ！
+msgctxt "0046 | SHIROKUMA"
+msgid ""
+"But the world is also full of amazing people! You\n"
+"don't have to be so pessimistic!"
+msgstr ""
+
+#. そのナリで言われても…説得力ないのよ。
+msgctxt "0047 | TOUKO FUKAWA"
+msgid ""
+"Sorry, but words coming out of a Monokuma's\n"
+"mouth aren't exactly persuasive."
+msgstr ""
+
+#. ねぇ、安全な場所ってどこ？
+msgctxt "0048 | KOMARU NAEGI"
+msgid ""
+"Hey, where is this safe place you're\n"
+"talking about?"
+msgstr ""
+
+#. 実は、この先の地下には、
+#. オトナ達が隠れて暮らしている秘密基地があるんだ。
+msgctxt "0049 | SHIROKUMA"
+msgid ""
+"Full disclosure? There's a secret base here\n"
+"underground, where adults are living in hiding."
+msgstr ""
+
+#. ひ、秘密基地っ！？
+msgctxt "0050 | KOMARU NAEGI"
+msgid "S-Secret base?"
+msgstr ""
+
+#. ねぇ、腐川さん！　秘密基地だって！
+#. 他の大人達が集まってるんだって！
+msgctxt "0051 | KOMARU NAEGI"
+msgid ""
+"Did you hear that, Toko? A secret base! With\n"
+"adults gathered there!"
+msgstr ""
+
+#. だったら、わたし達も合流した方がいいよね！？
+#. ねぇ、どうする！？　どうするっ！？
+msgctxt "0052 | KOMARU NAEGI"
+msgid ""
+"We should go there too, right? Hey, what\n"
+"do you think? I mean, what should we do?"
+msgstr ""
+
+#. せ、せっかく出口を見つけたのに…
+#. まだ地下を進めって言うの？
+msgctxt "0053 | TOUKO FUKAWA"
+msgid ""
+"E-Even though it was hard enough to find an exit,\n"
+"you want to keep going through the underground?"
+msgstr ""
+
+#. あ、そこの階段から地上に出るのは危険だよ。
+#. 出口の周りに、モノクマがウヨウヨしてるからね。
+msgctxt "0054 | SHIROKUMA"
+msgid ""
+"Ah, but it's dangerous to use those stairs. There\n"
+"are tons of Monokumas lurking around the exit!"
+msgstr ""
+
+#. …え？
+msgctxt "0055 | TOUKO FUKAWA"
+msgid "...Huh?"
+msgstr ""
+
+#. やっぱりさ、その秘密基地に行ってみた方が
+#. いいんじゃない！？
+msgctxt "0056 | KOMARU NAEGI"
+msgid ""
+"See? So wouldn't it be a smarter idea to find\n"
+"the secret base?"
+msgstr ""
+
+#. けど…そいつの言葉が本当とは限らないじゃない。
+#. しょせんは…モノクマなんだし…
+msgctxt "0057 | TOUKO FUKAWA"
+msgid ""
+"That doesn't mean this guy's telling the truth.\n"
+"He *is* a Monokuma, after all..."
+msgstr ""
+
+#. ボクはキミ達を助けたいだけなんだ！
+#. ウソかホントかは、付いて来て貰えばわかるよ！
+msgctxt "0058 | SHIROKUMA"
+msgid ""
+"I just want to save you! If you come with me, you\n"
+"can see whether or not I'm telling the truth!"
+msgstr ""
+
+#. だってさ！　どうする！？
+#. ねぇ、どうする！？
+msgctxt "0059 | KOMARU NAEGI"
+msgid "You hear that!? What do we do!?"
+msgstr ""
+
+#. 腐川さんがやめた方がいいって言うならそうするけど、
+#. 普通に考えれば行くべきだよね！？
+msgctxt "0060 | KOMARU NAEGI"
+msgid ""
+"If you think we shouldn't, then I'll go with you,\n"
+"but logically...this is the best option, right!?"
+msgstr ""
+
+#. １００人いれば１００人が行くべきだって
+#. 考える状況だと思うんだけど！
+msgctxt "0061 | KOMARU NAEGI"
+msgid ""
+"This is the kind of chance that like, 100 out\n"
+"of 100 people would take!"
+msgstr ""
+
+#. す、素直に<CLT 03>『行きたい』<CLT>って言いなさいよ…
+#. ホント、面倒臭いわね…
+msgctxt "0062 | TOUKO FUKAWA"
+msgid ""
+"J-Just be honest and say <CLT 03>you want to go<CLT>!\n"
+"Jeez, you're annoying."
+msgstr ""
+
+#. わ、わかったわよ…行けばいいんでしょう。
+msgctxt "0063 | TOUKO FUKAWA"
+msgid "F-Fine. You want me to go? Then I'll go."
+msgstr ""
+
+#. そうだね！　じゃあ、そうしよう！
+msgctxt "0064 | KOMARU NAEGI"
+msgid "Right! Then let's do that!"
+msgstr ""
+
+#. よーし！　案内するからボクに付いて来てよ！
+msgctxt "0065 | SHIROKUMA"
+msgid "Alright! I'll lead, so follow me!"
+msgstr ""
+
+#. うん！　よろしくね、シロクマ！
+msgctxt "0066 | KOMARU NAEGI"
+msgid "Yeah! I'll leave it to you, Shirokuma!"
+msgstr ""
+
+#. ………………
+msgctxt "0067 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."

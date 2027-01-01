@@ -1,0 +1,79 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. だけど、参っちまったなー！
+#. ずーっと黙ってたせいで黙り疲れちまったぜー！
+msgctxt "0001 | KUROKUMA"
+msgid ""
+"Phew, that was tough! I shall not be silenced! Not\n"
+"after keepin' quiet for that damn long!"
+msgstr ""
+
+#. エクストリームにお喋り上手なオレ様が、
+#. やっと喋り出した頃には疲労困ぱいでボロボロってか！
+msgctxt "0002 | KUROKUMA"
+msgid ""
+"Damn, even someone extremely good at talkin' like\n"
+"me is already tired out from runnin' my yap!"
+msgstr ""
+
+#. たとえるなら、主人公がまだ子供編なのに、
+#. 戦闘民族の宇宙人が襲来しちまった位のピンチだ！
+msgctxt "0003 | KUROKUMA"
+msgid ""
+"It's like, the hero is still in its child phase,\n"
+"but the warrior alien brother already showed up!"
+msgstr ""
+
+#. ほらな！　疲労で全然たとえが冴えねーし！
+#. いつもの３割程度の切れ味しかねーし！
+msgctxt "0004 | KUROKUMA"
+msgid ""
+"...That example sucked! Damn this fatigue, I'd\n"
+"say I'm only about a third as sharp as usual!"
+msgstr ""
+
+#. …で、何の話だって？
+#. オトナ共を天然ソーセージにする話か？
+msgctxt "0005 | KUROKUMA"
+msgid ""
+"So anyway, the hell are we talkin' about? You\n"
+"sayin' something about making adults into sausages?"
+msgstr ""
+
+#. 五臓六腑を引きずり出してこねくり回して、
+#. 残酷さを超えて美味しそうな形にしちまうってか？
+msgctxt "0006 | KUROKUMA"
+msgid ""
+"Gonna pull out the organs, grind 'em up, make 'em\n"
+"into yummy, cruelty-free cuisine?"
+msgstr ""
+
+#. そんで、田舎のスーパーで<CLT 03>『手作り』<CLT>って札で売って
+#. ネット上で都市伝説になっちまうってか？
+msgctxt "0007 | KUROKUMA"
+msgid ""
+"And then, ya gather 'em up, sell 'em in a\n"
+"supermarket, and become an urban legend? Huh?"
+msgstr ""
+
+#. …いいぜ、伝説を作りな。
+#. オレ様がそいつを見届けてやる。
+msgctxt "0008 | KUROKUMA"
+msgid "...Now that sounds awesome. I wanna see that!"
+msgstr ""
+
+#. ギャーハハハハハハハハハハハハ！
+msgctxt "0009 | KUROKUMA"
+msgid "Hahahaha!"
+msgstr ""

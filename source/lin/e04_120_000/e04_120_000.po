@@ -1,0 +1,184 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. な、なんとか…終わったね…
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Looks like...it's all over..."
+msgstr ""
+
+#. そ、そうね…
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Y-You're right..."
+msgstr ""
+
+#. …ううん、まだだよ。
+msgctxt "0003 | SHIROKUMA"
+msgid "...No. Not yet."
+msgstr ""
+
+#. 向こうは本気でここを潰す気だよ。
+#. きっと、この程度で諦めたりしない。
+msgctxt "0004 | SHIROKUMA"
+msgid ""
+"They want to destroy us all. They won't\n"
+"stop after this. They never will."
+msgstr ""
+
+#. ま、まだ…続くの？
+#. もう…こっちの体力が持たないわよ。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"N-Never? I... I'm just so tired, I\n"
+"don't know if I can keep up anymore..."
+msgstr ""
+
+#. ………………
+msgctxt "0006 | SHIROKUMA"
+msgid "..."
+msgstr "..."
+
+#. あのね…ちょっとボクから提案があるんだ。
+#. 聞いてくれるかな？
+msgctxt "0007 | SHIROKUMA"
+msgid ""
+"Um... I have a little proposition for you.\n"
+"Will you hear me out?"
+msgstr ""
+
+#. 提案って…何よ？
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "What kind of proposition?"
+msgstr ""
+
+#. 敵はハシゴを使わないと入れない入口からじゃなくて、
+#. <CLT 03>基地の奥に開けた穴<CLT>から大挙して攻めて来てるんだ。
+msgctxt "0009 | SHIROKUMA"
+msgid ""
+"The enemies aren't attacking from the front, but\n"
+"from the <CLT 03>hole at the back of the base<CLT>."
+msgstr ""
+
+#. だから、敵の攻撃をしのぐ為には、
+#. なんとかして、その穴を塞がないとダメなんだよ。
+msgctxt "0010 | SHIROKUMA"
+msgid ""
+"To hold out against the enemy attack, we\n"
+"have to find some way to block the hole."
+msgstr ""
+
+#. 穴を塞ぐって…どうやって？
+msgctxt "0011 | KOMARU NAEGI"
+msgid "Block the hole? But how?"
+msgstr ""
+
+#. 実は…ボクの体の中には、
+#. いざという時の為に<CLT 03>『大量の爆薬』<CLT>が積んであるんだ。
+msgctxt "0012 | SHIROKUMA"
+msgid ""
+"To tell you the truth, <CLT 03>high explosives<CLT> are\n"
+"packed inside my body in case of emergency."
+msgstr ""
+
+#. 自爆用…って事？
+msgctxt "0013 | KOMARU NAEGI"
+msgid "You mean in a suicide attack?"
+msgstr ""
+
+#. でも、度重なる戦闘で自爆スイッチが壊れちゃって、
+#. もう自分じゃ爆発できないんだ…
+msgctxt "0014 | SHIROKUMA"
+msgid ""
+"But my self-destruct button was damaged in\n"
+"battle. I can't do it on my own."
+msgstr ""
+
+#. だから、キミにお願いするしかないんだよ！
+msgctxt "0015 | SHIROKUMA"
+msgid ""
+"So...there's no choice but to\n"
+"ask you to do it."
+msgstr ""
+
+#. お、お願いって…
+#. 自分を撃って爆発させろって事？
+msgctxt "0016 | TOUKO FUKAWA"
+msgid ""
+"Y-You... You want Komaru to shoot you\n"
+"so you explode?"
+msgstr ""
+
+#. ダ、ダメだよっ！
+#. そんなの絶対にダメだって！
+msgctxt "0017 | KOMARU NAEGI"
+msgid "N-No! I can't do it!"
+msgstr ""
+
+#. だけど…みんなを救うにはそれしかないんだよ。
+msgctxt "0018 | SHIROKUMA"
+msgid "But this is the only way to save everyone."
+msgstr ""
+
+#. ボクだって怖いけど…でも大丈夫なんだ。
+msgctxt "0019 | SHIROKUMA"
+msgid "I'm scared too... But it will be alright."
+msgstr ""
+
+#. 自分でも不思議なんだけど…
+#. みんなを救えると思うと、勇気がわいてくるんだよ。
+msgctxt "0020 | SHIROKUMA"
+msgid ""
+"It feels strange, but thinking about\n"
+"saving everyone...gives me courage."
+msgstr ""
+
+#. ＡＩを搭載しただけのモノクマが
+#. 何を言ってんだって思うかもしれないけど…
+msgctxt "0021 | SHIROKUMA"
+msgid ""
+"Maybe that's not saying much, coming from\n"
+"an AI inside a Monokuma..."
+msgstr ""
+
+#. でも、本当なんだよ！　みんなの為なら怖くないんだ！
+#. だから…お願いだよっ！！
+msgctxt "0022 | SHIROKUMA"
+msgid ""
+"But it's the truth! And if it's for everyone's\n"
+"lives, then I'm not scared at all! So please!"
+msgstr ""
+
+#. で、でも…
+msgctxt "0023 | KOMARU NAEGI"
+msgid "B-But..."
+msgstr ""
+
+#. おい、大変だッ！
+#. また奥の穴からモノクマが入ってきたぞ！
+msgctxt "0024 | ADULT T"
+msgid ""
+"Bad news! The Monokumas are coming through\n"
+"the hole in the back again!"
+msgstr ""
+
+#. お願い！　ボクを奥の穴まで連れてって！
+#. ボクはどうしてもみんなを助けたいんだよ！
+msgctxt "0025 | SHIROKUMA"
+msgid ""
+"I beg you, please! Take me to the hole and\n"
+"let me save everyone!"
+msgstr ""
+
+#. ………………
+msgctxt "0026 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."

@@ -1,0 +1,275 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. こ、今度こそ…本当にダメかと思ったよ…
+msgctxt "0001 | KOMARU NAEGI"
+msgid "I-I thought I was a goner for sure that time..."
+msgstr ""
+
+#. ………………
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. ううっ…うううっ…！
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Ugh... Ugh!"
+msgstr ""
+
+#. ふ、腐川さん、どうしたの！？
+#. どこかケガした！？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Toko! What happened? Are you hurt?"
+msgstr ""
+
+#. せ、せっかく首謀者の一味に会えたのに…
+#. 何も聞けなかったわ…
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"E-Even though I met one of the ringleaders, I\n"
+"couldn't even get any information out of him..."
+msgstr ""
+
+#. 白夜様の居場所も…
+#. そ、それに<CLT 03>“あいつ”<CLT>の事も…！
+msgctxt "0006 | TOUKO FUKAWA"
+msgid ""
+"Like where Master Byakuya is, a-and about...\n"
+"<CLT 03>That person<CLT> as well..."
+msgstr ""
+
+#. …<CLT 03>“あいつ”<CLT>？
+msgctxt "0007 | KOMARU NAEGI"
+msgid "...<CLT 03>That person<CLT>?"
+msgstr ""
+
+#. うううっ…あ、あたしはダメな女よ…
+#. ダメでグズで…バカな女なのよぉ！
+msgctxt "0008 | TOUKO FUKAWA"
+msgid ""
+"Ugh, I'm no good... I'm such a worthless girl!\n"
+"Just trash! An idiotic piece of filth!"
+msgstr ""
+
+#. そんな事ないって！
+#. 腐川さんはダメでもグズでもバカでもブスでもないよ！
+msgctxt "0009 | KOMARU NAEGI"
+msgid ""
+"No, no you're not! Hey! You're not no-good trash,\n"
+"and you aren't ugly either!"
+msgstr ""
+
+#. ブスなんて言ってないわよ！
+#. か、勝手に付け足してんじゃないわよぉ！
+msgctxt "0010 | TOUKO FUKAWA"
+msgid ""
+"...I didn't say ugly! D-Don't throw stuff in\n"
+"there on your own!"
+msgstr ""
+
+#. ご、ごめん…ついうっかり。
+msgctxt "0011 | KOMARU NAEGI"
+msgid "S-Sorry, that was just spur of the moment."
+msgstr ""
+
+#. こ、こうしている間にも白夜様は…
+#. ガキ共の拷問に苦痛で身を悶えさせているんだわ…
+msgctxt "0012 | TOUKO FUKAWA"
+msgid ""
+"Wh-While we bicker like this, those brats are\n"
+"probably torturing Master Byakuya..."
+msgstr ""
+
+#. も、悶え…させて……
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "W-Writhing in..."
+msgstr ""
+
+#. …ぐうっ！
+msgctxt "0014 | BYAKUYA TOGAMI"
+msgid "...Gah!"
+msgstr ""
+
+#. はぁ…はぁ…はぁ…
+msgctxt "0015 | BYAKUYA TOGAMI"
+msgid "Haa... Ahh... Ahh..."
+msgstr ""
+
+#. …あぐっ…あっ！
+msgctxt "0016 | BYAKUYA TOGAMI"
+msgid "...Agh! Ah!"
+msgstr ""
+
+#. はぁ…はぁ…はぁ…
+msgctxt "0017 | BYAKUYA TOGAMI"
+msgid "Haa... Ahh... Ahh..."
+msgstr ""
+
+#. お、俺は…諦めんぞ…
+#. きっとあいつが…俺を助けに来てくれる…
+msgctxt "0018 | BYAKUYA TOGAMI"
+msgid ""
+"I-I won't give in! She's...on her way to save\n"
+"me right now! She'll save me..."
+msgstr ""
+
+#. 俺は…あいつを信じてる…
+msgctxt "0019 | BYAKUYA TOGAMI"
+msgid "I...believe in her..."
+msgstr ""
+
+#. 腐川冬子を信じてるんだーーッ！
+msgctxt "0020 | BYAKUYA TOGAMI"
+msgid "I believe in Toko Fukawa!"
+msgstr ""
+
+#. はぁ、はぁ…
+#. た、大変！　大変だわぁ…！
+msgctxt "0021 | TOUKO FUKAWA"
+msgid ""
+"Haa... Haa...\n"
+"Th-This is bad! This is *really* bad!"
+msgstr ""
+
+#. た、確かに…大変そうだね…
+msgctxt "0022 | KOMARU NAEGI"
+msgid "Y-Yeah that...sure sounds bad..."
+msgstr ""
+
+#. でも…本当にこれからどうすればいいのかな？
+msgctxt "0023 | KOMARU NAEGI"
+msgid "Anyway... Where do we go from here?"
+msgstr ""
+
+#. 結局、この地下鉄も罠だったし…
+#. もう行く所なくなっちゃったよね。
+msgctxt "0024 | KOMARU NAEGI"
+msgid ""
+"The subway turned out to be a trap... Where\n"
+"else can we even go?"
+msgstr ""
+
+#. あんた…なんでもかんでも人に頼る前に、
+#. もっと自分で考えたらどうなのよ？
+msgctxt "0025 | TOUKO FUKAWA"
+msgid ""
+"How about instead of asking me all the time,\n"
+"you use your own brain for once?"
+msgstr ""
+
+#. うぅ…だ、だって…
+msgctxt "0026 | KOMARU NAEGI"
+msgid "B-But..."
+msgstr ""
+
+#. まぁ、<CLT 03>『助かりたい』<CLT>と思うようになっただけ、
+#. ちょっとは進歩したのかもしれないけど…
+msgctxt "0027 | TOUKO FUKAWA"
+msgid ""
+"Well, I guess you're better than you were before.\n"
+"At least now you <CLT 03>want to survive<CLT>."
+msgstr ""
+
+#. せめて…周りを観察するくらいはして欲しいわね。
+msgctxt "0028 | TOUKO FUKAWA"
+msgid ""
+"Just stay focused and pay attention\n"
+"to your surroundings."
+msgstr ""
+
+#. あれ？　あそこって…
+#. 確か、ガレキで埋まってたはずだよね？
+msgctxt "0029 | KOMARU NAEGI"
+msgid ""
+"Huh? Isn't that...? If I remember right, that\n"
+"place should have been buried in rubble, right?"
+msgstr ""
+
+#. どういう訳か…さっきのガキと戦ってる間に、
+#. キレイさっぱり撤去されたみたいね…
+msgctxt "0030 | TOUKO FUKAWA"
+msgid ""
+"For whatever reason, it looks as if the debris\n"
+"was cleared away while we were fighting that brat."
+msgstr ""
+
+#. じゃあ、あそこから地下鉄に入れるんだね！
+msgctxt "0031 | KOMARU NAEGI"
+msgid "Then we can get to the subway from there!"
+msgstr ""
+
+#. あんた…ちょっとは学習しなさいよ。
+#. いくらなんでも…都合が良過ぎると思わないの？
+msgctxt "0032 | TOUKO FUKAWA"
+msgid ""
+"You really haven't learned your lesson!? Think\n"
+"about it... Isn't it a little too convenient?"
+msgstr ""
+
+#. これが偶然なら…あんたはとんだ幸運の持ち主よ。
+msgctxt "0033 | TOUKO FUKAWA"
+msgid ""
+"If this really is just a coincidence, then you're\n"
+"the luckiest girl on the planet."
+msgstr ""
+
+#. これも…罠って事？
+msgctxt "0034 | KOMARU NAEGI"
+msgid "So you think this is a trap, too?"
+msgstr ""
+
+#. で、でもさ…あからさまに怪し過ぎて、
+#. 逆にもう怪しくないとも考えられるよね？
+msgctxt "0035 | KOMARU NAEGI"
+msgid ""
+"B-But if you think about it, something that's\n"
+"*obviously* a trap might not be a trap, right!?"
+msgstr ""
+
+#. …どういう思考回路してんのよ。
+msgctxt "0036 | TOUKO FUKAWA"
+msgid "...Just what is going on in that brain of yours?"
+msgstr ""
+
+#. ふ、腐川さんがやめた方がいいって言うなら、
+#. わたしはそうするけど…でも…
+msgctxt "0037 | KOMARU NAEGI"
+msgid ""
+"I-If you say it's better not to go, then we won't\n"
+"do it. But..."
+msgstr ""
+
+#. や、やめろなんて言ってないじゃない…
+#. どうせ…他に行くアテもないんだし…
+msgctxt "0038 | TOUKO FUKAWA"
+msgid ""
+"I-It's not like I'm telling you *not* to do it!\n"
+"There's nowhere else to go anyway..."
+msgstr ""
+
+#. 罠かもしれないから…覚悟を決めろって言ってんのよ。
+msgctxt "0039 | TOUKO FUKAWA"
+msgid ""
+"I'm just telling you to prepare yourself if\n"
+"it's a trap."
+msgstr ""
+
+#. 覚悟を…？
+msgctxt "0040 | KOMARU NAEGI"
+msgid "Prepare myself?"
+msgstr ""
+
+#. う、うん…わかったよ。
+msgctxt "0041 | KOMARU NAEGI"
+msgid "O-Okay. Got it."
+msgstr ""

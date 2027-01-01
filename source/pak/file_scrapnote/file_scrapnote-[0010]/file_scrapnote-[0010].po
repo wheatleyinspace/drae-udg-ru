@@ -1,0 +1,56 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ひと思いに自死を選びたい
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "I want to choose suicide."
+msgstr ""
+
+#. ここ一帯の地上はもうダメだ。
+#. いくら入り組んだところに隠れても、
+#. モノクマに見つかるのは時間の問題だ。
+#. 運よく地下へ逃げ込む事ができたのはいいものの…
+#. ここもいつまでも安全という訳ではないだろう。
+#. ふとした瞬間に思いだす。
+#. モノクマに殺された死体の数々。
+#. 自分もあの内の１つになるのだろうか。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"This entire land is no good anymore. No matter\n"
+"where I hide, the Monokumas will find me sooner\n"
+"or later. I made it into the underground but it's\n"
+"not like this place is going to be safe forever.\n"
+"\n"
+"I remember the bodies. All of them stacked up\n"
+"like debris. I remember them at random times,\n"
+"out of nowhere, I see their faces. Will I\n"
+"join them soon?"
+msgstr ""
+
+#. あんな残忍な方法で殺されるのなら、
+#. ひと思いに自ら命を断つ方が幾分も楽だろう。
+#. しかし自殺だなんて…
+#. 生きたくて生きたくて死んでいった仲間に
+#. 合わせる顔がない。
+#. いくら自死を選んだ方が楽でも…
+#. そんなものは選べるはずがない。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"If I'm going to be killed like that, I think I\n"
+"would rather just commit suicide. Just end it.\n"
+"But I'm too scared to choose suicide. I'm\n"
+"scared of dying and then meeting my friends in the\n"
+"afterlife, the ones who wanted to live so badly.\n"
+"I feel like suicide would be betraying them.\n"
+"There's no way I can do that."
+msgstr ""

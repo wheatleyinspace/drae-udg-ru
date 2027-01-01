@@ -1,0 +1,46 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 子供は街の地理に詳しい
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Children Know This Town Better Than I Thought"
+msgstr ""
+
+#. あそこなら大丈夫だと思った。
+#. 絶対に見つからない自信があった。
+#. しかしだ…
+#. まるで私たちがそこに隠れているのを
+#. 初めから知っていたかのように、モノクマが現れた。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"I thought this place would be fine. I was\n"
+"confident that I would never be found. But,\n"
+"as if they knew where I was hiding from the\n"
+"beginning, a Monokuma came and attacked me."
+msgstr ""
+
+#. なんとか命からがら逃げ抜いたが…
+#. 守れなかった。
+#. 嫁を殺された。目の前で八つ裂きにされた。
+#. 皮を剥がされ肉を削がれた。
+#. それなのに…逃げることしかできなかった。
+#. もうダメだ。この街に逃げ場なんかないんだ。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"I was just barely able to escape, but I couldn't\n"
+"save her... My wife was killed. She was torn\n"
+"apart, limb from limb. They cut off her skin,\n"
+"and her flesh was everywhere. But I just ran\n"
+"away. I'm done for. There's no place to hide,\n"
+"no place to run in this city."
+msgstr ""

@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. どうだっ！　わたし達の勝ちだよっ！
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Yes! How about that!? We won, we won!"
+msgstr ""
+
+#. …ガキ相手に、興奮し過ぎよ。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "...You're rather excited for beating a little kid."
+msgstr ""
+
+#. …シクシク。
+msgctxt "0003 | MONOKUMA KID"
+msgid "...Boo hoo."
+msgstr ""
+
+#. これで、やっと地下鉄に入れるんだね。
+msgctxt "0004 | KOMARU NAEGI"
+msgid "And with this, we can get into the subway!"
+msgstr ""
+
+#. どうかしら…実は地下鉄のシャッターの鍵じゃなくて、
+#. ただの自転車の鍵だったりして…
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"W-We don't really know that... It could just be\n"
+"the key to some bicycle lock or something..."
+msgstr ""
+
+#. えっ…どうしよう。
+#. わたし、自転車乗れないんだけど…
+msgctxt "0006 | KOMARU NAEGI"
+msgid ""
+"Huh... Then what do I do? I don't even know\n"
+"how to ride a bike..."
+msgstr ""
+
+#. …そ、そういう事言ってんじゃないわよ。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "...Oh... No, that's...not what I meant..."
+msgstr ""
+
+#. もういいわ…さっさと行って試してみるわよ。
+#. もうこの病院には飽き飽きだし。
+msgctxt "0008 | TOUKO FUKAWA"
+msgid ""
+"It's fine, let's just hurry up and try\n"
+"it. I've had enough of this hospital already."
+msgstr ""
+
+#. …うん、そうだね。
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Yeah, you're right."
+msgstr ""

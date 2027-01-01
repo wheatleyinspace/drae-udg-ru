@@ -1,0 +1,41 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. …こっちだぞ。
+msgctxt "0001 | NAGISA SHINGETSU"
+msgid "...This way."
+msgstr ""
+
+#. こまる…ありがとうね。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Komaru...thank you."
+msgstr ""
+
+#. えっ？　そんなに改まって言われると…照れるよ。
+msgctxt "0003 | KOMARU NAEGI"
+msgid ""
+"Huh? Saying it so...plainly like that... It's\n"
+"actually kind of refreshing."
+msgstr ""
+
+#. あたしだって…他人にお礼を言うのなんて初めてよ。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"Yeah, for me too... I've never really thanked\n"
+"anyone before."
+msgstr ""
+
+#. それはそれで…問題あるけどね。
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Okay, that sounds like a problem."
+msgstr ""

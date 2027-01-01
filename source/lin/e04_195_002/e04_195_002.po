@@ -1,0 +1,100 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. あ、あいつ…見境なしね…
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "H-He... He's lost it..."
+msgstr ""
+
+#. どうする…逃げる？
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "What do we do? Should we just run?"
+msgstr ""
+
+#. ………………
+msgctxt "0003 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. でも…灰慈さん言ってたよね。
+msgctxt "0004 | KOMARU NAEGI"
+msgid "But... Haiji said..."
+msgstr ""
+
+#. あの大きなモノクマは…
+#. 秘密基地のみんなの<CLT 03>“最後の希望”<CLT>だって。
+msgctxt "0005 | KOMARU NAEGI"
+msgid ""
+"The big Monokuma is the <CLT 03>last hope<CLT> for\n"
+"everyone back at the base..."
+msgstr ""
+
+#. 今、わたし達が逃げたら…
+#. あのモノクマは壊されちゃうよね？
+msgctxt "0006 | KOMARU NAEGI"
+msgid ""
+"If we run now, that Monokuma's gonna\n"
+"be destroyed, right?"
+msgstr ""
+
+#. そうしたら…最後の希望が失われちゃうんだよね？
+msgctxt "0007 | KOMARU NAEGI"
+msgid "The last hope for the adults will be gone..."
+msgstr ""
+
+#. あ、あんた…まさかアレを守る気？
+msgctxt "0008 | TOUKO FUKAWA"
+msgid ""
+"Y-You... Are you actually going\n"
+"to protect that thing!?"
+msgstr ""
+
+#. じ、自分が何しようとしてるかわかってる？
+#. わざわざそんな危険を冒すなんて…
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"D-Do you realize what you're doing!?\n"
+"It's too dangerous..."
+msgstr ""
+
+#. …って、言いたいところだけど、
+#. それもそうかもしれないわね。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "...But then again... Maybe we have to fight."
+msgstr ""
+
+#. …えっ？
+msgctxt "0011 | KOMARU NAEGI"
+msgid "Huh?"
+msgstr ""
+
+#. …誰かさんの演説を聞いたせいかしら？
+#. 他人の言葉に影響されるなんて、らしくないけど…
+msgctxt "0012 | TOUKO FUKAWA"
+msgid ""
+"Maybe a certain someone's speech actually\n"
+"influenced me a little... That's so unlike me..."
+msgstr ""
+
+#. ま…大丈夫でしょ。
+#. 今までだって…なんとかなったんだし。
+msgctxt "0013 | TOUKO FUKAWA"
+msgid ""
+"But it's going to be alright. Look how\n"
+"far we've come already..."
+msgstr ""
+
+#. …うん、そうだよね。
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Yeah, you're right."
+msgstr ""

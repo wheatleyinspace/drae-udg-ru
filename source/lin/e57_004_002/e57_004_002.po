@@ -1,0 +1,76 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 誰かー、助けてくださーい！
+msgctxt "0001 | SHIROKUMA"
+msgid "Someone help me!"
+msgstr ""
+
+#. あっ、そっちだよ！　そっちに進んで！
+msgctxt "0002 | SHIROKUMA"
+msgid "Ah, over there! We gotta go over there!"
+msgstr ""
+
+#. そっちってどっち！？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Which way is \"over there\"!?"
+msgstr ""
+
+#. 使えないナビね…
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Jeez, you're a terrible navigator."
+msgstr ""
+
+#. やめてよー！　やめたげてよー！
+msgctxt "0005 | SHIROKUMA"
+msgid "Stop it! Please, stop!"
+msgstr ""
+
+#. いーやー！　死んじゃうー！
+msgctxt "0006 | SHIROKUMA"
+msgid "Nooo! I don't wanna die!"
+msgstr ""
+
+#. あぁ…光が広がってゆく…
+msgctxt "0007 | SHIROKUMA"
+msgid "Ah, the light...is getting brighter..."
+msgstr ""
+
+#. あの人…助けてあげないとっ！
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Come on, we have to save them!"
+msgstr ""
+
+#. そっちは危ないよ！
+#. ほら、ボクと一緒に秘密基地においで！
+msgctxt "0009 | SHIROKUMA"
+msgid ""
+"That way is dangerous! C'mon, follow\n"
+"me to the secret base!"
+msgstr ""
+
+#. 助けると言いつつ見捨てるなんて…
+#. 度を越したツンデレっぷりね。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid ""
+"You say you want to save them, then abandon\n"
+"them... What a dick move."
+msgstr ""
+
+#. 助けると言いつつ見捨てるなんて…
+#. 度を越したツンデレっぷりね。
+msgctxt "0011 | TOUKO FUKAWA"
+msgid ""
+"You say you want to save them, then abandon\n"
+"them... What a dick move."
+msgstr ""

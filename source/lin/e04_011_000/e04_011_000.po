@@ -1,0 +1,109 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ………………
+msgctxt "0001 | NAGISA SHINGETSU"
+msgid "..."
+msgstr "..."
+
+#. キミが一緒だったら…
+#. モノクマは襲って来ないんじゃなかったの？
+msgctxt "0002 | KOMARU NAEGI"
+msgid ""
+"I thought you said the Monokumas wouldn't attack\n"
+"us if you were here..."
+msgstr ""
+
+#. こんなの…おかしい…
+#. 一体どうなってるんだよ…？
+msgctxt "0003 | NAGISA SHINGETSU"
+msgid "This is...strange... What in the world is this?"
+msgstr ""
+
+#. ねぇ…本当に騙してないんだよね？
+msgctxt "0004 | KOMARU NAEGI"
+msgid ""
+"Hey, you weren't lying when you said you\n"
+"wouldn't trick us, right?"
+msgstr ""
+
+#. …当たり前だろ。
+#. 騙すんだったら腕輪を外したりしない。
+msgctxt "0005 | NAGISA SHINGETSU"
+msgid ""
+"Of course! If I wanted to deceive you, I would\n"
+"not have removed your wristband."
+msgstr ""
+
+#. だったら…あんたの裏切りが向こうにバレたのね。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid ""
+"Then... They must have found out you\n"
+"betrayed them."
+msgstr ""
+
+#. う、裏切り…僕が？
+msgctxt "0007 | NAGISA SHINGETSU"
+msgid "B-Betrayal? Me!?"
+msgstr ""
+
+#. ち、違うッ！　僕は裏切り者なんかじゃないッ！
+msgctxt "0008 | NAGISA SHINGETSU"
+msgid "N-No! That's wrong! I'm no traitor!"
+msgstr ""
+
+#. 僕は<CLT 03>“希望の戦士”<CLT>のリーダーだ！
+#. 誰よりもコドモの楽園の事を考えているんだ！
+msgctxt "0009 | NAGISA SHINGETSU"
+msgid ""
+"I am the leader of the <CLT 03>Warriors of Hope<CLT>! I\n"
+"care about making paradise more than anybody!"
+msgstr ""
+
+#. お前達を逃がすのだって…
+#. コドモの楽園の事を思ってこそなんだ！
+msgctxt "0010 | NAGISA SHINGETSU"
+msgid ""
+"The reason I'm letting you guys go is\n"
+"*because* I care so much!"
+msgstr ""
+
+#. お仲間には…そうは思われてないみたいよ。
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "It appears your allies aren't taking it that way."
+msgstr ""
+
+#. ううっ…！
+msgctxt "0012 | NAGISA SHINGETSU"
+msgid "Ugh..."
+msgstr ""
+
+#. きっと…ちゃんと説明すればわかってくれるはずだ…
+#. モナカちゃんは…僕に期待してくれてるんだ…
+msgctxt "0013 | NAGISA SHINGETSU"
+msgid ""
+"I'm sure she'd understand if I explained it to her\n"
+"properly... Monaca has such high expectations..."
+msgstr ""
+
+#. 言ってなさいよ…天才小学生さん。
+msgctxt "0014 | TOUKO FUKAWA"
+msgid ""
+"Yeah, keep on saying that, Mister\n"
+"Genius Grade-schooler."
+msgstr ""
+
+#. ………………
+msgctxt "0015 | NAGISA SHINGETSU"
+msgid "..."
+msgstr "..."

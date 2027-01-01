@@ -1,0 +1,214 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ………………………………………………………………
+#. ………………………………………………………………
+msgctxt "0001 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. …ッ？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "...Hm?"
+msgstr ""
+
+#. い、痛いじゃないのよぉ！
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Th-That hurts!"
+msgstr ""
+
+#. 叩かれたの…わたしだよね？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Wh-What? *You* hit *me*."
+msgstr ""
+
+#. あたしの手が…痛いのよ…
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "My hand hurts..."
+msgstr ""
+
+#. でも…痛いのは手だけじゃない…
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "But that's not the only thing that hurts..."
+msgstr ""
+
+#. 人の顔を叩くなんて…初めてよ！
+#. 何させてんのよぉ！
+msgctxt "0007 | TOUKO FUKAWA"
+msgid ""
+"This is the first time I've ever slapped\n"
+"someone in the face! See what you made me do?"
+msgstr ""
+
+#. ほら…あんたも叩きなさいよ…
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "Now come on... Hit me back."
+msgstr ""
+
+#. …え？　なんで？
+msgctxt "0009 | KOMARU NAEGI"
+msgid "...Huh? Why?"
+msgstr ""
+
+#. そ、そんなの…
+#. あたしにだって…わかんないわよ。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "I-Isn't it obvious? It... It makes us even..."
+msgstr ""
+
+#. 友達なんかいた事ないし…
+#. こういう時どうしたらいいかなんて…わかんないわよ。
+msgctxt "0011 | TOUKO FUKAWA"
+msgid ""
+"I've never had a friend, so I... I don't...\n"
+"know what to do in situations like this..."
+msgstr ""
+
+#. だけど、とりあえず…
+#. あんたが叩けばおあいこになるでしょ！？
+msgctxt "0012 | TOUKO FUKAWA"
+msgid ""
+"So just, for now... If you hit me,\n"
+"we're square, right?"
+msgstr ""
+
+#. だから…叩きなさいよぉ！
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "So hit me!"
+msgstr ""
+
+#. わ、わかったよ…
+msgctxt "0014 | KOMARU NAEGI"
+msgid "F-Fine..."
+msgstr ""
+
+#. け、結構…強くいったわね。
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Th-That was pretty strong, jeez..."
+msgstr ""
+
+#. ………………
+msgctxt "0016 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. ホントだ…ホントだね…
+msgctxt "0017 | KOMARU NAEGI"
+msgid "You're right... You're right."
+msgstr ""
+
+#. 痛いの…手だけじゃないんだね。
+msgctxt "0018 | KOMARU NAEGI"
+msgid ""
+"My hand hurts...but that's not the only\n"
+"thing that hurts..."
+msgstr ""
+
+#. これで…一緒ね。
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "Yeah..."
+msgstr ""
+
+#. そうよ…あたし達は一緒なのよ。
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "We're the same."
+msgstr ""
+
+#. あんただけじゃどうしようもない時は、
+#. あたしが頑張ればいいんだし…
+msgctxt "0021 | TOUKO FUKAWA"
+msgid ""
+"If you can't do something on your own... All\n"
+"I have to do is help you."
+msgstr ""
+
+#. あたしだけじゃどうしようもない時は、
+#. あんたが頑張ればいい…
+msgctxt "0022 | TOUKO FUKAWA"
+msgid ""
+"If I can't do something on my own... All you\n"
+"have to do is help me."
+msgstr ""
+
+#. そうやって、２人で頑張れるのが…
+#. 一緒にいる事の強みなんじゃないの？
+msgctxt "0023 | TOUKO FUKAWA"
+msgid ""
+"Helping each other... That's the advantage\n"
+"of working together, right?"
+msgstr ""
+
+#. …うん。
+msgctxt "0024 | KOMARU NAEGI"
+msgid "...Yeah."
+msgstr ""
+
+#. 言っとくけど…あたしは慰めも同情もしないわよ。
+msgctxt "0025 | TOUKO FUKAWA"
+msgid ""
+"A-And just so you know, I won't comfort you\n"
+"or pity you... I'm not good at that stuff."
+msgstr ""
+
+#. あれが…本当にあんたの両親かなんて…
+#. まだわからないんだし…
+msgctxt "0026 | TOUKO FUKAWA"
+msgid ""
+"And we still don't know if... If those\n"
+"were really your parents..."
+msgstr ""
+
+#. ………………
+msgctxt "0027 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. そんな訳わかんない事に頭を悩ますより…今よ。
+msgctxt "0028 | TOUKO FUKAWA"
+msgid ""
+"We can't be distracted by the stuff that doesn't\n"
+"make sense... Focus on what's happening *now*."
+msgstr ""
+
+#. あんたは…今どうしたいの？
+msgctxt "0029 | TOUKO FUKAWA"
+msgid "What do you want to do right now?"
+msgstr ""
+
+#. どうするか…決めた？
+msgctxt "0030 | TOUKO FUKAWA"
+msgid "Have you decided...?"
+msgstr ""
+
+#. …うん、決めたよ。
+msgctxt "0031 | KOMARU NAEGI"
+msgid "...Yeah. I have."
+msgstr ""
+
+#. わたしは…どっちも守りたい。
+msgctxt "0032 | KOMARU NAEGI"
+msgid "I want to protect both."
+msgstr ""
+
+#. どっちか選ぶんじゃなくて…
+#. 大人も子供も助かる方法を探したい！
+msgctxt "0033 | KOMARU NAEGI"
+msgid ""
+"I'm not going to play her sick little game. I'm\n"
+"going to save the adults and the children!"
+msgstr ""
+
+#. そういう欲張りは…嫌いじゃないわよ。
+msgctxt "0034 | TOUKO FUKAWA"
+msgid "Hpmh, greedy girl... Can't say I don't approve."
+msgstr ""

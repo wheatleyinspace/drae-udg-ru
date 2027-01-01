@@ -1,0 +1,55 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. この銃…威力が弱くなってる？
+#. これがあの人の言ってたゲームバランス？
+msgctxt "0001 | KOMARU NAEGI"
+msgid ""
+"The gun... It's weaker. Is this the game\n"
+"balance that guy was talking about?"
+msgstr ""
+
+#. あの…階段の奥の部屋に行けばいいのかな？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Should I go up to the room past the stairs?"
+msgstr ""
+
+#. もしかして…また何かを『動かす』のかな？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Maybe I should try to \"Move\" something again..."
+msgstr ""
+
+#. えっ！？　閉じ込められちゃった！？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Huh!? Did I just get locked in!?"
+msgstr ""
+
+#. ま、またいたっ！
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Th-There it is again!"
+msgstr ""
+
+#. 道…こっちで合ってるのかな？
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Is this the right way...?"
+msgstr ""
+
+#. うーん…こっちは違うかぁ。
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Hm, looks like this isn't the right way."
+msgstr ""
+
+#. こっちに行ってもしょうがなさそう…
+msgctxt "0008 | KOMARU NAEGI"
+msgid "No point in going this way..."
+msgstr ""

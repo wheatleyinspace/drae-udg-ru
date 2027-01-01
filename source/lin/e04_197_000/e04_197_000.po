@@ -1,0 +1,137 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. な、なんとか…なったみたいね…
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "L-Looks like...we're okay..."
+msgstr ""
+
+#. でも…あの子は…？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "But what about that kid...?"
+msgstr ""
+
+#. 期待を背負いたがって…
+#. 最期は、機体に押し潰されちまったって訳か。
+msgctxt "0003 | HAIJI TOUWA"
+msgid ""
+"Guess you could say... He wasn't\n"
+"\"expecting\" that."
+msgstr ""
+
+#. …フン、笑えねーな。
+msgctxt "0004 | HAIJI TOUWA"
+msgid "...Sorry, that wasn't funny."
+msgstr ""
+
+#. 冗談言ってる場合じゃなくって、
+#. 早く助けないと…！
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Now's not the time! We gotta save him!"
+msgstr ""
+
+#. 放っておけ…
+msgctxt "0006 | HAIJI TOUWA"
+msgid "Just leave him..."
+msgstr ""
+
+#. …えっ？
+msgctxt "0007 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. あんなイカレたガキを助けたところで…
+#. また同じ事を繰り返すだけだ。
+msgctxt "0008 | HAIJI TOUWA"
+msgid ""
+"If we save this crazy-ass kid, he'll just\n"
+"end up doing the same thing again."
+msgstr ""
+
+#. ま、どうせペチャンコに潰れちまってるだろうし、
+#. 助けようにも不可能だろうけどな。
+msgctxt "0009 | HAIJI TOUWA"
+msgid ""
+"He probably got crushed anyway. We can't\n"
+"save him even if we wanted to."
+msgstr ""
+
+#. ………………
+msgctxt "0010 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. それより…こいつを見ろよ。
+#. はははははっ…オレ達はようやく手にしたんだぞ…
+msgctxt "0011 | HAIJI TOUWA"
+msgid ""
+"More importantly, take a look at this.\n"
+"Hahaha... We've finally got it..."
+msgstr ""
+
+#. はははははっ…<CLT 03>“希望”<CLT>だ…
+#. <CLT 03>“希望”<CLT>を手にしたんだぞ…
+msgctxt "0012 | HAIJI TOUWA"
+msgid ""
+"Hahahaha... The <CLT 03>hope<CLT>... We've finally\n"
+"got our <CLT 03>hope<CLT>..."
+msgstr ""
+
+#. き、希望…
+msgctxt "0013 | KOMARU NAEGI"
+msgid "H-Hope..."
+msgstr ""
+
+#. よーし、これに乗って、
+#. 一気に敵の本拠地に攻め込むぞ！
+msgctxt "0014 | HAIJI TOUWA"
+msgid ""
+"Alright, let's ride this right to the\n"
+"enemy's HQ!"
+msgstr ""
+
+#. 乗るって…このモノクマに？
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Ride? On the Monokuma?"
+msgstr ""
+
+#. 安心しろ…もうお前に運転しろなんて言わねーさ。
+msgctxt "0016 | HAIJI TOUWA"
+msgid "Oh, don't worry, you aren't driving this time."
+msgstr ""
+
+#. そもそも、こいつを操縦できるのは、
+#. オレと親父だけって設定になっているんだ。
+msgctxt "0017 | HAIJI TOUWA"
+msgid ""
+"You wouldn't be able to, anyway. The only ones\n"
+"who can control this are me and my old man."
+msgstr ""
+
+#. だから…こいつはオレ自身の手で動かす。
+msgctxt "0018 | HAIJI TOUWA"
+msgid "So I've gotta move this myself..."
+msgstr ""
+
+#. さぁ、反撃開始だ。
+#. こいつを見たら…オトナ達もきっと奮い立つぞ。
+msgctxt "0019 | HAIJI TOUWA"
+msgid ""
+"Now, let's begin the counterattack! Once\n"
+"the others see this, they'll be pumped for sure!"
+msgstr ""
+
+#. ははっ、はははははははっ…！
+msgctxt "0020 | HAIJI TOUWA"
+msgid "Haha...hahahaha!"
+msgstr ""

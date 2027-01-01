@@ -1,0 +1,180 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. JAPANESE LINE NOT FOUND
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "[EMPTY_LINE]"
+msgstr "[EMPTY_LINE]"
+
+#. こういう本って苦手なんだよね。
+#. なんだか怒られてる気分になるっていうか…
+msgctxt "0002 | KOMARU NAEGI"
+msgid ""
+"I don't really like books like this... I feel\n"
+"like I'm being...scolded or something."
+msgstr ""
+
+#. そもそも、内容紹介がうさん臭すぎよ。
+#. <CLT 03>『明日』<CLT>とか<CLT 03>『未来』<CLT>とか<CLT 03>『あなた』<CLT>とか…
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"Right off the bat, the introduction is pretty\n"
+"fishy. <CLT 03>\"Tomorrow\"<CLT> and <CLT 03>\"future\"<CLT> and <CLT 03>\"you\"<CLT>..."
+msgstr ""
+
+#. 今までこの手の本に、どれだけ騙されてきたか…
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"I can't believe how often I used to get suckered\n"
+"in by books like this..."
+msgstr ""
+
+#. 腐川さんって、こういう本も読むんだね。
+#. 純文学しか読まないんだと思ってたよ。
+msgctxt "0005 | KOMARU NAEGI"
+msgid ""
+"So you do read this kind of stuff, huh? I thought\n"
+"you were all about \"pure literature.\""
+msgstr ""
+
+#. む、昔の話よ…ちょっと心が弱ってる時に
+#. 読まない事もなかったって程度だわ。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid ""
+"I-I mean in the past. I perused some when I was...\n"
+"When I was a weaker woman than I am now."
+msgstr ""
+
+#. 心の弱ってる腐川さんか…
+#. なんだか想像もつかないな。
+msgctxt "0007 | KOMARU NAEGI"
+msgid "A weaker Toko... I can't even imagine it."
+msgstr ""
+
+#. わたしにとっての腐川さんって、
+#. 落ち込まない強い人ってイメージだから。
+msgctxt "0008 | KOMARU NAEGI"
+msgid ""
+"To me, you're always a strong person who\n"
+"never gets depressed."
+msgstr ""
+
+#. あたしは別に、これっぽっちも強くなんかないけど…
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "No, I'm not really strong... Not deep down."
+msgstr ""
+
+#. でも、あんたにそう見えるって事は、
+#. あたしもちょっとは成長したんでしょうね。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid ""
+"But if I look strong in your eyes, then I guess\n"
+"that means I've grown a little."
+msgstr ""
+
+#. 成長かぁ…わたしもしなくちゃだよね…
+msgctxt "0011 | KOMARU NAEGI"
+msgid "Grown, huh... I gotta do that too..."
+msgstr ""
+
+#. そうね、そのままでいられたんじゃ、
+#. うざったくてしょうがないもの。
+msgctxt "0012 | TOUKO FUKAWA"
+msgid ""
+"Good idea. You're pretty annoying the\n"
+"way you are right now."
+msgstr ""
+
+#. そこまでズバッと言われると、少しへこむね…
+msgctxt "0013 | KOMARU NAEGI"
+msgid "Wow, you didn't even try to sugarcoat that..."
+msgstr ""
+
+#. でも、成長したいって言うなら、
+#. これだけうってつけの状況もないわよ。
+msgctxt "0014 | TOUKO FUKAWA"
+msgid ""
+"But if you want to change, now's the\n"
+"perfect time for it."
+msgstr ""
+
+#. と言うよりも、変わらざるを得ない状況とでも
+#. 言った方が適当かしら。
+msgctxt "0015 | TOUKO FUKAWA"
+msgid ""
+"Or maybe it's that, at a time like this,\n"
+"you *have* to change."
+msgstr ""
+
+#. …変わらざるを…得ない？
+msgctxt "0016 | KOMARU NAEGI"
+msgid "I have to..."
+msgstr ""
+
+#. たとえば、同級生と密室に閉じ込められて、
+#. 殺人を促されたりしたら…
+msgctxt "0017 | TOUKO FUKAWA"
+msgid ""
+"Imagine being locked inside a closed space with\n"
+"your classmates and forced to murder them..."
+msgstr ""
+
+#. 本人の意思に関わらず、
+#. そいつは人間として変わらざるを得ないでしょ？
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "Whether you want to or not... You change."
+msgstr ""
+
+#. イマイチ想像できないけど…今のこの状況も、
+#. そんな風に意味がわからないかもね。
+msgctxt "0019 | KOMARU NAEGI"
+msgid ""
+"I can't even imagine that... But our current\n"
+"situation is just as unbelievable, really."
+msgstr ""
+
+#. 確かに変わらざるを得ないかも。
+msgctxt "0020 | KOMARU NAEGI"
+msgid "I guess I do really have to change."
+msgstr ""
+
+#. せいぜい、マイナス方向に変わらないように
+#. 気を付けなさい。
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "Just be sure you don't change for the worse."
+msgstr ""
+
+#. て言うか腐川さん、今の話って…
+msgctxt "0022 | KOMARU NAEGI"
+msgid ""
+"And Toko, that thing you mentioned earlier,\n"
+"about killing your classmates..."
+msgstr ""
+
+#. な、何よ…
+msgctxt "0023 | TOUKO FUKAWA"
+msgid "...Wh-What...?"
+msgstr ""
+
+#. すごく面白そうな設定だね！
+#. 小説家になれちゃうんじゃない！？
+msgctxt "0024 | KOMARU NAEGI"
+msgid ""
+"...That's such an interesting concept! What a\n"
+"cool setting... You should be a writer!"
+msgstr ""
+
+#. ………………
+msgctxt "0025 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."

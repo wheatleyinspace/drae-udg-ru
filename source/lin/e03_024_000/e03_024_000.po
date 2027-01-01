@@ -1,0 +1,84 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. トホホホ…
+msgctxt "0001 | MONOKUMA KID"
+msgid "Boo hoo..."
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "<CLT 06>It's time for a tutorial.<CLT>"
+msgstr ""
+
+#. <CLT 03>『シビレロ』<CLT><CLT 06>を手に入れたようでございますね。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 06>It appears you have obtained<CLT> <CLT 03>Paralyze<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>『シビレロ』<CLT><CLT 06>はモノクマの電気系統をショートさせ、<CLT>
+#. <CLT 06>大ダメージを与えるコトダマです。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"<CLT 03>Paralyze<CLT> <CLT 06>is a Truth Bullet that shorts out<CLT>\n"
+"<CLT 06>Monokumas' electrical systems.<CLT>"
+msgstr ""
+
+#. <CLT 06>更に！　<CLT><CLT 03>『シビレロ』<CLT><CLT 06>を受けた敵はその場で放電し、<CLT>
+#. <CLT 06>周囲の敵にダメージを与えます！<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Also, enemies hit by that ammo discharge<CLT>\n"
+"<CLT 06>electricity, damaging nearby enemies!<CLT>"
+msgstr ""
+
+#. <CLT 06>更に更に！　放電中の敵の足元が水たまりの場合…<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>And to top it off, if the enemy happens to be<CLT>\n"
+"<CLT 06>standing in water...<CLT>"
+msgstr ""
+
+#. <CLT 06>水たまり全体に電撃が走り、<CLT>
+#. <CLT 06>その上にいるすべての敵にダメージを与えます！！<CLT>
+msgctxt "0007 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>The electricity will damage all enemies<CLT>\n"
+"<CLT 06>touching the water!<CLT>"
+msgstr ""
+
+#. <CLT 06>この法則を上手に利用して、<CLT>
+#. <CLT 06>敵を一網打尽にしてみてはいかがでしょうか。<CLT>
+msgctxt "0008 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>You understand science, right? Go on, give<CLT>\n"
+"<CLT 06>it a try! Wipe them all out in one shot!<CLT>"
+msgstr ""
+
+#. いい<CLT 03>“ご褒美”<CLT>を貰ったわね…
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "You sure received a nice <CLT 03>reward<CLT>..."
+msgstr ""
+
+#. それだけの<CLT 03>“武器”<CLT>を揃えておいて、まだ逃げるの？
+#. まだ立ち向かう気はないって言うの？
+msgctxt "0010 | TOUKO FUKAWA"
+msgid ""
+"Are you still going to run away, even with all\n"
+"your <CLT 03>weapons<CLT>? Still think you can't fight?"
+msgstr ""
+
+#. 戦いたくて…戦ってる訳じゃないもん。
+msgctxt "0011 | KOMARU NAEGI"
+msgid "I'm not doing this because I *want* to..."
+msgstr ""

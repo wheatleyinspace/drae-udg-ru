@@ -1,0 +1,52 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ゆめみものども、ももよののどもと
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Those Who Dream, Momoyo's Throat"
+msgstr ""
+
+#. 『ゆめみものども、ももよののどもと』
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "\"Those Who Dream, Momoyo's Throat\""
+msgstr ""
+
+#. 夢なんか持つんじゃなかった――
+#. そう思えたらどれだけ楽だろう。
+#. いや、そんな事を思う時、
+#. 人はどんな気分になるのだろう。
+#. そんな気分にならない為に、
+#. わたしはダラダラと歩き続けているのかもしれない。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"I shouldn't have had that dream...\n"
+"If only thinking it would make it so, how easy\n"
+"that would be. When you think about something\n"
+"like that, how are you supposed to feel? To keep\n"
+"myself from thinking like that, I'll just keep\n"
+"trudging along with my head down."
+msgstr ""
+
+#. 長年の夢であった小説家として
+#. 念願のデビューを果たしたはいいが、
+#. ２年も経たずして才能の枯れた武藤百代。
+#. 彼女の夢とお金と生活と、
+#. 運命と呼ぶには脆弱すぎる出会いについて。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"Though she has finally fulfilled her long-\n"
+"desired dream to become a novelist, Momoyo Muto's\n"
+"talent has dried up in less than 2 years. Her\n"
+"dream, her money, her life, and the encounter\n"
+"too frail to call fate."
+msgstr ""

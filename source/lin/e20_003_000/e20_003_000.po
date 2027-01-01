@@ -1,0 +1,242 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ８０００って…どんだけ手広くやってんのよ。
+#. まさか世界征服でも企んでるんじゃないでしょうね。
+msgctxt "0001 | TOUKO FUKAWA"
+msgid ""
+"8000? Jeez, how big a scale are they thinking?\n"
+"You guys better not be planning world domination."
+msgstr ""
+
+#. ハッ、世界征服。そりゃいいな。
+msgctxt "0002 | HAIJI TOUWA"
+msgid "Ha, world domination... Sounds swell."
+msgstr ""
+
+#. ガキもオトナも完璧に支配する事ができりゃ、
+#. 大層いい気分だろうよ。
+msgctxt "0003 | HAIJI TOUWA"
+msgid ""
+"If we could completely control all the brats\n"
+"in the world *and* the adults... That'd be nice."
+msgstr ""
+
+#. じゃあ、やっぱり…！
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "So it's just as I thought!"
+msgstr ""
+
+#. 冗談だ…塔和グループは、
+#. そんなフィクションじみた財閥じゃない。
+msgctxt "0005 | HAIJI TOUWA"
+msgid ""
+"I'm just kidding... Towa Group isn't some\n"
+"evil corporation straight out of a movie."
+msgstr ""
+
+#. 資産と規模を堅実に太らせていく事を基本方針とした
+#. <CLT 03>『現実的』<CLT>を絵に書いたような財閥だ。
+msgctxt "0006 | HAIJI TOUWA"
+msgid ""
+"It's a financial group with a simple policy and\n"
+"reasonable assets. <CLT 03>\"Normal\"<CLT> to a T."
+msgstr ""
+
+#. そりゃもちろん、世界一の財閥になりてえって欲が、
+#. ない事もないけどな。
+msgctxt "0007 | HAIJI TOUWA"
+msgid ""
+"Aside from all the greed driving me to make this\n"
+"company the largest in the world, of course."
+msgstr ""
+
+#. ふざけないで…！　あんたらみたいなヘッポコ財閥、
+#. 十神財閥の足元にも及ばないんだからっ！
+msgctxt "0008 | TOUKO FUKAWA"
+msgid ""
+"Don't joke with me! A no-good corporation like\n"
+"yours is no match for Togami Corporation!"
+msgstr ""
+
+#. なんだ？　お前は十神の人間なのか？
+msgctxt "0009 | HAIJI TOUWA"
+msgid "Hm? Are you from the Togami family?"
+msgstr ""
+
+#. い、今は違うけど…近い将来にそうなる予定よ。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "W-Well, not yet... But I'm planning to become one!"
+msgstr ""
+
+#. …こいつは何を言ってるんだ？
+msgctxt "0011 | HAIJI TOUWA"
+msgid "...What the hell is this chick talking about?"
+msgstr ""
+
+#. …説明すると長くなるので、
+#. 流してくれると助かります。
+msgctxt "0012 | KOMARU NAEGI"
+msgid "...It's a long story. Just let it go."
+msgstr ""
+
+#. とにかくだ。
+#. 今の塔和グループに物騒な野心はねぇよ。
+msgctxt "0013 | HAIJI TOUWA"
+msgid ""
+"Well anyway, there's no dangerous ulterior\n"
+"motives behind Towa Group...currently."
+msgstr ""
+
+#. ま、待ちなさいよ！　あんた<CLT 03>『今の』<CLT>って言ったわね。
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "H-Hold on, <CLT 03>\"currently\"<CLT>!?"
+msgstr ""
+
+#. いつかの塔和グループには、
+#. そんな物騒な野心があったって事じゃないの？
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "So it *used* to have dangerous ambitions?"
+msgstr ""
+
+#. そりゃあ、財閥なんて言ったって、
+#. 始めからいくつもの企業を束ねてた訳じゃねぇからな。
+msgctxt "0016 | HAIJI TOUWA"
+msgid ""
+"Well, we may be nobles now, but that doesn't mean\n"
+"we didn't start at the bottom like everyone else."
+msgstr ""
+
+#. 駆け出しの頃は、
+#. 野心に溢れたりもしてたんじゃねぇか？
+msgctxt "0017 | HAIJI TOUWA"
+msgid ""
+"I'm sure Towa Group was rather ambitious when\n"
+"they were still a startup."
+msgstr ""
+
+#. あたしが聞いてるのはそういう事じゃないわよ。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "I'm not talking about that."
+msgstr ""
+
+#. テロが起こる前の、
+#. あんたの父親が会長だった時の事を聞いてるの。
+msgctxt "0019 | TOUKO FUKAWA"
+msgid ""
+"I'm talking about when your father was chairman,\n"
+"before all this happened."
+msgstr ""
+
+#. …さぁな。俺も塔和の仕事に
+#. 深く関わってた訳じゃねぇから知らねぇよ。
+msgctxt "0020 | HAIJI TOUWA"
+msgid ""
+"...Who knows? I wasn't exactly deeply involved\n"
+"with the business side of Towa. I have no idea."
+msgstr ""
+
+#. けど、塔和が<CLT 03>“あの事件”<CLT>を過去にする為に
+#. 色々やってたのは本当だぜ。
+msgctxt "0021 | HAIJI TOUWA"
+msgid ""
+"But it is true that Towa was working to put\n"
+"<CLT 03>the incident<CLT> in the past."
+msgstr ""
+
+#. 空気清浄機を作ったりですよね！
+msgctxt "0022 | KOMARU NAEGI"
+msgid "That's why they made the air purifiers, right?"
+msgstr ""
+
+#. 他にも海水の除毒や荒れちまった土地に植林したりな…
+#. まったく呆れるくらいの善人っぷりだぜ。
+msgctxt "0023 | HAIJI TOUWA"
+msgid ""
+"We also detoxify sea water and replant forests.\n"
+"We're honestly pretty good people."
+msgstr ""
+
+#. 何が善人よ…警備にモノクマを使ってる時点で、
+#. 怪し過ぎるわよ…
+msgctxt "0024 | TOUKO FUKAWA"
+msgid ""
+"Good people? The moment you started using\n"
+"Monokumas as guards, you stopped being \"good.\""
+msgstr ""
+
+#. …ったく、ねちっこいメガネだな。
+#. それに関しちゃ、信じて貰うしかねぇって言っただろ。
+msgctxt "0025 | HAIJI TOUWA"
+msgid ""
+"Jeez, you're a pushy one aren't you? I already\n"
+"told you, you gotta trust me on this one."
+msgstr ""
+
+#. 信じるって言ったって…
+msgctxt "0026 | TOUKO FUKAWA"
+msgid "And we should trust you just because you say so?"
+msgstr ""
+
+#. 腐川さん、気持ちはわかるけど、
+#. 今はそんな話をしてる場合じゃないよ。
+msgctxt "0027 | KOMARU NAEGI"
+msgid ""
+"Toko, I know how you feel, but now's\n"
+"not the time for this."
+msgstr ""
+
+#. フン…わかったわよ。
+msgctxt "0028 | TOUKO FUKAWA"
+msgid "Hmph... I know."
+msgstr ""
+
+#. でも、こまる…こいつの事は信用しちゃダメよ。
+#. 油断した途端に尻を触られるに決まってるんだから。
+msgctxt "0029 | TOUKO FUKAWA"
+msgid ""
+"But Komaru, you can't trust this guy. The moment\n"
+"you let your guard down, he'll touch your butt!"
+msgstr ""
+
+#. 俺の名誉の為に言っとくけど、
+#. 別に苗木こまるが好みって訳じゃねぇからな！
+msgctxt "0030 | HAIJI TOUWA"
+msgid ""
+"On my honor... I promise I'm not into her!\n"
+"...Specifically."
+msgstr ""
+
+#. 若けりゃ若い方が具合がいいってだけだ！
+msgctxt "0031 | HAIJI TOUWA"
+msgid ""
+"What I'm tryin' to say is, the younger they are,\n"
+"the better it is for me!"
+msgstr ""
+
+#. ハードなロリコンね！　本物じゃない！
+msgctxt "0032 | TOUKO FUKAWA"
+msgid "That is a hardcore lolita complex! The real deal!"
+msgstr ""
+
+#. でも、ここまで割り切れると、逆にカッコいいかも。
+msgctxt "0033 | KOMARU NAEGI"
+msgid ""
+"But I mean, the fact that he *admits* it...\n"
+"It's kind of attractive."
+msgstr ""
+
+#. …あんた、男を見る目が無さすぎよ！
+msgctxt "0034 | TOUKO FUKAWA"
+msgid "...You are really *terrible* at picking men!"
+msgstr ""

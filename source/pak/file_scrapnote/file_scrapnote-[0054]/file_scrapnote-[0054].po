@@ -1,0 +1,56 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. トロの手記
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Memoirs of Toro"
+msgstr ""
+
+#. クロといっしょに、塔和シティーにやってきたニャ。
+#. 塔和シティーは、機械がたくさんの
+#. ハイテク都市なんだって。
+#. クロが『塔和シティーに行けば、立派なシティーボーイ
+#. になれるに違いないみャ！』って言って
+#. トロもつれてきてくれたんだけど、
+#. なんだか子どもたちのテロで
+#. 大変なことになってたみたいニャ…
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"I came to Towa City with Kuro, mew!\n"
+"Apparently, Towa City is a technologically-\n"
+"advanced city with lots of machines. Kuro\n"
+"took Toro along, saying that if I go to Towa\n"
+"City, I can be a real city boy! But it\n"
+"turns out the town is dealing with some kind\n"
+"of violence from children..."
+msgstr ""
+
+#. 白と黒のクマ型ロボットさんが、
+#. あちこちであばれてて、
+#. まったくも～ってくらいのモラルハザードだニャ…
+#. トロとクロも白と黒だけど、
+#. あんなコワイことできないニャ…
+#. ベルトコンベアにのってたら、
+#. そのままトロのおウチまで
+#. つれてってくれないかニャ～
+#. はやくおウチに帰りたいニャ…
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"White and black bear robots are running all over\n"
+"the place. It's so bad it makes me think, \"Jeez!\"\n"
+"Toro and Kuro are also white and black, but\n"
+"there's no way we'd do something like that.\n"
+"If I stayed on the conveyor belt, would it\n"
+"just take me all the way to Toro's house?\n"
+"Jeez, I just want to go home..."
+msgstr ""

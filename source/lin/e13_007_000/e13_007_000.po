@@ -1,0 +1,154 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 腐川さん、魔物軍団の前のとこ読めた？
+#. ぼいじい…おおあもん…つち？　みたいな。
+msgctxt "0001 | KOMARU NAEGI"
+msgid ""
+"Hey Toko, look at this... It says \"Crazy Diamond,\"\n"
+"right? Is that like...a band or something?"
+msgstr ""
+
+#. うーん…どうにも思い出せないのよね。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Hm... I'm not sure. Doesn't sound familiar."
+msgstr ""
+
+#. 読めないじゃなくて、思い出せない？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "You don't recognize it at all?"
+msgstr ""
+
+#. 前に、この字面を見た事あるんだけど…
+#. 思い出せないわ。どんだけわかりくい当て字なのよ。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"I feel like I've seen this before, but...\n"
+"I don't quite remember where."
+msgstr ""
+
+#. <CLT 03>『クレイジーダイヤモンド』<CLT>、そう書いてあるんだよ。
+msgctxt "0005 | HIROKO HAGAKURE"
+msgid "<CLT 03>Crazy Diamond<CLT>. They're a bike gang."
+msgstr ""
+
+#. …く、れ、い、じ、い。
+msgctxt "0006 | KOMARU NAEGI"
+msgid "...A bike gang?"
+msgstr ""
+
+#. あ、確かに！　すごいですよ葉隠さん！
+msgctxt "0007 | KOMARU NAEGI"
+msgid ""
+"Ah, you're right! You're amazing, Miss Hagakure,\n"
+"how did you know?"
+msgstr ""
+
+#. 別に凄くなんてないよ。
+#. 知識として知ってただけだから。
+msgctxt "0008 | HIROKO HAGAKURE"
+msgid ""
+"Don't be impressed, it wasn't clairvoyance or\n"
+"anything. I just remembered the name."
+msgstr ""
+
+#. その、ぼいじいなんとか…って有名なんですか？
+msgctxt "0009 | KOMARU NAEGI"
+msgid "The Crazy Somethings... Are they famous?"
+msgstr ""
+
+#. 速攻で忘れてんじゃないわよ…！
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "You already forgot what they're called!?"
+msgstr ""
+
+#. <CLT 03>『暮威慈畏大亜紋土』<CLT>…
+#. 国内最大最凶と呼ばれてた暴走族の名前だよ。
+msgctxt "0011 | HIROKO HAGAKURE"
+msgid ""
+"<CLT 03>Crazy Diamond<CLT> was the name of the biggest\n"
+"and fiercest biker gang in all Japan."
+msgstr ""
+
+#. そこの親衛隊長って事は、この雪丸っちっていうのは、
+#. 結構な腕の持ち主のはずだよ。
+msgctxt "0012 | HIROKO HAGAKURE"
+msgid ""
+"This Ruru guy must be pretty skilled if\n"
+"he's an elite in that group."
+msgstr ""
+
+#. やっぱり…
+#. あいつの要救助民と考えて間違いなさそうね。
+msgctxt "0013 | TOUKO FUKAWA"
+msgid ""
+"I knew it, this Captive is definitely\n"
+"connected to *that* guy..."
+msgstr ""
+
+#. それにしても、可愛い顔をした親衛隊長様だね。
+msgctxt "0014 | HIROKO HAGAKURE"
+msgid ""
+"But more importantly, he sure does look\n"
+"cute for an Elite Commander..."
+msgstr ""
+
+#. アタシがあと１０個も若ければ、
+#. 直接バイクで助けに行ってやりたいくらいだよ。
+msgctxt "0015 | HIROKO HAGAKURE"
+msgid ""
+"If only I were 10 years younger... I would have\n"
+"gone to save him myself on my bike."
+msgstr ""
+
+#. １０年前の葉隠さんですか！
+msgctxt "0016 | KOMARU NAEGI"
+msgid "Wow, Miss Hagakure from 10 years ago!"
+msgstr ""
+
+#. 悪い悪党をバンバン倒しちゃったりして、
+#. すっごくカッコ良かったんでしょうね！
+msgctxt "0017 | KOMARU NAEGI"
+msgid ""
+"You must have been super cool, beating up\n"
+"criminals all day!"
+msgstr ""
+
+#. やめてよ、こまるっち。
+#. どちらかと言えば、アタシは悪者の方だったからさ。
+msgctxt "0018 | HIROKO HAGAKURE"
+msgid "Oh stop it, Koko. I was one of those criminals."
+msgstr ""
+
+#. 割ったガラスの枚数なんて、
+#. 警察の指の数じゃ足りないくらいなんだ。
+msgctxt "0019 | HIROKO HAGAKURE"
+msgid ""
+"The cops couldn't count on two hands how many\n"
+"windows I broke in the day."
+msgstr ""
+
+#. …なんで警察の指で数えるのよ。
+msgctxt "0020 | TOUKO FUKAWA"
+msgid ""
+"...Why would they have to count with\n"
+"their fingers?"
+msgstr ""
+
+#. じゃあ、とっとと
+#. この子を助けに行かせようかね。
+msgctxt "0021 | HIROKO HAGAKURE"
+msgid ""
+"Alright then, I guess I better send out the\n"
+"order to go save that kid."
+msgstr ""

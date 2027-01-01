@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. コドモの楽園　鉄の掟１億箇条①
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Children's Paradise Commandments 1"
+msgstr ""
+
+#. １つ。よく寝てよく食べてよく遊ぶべし。
+#. １つ。飲酒喫煙など、魔物に憧憬を抱いているような
+#. 行いの一切を禁ず。
+#. １つ。魔物との思い出の品、またはそれと勘繰られても
+#. 詮無い物品の所持を禁ず。
+#. 　
+#. 以上の心得を破った者は、『珈琲でのうがい、
+#. 連続２０時間の懲罰』を科す。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"1. Sleep lots, eat lots, play lots.\n"
+"1. Anything that makes you look like a Demon,\n"
+"like drinking and smoking, is illegal.\n"
+"1. Any items with a picture of a Demon on\n"
+"them are illegal.\n"
+"\n"
+"Anybody who breaks the rules will suffer\n"
+"the punishment: \"Gargle coffee for 20\n"
+"hours straight.\""
+msgstr ""

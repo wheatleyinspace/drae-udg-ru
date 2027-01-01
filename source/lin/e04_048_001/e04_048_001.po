@@ -1,0 +1,350 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. あのまま、苗木こまるさんが逃げちゃったら…
+#. この街から…希望が失われるところだったし…
+msgctxt "0001 | SERVANT"
+msgid ""
+"If Komaru Naegi had run away, the hope of this\n"
+"city would have gone with her..."
+msgstr ""
+
+#. うん、それを食い止める為だったら…
+#. これしきの傷は…痛くも痒くもないね。
+msgctxt "0002 | SERVANT"
+msgid ""
+"To prevent that... A wound like this will\n"
+"not diminish my resolve."
+msgstr ""
+
+#. …痛いけど。
+msgctxt "0003 | SERVANT"
+msgid "...Though it does hurt."
+msgstr ""
+
+#. そろそろ白状しなさいよ…
+#. どうすれば、白夜様を解放するの？
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"It's time you started talking. How do we\n"
+"release Master Byakuya?"
+msgstr ""
+
+#. もちろん、ラスボスを倒せばいいんだよ。
+msgctxt "0005 | SERVANT"
+msgid "All you have to do is defeat the Final Boss."
+msgstr ""
+
+#. お姫様を救うのは、ラスボスを倒した後って、
+#. 相場が決まってるでしょ？
+msgctxt "0006 | SERVANT"
+msgid ""
+"You save the princess after\n"
+"defeating the Final Boss, right?"
+msgstr ""
+
+#. …多分ね。
+msgctxt "0007 | SERVANT"
+msgid "...In theory."
+msgstr ""
+
+#. 多分って…？
+msgctxt "0008 | KOMARU NAEGI"
+msgid "In theory...?"
+msgstr ""
+
+#. キミを子供達の本拠地まで連れて来させる計画は、
+#. ボク１人でやってる訳じゃないんだ。
+msgctxt "0009 | SERVANT"
+msgid ""
+"I was not the only one who came up with the\n"
+"plan to take you to the children's base."
+msgstr ""
+
+#. ボクにはパートナーがいるんだけど…
+#. その人が何を考えてるのかはボクにもわからないんだよ。
+msgctxt "0010 | SERVANT"
+msgid ""
+"I have a partner... But I'm not sure\n"
+"what they are planning, to be honest."
+msgstr ""
+
+#. そ、それって…誰よ？
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "Wh-Who is that...?"
+msgstr ""
+
+#. さすがに、そこまでは言えないよ…
+#. もうボクは…ゲームから脱落した身だしね。
+msgctxt "0012 | SERVANT"
+msgid ""
+"There's no way I would tell you that. I have...\n"
+"already been disqualified from the game."
+msgstr ""
+
+#. でも大丈夫…どんな絶望が待ち受けてたとしても、
+#. 必ずそれを乗り越えるのが、希望だからね。
+msgctxt "0013 | SERVANT"
+msgid ""
+"But it'll be alright. No matter what kind of\n"
+"despair awaits you, hope will overcome it."
+msgstr ""
+
+#. むしろ…深くて暗い絶望ほど…
+#. 眩しくて強い希望が生み出されるはずなんだ。
+msgctxt "0014 | SERVANT"
+msgid ""
+"The deeper and darker the despair...the brighter\n"
+"and more powerful the hope born from it."
+msgstr ""
+
+#. やっぱり、あなた…おかしいよ。
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Yeah...you're crazy alright."
+msgstr ""
+
+#. ホント…気持ち悪いヤツね…
+#. 便所のゲロの方が３ゲーム差でマシよ。
+msgctxt "0016 | TOUKO FUKAWA"
+msgid ""
+"You are seriously disgusting... You're like three\n"
+"steps below vomit in a toilet."
+msgstr ""
+
+#. とにかく、キミ達は前に進めばいいんだよ。
+#. その為のサポートは最後までちゃんと続くはずだから。
+msgctxt "0017 | SERVANT"
+msgid ""
+"Anyway, all you need to do is progress forward.\n"
+"I will support you until the very end."
+msgstr ""
+
+#. 十神さんを返して貰うには、
+#. 子供達の暴動を止めるしかないって事だよね？
+msgctxt "0018 | KOMARU NAEGI"
+msgid ""
+"So in order to get back Byakuya, we need to\n"
+"stop the children's rioting, right?"
+msgstr ""
+
+#. だったら…やるよ。
+#. やるしかないんでしょ。
+msgctxt "0019 | KOMARU NAEGI"
+msgid "Then... I'll do it. There's no other choice."
+msgstr ""
+
+#. …ね、腐川さん。
+msgctxt "0020 | KOMARU NAEGI"
+msgid "...Right, Toko?"
+msgstr ""
+
+#. で、でも…あんたは本当にいいの？
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "B-But...are you sure you can do this?"
+msgstr ""
+
+#. だって…腐川さんを放って、
+#. わたし１人が助かる訳にはいかないじゃん。
+msgctxt "0022 | KOMARU NAEGI"
+msgid "There's no way I can accept leaving you behind."
+msgstr ""
+
+#. わたしは、腐川さんのお陰で、
+#. ここまで頑張って来れたんだし…
+msgctxt "0023 | KOMARU NAEGI"
+msgid "Thanks to you, I've come this far..."
+msgstr ""
+
+#. それにね…街とか世界とか言われてもピンと来ないけど
+#. 友達の為だったら頑張れる気がするんだ！
+msgctxt "0024 | KOMARU NAEGI"
+msgid ""
+"And not just that... Maybe I'm not really attached\n"
+"to this town, but I *will* save my friend."
+msgstr ""
+
+#. こまる…
+msgctxt "0025 | TOUKO FUKAWA"
+msgid "Komaru..."
+msgstr ""
+
+#. あ、そうだ…最後に１つ、
+#. ボクからヒントを教えておくね。
+msgctxt "0026 | SERVANT"
+msgid ""
+"Oh, and one more thing...\n"
+"I have a little hint for you."
+msgstr ""
+
+#. 子供達が根城にしてるのは<CLT 03>『塔和ヒルズ』<CLT>って建物で、
+#. この街のランドマークとも言える所なんだけど…
+msgctxt "0027 | SERVANT"
+msgid ""
+"The building the children are using as a\n"
+"headquarters is called \"<CLT 03>Towa Hills<CLT>.\""
+msgstr ""
+
+#. ただ…たった２人で乗り込むのは、
+#. ちょっと自殺行為になっちゃうかもね。
+msgctxt "0028 | SERVANT"
+msgid ""
+"Marching in there with just the two of you\n"
+"would be a bit...suicidal."
+msgstr ""
+
+#. 塔和ヒルズ周辺は、大量のモノクマで固められてるから、
+#. さすがの２人でも荷が重いと思うよ。
+msgctxt "0029 | SERVANT"
+msgid ""
+"Monokumas have dug in all around Towa Hills.\n"
+"Even you two would have trouble with that many."
+msgstr ""
+
+#. じゃあ…どうすればいいのよ…！
+msgctxt "0030 | TOUKO FUKAWA"
+msgid "Then what do we need to do!?"
+msgstr ""
+
+#. だったら…あの人達に協力して貰うのはどうかな？
+#. シロクマや灰慈さんだよ。
+msgctxt "0031 | KOMARU NAEGI"
+msgid ""
+"Well...we could ask for help. From Shirokuma\n"
+"and Haiji."
+msgstr ""
+
+#. あいつらに…協力を？
+msgctxt "0032 | TOUKO FUKAWA"
+msgid "Their *help*?"
+msgstr ""
+
+#. 子供達の暴走を止めたいのは、
+#. あの人達だって一緒でしょ？
+msgctxt "0033 | KOMARU NAEGI"
+msgid ""
+"They want to stop the children as much\n"
+"as we do!"
+msgstr ""
+
+#. シロクマだって…そう言ってたし。
+msgctxt "0034 | KOMARU NAEGI"
+msgid "Shirokuma said it too."
+msgstr ""
+
+#. それなら…わたし達が一緒に頑張れば、
+#. みんなが助かって、みんなが幸せになれるよね！？
+msgctxt "0035 | KOMARU NAEGI"
+msgid ""
+"If we work together, everyone can be saved,\n"
+"and everyone's happy. Right?"
+msgstr ""
+
+#. 急に…どうしたのよ…？
+#. あんたが…そこまで考える必要ないじゃない…
+msgctxt "0036 | TOUKO FUKAWA"
+msgid ""
+"Wh-What? Where did that come from?\n"
+"Now's not the time for heroics!"
+msgstr ""
+
+#. でも、わたしと腐川さんならやれると思うんだ。
+#. きっと大丈夫だよ。
+msgctxt "0037 | KOMARU NAEGI"
+msgid ""
+"But I think you and I can do it! It's\n"
+"going to be alright."
+msgstr ""
+
+#. あぁ…素晴らしい成長だね。
+#. キミの<CLT 03>“世界”<CLT>が…どんどん広がっていく…
+msgctxt "0038 | SERVANT"
+msgid ""
+"Ah, such splendid growth... Your <CLT 03>world<CLT> has\n"
+"gradually grown wider..."
+msgstr ""
+
+#. さすがは<CLT 03>“彼”<CLT>の妹さんだよ…
+#. やっぱり…ボクの目に狂いはなかったみたいだね。
+msgctxt "0039 | SERVANT"
+msgid ""
+"As expected of <CLT 03>his<CLT> little sister. My judgment\n"
+"was indeed correct."
+msgstr ""
+
+#. ………………
+msgctxt "0040 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. あ、そうそう…そう言えばレジスタンスの基地って、
+#. 地下の下水道にあるんだったよね？
+msgctxt "0041 | SERVANT"
+msgid ""
+"Ah, that reminds me. The Resistance base\n"
+"is in the sewers underground, correct?"
+msgstr ""
+
+#. だったら…そこのオフィス街を抜けた先に、
+#. 地下鉄の入口があったはずだよ。
+msgctxt "0042 | SERVANT"
+msgid ""
+"In that case, there should be an entrance to the\n"
+"subway if you go through the business district."
+msgstr ""
+
+#. 確か、一際目立つ<CLT 03>『青いビル』<CLT>だったっけ…
+#. そこを進めば、意外と簡単に辿り着けるんじゃないかな。
+msgctxt "0043 | SERVANT"
+msgid ""
+"As I recall, there was a <CLT 03>blue building<CLT>... If you\n"
+"move through there, you'll reach the base."
+msgstr ""
+
+#. あんた…完全に誘導してる口ぶりね…
+#. それも企みの内…？
+msgctxt "0044 | TOUKO FUKAWA"
+msgid ""
+"You're sending us on a pretty specific path. Is\n"
+"this also part of your scheme?"
+msgstr ""
+
+#. だとしても…サポートって言って欲しいな。
+#. 実際キミ達の助けになる情報なんだし…
+msgctxt "0045 | SERVANT"
+msgid ""
+"I would prefer that you think of it as \"support.\"\n"
+"It *is* information that will help you..."
+msgstr ""
+
+#. あんたらが何を企んでいようが無駄よ…
+#. 白夜様もこまるも…あたしが絶対に守るから。
+msgctxt "0046 | TOUKO FUKAWA"
+msgid ""
+"Well, it doesn't matter what you're scheming.\n"
+"Master and Komaru... I'll protect them both."
+msgstr ""
+
+#. あたしの…命に換えてもね。
+msgctxt "0047 | TOUKO FUKAWA"
+msgid "Even if it takes my life."
+msgstr ""
+
+#. ………………
+msgctxt "0048 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. 頑張って…絶望を打ち負かしてねー。
+msgctxt "0049 | SERVANT"
+msgid "...Do your best. Defeat despair."
+msgstr ""

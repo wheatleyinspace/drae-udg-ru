@@ -1,0 +1,166 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 強く
+msgctxt "0002"
+msgid "Strongly"
+msgstr ""
+
+#. 大きく
+msgctxt "0006"
+msgid "Largely"
+msgstr ""
+
+#. 素早く
+msgctxt "0010"
+msgid "Swiftly"
+msgstr ""
+
+#. 必ず
+msgctxt "0014"
+msgid "Definitely"
+msgstr ""
+
+#. 悲しく
+msgctxt "0018"
+msgid "Sadly"
+msgstr ""
+
+#. 愛らしく
+msgctxt "0022"
+msgid "Adorably"
+msgstr ""
+
+#. 荒く
+msgctxt "0026"
+msgid "Harshly"
+msgstr ""
+
+#. 激しく
+msgctxt "0030"
+msgid "Furiously"
+msgstr ""
+
+#. 元気に
+msgctxt "0034"
+msgid "Energetically"
+msgstr ""
+
+#. 華麗に
+msgctxt "0038"
+msgid "Gracefully"
+msgstr ""
+
+#. 正しく
+msgctxt "0042"
+msgid "Correctly"
+msgstr ""
+
+#. 嫌らしく
+msgctxt "0046"
+msgid "Hatefully"
+msgstr ""
+
+#. 美しく
+msgctxt "0050"
+msgid "Beautifully"
+msgstr ""
+
+#. 派手に
+msgctxt "0054"
+msgid "Ornately"
+msgstr ""
+
+#. 痛々しく
+msgctxt "0058"
+msgid "Painfully"
+msgstr ""
+
+#. 沢山
+msgctxt "0062"
+msgid "Abundantly"
+msgstr ""
+
+#. 煌びやかに
+msgctxt "0066"
+msgid "Gorgeously"
+msgstr ""
+
+#. 誠実に
+msgctxt "0070"
+msgid "Sincerely"
+msgstr ""
+
+#. 黙々と
+msgctxt "0074"
+msgid "Silently"
+msgstr ""
+
+#. 楽しげに
+msgctxt "0078"
+msgid "Interestingly"
+msgstr ""
+
+#. 自慢げに
+msgctxt "0082"
+msgid "Proudly"
+msgstr ""
+
+#. 力強く
+msgctxt "0086"
+msgid "Powerfully"
+msgstr ""
+
+#. 途轍もなく
+msgctxt "0090"
+msgid "Endlessly"
+msgstr ""
+
+#. 色っぽく
+msgctxt "0094"
+msgid "Erotically"
+msgstr ""
+
+#. 眩しく
+msgctxt "0098"
+msgid "Brightly"
+msgstr ""
+
+#. 病的に
+msgctxt "0102"
+msgid "Feebly"
+msgstr ""
+
+#. 可愛らしく
+msgctxt "0106"
+msgid "Prettily"
+msgstr ""
+
+#. 情熱的に
+msgctxt "0110"
+msgid "Passionately"
+msgstr ""
+
+#. 華々しく
+msgctxt "0114"
+msgid "Splendidly"
+msgstr ""
+
+#. 無限に
+msgctxt "0118"
+msgid "Repeatedly"
+msgstr ""
+
+#. 悪魔的に
+msgctxt "0122"
+msgid "Devilishly"
+msgstr ""
+
+#. 神々しく
+msgctxt "0126"
+msgid "Divinely"
+msgstr ""

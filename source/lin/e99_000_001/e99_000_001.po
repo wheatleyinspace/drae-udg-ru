@@ -1,0 +1,103 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. モノクマに発見されました！
+msgctxt "0001 | SYSTEM/CHOICE"
+msgid "モノクマに発見されました！"
+msgstr ""
+
+#. そうですね
+msgctxt "0002 | SYSTEM/CHOICE"
+msgid "そうですね"
+msgstr ""
+
+#. あぁ、正体不明の連続殺人鬼がどうとかってニュースで
+#. 似た名前を聞いた気がしたんですけど…まさかね。
+msgctxt "0003 | KOMARU NAEGI"
+msgid ""
+"あぁ、正体不明の連続殺人鬼がどうとかってニュースで\n"
+"似た名前を聞いた気がしたんですけど…まさかね。"
+msgstr ""
+
+#. あぁ、正体不明の連続殺人鬼がどうとかってニュースで
+#. 似た名前を聞いた気がしたんですけど…まさかね。
+msgctxt "0004 | KOMARU NAEGI"
+msgid ""
+"あぁ、正体不明の連続殺人鬼がどうとかってニュースで\n"
+"似た名前を聞いた気がしたんですけど…まさかね。"
+msgstr ""
+
+#. それに、さっきの白黒のクマも…
+#. 何もかもなんなんですかっ！？
+msgctxt "0005 | KOMARU NAEGI"
+msgid ""
+"それに、さっきの白黒のクマも…\n"
+"何もかもなんなんですかっ！？"
+msgstr ""
+
+#. 今から１年半とちょっと前…
+#. 世界を一変させた“ある事件”が起きた。
+msgctxt "0006 | KOMARU NAEGI"
+msgid ""
+"今から１年半とちょっと前…\n"
+"世界を一変させた“ある事件”が起きた。"
+msgstr ""
+
+#. ど、どう反応すべきか迷うけど…とにかく心強いです。
+#. だって、さっきの力があればモノクマも楽勝っぽいし…
+msgctxt "0007 | KOMARU NAEGI"
+msgid ""
+"ど、どう反応すべきか迷うけど…とにかく心強いです。\n"
+"だって、さっきの力があればモノクマも楽勝っぽいし…"
+msgstr ""
+
+#. <CLT 04>イベントオブジェクトのメッセージ<CLT>
+msgctxt "0008 | SYSTEM/CHOICE"
+msgid "<CLT 04>イベントオブジェクトのメッセージ<CLT>"
+msgstr ""
+
+#. シンプルメッセージウィンドウにしてみた。
+#. してみたシンプルメッセージウィンドウに！
+msgctxt "0009 | SYSTEM/CHOICE"
+msgid ""
+"シンプルメッセージウィンドウにしてみた。\n"
+"してみたシンプルメッセージウィンドウに！"
+msgstr ""
+
+#. イベントを再生しますか？
+#. しませんか？放射線科？
+msgctxt "0010 | SYSTEM/CHOICE"
+msgid ""
+"イベントを再生しますか？\n"
+"しませんか？放射線科？"
+msgstr ""
+
+#. はい
+msgctxt "0011 | SYSTEM/CHOICE"
+msgid "はい"
+msgstr ""
+
+#. いいえ
+msgctxt "0012 | SYSTEM/CHOICE"
+msgid "いいえ"
+msgstr ""
+
+#. こんな速さでどう？
+msgctxt "0013 | SYSTEM/CHOICE"
+msgid "こんな速さでどう？"
+msgstr ""
+
+#. ビックリに反応してビックリ
+msgctxt "0014 | SYSTEM/CHOICE"
+msgid "ビックリに反応してビックリ"
+msgstr ""

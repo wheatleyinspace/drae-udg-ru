@@ -1,0 +1,67 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. １１月８日
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Nov-8"
+msgstr ""
+
+#. ＡＢ型
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Blood Type AB"
+msgstr ""
+
+#. １７６ｃｍ
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "5'8\""
+msgstr ""
+
+#. ６８ｋｇ
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "150 lbs"
+msgstr ""
+
+#. ８０ｃｍ
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "31\""
+msgstr ""
+
+#. パソコン
+#. 自分の子供
+msgctxt "0006 | EMPTY SPEAKER"
+msgid ""
+"Laptop\n"
+"His child"
+msgstr ""
+
+#. ヘビ
+#. カエル
+msgctxt "0007 | EMPTY SPEAKER"
+msgid ""
+"Snakes\n"
+"Frogs"
+msgstr ""
+
+#. こまる達が塔和タワーで出会った男性。
+#. 未来機関に連絡を取るため塔和タワーの
+#. エレベーターに乗り込もうとしたところ、
+#. ビーストモノクマに殺されてしまった。
+#. 自分の子供に会えなかったのが心残り。
+msgctxt "0008 | EMPTY SPEAKER"
+msgid ""
+"Man who Komaru and Toko met at Towa\n"
+"Tower. Was killed by a Beast Monokuma\n"
+"after activating the elevator. His\n"
+"only regret is not being able to see\n"
+"his child one last time."
+msgstr ""

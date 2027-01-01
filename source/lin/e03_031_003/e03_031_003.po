@@ -1,0 +1,494 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. どうもー！　ごめんくさーーい！
+#. あー、くさくさっ！
+msgctxt "0001 | KOTOKO UTSUGI"
+msgid ""
+"Woohoo! Sorry for the intrusion, tank\n"
+"you veddy much!"
+msgstr ""
+
+#. うふふ、ちょっと骨董品レベルのギャグを
+#. 連発してしまいましたね。
+msgctxt "0002 | KOTOKO UTSUGI"
+msgid "Phew, I reached waaay back for that reference!"
+msgstr ""
+
+#. キウイ世代やバナナ世代の相手をする事が多かったので
+#. つい、ギャグセンが古くなってしまうのです。
+msgctxt "0003 | KOTOKO UTSUGI"
+msgid ""
+"I had to deal with baby boomers all the\n"
+"time, so my gags are kinda dated."
+msgstr ""
+
+#. 古いって言えば…
+msgctxt "0004 | KOTOKO UTSUGI"
+msgid "And speaking of old..."
+msgstr ""
+
+#. きゃーん、何も思い付きませーん！
+#. 緊張しちゃってるせいでーす！
+msgctxt "0005 | KOTOKO UTSUGI"
+msgid ""
+"...Aw, I can't think of any follow-up!\n"
+"I must be nervous!"
+msgstr ""
+
+#. はぁ～、お胸のドキドキが、
+#. 高橋名人も真っ青の１６連射ばりに…
+msgctxt "0006 | KOTOKO UTSUGI"
+msgid ""
+"*sigh* My heart is racing faster than 16 shots\n"
+"a second! Master Takahashi would be proud!"
+msgstr ""
+
+#. あ、あの…？
+msgctxt "0007 | KOMARU NAEGI"
+msgid "U-Um...?"
+msgstr ""
+
+#. えぇ、わかってます。
+#. <CLT 03>“戦士”<CLT>なんて、男の子みたいだと仰りたいんですよね？
+msgctxt "0008 | KOTOKO UTSUGI"
+msgid ""
+"Yeah, yeah, I already know what you wanna say. You\n"
+"were gonna tell me a <CLT 03>Fighter<CLT> should be a boy."
+msgstr ""
+
+#. 男の子みたいと言えば、
+#. ナメクジに性別はないと得意げに語る人もいますが…
+msgctxt "0009 | KOTOKO UTSUGI"
+msgid ""
+"And speaking of boys, I've heard some people\n"
+"say that slugs don't have a gender..."
+msgstr ""
+
+#. 実は、ナメクジはオスとメスの両方の性質を
+#. １体で備えているというのが正しいのです。
+msgctxt "0010 | KOTOKO UTSUGI"
+msgid ""
+"But actually, slugs have both male and\n"
+"female bodies at once!"
+msgstr ""
+
+#. それも知らずに、適当な情報を流布する連中には、
+#. 言子ちゃんがオシオキしてやるのでーす！
+msgctxt "0011 | KOTOKO UTSUGI"
+msgid ""
+"People who go around spreading half-assed lies\n"
+"about slugs deserve swift punishment!"
+msgstr ""
+
+#. 戦士キーック！　戦士パーンチ！
+#. ちゃーちゃーちゃー！　ほわちゃー！
+msgctxt "0012 | KOTOKO UTSUGI"
+msgid ""
+"Fighter Kick! Fighter Punch!\n"
+"Chakaw! Hatcha!"
+msgstr ""
+
+#. ………………
+msgctxt "0013 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. ………………
+msgctxt "0014 | KOTOKO UTSUGI"
+msgid "..."
+msgstr "..."
+
+#. だから言ったんですよ…
+#. 体育は苦手だから<CLT 03>“戦士”<CLT>なんて嫌だって。
+msgctxt "0015 | KOTOKO UTSUGI"
+msgid ""
+"That's what I told them... That I didn't want to\n"
+"be <CLT 03>Fighter<CLT> because I'm not good at P.E."
+msgstr ""
+
+#. ふぅ…体育は体育でも、
+#. 保健体育なら得意なんですけどね…
+msgctxt "0016 | KOTOKO UTSUGI"
+msgid ""
+"I mean, I am reaaally good at \"physical\n"
+"education\" though..."
+msgstr ""
+
+#. …お姉さんはどうですか？
+#. 保健体育はお得意ですか？
+msgctxt "0017 | KOTOKO UTSUGI"
+msgid ""
+"...How 'bout you?\n"
+"You good at health and physical education?"
+msgstr ""
+
+#. 得意とか不得意とかの科目じゃ…ないよね？
+msgctxt "0018 | KOMARU NAEGI"
+msgid ""
+"Is that... Is that even a subject you\n"
+"can be good at?"
+msgstr ""
+
+#. 保健体育の嫌いな女子なんていませーん！
+msgctxt "0019 | KOTOKO UTSUGI"
+msgid ""
+"There are no girls who dislike\n"
+"health and physical education!"
+msgstr ""
+
+#. …っていうのが、私の持論なんです。
+msgctxt "0020 | KOTOKO UTSUGI"
+msgid "...That's my theory, anyway."
+msgstr ""
+
+#. …じろりんこー。
+msgctxt "0021 | KOTOKO UTSUGI"
+msgid "...Staaare."
+msgstr ""
+
+#. な、何…？
+msgctxt "0022 | KOMARU NAEGI"
+msgid "Wh-What?"
+msgstr ""
+
+#. ホントはお姉さんを狩りに来たんですけどぉ…
+#. 気が変わったので、逃がしてあげます。
+msgctxt "0023 | KOTOKO UTSUGI"
+msgid ""
+"Truth is, I'm actually here to hunt you down...\n"
+"Buuut, I changed my mind. I'll let you escape."
+msgstr ""
+
+#. …え？
+msgctxt "0024 | KOMARU NAEGI"
+msgid "...What?"
+msgstr ""
+
+#. あ、魔物への気持ちが変わった訳ではないですよ。
+#. 私は相変わらず魔物が大嫌いですから。
+msgctxt "0025 | KOTOKO UTSUGI"
+msgid ""
+"It's not like my feelings about Demons have\n"
+"changed any. I still hate them deeply."
+msgstr ""
+
+#. できるだけ、痛くて惨たらしい方法で、
+#. 一匹残らず殺しまくりたいと思っています。
+msgctxt "0026 | KOTOKO UTSUGI"
+msgid ""
+"I still wanna kill them all in the most painful,\n"
+"cruel way possible."
+msgstr ""
+
+#. たとえば…肥え溜めで溺れさせたり、
+#. 指と爪の間にのこぎりの刃を入れてギコギコしたり…
+msgctxt "0027 | KOTOKO UTSUGI"
+msgid ""
+"Like, for example, drowning them in a septic tank,\n"
+"or putting a razor under their fingernails."
+msgstr ""
+
+#. それでも足りないくらいに、
+#. マックスハートで大嫌いなのです。
+msgctxt "0028 | KOTOKO UTSUGI"
+msgid ""
+"But that's not even enough. I hate them with\n"
+"full power."
+msgstr ""
+
+#. では、そんな私がどうして
+#. お姉さんを逃がしてあげようと思ったのかと言えば…
+msgctxt "0029 | KOTOKO UTSUGI"
+msgid ""
+"But anywhooo, despite my hatred, the reason\n"
+"I let you escape was because..."
+msgstr ""
+
+#. お姉さんがとってもキャワイイからでーす。
+msgctxt "0030 | KOTOKO UTSUGI"
+msgid "...You are suuuper adorbs!"
+msgstr ""
+
+#. …は？
+msgctxt "0031 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. 私は蛇口から便座まで全部キャワイイ物で揃えたいほど
+#. キャワイイ物が大好きなのです。
+msgctxt "0032 | KOTOKO UTSUGI"
+msgid ""
+"I looove adorable things! I collect everything\n"
+"adorbs, from faucets to toilet seats!"
+msgstr ""
+
+#. だから、キャワイイお姉ちゃんは
+#. 逃がしてあげちゃうのでーす。
+msgctxt "0033 | KOTOKO UTSUGI"
+msgid ""
+"So, I'm gonna let an adorable girl like\n"
+"you go."
+msgstr ""
+
+#. ほ、本当にっ？
+msgctxt "0034 | KOMARU NAEGI"
+msgid "R-Really?"
+msgstr ""
+
+#. ただし、逃がしてあげるのはお姉さんだけです。
+#. あっちのメガネはキャワイくないのでいりません。
+msgctxt "0035 | KOTOKO UTSUGI"
+msgid ""
+"There is one catch. You're the only one allowed\n"
+"to leave. Four-eyes over there is not cute at all."
+msgstr ""
+
+#. …え？
+msgctxt "0036 | KOMARU NAEGI"
+msgid "...What?"
+msgstr ""
+
+#. それと、他のみんなには内緒にしてくださいね。
+#. 特に<CLT 03>“賢者”<CLT>の新月渚くんはルールに厳しいので。
+msgctxt "0037 | KOTOKO UTSUGI"
+msgid ""
+"But shhh! Keep it a secret, especially from the\n"
+"<CLT 03>Sage<CLT>, Nagisa. He's super strict with rules!"
+msgstr ""
+
+#. 新月くんったら、
+#. ご飯の時にジュースはダメだって言うんですよ？
+msgctxt "0038 | KOTOKO UTSUGI"
+msgid ""
+"Nagisa says I can't even drink soda\n"
+"during meals!"
+msgstr ""
+
+#. お米の時は仕方がないですけど…
+#. パンの時くらいは、許してくれてもいいですよね？
+msgctxt "0039 | KOTOKO UTSUGI"
+msgid ""
+"It's not my fault the food is so tasteless!\n"
+"I mean, he could at least let me have a little..."
+msgstr ""
+
+#. ミルクパンケーキの時も牛乳を飲めだなんて、
+#. カレー食べながらカレースープを飲むようなモノです。
+msgctxt "0040 | KOTOKO UTSUGI"
+msgid ""
+"Tells me to drink milk, even if I'm eating cereal!\n"
+"It's like drinking curry soup with your curry."
+msgstr ""
+
+#. あ…えーっと…
+msgctxt "0041 | KOMARU NAEGI"
+msgid "Ah... Um..."
+msgstr ""
+
+#. それでは、レッツラゴー！
+#. ザコに気付かれる前に、出ちゃってくださーい！
+msgctxt "0042 | KOTOKO UTSUGI"
+msgid ""
+"Anyway, let's go! Go on, get out before\n"
+"those chumps notice!"
+msgstr ""
+
+#. で、でも…ここの人達を見捨てて、
+#. わたしだけ出ていくなんて…
+msgctxt "0043 | KOMARU NAEGI"
+msgid ""
+"B-But I can't be the only one to go... I can't\n"
+"just abandon all the people here..."
+msgstr ""
+
+#. おや？　どうなさったのですか？
+#. もしかして…お姫様の日なのですか？
+msgctxt "0044 | KOTOKO UTSUGI"
+msgid "Oh? Something wrong? Is your red flower blooming?"
+msgstr ""
+
+#. それとも、密室好きですか？
+#. そんなのは、マニアックなミステリ好きで充分ですよ。
+msgctxt "0045 | KOTOKO UTSUGI"
+msgid ""
+"Or maybe you just like locked rooms? Like, you're\n"
+"a murder mystery enthusiast?"
+msgstr ""
+
+#. それに…やっぱり腐川さんを置いていくのは…
+msgctxt "0046 | KOMARU NAEGI"
+msgid "I can't...just leave Toko behind..."
+msgstr ""
+
+#. まぁ、迷う気持ちもわかりますけど…
+#. とりあえず、この牢屋からは出ませんか？
+msgctxt "0047 | KOTOKO UTSUGI"
+msgid ""
+"Well, I can understand a little hesitation... Why\n"
+"don't you just leave the cell for now?"
+msgstr ""
+
+#. ほら、ちゃっちゃと出ちゃってください。
+#. 女の子はちょっと自分勝手な方がキャワイイんですよ？
+msgctxt "0048 | KOTOKO UTSUGI"
+msgid ""
+"C'mon, just step on out. Girls are more adorable\n"
+"if they're a teeensy bit selfish."
+msgstr ""
+
+#. ………………
+msgctxt "0049 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. えいやー、という掛け声と共にっ！
+msgctxt "0050 | KOTOKO UTSUGI"
+msgid "And nooow... Haiyah!"
+msgstr ""
+
+#. …ッ！？
+msgctxt "0051 | KOMARU NAEGI"
+msgid "Ah!?"
+msgstr ""
+
+#. これは<CLT 03>『入れ歯発射ガン』<CLT>です。
+#. どうです？　どこをとっても完璧な名機でしょう？
+msgctxt "0052 | KOTOKO UTSUGI"
+msgid ""
+"This is a <CLT 03>Denture Launcher<CLT>! So how 'bout it?\n"
+"Pretty sweet machine, right?"
+msgstr ""
+
+#. この、そそり立つようなフォルム…
+#. 新鮮な鮭の身のような色！　憎らしくもいじらしい艶！
+msgctxt "0053 | KOTOKO UTSUGI"
+msgid ""
+"The smooth shaft! The fresh pink color! The\n"
+"brutal yet hypnotizing shine!"
+msgstr ""
+
+#. きゃはー、キャワイイったらありゃしないでーす！
+msgctxt "0054 | KOTOKO UTSUGI"
+msgid "Kyaha, it's so adorbs I just can't stand it!"
+msgstr ""
+
+#. あ、ちなみに…私の家は歯医者だったんですよ。
+msgctxt "0055 | KOTOKO UTSUGI"
+msgid "Ah, by the way, my dad was a dentist."
+msgstr ""
+
+#. ことさらちなみに…
+#. パパは歯科助手さんと浮気ばっかりしてました。
+msgctxt "0056 | KOTOKO UTSUGI"
+msgid ""
+"And also, Papa was always cheating with\n"
+"his dental assistant."
+msgstr ""
+
+#. 内外科医に対するコンプがハンパなくて、
+#. 歯科医のクセに、外科医プレイがお気に入りでした。
+msgctxt "0057 | KOTOKO UTSUGI"
+msgid ""
+"But I guess he had an inferiority complex 'cause\n"
+"he always role-played as a brain surgeon."
+msgstr ""
+
+#. えぇ、素敵なパパでしたよ。
+#. 本業そっちのけで私にばっかり稼がせて…
+msgctxt "0058 | KOTOKO UTSUGI"
+msgid ""
+"Yes, a great daddy indeed... Neglecting his\n"
+"business and making me earn money instead..."
+msgstr ""
+
+#. 何度殺しても殺し足りない…素敵なパパでした。
+msgctxt "0059 | KOTOKO UTSUGI"
+msgid ""
+"A perfect Papa who I could kill over and over and\n"
+"over and it still wouldn't have been enough..."
+msgstr ""
+
+#. な、何…これ…？
+#. ちから……入ら……
+msgctxt "0060 | KOMARU NAEGI"
+msgid ""
+"Wh-What is this?\n"
+"I...can't move!"
+msgstr ""
+
+#. やーん！　お姉さんたら、
+#. おねむになった顔もキャワイイですー！
+msgctxt "0061 | KOTOKO UTSUGI"
+msgid "Oooh! Your sleepy face is suuuper adorbs!"
+msgstr ""
+
+#. きっと、お姉さんなら、
+#. クロールの時の息継ぎの顔もキャワイイんでしょうね。
+msgctxt "0062 | KOTOKO UTSUGI"
+msgid ""
+"I bet your face is cute even halfway through\n"
+"swimming a stroke!"
+msgstr ""
+
+#. あ、でもですね…
+msgctxt "0063 | KOTOKO UTSUGI"
+msgid "Ah, however..."
+msgstr ""
+
+#. キャワイイのって罪なんですよ。
+#. キャワイイと酷い目に遭うんです。
+msgctxt "0064 | KOTOKO UTSUGI"
+msgid ""
+"Being adorbs isn't always a good thing. Cute\n"
+"girls go through terrible things..."
+msgstr ""
+
+#. お姉さんもキャワイイんだったら、
+#. 自分の身は自分で守らなきゃダメなのです。
+msgctxt "0065 | KOTOKO UTSUGI"
+msgid ""
+"And if you're adorable too, you have to\n"
+"protect yourself. On your own."
+msgstr ""
+
+#. それができないなら、
+#. 何をされても仕方がないのですよ？
+msgctxt "0066 | KOTOKO UTSUGI"
+msgid ""
+"If you can't, you have to take whatever\n"
+"they give you."
+msgstr ""
+
+#. クソみたいなルールですけど、
+#. そんなルールを作ったのはオトナの方なんですから…
+msgctxt "0067 | KOTOKO UTSUGI"
+msgid ""
+"It's a shitty rule, but I didn't make it.\n"
+"Adults did."
+msgstr ""
+
+#. …覚悟してくださいませ。
+msgctxt "0068 | KOTOKO UTSUGI"
+msgid "...So be prepared for that life."
+msgstr ""
+
+#. ………………
+msgctxt "0069 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. …腐川……さん………
+msgctxt "0070 | KOMARU NAEGI"
+msgid "Toko..."
+msgstr ""

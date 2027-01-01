@@ -1,0 +1,82 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ふんふふーん、ふふふふーん。
+msgctxt "0001 | MONACA"
+msgid "Hm, hm, hmmm, hm hm hm hmmm."
+msgstr ""
+
+#. んふふーん、ふんふふふーん。
+msgctxt "0002 | MONACA"
+msgid "Nmmm hm hmm, nmmm hm hmmm."
+msgstr ""
+
+#. きっと、新月くんは今頃、
+#. オトナ達の希望に潰されちゃってるんだろうなー。
+msgctxt "0003 | MONACA"
+msgid ""
+"I'm sure Nagisa has been crushed by the\n"
+"hope of the adults by now."
+msgstr ""
+
+#. …モナカの期待通りに。
+msgctxt "0004 | MONACA"
+msgid "Just as Monaca expected."
+msgstr ""
+
+#. うふふふ、さすが新月くんですなー。
+#. 期待を裏切りませんなー。
+msgctxt "0005 | MONACA"
+msgid ""
+"Ufufu, it's just like I thought. He met\n"
+"my expectations to the letter."
+msgstr ""
+
+#. さてと…こっちもそろそろ、
+#. 最後の仕上げに取り掛かりますかー。
+msgctxt "0006 | MONACA"
+msgid ""
+"Now then...I should get started on\n"
+"the final preparations."
+msgstr ""
+
+#. ねぇ、こっちに来て、
+#. モナカと一緒に地獄の蓋を開けようよ。
+msgctxt "0007 | MONACA"
+msgid ""
+"Now come on over here. Let's open the gates\n"
+"of Hell with Monaca..."
+msgstr ""
+
+#. ほら、お母さんもお父さんもさ。
+msgctxt "0008 | MONACA"
+msgid "You too, Mom and Dad."
+msgstr ""
+
+#. すぐに…クライマックスが始まるよ。
+msgctxt "0009 | MONACA"
+msgid "The climax is gonna start soon..."
+msgstr ""
+
+#. あなた達のコドモが<CLT 03>“２代目江ノ島盾子”<CLT>として
+#. 孵化するクライマックスがね。
+msgctxt "0010 | MONACA"
+msgid ""
+"Your child will be born again as <CLT 03>The Successor<CLT>\n"
+"to Junko Enoshima."
+msgstr ""
+
+#. あは…あはははははははっ。
+msgctxt "0011 | MONACA"
+msgid "Aha, ahahaha."
+msgstr ""

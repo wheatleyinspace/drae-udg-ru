@@ -1,0 +1,140 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. これ全部…江ノ島盾子の写真じゃない！
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "These are all...photos of Junko Enoshima!"
+msgstr ""
+
+#. えっ？　この人が江ノ島盾子なの？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Huh? This person is Junko Enoshima?"
+msgstr ""
+
+#. なんか…思ってたのと違うな。
+#. 普通のカッコイイ女の人に見えるけど…
+msgctxt "0003 | KOMARU NAEGI"
+msgid ""
+"She's different than how I pictured her. She\n"
+"looks like your typical, trendy teenage girl..."
+msgstr ""
+
+#. な、何言ってんのよ…こいつのせいで、
+#. どれだけの人間が死んだと思ってるの？
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"Wh-What are you saying? Do you know how many\n"
+"people have died because of her?"
+msgstr ""
+
+#. ゴメン…そうだよね。
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Sorry... You're right."
+msgstr ""
+
+#. それにしても…薄気味悪い部屋ね…
+#. これじゃあ…本当にカルト宗教じゃない。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid ""
+"And more importantly, this creepy room...\n"
+"It's like a cult headquarters."
+msgstr ""
+
+#. …何かあったの？
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "...What happened?"
+msgstr ""
+
+#. う、うん…これ見て。
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Take a look at this..."
+msgstr ""
+
+#. この江ノ島盾子って人と一緒に写ってる女の子…
+#. この子がモナカだよ。
+msgctxt "0009 | KOMARU NAEGI"
+msgid ""
+"The girl in this photo with Junko...\n"
+"It's Monaca."
+msgstr ""
+
+#. なるほどね…どうりで性悪そうな顔してるわ。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "I see... No wonder. She has a wicked face..."
+msgstr ""
+
+#. …そう？　普通のいい笑顔に見えるけど。
+msgctxt "0011 | KOMARU NAEGI"
+msgid "Really? Looks like a normal smile to me..."
+msgstr ""
+
+#. だからよ…江ノ島盾子と並んでこんな顔ができるなんて
+#. まともな訳ないもの。
+msgctxt "0012 | TOUKO FUKAWA"
+msgid ""
+"That just makes it creepier. Posing with Junko\n"
+"Enoshima and smiling like this..."
+msgstr ""
+
+#. こんな写真を大事に飾ってるって事は…
+#. この隠し部屋は、そのモナカってヤツの部屋ね。
+msgctxt "0013 | TOUKO FUKAWA"
+msgid ""
+"The way this photo was placed here, I'd guess\n"
+"this is Monaca's room."
+msgstr ""
+
+#. フン…<CLT 03>“２代目江ノ島盾子”<CLT>なんて言うだけあって、
+#. 心の底からあいつを崇拝してるみたいね。
+msgctxt "0014 | TOUKO FUKAWA"
+msgid ""
+"Hmph, no wonder she wants to be <CLT 03>The Successor<CLT>.\n"
+"She worships Junko from the bottom of her heart."
+msgstr ""
+
+#. ………………
+msgctxt "0015 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. でも…なんか変じゃないかな…
+msgctxt "0016 | KOMARU NAEGI"
+msgid "But...don't you think it's a little strange?"
+msgstr ""
+
+#. な、何がよ…
+#. まさか、まだ例の妄想話を引きずってるの？
+msgctxt "0017 | TOUKO FUKAWA"
+msgid ""
+"Wh-What do you mean? Don't tell me you're still\n"
+"on about that ghost or whatever..."
+msgstr ""
+
+#. そんなに気になるなら…
+#. 直接本人に問い質せばいいじゃない。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "If you're curious, you can question her yourself."
+msgstr ""
+
+#. まったく…隠し部屋だから白夜様がいると思ったのに、
+#. とんだ無駄足だったわね…
+msgctxt "0019 | TOUKO FUKAWA"
+msgid ""
+"I thought Master would be here, since this is a\n"
+"hidden room and all. But I guess not..."
+msgstr ""
+
+#. ………………
+msgctxt "0020 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."

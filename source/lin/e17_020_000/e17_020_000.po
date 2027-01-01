@@ -1,0 +1,225 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. たまには役に立ちそうな本も落ちてるじゃない。
+msgctxt "0001 | TOUKO FUKAWA"
+msgid ""
+"I guess there are some books that might\n"
+"be of use once in a while."
+msgstr ""
+
+#. 役に立つって何に？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Be of use? For what?"
+msgstr ""
+
+#. 白夜様との結婚に向けてに決まってるじゃない！
+#. この街を出たら、速攻で白夜様と契りを結ぶんだから！
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"For proposing to Master, obviously! Once we're\n"
+"out of here, we'll make a vow right away!"
+msgstr ""
+
+#. あっ！　それはダメだよ！　腐川さん！
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Ah, you can't do that, Toko!"
+msgstr ""
+
+#. ダメとは何よ、ダメとはっ！
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Can't? What do you mean I \"can't\"?"
+msgstr ""
+
+#. どうせ振られるに決まってるんだから、
+#. 潔く諦めるのが女の花道だって言うの！？
+msgctxt "0006 | TOUKO FUKAWA"
+msgid ""
+"Are you saying that Master rejecting me is a\n"
+"forgone conclusion? That I should just give up!?"
+msgstr ""
+
+#. そうじゃなくて、腐川さんの言ったそれ、
+#. 死亡フラグだよ！
+msgctxt "0007 | KOMARU NAEGI"
+msgid ""
+"No! I'm saying that if you keep talking like that,\n"
+"you're totally raising your death flag!"
+msgstr ""
+
+#. …は？
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "...Huh?"
+msgstr ""
+
+#. あれ、知らない？　死亡フラグ。
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Oh, you don't know? A \"death flag\"?"
+msgstr ""
+
+#. たとえばミステリ小説で、
+#. 何人かが館に閉じ込められた時にさ…
+msgctxt "0010 | KOMARU NAEGI"
+msgid ""
+"Like, imagine in a mystery novel, when a\n"
+"bunch of people are trapped in a mansion..."
+msgstr ""
+
+#. <CLT 03>『殺人犯と同じ部屋にいられるか！』<CLT>
+#. とか言って、１人で行動しちゃったり。
+msgctxt "0011 | KOMARU NAEGI"
+msgid ""
+"One guy always says something like,\n"
+"<CLT 03>\"there's no way I'm staying\"<CLT> and runs off alone."
+msgstr ""
+
+#. その後に死んじゃう可能性が高い
+#. セリフとか行動を、死亡フラグって言うんだよ。
+msgctxt "0012 | KOMARU NAEGI"
+msgid ""
+"Talking like that or making a dumb decision\n"
+"pretty much means they're gonna die. A death flag."
+msgstr ""
+
+#. それくらい知ってるわよ！
+#. けど、そんなジンクスなんて信じる価値ないわよ！
+msgctxt "0013 | TOUKO FUKAWA"
+msgid ""
+"I know what it *is*, I just don't\n"
+"believe in a stupid jinx like that!"
+msgstr ""
+
+#. 腐川さん！　それも死亡フラグだよ！
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Toko, no! That's also a death flag!"
+msgstr ""
+
+#. こ、これもダメなのっ！？
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "What, I can't say that either!?"
+msgstr ""
+
+#. ほら、呪いや神様の力を信じないキャラクターって、
+#. 大体早めに死んじゃうでしょ？
+msgctxt "0016 | KOMARU NAEGI"
+msgid ""
+"Characters who don't believe in curses or\n"
+"the power of God *always* get killed off!"
+msgstr ""
+
+#. た、確かにそうかもしれないけど…
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "Th-That might be true, but..."
+msgstr ""
+
+#. もうっ、こんなに死亡フラグを立ててどうするの！？
+#. お陰で絶体絶命のピンチだよ！
+msgctxt "0018 | KOMARU NAEGI"
+msgid ""
+"Jeez, stop raising all those death flags! Now\n"
+"we're really in a pinch!"
+msgstr ""
+
+#. て言うか…あんたは、どんだけ信じてるのよ…
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "Jeez... How much do you believe in that stuff?"
+msgstr ""
+
+#. こうなったら、生存フラグを立てるしかないね！
+msgctxt "0020 | KOMARU NAEGI"
+msgid ""
+"Since that's the case, we have no choice but\n"
+"to raise a survival flag!"
+msgstr ""
+
+#. …は？
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "...Huh?"
+msgstr ""
+
+#. 泣けるドラマとかで、
+#. 成功率が低い手術ってほとんど成功するでしょ？
+msgctxt "0022 | KOMARU NAEGI"
+msgid ""
+"In tear-jerking dramas, surgeries that have a low\n"
+"success rate always miraculously work, right?"
+msgstr ""
+
+#. 他にも主人公が絶対に負けると思ってたら、
+#. 逆転して勝っちゃったりさ。
+msgctxt "0023 | KOMARU NAEGI"
+msgid ""
+"And in anime, whenever you think the main\n"
+"character is gonna lose, somehow they win!"
+msgstr ""
+
+#. そういう<CLT 03>『起きなさそうな事が起きる法則』<CLT>を使って、
+#. 生存フラグを立てるんだよ！
+msgctxt "0024 | KOMARU NAEGI"
+msgid ""
+"So we have to raise a survival flag! Activate,\n"
+"<CLT 03>\"Super Low Probability Principle!\"<CLT>"
+msgstr ""
+
+#. わ、わかったけど…
+#. じゃあ、どうすればいいの…？
+msgctxt "0025 | TOUKO FUKAWA"
+msgid "U-Um, okay...? What do we do?"
+msgstr ""
+
+#. どうしよう！　わたし達が子供達に勝てる確率は、
+#. １パーセントしかないよ！
+msgctxt "0026 | KOMARU NAEGI"
+msgid ""
+"What do we do!? The probability that we're going\n"
+"to defeat the children is a mere one percent!"
+msgstr ""
+
+#. ………………
+msgctxt "0027 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. なんの力も持たない普通の女子高生のわたしが、
+#. あんな子供達に勝てるはずがないよ！
+msgctxt "0028 | KOMARU NAEGI"
+msgid ""
+"Oh no! There's no way we can win against them! I'm\n"
+"just a normal high school girl and stuff!"
+msgstr ""
+
+#. それ…あたしと出会ったばっかりの頃、
+#. 普通に口癖みたいに言ってたじゃない。
+msgctxt "0029 | TOUKO FUKAWA"
+msgid ""
+"...That's pretty much the first thing you\n"
+"told me when we met."
+msgstr ""
+
+#. い、嫌だなぁ。わたしはあの頃から、
+#. ずっと生存フラグを立ててたんだよ。
+msgctxt "0030 | KOMARU NAEGI"
+msgid ""
+"W-Well yeah! I've been trying to raise my\n"
+"survival flag ever since!"
+msgstr ""
+
+#. ………………
+msgctxt "0031 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. お調子者って、大体早い段階で死ぬわよね。
+msgctxt "0032 | TOUKO FUKAWA"
+msgid "The character who tries too hard dies early, too."
+msgstr ""

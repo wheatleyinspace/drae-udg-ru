@@ -1,0 +1,483 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ねぇ、苗木…この街で暴れてるのが
+#. モノクマだって話は聞いてるわよね？
+msgctxt "0001 | TOUKO FUKAWA"
+msgid ""
+"Makoto, you've already heard the ones causing\n"
+"the riots here are Monokumas, right?"
+msgstr ""
+
+#. そっちは…どうなの？
+#. ここのモノクマ共の正体はわかったの？
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"So did you figure out what the deal is\n"
+"with these Monokumas yet?"
+msgstr ""
+
+#. それが…まだわからないんだよ。
+msgctxt "0003 | MAKOTO NAEGI"
+msgid "No, we still haven't figured that out..."
+msgstr ""
+
+#. はぁ？　未来機関も使えないわね！
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Huh!? Jeez, Future Foundation's useless!"
+msgstr ""
+
+#. でも、救出作戦とモノクマの暴動が重なるなんて、
+#. いくらなんでもタイミングが良過ぎるよね…
+msgctxt "0005 | MAKOTO NAEGI"
+msgid ""
+"The Monokuma riot starting at the exact same\n"
+"time as the rescue operation... Strange..."
+msgstr ""
+
+#. だから…偶然じゃなくて陰謀よ！
+#. 誰かが未来機関を陥れようとしてるのよ！
+msgctxt "0006 | TOUKO FUKAWA"
+msgid ""
+"Like I said, it's no coincidence, it's conspiracy!\n"
+"Someone's setting up Future Foundation!"
+msgstr ""
+
+#. だとすると…あの匿名の通報も罠って事？
+#. 要救助民をエサにして、ボクらを誘い出す為の…
+msgctxt "0007 | MAKOTO NAEGI"
+msgid ""
+"Then that would mean the tip was a trap? Using\n"
+"the Captives as bait to lure us there..."
+msgstr ""
+
+#. …要救助民はただのエサじゃないわよ。
+#. ガキ共がやってる<CLT 03>『虐殺ゲーム』<CLT>のターゲットなのよ。
+msgctxt "0008 | TOUKO FUKAWA"
+msgid ""
+"...The Captives aren't just bait. They're targets\n"
+"for the <CLT 03>Massacre Game<CLT> the brats are playing."
+msgstr ""
+
+#. …虐殺ゲーム！？
+msgctxt "0009 | MAKOTO NAEGI"
+msgid "...\"Massacre\" game!?"
+msgstr ""
+
+#. 要救助民をゲーム仕立てで殺そうなんて…
+#. 明らかに未来機関やあたし達への挑発よ。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid ""
+"They make hunting and killing the Captives part\n"
+"of their little game to taunt us."
+msgstr ""
+
+#. えっ、じゃあさ…その<CLT 03>“要救助民”<CLT>って、
+#. この腕輪をしている人達の事なの？
+msgctxt "0011 | KOMARU NAEGI"
+msgid ""
+"Wait, does that mean the <CLT 03>Captives<CLT> are the\n"
+"ones wearing wristbands like mine?"
+msgstr ""
+
+#. だったら、朝日奈くんも葉隠さんも、
+#. あのパソコンが得意なおじさんも…みんなそうなの？
+msgctxt "0012 | KOMARU NAEGI"
+msgid ""
+"Then, Yuta and Hiroko, and that man with the\n"
+"computer, they... They're all Captives!?"
+msgstr ""
+
+#. えぇ…全員あたし達の関係者で、
+#. あんたみたいにこの街に監禁されてた人間よ。
+msgctxt "0013 | TOUKO FUKAWA"
+msgid ""
+"Yes... They're people close to us. People who\n"
+"were imprisoned in Towa, just like you."
+msgstr ""
+
+#. なぁ、こまる…今の話は本当なのか？
+#. お前もその虐殺ゲームってヤツに巻き込まれてるのか？
+msgctxt "0014 | MAKOTO NAEGI"
+msgid ""
+"Komaru... What you just said... Is it true?\n"
+"You're involved in this Massacre Game, too?"
+msgstr ""
+
+#. う、うん…変な腕輪を付けられて…
+#. 訳わからない子供達に追いかけ回されてる…
+msgctxt "0015 | KOMARU NAEGI"
+msgid ""
+"Y-Yeah... They put a wristband on me. And now I'm\n"
+"being chased by these...weird kids..."
+msgstr ""
+
+#. そ、そんな…！
+msgctxt "0016 | MAKOTO NAEGI"
+msgid "Th-That's..."
+msgstr ""
+
+#. しかも、その虐殺ゲームを始めたガキ共の１人が
+#. さっき妙な事を口走ってたわよ。
+msgctxt "0017 | TOUKO FUKAWA"
+msgid ""
+"And one of the brats who started this sick game\n"
+"said something interesting earlier..."
+msgstr ""
+
+#. <CLT 03>“ジュンコお姉ちゃん”<CLT>がどうとかね…
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "Something about <CLT 03>Big Sis Junko<CLT>."
+msgstr ""
+
+#. ジュンコって…まさか江ノ島盾子の事！？
+msgctxt "0019 | MAKOTO NAEGI"
+msgid "Junko? You mean Junko Enoshima!?"
+msgstr ""
+
+#. 江ノ島…盾子…？
+msgctxt "0020 | KOMARU NAEGI"
+msgid "Junko...Enoshima?"
+msgstr ""
+
+#. さっき言ったコロシアイ学園生活の…
+#. いや<CLT 03>“人類史上最大最悪の絶望的事件”<CLT>の黒幕だ。
+msgctxt "0021 | MAKOTO NAEGI"
+msgid ""
+"She's the mastermind behind the school... No,\n"
+"she's the mastermind behind <CLT 03>The Tragedy<CLT> itself."
+msgstr ""
+
+#. そして…おっぱいも大きいわ。
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "And! She has huge boobs."
+msgstr ""
+
+#. …おっぱいも！？
+msgctxt "0023 | KOMARU NAEGI"
+msgid "...Big boobs, too!?"
+msgstr ""
+
+#. 江ノ島盾子は、人類史上最大最悪の絶望的事件を起こした
+#. <CLT 03>“真の超高校級の絶望”<CLT>と呼ばれる人物で…
+msgctxt "0024 | MAKOTO NAEGI"
+msgid ""
+"Junko Enoshima is known as the\n"
+"<CLT 03>True Ultimate Despair<CLT>."
+msgstr ""
+
+#. ボク達の…元クラスメイトでもあるんだよ。
+msgctxt "0025 | MAKOTO NAEGI"
+msgid "She was...our former classmate."
+msgstr ""
+
+#. でも…さっき、お兄ちゃん言ってたよね？
+#. 黒幕はもうやっつけたって…
+msgctxt "0026 | KOMARU NAEGI"
+msgid ""
+"But didn't you say earlier that you\n"
+"already defeated the mastermind?"
+msgstr ""
+
+#. あぁ、確かに江ノ島盾子は死んだ…
+#. だけど、彼女が存在した事実まで滅んだ訳じゃない。
+msgctxt "0027 | MAKOTO NAEGI"
+msgid ""
+"Yes, Junko Enoshima is dead. But it seems\n"
+"her memory is still alive and well."
+msgstr ""
+
+#. 江ノ島盾子は、死んだ今でも、
+#. <CLT 03>『絶望の残党』<CLT>達に影響を与え続けているんだ。
+msgctxt "0028 | MAKOTO NAEGI"
+msgid ""
+"Even in death, Junko Enoshima continues to\n"
+"influence the <CLT 03>Remnants of Despair<CLT>."
+msgstr ""
+
+#. むしろ、実体がない分だけ、
+#. 生きていた頃よりも厄介な存在と言えるかもしれない。
+msgctxt "0029 | MAKOTO NAEGI"
+msgid ""
+"She's become a martyr to them... Now she's even\n"
+"more trouble than when she was alive."
+msgstr ""
+
+#. まるで、江ノ島盾子を中心とした宗教よ…
+#. あいつはそこで…唯一神として崇拝され続けているのよ。
+msgctxt "0030 | TOUKO FUKAWA"
+msgid ""
+"It's like they worship her, like some big-chested\n"
+"despair goddess or something."
+msgstr ""
+
+#. ボクらは、あの希望ヶ峰学園では彼女に勝った。
+#. だけど…最近思うんだ。
+msgctxt "0031 | MAKOTO NAEGI"
+msgid ""
+"We did defeat her at Hope's Peak Academy, but...\n"
+"Well, lately, I've been thinking."
+msgstr ""
+
+#. もしかしたら、彼女は最初から
+#. この状況を見越していたのかもしれない…って。
+msgctxt "0032 | MAKOTO NAEGI"
+msgid ""
+"...She must have foreseen this possibility\n"
+"from the very beginning..."
+msgstr ""
+
+#. ………………
+msgctxt "0033 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. な、なんか…２人の話を聞いてると、
+#. やっぱりフィクションとしか思えないよ…
+msgctxt "0034 | KOMARU NAEGI"
+msgid ""
+"Listening to you guys is... I just can't\n"
+"believe it's all real."
+msgstr ""
+
+#. …おっぱいが大きいのは本当よ。
+msgctxt "0035 | TOUKO FUKAWA"
+msgid "...Yes, her big boobs are indeed real."
+msgstr ""
+
+#. そこじゃなくって…
+msgctxt "0036 | KOMARU NAEGI"
+msgid "No, not that part..."
+msgstr ""
+
+#. けど…フィクションじみてるのは今も同じじゃない。
+#. 狂った子供達が…大人達を殺しまくってるのよ？
+msgctxt "0037 | TOUKO FUKAWA"
+msgid ""
+"But I get why you think this is all just fiction.\n"
+"Crazy kids are...killing adults, y'know?"
+msgstr ""
+
+#. そ、そうだよね…
+#. こっちだって…滅茶苦茶だよね。
+msgctxt "0038 | KOMARU NAEGI"
+msgid "Y-Yeah, things are just so...messed up here."
+msgstr ""
+
+#. ねぇ、お兄ちゃん！　早く助けに来てよ！
+msgctxt "0039 | KOMARU NAEGI"
+msgid "Makoto! Hurry up and get over here!"
+msgstr ""
+
+#. わたし、この腕輪のせいで街から出られないんだよ。
+#. 勝手に出るとこれが爆発しちゃうとか言って…
+msgctxt "0040 | KOMARU NAEGI"
+msgid ""
+"Because of the wristband, I can't get out of\n"
+"the city. If I leave without permission, it blows!"
+msgstr ""
+
+#. でも、未来機関ならこんな腕輪くらい外せるんでしょ？
+#. だからお願い！　早く助けに来てよ！
+msgctxt "0041 | KOMARU NAEGI"
+msgid ""
+"But Future Foundation can remove the wristband,\n"
+"right? So please, come save me!"
+msgstr ""
+
+#. こまる…
+msgctxt "0042 | MAKOTO NAEGI"
+msgid "Komaru..."
+msgstr ""
+
+#. ………………
+msgctxt "0043 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. …ダメよ。
+msgctxt "0044 | TOUKO FUKAWA"
+msgid "...You can't."
+msgstr ""
+
+#. えっ？　ダメって…どういう意味？
+msgctxt "0045 | KOMARU NAEGI"
+msgid "Huh? I-I can't...? Can't what?"
+msgstr ""
+
+#. あのガキ共がなんで白夜様を人質にしたと思ってるの？
+#. 未来機関を介入させない為に決まってるじゃない…
+msgctxt "0046 | TOUKO FUKAWA"
+msgid ""
+"Why do you think they're holding Master hostage?\n"
+"They don't want Future Foundation to interfere."
+msgstr ""
+
+#. 銀行強盗の人質と一緒…抑止力としての人質よ。
+msgctxt "0047 | TOUKO FUKAWA"
+msgid ""
+"Like taking hostages during a bank robbery.\n"
+"Master Byakuya is being used as a deterrence."
+msgstr ""
+
+#. つ、つまり…未来機関が塔和シティーに来たら、
+#. 白夜様の命が危険にさらされるって事よ…
+msgctxt "0048 | TOUKO FUKAWA"
+msgid ""
+"M-Meaning...if Future Foundation came to this\n"
+"city, Master would be..."
+msgstr ""
+
+#. ………………
+msgctxt "0049 | MAKOTO NAEGI"
+msgid "..."
+msgstr "..."
+
+#. じゃあ、未来機関は助けに来られないの？
+#. だったら…わたしはどうすればいいの？
+msgctxt "0050 | KOMARU NAEGI"
+msgid ""
+"Then...Future Foundation won't come save us!?\n"
+"Then what am I supposed to do!?"
+msgstr ""
+
+#. だから…言ってるじゃない。
+#. あのガキ共と戦って…勝つしかないって。
+msgctxt "0051 | TOUKO FUKAWA"
+msgid ""
+"Didn't I already tell you? There's no other way.\n"
+"You have to fight against those kids."
+msgstr ""
+
+#. そうすれば…あんたも白夜様も助かるのよ。
+msgctxt "0052 | TOUKO FUKAWA"
+msgid ""
+"Get rid of them, and you can save yourself\n"
+"and Master."
+msgstr ""
+
+#. そ、そんなの無理だよっ！
+msgctxt "0053 | KOMARU NAEGI"
+msgid "Th-That's impossible!"
+msgstr ""
+
+#. 無理じゃない！　あんたには白夜様の銃があるし…
+#. あたしだって一緒なのよ！
+msgctxt "0054 | TOUKO FUKAWA"
+msgid ""
+"No, it isn't! You have Master's gun! And\n"
+"I'm with you, too!"
+msgstr ""
+
+#. で、でも、わたし…これ以上耐えられないよ…
+#. もう…本当に無理なんだよ…
+msgctxt "0055 | KOMARU NAEGI"
+msgid ""
+"B-But I... I can't take this anymore... I\n"
+"just can't do it anymore..."
+msgstr ""
+
+#. だって…わたしは未来機関でも希望ヶ峰学園でもない、
+#. 普通の何もできない人間なんだよ…？
+msgctxt "0056 | KOMARU NAEGI"
+msgid ""
+"I'm not from Future Foundation! Or Hope's Peak!\n"
+"I'm just a normal girl who can't do anything!"
+msgstr ""
+
+#. こまる…！
+msgctxt "0057 | MAKOTO NAEGI"
+msgid "Komaru!"
+msgstr ""
+
+#. ねぇ、お兄ちゃん！
+#. お願いだから、早く助けに来てよ！
+msgctxt "0058 | KOMARU NAEGI"
+msgid ""
+"Makoto, please, I'm begging you, come save me!\n"
+"Hurry! Please!"
+msgstr ""
+
+#. だから…ダメだって言ってるじゃない！
+#. あんたを助けに来たら…白夜様が危険なのよっ！
+msgctxt "0059 | TOUKO FUKAWA"
+msgid ""
+"I told you, you can't! If they come here to\n"
+"rescue you, Master will be executed!"
+msgstr ""
+
+#. 苗木、絶対に来ちゃダメよ。
+#. もし来たら…
+msgctxt "0060 | TOUKO FUKAWA"
+msgid ""
+"Makoto, you better not come. If you even\n"
+"try it..."
+msgstr ""
+
+#. あたしは…あんたの妹を殺すわよっ！
+msgctxt "0061 | TOUKO FUKAWA"
+msgid "I... I will... I will kill your sister!"
+msgstr ""
+
+#. こ、殺すっ！？
+msgctxt "0062 | KOMARU NAEGI"
+msgid "K-Kill!?"
+msgstr ""
+
+#. ちょっと、腐川さん！
+#. 落ち着い………
+msgctxt "0063 | MAKOTO NAEGI"
+msgid "Toko! Calm dow--"
+msgstr ""
+
+#. …お、お兄ちゃん！？
+msgctxt "0064 | KOMARU NAEGI"
+msgid "M-Makoto!?"
+msgstr ""
+
+#. こ…まる………
+msgctxt "0065 | MAKOTO NAEGI"
+msgid "Ko...maru..."
+msgstr ""
+
+#. お、お兄ちゃん！？　ねぇ、どうしたのっ！？
+msgctxt "0066 | KOMARU NAEGI"
+msgid "M-Makoto, hey! What happened!?"
+msgstr ""
+
+#. お兄ちゃんってばーーー！！
+msgctxt "0067 | KOMARU NAEGI"
+msgid "Makotooo!"
+msgstr ""
+
+#. …………………………………………………………………
+#. …………………………………………………………………
+msgctxt "0068 | EMPTY SPEAKER"
+msgid "..."
+msgstr "..."
+
+#. な、何これ…？　なんで急に…？
+msgctxt "0069 | KOMARU NAEGI"
+msgid "What is this...? Why, all of a sudden it..."
+msgstr ""
+
+#. 電池切れ…って訳じゃなさそうね。
+#. だとすると…
+msgctxt "0070 | TOUKO FUKAWA"
+msgid "Out of battery? No, can't be. That must mean..."
+msgstr ""
+
+#. …勘付かれた？
+msgctxt "0071 | TOUKO FUKAWA"
+msgid "They found us?"
+msgstr ""

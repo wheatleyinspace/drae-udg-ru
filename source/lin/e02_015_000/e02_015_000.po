@@ -1,0 +1,172 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. あぁ…これはアウトね…
+#. 明らかに、アウトな薄気味悪さよ。
+msgctxt "0001 | TOUKO FUKAWA"
+msgid ""
+"Ah, th-this is just too much. Out of the question,\n"
+"this creepiness is just...out of the question."
+msgstr ""
+
+#. これ…進むともっと暗くなるんじゃない？
+#. だ、大丈夫なの？
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"Isn't it just going to get darker if we keep\n"
+"going? I-Is it really going to be okay?"
+msgstr ""
+
+#. ま、大丈夫じゃないかな。
+msgctxt "0003 | KOMARU NAEGI"
+msgid "It's probably gonna be fine."
+msgstr ""
+
+#. あんた…励ますの下手ね。
+#. もっとマシな言葉で励ませないの…？
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"You suck at cheering people up. Can't you\n"
+"choose your words more wisely?"
+msgstr ""
+
+#. ふんっ、どうせ…お前なんかが乙女っぽい事を言うなって
+#. 心の中で笑ってるんでしょうけど…
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"Well, I'm sure you're just laughing at me in your\n"
+"head, thinking I'm just some scared little girl..."
+msgstr ""
+
+#. 別に、笑ったりしないよ。
+#. わたしも暗いのは好きじゃないし。
+msgctxt "0006 | KOMARU NAEGI"
+msgid ""
+"I'm not laughing about it. I don't like\n"
+"dark places, either."
+msgstr ""
+
+#. …けど、なんだかちょっと安心したかも。
+msgctxt "0007 | KOMARU NAEGI"
+msgid ""
+"...But honestly, for some reason I feel...\n"
+"at ease."
+msgstr ""
+
+#. な、なんで安心してんのよ！
+#. 他人の不幸は蜜の味って訳！？
+msgctxt "0008 | TOUKO FUKAWA"
+msgid ""
+"Wh-Why do you feel at ease!? You enjoy taking\n"
+"pleasure in other people's suffering?"
+msgstr ""
+
+#. こんがり焼けたトーストに塗って、
+#. おいしく召し上がりたいって！？
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"My suffering tastes delicious and you're planning\n"
+"on a four-course meal, huh?"
+msgstr ""
+
+#. あんた…根性腐ってるわね…
+#. 結婚式の２次会でグチグチ文句言うタイプね…！
+msgctxt "0010 | TOUKO FUKAWA"
+msgid ""
+"You sure have a bitchy personality. You're the\n"
+"type to talk trash at a wedding, aren't you?"
+msgstr ""
+
+#. そ、そうじゃなくて…
+#. 腐川さんも頑張ってるんだなーって思ってさ。
+msgctxt "0011 | KOMARU NAEGI"
+msgid ""
+"I-I didn't mean it like that... I just mean\n"
+"that I'm sure you're working hard, too."
+msgstr ""
+
+#. あ、当たり前じゃない…
+#. あたしだって…いっぱいいっぱいよ。
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "O-Of course. Even I'm at my limit."
+msgstr ""
+
+#. 血も苦手だし暗いのも苦手だし体力もないけど…
+#. や、やるしかないじゃない。
+msgctxt "0013 | TOUKO FUKAWA"
+msgid ""
+"I'm scared of blood and the dark and I'm just so\n"
+"tired, but...th-there's no choice but to do it."
+msgstr ""
+
+#. あたしは…あんたみたいな、
+#. グズグズ泣き虫クソ女とは違うのよ。
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "I'm not some...crybaby, whiny, airheaded girl."
+msgstr ""
+
+#. グズグズ…泣き虫クソ女って…
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Whiny...crybaby?"
+msgstr ""
+
+#. …わっ！
+msgctxt "0016 | KOMARU NAEGI"
+msgid "...Wah!"
+msgstr ""
+
+#. ぎゃああああああああ！！
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "Gyaaaaaa!"
+msgstr ""
+
+#. きゃあああああああ！
+msgctxt "0018 | KOMARU NAEGI"
+msgid "Kyaaaa!"
+msgstr ""
+
+#. …な、何っ？　なんなのっ！？
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "...Wh-What? What was that!?"
+msgstr ""
+
+#. ご、ごめん…腐川さんを驚かそうとしたら、
+#. わたしも腐川さんの声で驚いちゃって…
+msgctxt "0020 | KOMARU NAEGI"
+msgid ""
+"S-Sorry, I tried to scare you, but then\n"
+"your reaction scared me..."
+msgstr ""
+
+#. …はぁ！？　あんた…本気でバカなんじゃないの！？
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "...Huh!? You really are an idiot!"
+msgstr ""
+
+#. 腐川さんの怖いのが、
+#. ちょっとでも紛れるかなって思ったんだけど…
+msgctxt "0022 | KOMARU NAEGI"
+msgid "I was just trying to ease the tension a little!"
+msgstr ""
+
+#. もはや、暗いのより…あんたのバカさの方が怖いわよ。
+msgctxt "0023 | TOUKO FUKAWA"
+msgid ""
+"Yeah, well, now I'm more afraid of your\n"
+"stupidity than the dark."
+msgstr ""
+
+#. うぅ…ごめんね。
+msgctxt "0024 | KOMARU NAEGI"
+msgid "Oh, sorry..."
+msgstr ""

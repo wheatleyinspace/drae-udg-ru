@@ -1,0 +1,56 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. キミら…未来機関の人間なんだってな。
+msgctxt "0001 | ADULT L"
+msgid "I heard you're from Future Foundation."
+msgstr ""
+
+#. それが…何よ…？
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "And? What's wrong with that?"
+msgstr ""
+
+#. 未来機関は良い噂を聞かない…
+#. この街を滅ぼそうとしてるって話を聞いたぞ。
+msgctxt "0003 | ADULT L"
+msgid ""
+"I've heard rumors. Hm, Future Foundation wants\n"
+"to destroy this entire town."
+msgstr ""
+
+#. …えっ？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. そ、そんな訳ないじゃない…
+#. 誰よ…そんな噂を流してるのは…
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"O-Of course they don't! Who's spreading\n"
+"a rumor like that?"
+msgstr ""
+
+#. 噂かどうかは俺にはわからないが…
+#. それを信じている人間も少なくないはずだ。
+msgctxt "0006 | ADULT L"
+msgid ""
+"I dunno, but I know there are plenty of\n"
+"people here who believe it."
+msgstr ""
+
+#. …せいぜい気を付けるんだな。
+msgctxt "0007 | ADULT L"
+msgid "...You should be careful."
+msgstr ""

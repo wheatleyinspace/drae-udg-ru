@@ -1,0 +1,45 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ま、また仲間割れ…？
+#. 一体…どうなってんのよ？
+msgctxt "0001 | TOUKO FUKAWA"
+msgid ""
+"They're fighting again? What in the\n"
+"world is this...?"
+msgstr ""
+
+#. ………………
+msgctxt "0002 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. 自業自得…だよ…
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Serves him right."
+msgstr ""
+
+#. …え？
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "...What did you say?"
+msgstr ""
+
+#. …行こう、腐川さん。
+msgctxt "0005 | KOMARU NAEGI"
+msgid "...Let's go, Toko."
+msgstr ""
+
+#. ………………
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."

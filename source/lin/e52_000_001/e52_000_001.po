@@ -1,0 +1,120 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ここらの下品でみすぼらしい街並みは…
+#. 高貴なあたしには不釣り合いだわ。
+msgctxt "0001 | TOUKO FUKAWA"
+msgid ""
+"This filthy, shabby-looking landscape... Totally\n"
+"unsuitable for a noble like me."
+msgstr ""
+
+#. また病院に入る気…？
+#. どこかおかしいの…頭の病気？
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"You're going back to the hospital? Is there\n"
+"something wrong with you? Ooh, sick in the head?"
+msgstr ""
+
+#. また病院に入る気…？
+#. どこかおかしいの…頭の病気？
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"You're going back to the hospital? Is there\n"
+"something wrong with you? Ooh, sick in the head?"
+msgstr ""
+
+#. さっさと病院に行って…
+#. あのガキをとっちめるわよ…！
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"Let's get to the hospital so we can teach\n"
+"that brat a lesson!"
+msgstr ""
+
+#. あの子…死体で遊んでたよ…！
+msgctxt "0005 | KOMARU NAEGI"
+msgid "That kid was...playing with a body!"
+msgstr ""
+
+#. 別に…珍しい光景じゃないわよ。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "It's not a rare sight around here..."
+msgstr ""
+
+#. さすが白夜様の銃だわ…
+#. 使うのが脳なしでも問題ないみたいね。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid ""
+"As I thought, Master's gun is perfect. Even\n"
+"idiots can use it."
+msgstr ""
+
+#. ………………
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. あっ！　あっちの方に橋が見えるよ！
+msgctxt "0009 | KOMARU NAEGI"
+msgid "I can see a bridge over there!"
+msgstr ""
+
+#. あれって…ガキのラジコン？
+#. どういう仕組みになって…
+msgctxt "0010 | TOUKO FUKAWA"
+msgid ""
+"Is that the brat's radio controller...? What\n"
+"function could this serve...?"
+msgstr ""
+
+#. いや、もしかして、
+#. 本物のＵＦＯって可能性も…
+msgctxt "0011 | KOMARU NAEGI"
+msgid "I think we're seeing a real-life UFO!"
+msgstr ""
+
+#. …ない！
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "...No."
+msgstr ""
+
+#. 今の…なんだったの？
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "What was that?"
+msgstr ""
+
+#. 多分、気にしたらダメなヤツだよ！
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Probably something we shouldn't think about!"
+msgstr ""
+
+#. 街がメチャクチャだね…まるで戦争だよ。
+msgctxt "0015 | KOMARU NAEGI"
+msgid "This town's a mess... It's like a warzone."
+msgstr ""
+
+#. あいつのお陰で…別の道が通れるようになったわね。
+msgctxt "0016 | TOUKO FUKAWA"
+msgid ""
+"Well, thanks to them... Looks like we can\n"
+"go across another way."
+msgstr ""
+
+#. こっち行ってみようか…方角的には近道っぽいし。
+msgctxt "0017 | KOMARU NAEGI"
+msgid ""
+"Let's try going this way. It looks like\n"
+"a shortcut."
+msgstr ""

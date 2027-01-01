@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>It's time for a tutorial.<CLT>"
+msgstr ""
+
+#. <CLT 03>爆弾モノクマ<CLT><CLT 06>は、<CLT>
+#. <CLT 06>爆弾を投げてくる大変危険なモノクマです。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"<CLT 03>Bomber Monokumas<CLT> <CLT 06>are extremely dangerous<CLT>\n"
+"<CLT 06>Monokumas who throw explosives.<CLT>"
+msgstr ""
+
+#. <CLT 03>「コワレロ」<CLT><CLT 06>一撃で倒すことができますが、<CLT>
+#. <CLT 06>倒れるときに<CLT><CLT 03>大爆発<CLT><CLT 06>を起こします。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 06>You'd be able to defeat them in one blow with<CLT> <CLT 03>Break<CLT> <CLT 06>, but it'd trigger an explosion.<CLT>"
+msgstr ""
+
+#. <CLT 06>うまく距離をとって壊しましょう！<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "<CLT 06>Keep your distance, then break away!<CLT>"
+msgstr ""

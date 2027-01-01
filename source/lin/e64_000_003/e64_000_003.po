@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. このペンキって…ハッキング銃で見えるのよね？
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "This paint... The Hacking Gun can see it, right?"
+msgstr ""
+
+#. 暗い暗いぃぃ…早くここから出してよぉ！
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Dark, so daaark... Let me out already!"
+msgstr ""
+
+#. ビックリした…モノクマかと思ったよ。
+msgctxt "0003 | KOMARU NAEGI"
+msgid "That surprised me... I thought it was a Monokuma."
+msgstr ""
+
+#. か、神様ぁ～！　あたしに懐中電灯をお与えください！
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"G-God, if you're there, I could really use\n"
+"a flashlight!"
+msgstr ""
+
+#. 目をつぶれば…暗いのが紛れるかしら。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"If I close my eyes...will I not be able\n"
+"to tell it's dark anymore?"
+msgstr ""
+
+#. エレベーターも止まってる…
+#. 完全に電気が遮断されてるみたいだね。
+msgctxt "0006 | KOMARU NAEGI"
+msgid ""
+"The elevator isn't working. Looks like the\n"
+"electricity is completely cut off."
+msgstr ""
+
+#. …いたよ、そっと近付こう。
+msgctxt "0007 | KOMARU NAEGI"
+msgid "...There she is. Let's be careful..."
+msgstr ""
+
+#. モノクマっ！？
+#. もうっ、それどころじゃないのにぃ！
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Monokuma!? Jeez, I don't have time for this!"
+msgstr ""

@@ -1,0 +1,106 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. お前に会えて本当によかった
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "I was so glad to meet you"
+msgstr ""
+
+#. 実際の話、できちまった時はどうしようかと思ったよ。
+#. 当時はお父さんもお母さんも学生で、
+#. お前には大変申し訳ないんだが、
+#. 産む産まないで揉めたりもしたんだ。
+#. 結局、それぞれの親に相談して産む事に決まって、
+#. 出産前にって事で結婚して、
+#. そして無事、お前が生まれた。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"To tell you the truth, I didn't know what to\n"
+"do when you were born. At the time, me and your\n"
+"mom were just students, and I'm sorry to admit\n"
+"it but we had arguments over whether or not\n"
+"to have you. In the end we decided to get\n"
+"married just before you were born."
+msgstr ""
+
+#. お父さんもお母さんも、くだらない事で揉めたって、
+#. 本当に後悔したよ。
+#. お前を産まないなんてありえなかったって、
+#. 自分たちの決断に胸を撫で下ろした。
+#. 同年代のヤツらが遊んだり勉強したりする中、
+#. 働きに出るのだって、
+#. お前とお母さんがいるって思ったら、
+#. まったく苦じゃなかった。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"And maybe we regretted it a little at first,\n"
+"maybe we were kidding ourselves. But we worked\n"
+"through it. Even while other people our age were\n"
+"playing around and studying, I didn't mind\n"
+"going to work for 12 hour shifts, because it\n"
+"was to provide for you and your mom."
+msgstr ""
+
+#. こんな事を言うと「人生は勝ち負けじゃない」って、
+#. お母さんは怒ったけど、お父さんはお前といると、
+#. なんだか、すごく…何かに勝ってる気がしたんだ。
+#. もしかしたら、その“何か”っていうのは、
+#. お前を生んでなかった場合の自分なのかもしれない、
+#. なんて思うんだけど…いや…ややこしい話はいいか。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"And I know Mom doesn't like to think like that,\n"
+"because as you know, her favorite thing to say\n"
+"is \"Life's not about winning or losing!\" But\n"
+"when I'm with you, I feel like I'm winning. I\n"
+"feel like I'm defeating the old me, the me who\n"
+"didn't want to have you, and what his life\n"
+"must be like right now."
+msgstr ""
+
+#. 単純な話、お前と会えて、お父さんは幸せだったんだ。
+#. でも、お前が訳のわからない被りモノをして、
+#. モノクマを操って、お母さんを殺して…
+#. それに関しちゃ、やっぱりお父さんはお前が憎いんだ。
+#. だからってお前の事を殺したいとかはなくて…
+#. なんて言うんだろうな。
+msgctxt "0005 | EMPTY SPEAKER"
+msgid ""
+"So to put it simply, I'm so happy I got to\n"
+"meet you. But when you put that helmet on and\n"
+"controlled those Monokumas that killed your\n"
+"own mother, I'm sorry but all I feel for you\n"
+"is hatred. But even then, I would never\n"
+"think about killing you. But... How do\n"
+"I say it...?"
+msgstr ""
+
+#. なんだったんだろう…。
+#. 今までの時間はなんだったんだろう。
+#. お父さんの事もお母さんの事も、
+#. お前はなんとも思っていなかったのか？
+#. それとも、これは悪い夢なのか？
+#. 不思議な気持ちだ。
+#. どうせ殺されるならお前に殺されたいって、
+#. そんな風に思ってるんだ。
+#. 自分でも訳がわからないんだ。
+msgctxt "0006 | EMPTY SPEAKER"
+msgid ""
+"What was the last few years like for you? What\n"
+"did that all mean to you? Did you not think\n"
+"anything of your own mother or father? Or is\n"
+"this just not the real you, and this is just\n"
+"some bad dream? It's such a strange feeling to\n"
+"think that, if I am going to die, I at least\n"
+"want my own daughter to do it. I don't know."
+msgstr ""

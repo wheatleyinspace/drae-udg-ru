@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 今まで本当にありがとう
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Thank you for everything you've done"
+msgstr ""
+
+#. これをお前が読んでいるという事は、
+#. 私はもう死んでいるのだろう。
+#. お前には本当に…本当に感謝している。
+#. 私が辛い時も、仕事で腐っている時も、
+#. お前はいつも私を支えてくれたな。
+#. お前がいなかったら、
+#. 私は立ち上がる事さえもできなかった。
+#. 私はお前と一緒だったから、今までの人生を――
+#. ここまでの道のりを…歩いてくる事ができたんだ。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"If you're reading this, it means I'm already\n"
+"dead. I am really, really grateful to you. When I\n"
+"was sad, or rotting away at work, you always\n"
+"supported me. If you weren't around, I couldn't\n"
+"even stand up straight. Because I was with you,\n"
+"my entire life up until now... All the way\n"
+"until now, it felt like it meant something."
+msgstr ""
+
+#. 文句も言わずに私を支えてくれたお前には、
+#. 本当に感謝している。
+#. それなのに…
+#. なんでお前は俺を置いて行くんだ。
+#. こんな中途半端な所に置き去りにするんだ。
+#. １人では立つ事さえできない私を…
+#. １人では歩く事さえできない私を…
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"I'm grateful to you for supporting me without\n"
+"any complaints. But even so... Why? Why did\n"
+"you leave me behind? Why did you desert me in\n"
+"a place like this? Someone like me, who can't\n"
+"even stand on his own... Who can't even\n"
+"walk on his own..."
+msgstr ""

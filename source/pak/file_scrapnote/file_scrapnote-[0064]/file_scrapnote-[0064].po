@@ -1,0 +1,39 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. デモンズハンティング
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Demon Hunting"
+msgstr ""
+
+#. サイバー都市・塔和シティに、５人の戦士が集った。
+#. 彼らの目的はただ１つ。
+#. 邪の化身である魔物を葬り去り、
+#. 世界を正しく更新する事。
+#. その為に彼らが始めたゲームこそが“デモンズハンティ
+#. ング”…。非道な出自を持つ魔物をターゲットとし、
+#. 彼奴らを倒すことで、
+#. どれだけ世界を理想に近づけられたかを競う。
+#. ５人の戦士は、あるべき世界を創造できるのか…！
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"5 warriors have assembled in the cyber city\n"
+"of Towa. They have a single goal: defeat the\n"
+"Demons, the embodiment of evil, and reform the\n"
+"world. And for that noble goal, the \"Demon\n"
+"Hunting\" game was born...\n"
+"By targeting cruel and malicious Demons and\n"
+"defeating them, they compete to see which of them\n"
+"can bring the world the closest to the ideal. Will\n"
+"the 5 warriors triumph over ultimate evil!?"
+msgstr ""

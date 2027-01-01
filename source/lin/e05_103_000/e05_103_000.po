@@ -1,0 +1,173 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ………………
+msgctxt "0001 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. よ、良かったです…
+#. お姉さんはちゃんとわかってくれたんですね。
+msgctxt "0002 | KOTOKO UTSUGI"
+msgid "Ah... I'm glad...you understood us."
+msgstr ""
+
+#. おい、どういうつもりだ？
+#. どうして、ガキ共を庇うんだよ？
+msgctxt "0003 | HAIJI TOUWA"
+msgid ""
+"What is this? Why are you siding with\n"
+"those brats?"
+msgstr ""
+
+#. 庇うとか…そういう訳じゃなくって…
+msgctxt "0004 | KOMARU NAEGI"
+msgid "I'm not siding with them or anything..."
+msgstr ""
+
+#. そいつらが何をしたか忘れたのか？
+#. だったら…耳を澄ましてよく聞いてみろ。
+msgctxt "0005 | HAIJI TOUWA"
+msgid ""
+"Did you forget what they did? If that's the case,\n"
+"then shut up and listen!"
+msgstr ""
+
+#. …えっ？　耳を？
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Listen...?"
+msgstr ""
+
+#. わぁ、凄いねー。
+#. <CLT 03>『壊せ』『壊せ』『壊せ』<CLT>の大合唱だよー。
+msgctxt "0007 | MONACA"
+msgid ""
+"Wow, amazing... A big chorus of\n"
+"<CLT 03>\"Destroy, destroy, destroy\"<CLT>..."
+msgstr ""
+
+#. な、なんなの…これ？
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Wh-What is this?"
+msgstr ""
+
+#. 外の連中はずっと見てたんだよ…
+#. お前らが、モナカの操るロボを倒した瞬間もな。
+msgctxt "0009 | HAIJI TOUWA"
+msgid ""
+"All this time, the people outside were watching.\n"
+"They saw you defeat Monaca's robot."
+msgstr ""
+
+#. あ、あんたの仕業ね…？
+#. あんたが…外の連中に見せてたんでしょ…！
+msgctxt "0010 | TOUKO FUKAWA"
+msgid ""
+"Wh-What? You did this, didn't you!? You're\n"
+"filming all of this!"
+msgstr ""
+
+#. えー、モナカ知らないよー？
+msgctxt "0011 | MONACA"
+msgid "Huh? Monaca has no idea..."
+msgstr ""
+
+#. きっと、今も見てるはずだ…
+#. お前がそのコントローラーを壊すのを待ってるんだ…
+msgctxt "0012 | HAIJI TOUWA"
+msgid ""
+"They're still watching... They're waiting\n"
+"for you to destroy that controller."
+msgstr ""
+
+#. みんな…お前に期待してんだよ。
+#. この悪夢を終わらせてくれるのを待ってんだ。
+msgctxt "0013 | HAIJI TOUWA"
+msgid ""
+"Everyone expects it from you. They're waiting for\n"
+"you to wake them up from this nightmare."
+msgstr ""
+
+#. オレ達に<CLT 03>“希望”<CLT>を示してくれたのはお前だろう！
+#. お前の演説があったから、オレ達は立ち上がれたんだ！
+msgctxt "0014 | HAIJI TOUWA"
+msgid ""
+"You...showed us <CLT 03>hope<CLT>. We were able to finally\n"
+"stand up to those brats because of your speech!"
+msgstr ""
+
+#. だから、こんな大きな声だって出せる！
+#. もうガキ共に怯えてビクビクする必要はねーんだ！
+msgctxt "0015 | HAIJI TOUWA"
+msgid ""
+"That's why I'm even here! That's why I'm not\n"
+"afraid of these kids anymore!"
+msgstr ""
+
+#. 全部、お前のお陰だ！
+#. お前は、オレ達オトナにとっての希望そのものなんだ！
+msgctxt "0016 | HAIJI TOUWA"
+msgid ""
+"It's all thanks to you... You are hope\n"
+"itself to us..."
+msgstr ""
+
+#. ………………
+msgctxt "0017 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. それでも、まだ踏ん切りがつかねーってんなら…
+#. オレが手伝ってやる。
+msgctxt "0018 | HAIJI TOUWA"
+msgid ""
+"But if you still can't make up your mind...\n"
+"I'll just have to help you choose."
+msgstr ""
+
+#. …痛いっ！
+msgctxt "0019 | MONACA"
+msgid "...Ow!"
+msgstr ""
+
+#. おい、今までやってきた事を洗いざらい話せ。
+#. そうすりゃあ…さすがに庇う気も失せるはずだ。
+msgctxt "0020 | HAIJI TOUWA"
+msgid ""
+"Tell them what you've done. Everything. The whole\n"
+"truth. Then there's no way they'd side with you."
+msgstr ""
+
+#. あ、洗いざらい…って？
+msgctxt "0021 | MONACA"
+msgid "E-Everything...?"
+msgstr ""
+
+#. お前が<CLT 03>“２代目江ノ島盾子”<CLT>なんてモンを目指した
+#. きっかけから…全部だ。
+msgctxt "0022 | HAIJI TOUWA"
+msgid "The reason why you want a <CLT 03>successor<CLT>. Everything."
+msgstr ""
+
+#. いいか、正直に話せよ。
+#. でないと…もっと痛い目に遭うぞ。
+msgctxt "0023 | HAIJI TOUWA"
+msgid ""
+"Tell them the truth, or I'll make sure\n"
+"you regret it."
+msgstr ""
+
+#. わ、わかったよ…話すよぉ。
+msgctxt "0024 | MONACA"
+msgid "F-Fine... I'll talk."
+msgstr ""

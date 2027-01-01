@@ -1,0 +1,112 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. あー、良かった…弘法も筆の誤りでした。
+msgctxt "0001 | KOTOKO UTSUGI"
+msgid ""
+"Ah, I'm glad... Even the worthy Homer\n"
+"sometimes nods..."
+msgstr ""
+
+#. …って、使い方あってますかね？
+#. 使い慣れない言葉なんで、不安になりました。
+msgctxt "0002 | KOTOKO UTSUGI"
+msgid ""
+"...Did I use that proverb right? I almost never\n"
+"say stuff like that, so I'm not sure."
+msgstr ""
+
+#. でも、使い慣れないからって使わないのは良くないです。
+#. お姉さんももう少しあの触手に慣れれば…
+msgctxt "0003 | KOTOKO UTSUGI"
+msgid ""
+"But just because you're not used to it doesn't\n"
+"mean you should give up. Like those tentacles..."
+msgstr ""
+
+#. ねぇ、どうしてあなたが襲われてたの？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Hey, why were you getting attacked?"
+msgstr ""
+
+#. 誠に残念ながら、私も裏切られてしまったようです。
+msgctxt "0005 | KOTOKO UTSUGI"
+msgid ""
+"It is highly unfortunate, but it\n"
+"appears I too have been betrayed!"
+msgstr ""
+
+#. 残念な割には…屈託のない笑顔ね。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid ""
+"For being so \"unfortunate,\" you sure\n"
+"seem nonchalant about it."
+msgstr ""
+
+#. これも演技ですから。
+msgctxt "0007 | KOTOKO UTSUGI"
+msgid "Well, this is an act, too."
+msgstr ""
+
+#. 今の私が演技をやめたら大変ですよ。
+#. きっと、惨めったらしく取り乱してしまうでしょうね。
+msgctxt "0008 | KOTOKO UTSUGI"
+msgid ""
+"If I stop acting, it would be bad. I would\n"
+"lose my cool like some miserable wretch..."
+msgstr ""
+
+#. いやはや、ここまで完膚なきまで裏切られるなんて、
+#. 本当にハラワタが煮えくり返る思いですよ。
+msgctxt "0009 | KOTOKO UTSUGI"
+msgid ""
+"To put this much effort into betraying me...\n"
+"I'm boiling with anger!"
+msgstr ""
+
+#. それって…あのモナカって子の事だよね？
+msgctxt "0010 | KOMARU NAEGI"
+msgid "You're talking about Monaca, right?"
+msgstr ""
+
+#. えぇ、あいつは自分の口で言っていました。
+#. 最初から<CLT 03>“楽園”<CLT>なんかに興味なかったって。
+msgctxt "0011 | KOTOKO UTSUGI"
+msgid ""
+"Yes, she said it herself. She doesn't care about\n"
+"<CLT 03>Paradise<CLT>, and never has."
+msgstr ""
+
+#. <CLT 03>“ジュンコお姉ちゃん”<CLT>の遺志を継ぐって言葉で、
+#. 私達を騙していたんです。
+msgctxt "0012 | KOTOKO UTSUGI"
+msgid ""
+"She was tricking us with all her talk about\n"
+"succeeding the will of <CLT 03>Big Sis Junko<CLT>."
+msgstr ""
+
+#. <CLT 03>“ジュンコお姉ちゃん”<CLT>が私達に与えてくれた希望すら
+#. あいつは利用したんです…
+msgctxt "0013 | KOTOKO UTSUGI"
+msgid ""
+"She even took advantage of the hope\n"
+"<CLT 03>Big Sis Junko<CLT> gave us..."
+msgstr ""
+
+#. そうやって<CLT 03>“希望の戦士”<CLT>のみんなに戦わせて…
+#. いえ、戦わせただけではありませんね。
+msgctxt "0014 | KOTOKO UTSUGI"
+msgid ""
+"And she made everyone in the <CLT 03>Warriors of Hope<CLT>\n"
+"fight... No, more than that."
+msgstr ""

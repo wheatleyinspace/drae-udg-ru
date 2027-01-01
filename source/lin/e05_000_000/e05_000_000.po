@@ -1,0 +1,344 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ははっ…どうだ、見たか…！
+msgctxt "0001 | HAIJI TOUWA"
+msgid "Haha, did you see that!? Who's the boss now!?"
+msgstr ""
+
+#. このビッグバンモノクマがあれば、
+#. ガキ共のモノクマなんて目じゃねー！
+msgctxt "0002 | HAIJI TOUWA"
+msgid ""
+"As long as I control this Big Bang Monokuma,\n"
+"those little Monokumas are like nothing!"
+msgstr ""
+
+#. ………………
+msgctxt "0003 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. よくやってくれたな！　お前らのお陰だぞ！
+#. お前らはこの街の救世主だ！
+msgctxt "0004 | HAIJI TOUWA"
+msgid ""
+"Good work you two! You guys are\n"
+"the saviors of this town!"
+msgstr ""
+
+#. あ、うん…
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Ah, yeah..."
+msgstr ""
+
+#. ………………
+msgctxt "0006 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. ところでさ、ここを出ていく前に、
+#. ご主人様に最後の報告があるんだけど…
+msgctxt "0007 | SERVANT"
+msgid ""
+"By the way, before I leave... There's something\n"
+"I should tell you."
+msgstr ""
+
+#. あぁん？　どーしたって？
+#. テメーがハードゲイだって気付いちまったのか？
+msgctxt "0008 | KUROKUMA"
+msgid ""
+"Oh, what!? Is this it!? You're finally gonna\n"
+"come out of the closet!?"
+msgstr ""
+
+#. 見張り役のモノクマキッズから連絡があってさ…
+#. 塔和シティーに侵入者が入ったって。
+msgctxt "0009 | SERVANT"
+msgid ""
+"...I've received word from the Monokuma Kids on\n"
+"watch. An intruder has entered Towa City."
+msgstr ""
+
+#. …しかも、単独でね。
+msgctxt "0010 | SERVANT"
+msgid "And they came alone."
+msgstr ""
+
+#. 単独…？　ふーん、未来機関の誰かとか？
+msgctxt "0011 | MONACA"
+msgid ""
+"Alone? I see... Was this someone\n"
+"from Future Foundation?"
+msgstr ""
+
+#. さぁ、どうだろうね。
+#. ただ用心はしておいた方が…
+msgctxt "0012 | SERVANT"
+msgid "I don't know. But I recommend caution--"
+msgstr ""
+
+#. そんな事よりさ、
+#. ほらほら、あれ見てよー！
+msgctxt "0013 | MONACA"
+msgid "Hey, hey! Look at that!"
+msgstr ""
+
+#. うわー、迫力満点だにゃー！
+#. 特撮映画みたいでワクワクするー！
+msgctxt "0014 | MONACA"
+msgid ""
+"Wooow, the impact! Looks just like\n"
+"an action movie, meow!"
+msgstr ""
+
+#. うふふっ、このままだと、
+#. コドモ達は皆殺しになっちゃうかもねー。
+msgctxt "0015 | MONACA"
+msgid ""
+"Ufufu, if this keeps up...all the children\n"
+"might end up getting killed."
+msgstr ""
+
+#. …やけに上機嫌だね？
+#. 計画が破たんしそうな割にはさ。
+msgctxt "0016 | SERVANT"
+msgid ""
+"...You're in quite a good mood, hm? Despite the\n"
+"fact that your plan is about to be ruined."
+msgstr ""
+
+#. …ハタン？　ハタンだって？
+msgctxt "0017 | KUROKUMA"
+msgid "Ruined? You talkin' about ruined!?"
+msgstr ""
+
+#. 幻の大地にいるモヒカンみてーだってのか！？
+#. モナカちゃんの計画は超順調だっつーの！
+msgctxt "0018 | KUROKUMA"
+msgid "Monaca's plan is totally goin' smoothly!"
+msgstr ""
+
+#. だっちゅーの！
+msgctxt "0019 | KUROKUMA"
+msgid "Toootally!"
+msgstr ""
+
+#. …順調？　これで？
+msgctxt "0020 | SERVANT"
+msgid "Smoothly? You call this smoothly?"
+msgstr ""
+
+#. ゴメーン…手伝って貰って悪いんだけど、
+#. これは召使いさんにも内緒のとっぷしーくれっとなの。
+msgctxt "0021 | MONACA"
+msgid ""
+"Sorry... I know you helped me out and everything,\n"
+"but this plan is a secret even to you."
+msgstr ""
+
+#. それって、もしかして…
+#. <CLT 03>“２代目江ノ島盾子”<CLT>っていうのが関係してる？
+msgctxt "0022 | SERVANT"
+msgid ""
+"By any chance...is this plan related to\n"
+"<CLT 03>The Successor<CLT> of Junko Enoshima?"
+msgstr ""
+
+#. ダーメ、お口チャックでーす！
+msgctxt "0023 | MONACA"
+msgid "No! Zip zip your mouth!"
+msgstr ""
+
+#. ま、キミが何を企んでいようと関係ないけどね。
+#. どうせ最後には希望が勝つんだし…
+msgctxt "0024 | SERVANT"
+msgid ""
+"Well, it does not matter what you're planning. In\n"
+"the end, hope shall win the day."
+msgstr ""
+
+#. フン、テメーはそれを証明する為に、
+#. わざわざ世界を絶望に陥れる手伝いまでしたってのか。
+msgctxt "0025 | KUROKUMA"
+msgid ""
+"So to prove your little point about hope or\n"
+"whatevs, you brought on the despair, huh?"
+msgstr ""
+
+#. まったくバカげてやがるぜ！　水をおいしく飲む為に、
+#. わざわざ砂漠で遭難するようなモンだろ！
+msgctxt "0026 | KUROKUMA"
+msgid ""
+"Well, that's just fuckin' stupid! It's like goin'\n"
+"to the desert to drink some tasty water!"
+msgstr ""
+
+#. ねー、矛盾してるよねー？
+msgctxt "0027 | MONACA"
+msgid "It's totally contradictory, riiight?"
+msgstr ""
+
+#. うーん、それは誤解だよ。
+msgctxt "0028 | SERVANT"
+msgid "No, you misunderstand."
+msgstr ""
+
+#. ほら、世の中から絶望の種を一掃するには、
+#. 種が地中に埋まったままでは不可能でしょ？
+msgctxt "0029 | SERVANT"
+msgid ""
+"In order to get rid of all the despair, you\n"
+"first must let it flourish."
+msgstr ""
+
+#. 発芽させて地表に出したところを焼き払えば、
+#. 跡形もなく消えてくれる…
+msgctxt "0030 | SERVANT"
+msgid ""
+"Wait until the despair has grown to its largest\n"
+"size, and then burn it, all the way to the roots."
+msgstr ""
+
+#. ボクが求めているのは、
+#. その後の希望だけが溢れる世界なんだ。
+msgctxt "0031 | SERVANT"
+msgid ""
+"And after that, only hope will remain. That is\n"
+"the world I seek."
+msgstr ""
+
+#. そこには、矛盾なんて一欠片もないよ。
+msgctxt "0032 | SERVANT"
+msgid "There is nothing contradictory in that."
+msgstr ""
+
+#. …ま、矛盾くらいどうって事ないんだけどさ。
+msgctxt "0033 | SERVANT"
+msgid "...Well, not that it even matters."
+msgstr ""
+
+#. ぺっぺっ…テメーはそんな焼き野原が見てーのか？
+msgctxt "0034 | KUROKUMA"
+msgid ""
+"Ptoo! So you're gonna burn the crops\n"
+"and salt the Earth, huh!?"
+msgstr ""
+
+#. うふふっ、召使いさんって本当に愉快だね。
+msgctxt "0035 | MONACA"
+msgid "Ufufu, you really are amusing, Mister Servant."
+msgstr ""
+
+#. 自分が絶望に落ちてる事に気付いてるクセに、
+#. それも希望の為って割り切れるなんてさ…
+msgctxt "0036 | MONACA"
+msgid ""
+"Despite the fact that you know you've fallen into\n"
+"despair, you still fight for hope..."
+msgstr ""
+
+#. それって…ジュンコお姉ちゃんの影響？
+#. それとも昔からそうなの？
+msgctxt "0037 | MONACA"
+msgid ""
+"Could it be from Big Sis Junko's influence?\n"
+"Or were you always like this?"
+msgstr ""
+
+#. ………………
+msgctxt "0038 | SERVANT"
+msgid "..."
+msgstr "..."
+
+#. まぁ、いいじゃねーか、モナカちゃん！
+#. 出番の終わったザコなんか放っておけって！
+msgctxt "0039 | KUROKUMA"
+msgid ""
+"Who cares, Monaca!? Just let this chump\n"
+"exit stage left already!"
+msgstr ""
+
+#. それより…もっと楽しくて気持ちいい事が、
+#. モナカちゃんを待ち受けてんだからよ！
+msgctxt "0040 | KUROKUMA"
+msgid ""
+"There's somethin' way more fun and\n"
+"refreshin' waitin' for ya!"
+msgstr ""
+
+#. うん、そうだねー。ほんっと楽しみだなー。
+msgctxt "0041 | MONACA"
+msgid ""
+"Yep, that's right! I'm reaaally looking\n"
+"forward to it."
+msgstr ""
+
+#. うふふ、<CLT 03>“２代目江ノ島盾子”<CLT>の目から、
+#. 世界はどんな風に見えるのでしょーかねー？
+msgctxt "0042 | MONACA"
+msgid ""
+"Ufufu... Just how will the world look through\n"
+"the eyes of <CLT 03>The Successor<CLT>?"
+msgstr ""
+
+#. モナカちゃん、ノリノリだな！
+#. 震えるハートが燃え尽きてヒートだな！！
+msgctxt "0043 | KUROKUMA"
+msgid ""
+"Monaca, you're so into it! Your heart resonates!\n"
+"Hot enough to burn!"
+msgstr ""
+
+#. ありがとうね、クロクマ…
+#. こんな素敵な計画をモナカに教えてくれて…
+msgctxt "0044 | MONACA"
+msgid ""
+"Thank you, Kurokuma... For giving Monaca\n"
+"such a splendid plan..."
+msgstr ""
+
+#. や、やめろって…
+#. 小さな丘が…俺のどてっ腹に当たって…
+msgctxt "0045 | KUROKUMA"
+msgid ""
+"Uh, yeah, stop it... Your little hills...\n"
+"Up against my body..."
+msgstr ""
+
+#. あ、当ててんのか？
+#. おい、モナカちゃん…わざとか？
+msgctxt "0046 | KUROKUMA"
+msgid ""
+"Ah, are you pushin' those little buds on me!?\n"
+"Aw, you doin' this on purpose, Monaca?"
+msgstr ""
+
+#. モナカちゃーーーーーーーん！！
+msgctxt "0047 | KUROKUMA"
+msgid "Monacaaa!"
+msgstr ""
+
+#. ………………
+msgctxt "0048 | SERVANT"
+msgid "..."
+msgstr "..."
+
+#. 御苦労さま、召使いさん…
+#. もう２度と会う事はないと思うけど。
+msgctxt "0049 | MONACA"
+msgid ""
+"Thank you for the hard work, Mister Servant.\n"
+"I'm sure we will not see each other ever again."
+msgstr ""

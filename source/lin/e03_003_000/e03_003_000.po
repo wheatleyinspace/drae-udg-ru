@@ -1,0 +1,182 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ………………
+msgctxt "0001 | ???"
+msgid "..."
+msgstr "..."
+
+#. ………………
+msgctxt "0002 | ???"
+msgid "..."
+msgstr "..."
+
+#. 腐川…
+msgctxt "0003 | ???"
+msgid "Toko..."
+msgstr ""
+
+#. おい、腐川よ…！
+msgctxt "0004 | ???"
+msgid "Hey, Toko!"
+msgstr ""
+
+#. いいか…よく聞け…
+msgctxt "0005 | BYAKUYA TOGAMI"
+msgid "You better listen well..."
+msgstr ""
+
+#. 黒い衣類は、何回も洗うと色が褪せるが、
+#. その色褪せた衣類を復活させる裏技があるんだ。
+msgctxt "0006 | BYAKUYA TOGAMI"
+msgid ""
+"If you wash black clothes too many times, the\n"
+"color fades. But there's a way to combat this."
+msgstr ""
+
+#. 方法は簡単だ…まずは普段通り洗濯をしろ。
+msgctxt "0007 | BYAKUYA TOGAMI"
+msgid ""
+"It is a simple method. First, do the laundry\n"
+"like you normally would."
+msgstr ""
+
+#. は、はいぃいぃ…
+#. 普段通り…洗濯しますぅ…
+msgctxt "0008 | TOUKO FUKAWA"
+msgid ""
+"Y-Yes...\n"
+"Do the laundry...like usual..."
+msgstr ""
+
+#. それをすすぐ際に、水を溜めてやってみろ。
+#. その溜めた水の中にビールを少量…加えるんだ。
+msgctxt "0009 | BYAKUYA TOGAMI"
+msgid ""
+"But before you rinse it off, add just a little\n"
+"bit of beer to the water."
+msgstr ""
+
+#. 加えますぅ…ビールでもなんでもっ！
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "Oh yes, I will! I'll add beer...anything!"
+msgstr ""
+
+#. それだけで…多少の色褪せた衣類なら、
+#. 見事に復活するぞ。
+msgctxt "0011 | BYAKUYA TOGAMI"
+msgid ""
+"And just like that, faded clothes \n"
+"can be fully restored!"
+msgstr ""
+
+#. あぁ…どんどん洗濯上手にぃ…！
+msgctxt "0012 | TOUKO FUKAWA"
+msgid ""
+"Ahhh... I'm starting to get better \n"
+"at doing laundry!"
+msgstr ""
+
+#. あ、ありがとうございます…
+#. これであたしも…十神家の立派な家畜にぃ…
+msgctxt "0013 | TOUKO FUKAWA"
+msgid ""
+"Th-Thank you very much... Now I can be\n"
+"the perfect livestock for Master..."
+msgstr ""
+
+#. 腐川さん、しっかりしてって！
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Toko, get a hold of yourself!"
+msgstr ""
+
+#. …はっ！
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "...Ah!"
+msgstr ""
+
+#. な、何っ！？　何が起きたのっ！？
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "Wh-What!? What happened!?"
+msgstr ""
+
+#. せっかく非常口を見つけたのに…塞がれちゃったね。
+msgctxt "0017 | KOMARU NAEGI"
+msgid "We found the emergency exit, but it's blocked!"
+msgstr ""
+
+#. あ、あのクソガキ…裏切ったのね…
+#. もう少しで…吹っ飛ぶところだったじゃない…
+msgctxt "0018 | TOUKO FUKAWA"
+msgid ""
+"Th-That brat... She betrayed us. A little\n"
+"more and I would've blown up..."
+msgstr ""
+
+#. 裏切ったって言うか…最初から味方じゃなかったよ。
+msgctxt "0019 | KOMARU NAEGI"
+msgid "I don't think she was our ally from the start..."
+msgstr ""
+
+#. う、うるさいわよぉ！
+#. 大体…あんたのせいじゃないの！
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "Sh-Shut up! This is your fault!"
+msgstr ""
+
+#. なんで、わたしのせいなのっ！？
+msgctxt "0021 | KOMARU NAEGI"
+msgid "Why is it *my* fault!?"
+msgstr ""
+
+#. あんたが…未来機関に連絡を取るとか言い出すから、
+#. こんな事になったんじゃない…
+msgctxt "0022 | TOUKO FUKAWA"
+msgid ""
+"You're the one who said you wanted to contact\n"
+"Future Foundation! And now this happens!"
+msgstr ""
+
+#. お陰でこんな罠に引っ掛かって…
+#. せ、責任取りなさいよぉぉ！
+msgctxt "0023 | TOUKO FUKAWA"
+msgid ""
+"Thanks to you, I got caught in this damn\n"
+"trap... Take some responsibility!"
+msgstr ""
+
+#. 責任って…そんな…！
+msgctxt "0024 | KOMARU NAEGI"
+msgid "Responsibility!?"
+msgstr ""
+
+#. あー、もういいっ！　カスな妹のカスな反論なんて
+#. これっぽっちも聞きたくない！
+msgctxt "0025 | TOUKO FUKAWA"
+msgid ""
+"Argh, who cares!? I don't want to hear\n"
+"your excuses!"
+msgstr ""
+
+#. そ、それより…光よっ！
+#. もっと…光を～～～～～～！！
+msgctxt "0026 | TOUKO FUKAWA"
+msgid ""
+"I just need some light, yeah! Light! More\n"
+"light! More liiight!"
+msgstr ""
+
+#. ………………
+msgctxt "0027 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."

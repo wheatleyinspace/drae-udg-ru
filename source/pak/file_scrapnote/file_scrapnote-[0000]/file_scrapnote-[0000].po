@@ -1,0 +1,58 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. よくない何かが起こっている…
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Something terrible is happening..."
+msgstr ""
+
+#. 何が起きているのか理解するまでに、
+#. 多くの時間はかからなかった。
+#. 目を剥いて倒れている後輩を見ればわかった。
+#. 血を吐いて倒れている上司を見ればわかった。
+#. 腸を出して倒れている同期を見ればわかった。
+#. ただごとではない、と。
+#. だが、理解はできても納得はできていない。
+#. これからも当分はできそうにない。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"It didn't take long before I realized it. I\n"
+"understood it when I saw my coworker on the\n"
+"floor with his eyes ripped out. I understood\n"
+"it when I saw my boss with his intestines in\n"
+"his hands.\n"
+"I realized that this is pure insanity. \n"
+"But even though I know this, I still can't\n"
+"convince myself that this is real."
+msgstr ""
+
+#. だってたった１日で、
+#. こんなにも世界が様変わりしていい訳がないだろう。
+#. ほんのさっきまで笑いあっていた仲間が、
+#. 一瞬で死んでいい訳がないだろう。
+#. 私が信じて生きてきた“世界”とは“常識”とは、
+#. 一体なんだったんだ。
+#. こんな事が…子供が大人を殺して回るなんて事が…
+#. 起こっていいはずがないんだ…
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"It's only been 1 day. There's no way the world\n"
+"could come to this in just 1 day. There's no way\n"
+"your friends, who were laughing with you just\n"
+"a while ago, could be dead just like that.\n"
+"What I thought I knew about the world, what I\n"
+"thought was just common knowledge, it's all\n"
+"insanity to me now. Children running\n"
+"around and killing adults. It can't\n"
+"be happening."
+msgstr ""

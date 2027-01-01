@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. いったん、さっきホテルから出た所まで、
+#. 戻った方がいいかもね…
+msgctxt "0001 | TOUKO FUKAWA"
+msgid ""
+"I-It might be better if we go back to where we\n"
+"came out of that hotel before..."
+msgstr ""
+
+#. え？　どうして？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Huh? Why?"
+msgstr ""
+
+#. さっきはまっすぐ橋の方に来たけど…
+#. 反対方向にも道があったはずよ。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"We went straight for the bridge last time. There\n"
+"should be a path going the opposite way."
+msgstr ""
+
+#. そっか、じゃあそっちに行ってみようか。
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Then let's go over there."
+msgstr ""

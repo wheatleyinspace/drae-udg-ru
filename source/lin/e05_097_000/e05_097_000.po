@@ -1,0 +1,253 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ………………
+msgctxt "0001 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. な、何よ…？　どうしたの？
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Wh-What...? What are you doing?"
+msgstr ""
+
+#. ゴ、ゴメン…
+#. なんか…ちょっと気になって…
+msgctxt "0003 | KOMARU NAEGI"
+msgid "S-Sorry... Something...is concerning me..."
+msgstr ""
+
+#. …気になる？
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "...Concerning you?"
+msgstr ""
+
+#. …気になる？
+msgctxt "0005 | MONACA"
+msgid "...Concerning you?"
+msgstr ""
+
+#. 気になる木には何がなるー？
+msgctxt "0006 | MONACA"
+msgid "...Concerning or disconcerting?"
+msgstr ""
+
+#. もしかして、土壇場でモナカの仲間になりたくなって、
+#. 壊すのをちゅうちゅし…ちゅうちゅう…ちゅちょう…
+msgctxt "0007 | MONACA"
+msgid ""
+"Could it be that maybe you wanna be Monaca's\n"
+"ally at the last minute? So you're hes...hesi--"
+msgstr ""
+
+#. ちゅうちょする必要なんてないわよ！
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "No need to hesitate!"
+msgstr ""
+
+#. さっさとコントローラーを壊して…
+#. モノクマもガキ共の洗脳も終わらせるのよ！
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "Just break the controller! End this already!"
+msgstr ""
+
+#. …そ、そうだよね。
+msgctxt "0010 | KOMARU NAEGI"
+msgid "Y-You're right."
+msgstr ""
+
+#. ダメでーす！　待ってくださーーーい！！
+msgctxt "0011 | ???"
+msgid "Noooes! Please, waiiit!"
+msgstr ""
+
+#. あ、あんた…何しに来たの！？
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "Y-You! Why are *you* here!?"
+msgstr ""
+
+#. そのコントローラーを壊すのは…待ってください。
+msgctxt "0013 | KOTOKO UTSUGI"
+msgid "Don't... Don't break the controller..."
+msgstr ""
+
+#. やったー！　言子ちゃん、助けに来てくれたんだねー！
+msgctxt "0014 | MONACA"
+msgid "Yaaay! Kotoko, you came to saaave me!"
+msgstr ""
+
+#. ふざけんなッ！　誰があんたなんか助けるかッ！
+msgctxt "0015 | KOTOKO UTSUGI"
+msgid "Shut up! Who the hell would want to save *you*?"
+msgstr ""
+
+#. …え？
+msgctxt "0016 | MONACA"
+msgid "...Huh?"
+msgstr ""
+
+#. コドモ達の洗脳が解けるなんて私は聞いてませんよ。
+#. それは困ります。
+msgctxt "0017 | KOTOKO UTSUGI"
+msgid ""
+"I didn't know breaking the controller would also\n"
+"end the brainwashing... That would be bad."
+msgstr ""
+
+#. モノクマだけならまだしも…
+#. せっかくできた友達までいなくなるのは困るんです。
+msgctxt "0018 | KOTOKO UTSUGI"
+msgid ""
+"If it's just the Monokumas, that's fine, but\n"
+"the kids... We'd lose all the friends we made..."
+msgstr ""
+
+#. だってー、そうなったら、
+#. 私は独りぼっちじゃないですかー！
+msgctxt "0019 | KOTOKO UTSUGI"
+msgid "If that happens... I'm gonna be all alone!"
+msgstr ""
+
+#. 何が友達よ…勝手に洗脳して…操ってただけでしょ…！
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "What \"friends\"!? You brainwashed them!"
+msgstr ""
+
+#. それでも１人は嫌なんですー！
+#. お願いでーす！　私から友達を奪わないでくださーい！
+msgctxt "0021 | KOTOKO UTSUGI"
+msgid ""
+"But even then... I don't wanna be alone! Please,\n"
+"pretty please don't take my friends away!"
+msgstr ""
+
+#. 言子ちゃんの言う通りだよ。
+#. お願い、そのコントローラーは壊さないで。
+msgctxt "0022 | MONACA"
+msgid "Kotoko's right. Don't break that controller."
+msgstr ""
+
+#. そうしたら…今度こそオトナ達を殺しまくって、
+#. 楽園計画を成功させるからさ。
+msgctxt "0023 | MONACA"
+msgid ""
+"If you don't, I promise... I'll kill all of the\n"
+"adults and build Paradise."
+msgstr ""
+
+#. よ、余計な事言うなっ！　この裏切り者っ！
+msgctxt "0024 | KOTOKO UTSUGI"
+msgid "Sh-Shut your mouth, traitor!"
+msgstr ""
+
+#. 言子ちゃん…どうしてそんなに酷い事言うのぉ？
+#. モナカ達は仲間同士なのにぃ…
+msgctxt "0025 | MONACA"
+msgid ""
+"Kotoko... Why are you saying such mean things?\n"
+"We're friends..."
+msgstr ""
+
+#. な、仲間じゃない！
+#. あんたなんか…仲間を殺した裏切り者だッ！
+msgctxt "0026 | KOTOKO UTSUGI"
+msgid ""
+"N-No we're not! You're just a traitor\n"
+"who killed her own friends!"
+msgstr ""
+
+#. もう許してよぉ…過去の事は水に流して…
+#. 今を精いっぱい生きようよぉ…
+msgctxt "0027 | MONACA"
+msgid ""
+"Oh please, please forgive me... Let's just\n"
+"forgive and forget... Live in the now."
+msgstr ""
+
+#. また一緒に…オトナ達を殺そうよぉ…
+msgctxt "0028 | MONACA"
+msgid "Let's kill adults together again..."
+msgstr ""
+
+#. うるさいッ！　黙れッ！　死ねッ！
+msgctxt "0029 | KOTOKO UTSUGI"
+msgid "Shut up! Be quiet! Die!"
+msgstr ""
+
+#. ど、どうなってるの…？
+msgctxt "0030 | KOMARU NAEGI"
+msgid "Wh-What's going on?"
+msgstr ""
+
+#. あんな連中の事は放って置いて…
+#. さっさと、そのコントローラーを壊せばいいのよ。
+msgctxt "0031 | TOUKO FUKAWA"
+msgid ""
+"Just let those idiots fight. Hurry up and\n"
+"break the controller."
+msgstr ""
+
+#. ダ、ダメです…やめてください…！
+msgctxt "0032 | KOTOKO UTSUGI"
+msgid "N-No! Stop!"
+msgstr ""
+
+#. お願いです…ほんの少しでいいから…
+#. 私にも…希望を残してくださいよぉ。
+msgctxt "0033 | KOTOKO UTSUGI"
+msgid ""
+"Please... Leave me just some hope...\n"
+"I'll even settle for just a little!"
+msgstr ""
+
+#. な、何が希望よ…！
+#. あんたらなんかに…そんなモンがあると思ってるの？
+msgctxt "0034 | TOUKO FUKAWA"
+msgid ""
+"Wh-What hope!? You really think there's\n"
+"\"hope\" for you guys!?"
+msgstr ""
+
+#. ねぇ…苗木こまるさん。
+#. モナカからも…お願いだよぉ…
+msgctxt "0035 | MONACA"
+msgid ""
+"Miss Komaru Naegi... Please listen to\n"
+"Monaca's request too..."
+msgstr ""
+
+#. お願いですから…正しい選択をしてくださいね。
+msgctxt "0036 | MONACA"
+msgid "Please, make the right choice..."
+msgstr ""
+
+#. これって、正しい選択をしない限り、
+#. 永遠に続く選択肢ですから。
+msgctxt "0037 | MONACA"
+msgid ""
+"If you don't choose right, you're going to replay\n"
+"this moment over and over..."
+msgstr ""
+
+#. だから…ちゃんと<CLT 03>『正しい選択肢』<CLT>を選んで、
+#. しっかりと終わらせてくださいね。
+msgctxt "0038 | MONACA"
+msgid ""
+"So make the <CLT 03>correct choice<CLT> and\n"
+"end this properly."
+msgstr ""
+
+#. 正しい…選択肢…？
+msgctxt "0039 | KOMARU NAEGI"
+msgid "Correct...choice?"
+msgstr ""

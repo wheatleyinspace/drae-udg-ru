@@ -1,0 +1,89 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 頼むから、もうこの街から出ていってくれよっ！
+msgctxt "0001 | NAGISA SHINGETSU"
+msgid "I beg of you. Please, just leave this city!"
+msgstr ""
+
+#. い、いきなり…そんな事言われても…
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Wh-Where did this come from...?"
+msgstr ""
+
+#. あーあ、やっぱりこうなっちゃったか…
+msgctxt "0003 | SERVANT"
+msgid "Awww, I knew this would happen..."
+msgstr ""
+
+#. コドモ達みんなが平和で穏やかに暮らす為に…
+#. 僕はこの街にコドモの楽園を作らなきゃいけないんだ。
+msgctxt "0004 | NAGISA SHINGETSU"
+msgid ""
+"In order for the new society of children to be\n"
+"calm and peaceful, I need to create paradise."
+msgstr ""
+
+#. みんな、僕にそれを期待してる…
+#. それなのに、このままじゃ…！
+msgctxt "0005 | NAGISA SHINGETSU"
+msgid ""
+"Everyone has high expectations of me...\n"
+"I cannot fail."
+msgstr ""
+
+#. ねぇ、頼むよ！　もう僕達の街から出ていってくれ！
+msgctxt "0006 | NAGISA SHINGETSU"
+msgid "So please! Get out of our town!"
+msgstr ""
+
+#. で、でも…
+msgctxt "0007 | KOMARU NAEGI"
+msgid "B-But..."
+msgstr ""
+
+#. お、おまる、騙されちゃダメよ！
+#. そ、そんな提案…受ける必要ないわっ！
+msgctxt "0008 | TOUKO FUKAWA"
+msgid ""
+"O-Omaru, don't be tricked! You don't have to\n"
+"actually accept that offer..."
+msgstr ""
+
+#. いいや、これは提案じゃなくて…お願いだ。
+msgctxt "0009 | NAGISA SHINGETSU"
+msgid "No, this is not an offer. It's an honest request."
+msgstr ""
+
+#. …お願いします。この街から出ていってください。
+msgctxt "0010 | NAGISA SHINGETSU"
+msgid "...Please. I'm begging you, please leave..."
+msgstr ""
+
+#. ちょ、ちょっとぉ…！
+msgctxt "0011 | KOMARU NAEGI"
+msgid "H-Hey!"
+msgstr ""
+
+#. ガ、ガキの土下座なんか信じる価値ないわよ…
+#. 騙そうとしてるに…き、決まってるもの。
+msgctxt "0012 | TOUKO FUKAWA"
+msgid ""
+"I-I wouldn't trust a kid, even if he's kneeling\n"
+"on the ground! He's obviously tricking us!"
+msgstr ""
+
+#. 騙すつもりなんてない…僕は本気だ。
+msgctxt "0013 | NAGISA SHINGETSU"
+msgid "I do not intend to trick you...I'm serious!"
+msgstr ""

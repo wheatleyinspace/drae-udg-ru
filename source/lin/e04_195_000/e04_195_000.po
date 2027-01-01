@@ -1,0 +1,181 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. こ、これって…モノクマだよね？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Th-This is...a Monokuma?"
+msgstr ""
+
+#. あぁ、こいつがオレ達の<CLT 03>“奥の手”<CLT>だ。
+#. オレ達オトナの…<CLT 03>“最後の希望”<CLT>だ。
+msgctxt "0002 | HAIJI TOUWA"
+msgid ""
+"Yeah... Our <CLT 03>trump card<CLT>, the <CLT 03>last hope<CLT> for\n"
+"us adults..."
+msgstr ""
+
+#. 最後の希望って…このモノクマが？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "This Monokuma is the last hope...?"
+msgstr ""
+
+#. こいつは、ただのモノクマじゃねーぞ。
+msgctxt "0004 | HAIJI TOUWA"
+msgid "It's not just an oversized Monokuma."
+msgstr ""
+
+#. 塔和グループがもしもの時の為に作り上げた、
+#. 塔和シティー防衛の秘密兵器だ。
+msgctxt "0005 | HAIJI TOUWA"
+msgid ""
+"It's a secret weapon that was built by Towa Group\n"
+"in case we ever needed to defend the city."
+msgstr ""
+
+#. この<CLT 03>“ビッグバンモノクマ”<CLT>を使えば、
+#. あのガキ共とも対等以上に渡り合えるはずだ。
+msgctxt "0006 | HAIJI TOUWA"
+msgid ""
+"If we use <CLT 03>Big Bang Monokuma<CLT> now... We can put\n"
+"up a fight and take back the city."
+msgstr ""
+
+#. や、やっぱり…おかしいわよっ！
+#. なんで…こんな物を塔和グループが作り上げてんのよ！
+msgctxt "0007 | TOUKO FUKAWA"
+msgid ""
+"I-It's just as I thought... This is wrong!\n"
+"Why did Towa Group make such a thing!?"
+msgstr ""
+
+#. それに…この工場も！
+#. ここで作られてたのって…モノクマでしょう！？
+msgctxt "0008 | TOUKO FUKAWA"
+msgid ""
+"And not only that, this whole factory! You\n"
+"were building Monokumas here!?"
+msgstr ""
+
+#. 一体どういう事？
+#. どうして…塔和の工場でモノクマが作られてんのよ？
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"What's the meaning of this? Why are they\n"
+"being built in Towa's factory?"
+msgstr ""
+
+#. ………………
+msgctxt "0010 | HAIJI TOUWA"
+msgid "..."
+msgstr "..."
+
+#. まさか…あんたがすべての黒幕って
+#. オチじゃないでしょうね？
+msgctxt "0011 | TOUKO FUKAWA"
+msgid ""
+"Oh, don't tell me... You better not turn out to\n"
+"be the mastermind or some bullshit like that."
+msgstr ""
+
+#. 勘弁しろよ…なんでテメーが作ったモノクマに、
+#. テメーの腕を壊されなきゃなんねーんだ。
+msgctxt "0012 | HAIJI TOUWA"
+msgid ""
+"Hey c'mon, if I were behind it all, why would I\n"
+"make Monokuma break my arm?"
+msgstr ""
+
+#. だったら、ちゃんと説明してください。
+msgctxt "0013 | KOMARU NAEGI"
+msgid "Then you better start talking."
+msgstr ""
+
+#. 本来、ここで作られているモノクマは、
+#. <CLT 03>『お手伝いロボット』<CLT>として世に出るはずだったんだ。
+msgctxt "0014 | HAIJI TOUWA"
+msgid ""
+"The Monokumas that are built here were supposed to\n"
+"be introduced to the world as <CLT 03>Maid Robots<CLT>."
+msgstr ""
+
+#. 日常生活や危険な労働の補佐を目的として開発されて、
+#. 人を襲ったりするはずねーんだ。
+msgctxt "0015 | HAIJI TOUWA"
+msgid ""
+"They were developed to assist daily life and\n"
+"also to help with dangerous labor tasks."
+msgstr ""
+
+#. それを…あのガキ共が乗っ取りやがったんだよ。
+msgctxt "0016 | HAIJI TOUWA"
+msgid "But...those kids ended up taking over..."
+msgstr ""
+
+#. な、何が<CLT 03>『お手伝いロボット』<CLT>よ…！
+#. このデカブツのどこが…お手伝いだって言うのよ！
+msgctxt "0017 | TOUKO FUKAWA"
+msgid ""
+"In wh-what way would this giant thing\n"
+"be a maid, exactly!?"
+msgstr ""
+
+#. こいつは特別製だ…言ったろ？
+#. もしもの時、街を防衛する為に作られたモンだって。
+msgctxt "0018 | HAIJI TOUWA"
+msgid ""
+"This one's special. Didn't I tell you? This\n"
+"was built to protect the town from danger."
+msgstr ""
+
+#. じゃあ…どうしてモノクマなんかのデザインにしたの？
+#. <CLT 03>『お手伝いロボット』<CLT>ならそんな必要ないじゃない。
+msgctxt "0019 | TOUKO FUKAWA"
+msgid ""
+"Then why make it look like a Monokuma? If these\n"
+"things were supposed to be <CLT 03>maid robots<CLT>..."
+msgstr ""
+
+#. デザインの件は…オレが知らねー内に決まってた。
+#. 開発責任者が勝手に決めた事だ。
+msgctxt "0020 | HAIJI TOUWA"
+msgid ""
+"Don't blame me, I didn't pick the design. The one\n"
+"who developed them chose that on their own."
+msgstr ""
+
+#. <CLT 03>『知らなかった』<CLT>なんて…
+#. エライ連中が言い逃れる常とう句ね。
+msgctxt "0021 | TOUKO FUKAWA"
+msgid ""
+"<CLT 03>\"Don't blame me\"<CLT> is a classic excuse for\n"
+"dodging responsibility... Typical."
+msgstr ""
+
+#. 本当なんだから仕方ねーだろ…
+#. 当時は…モノクマの事すらオレは知らなかったんだ。
+msgctxt "0022 | HAIJI TOUWA"
+msgid ""
+"It is what it is. At the time these were being\n"
+"made, I wasn't even aware of it."
+msgstr ""
+
+#. あ、ちょっと待ってください…
+#. その<CLT 03>“開発責任者”<CLT>って…
+msgctxt "0023 | KOMARU NAEGI"
+msgid "Ah, wait... About the <CLT 03>one who developed them<CLT>..."
+msgstr ""
+
+#. こ、今度は…何よッ！？
+msgctxt "0024 | TOUKO FUKAWA"
+msgid "Wh-What is it now!?"
+msgstr ""

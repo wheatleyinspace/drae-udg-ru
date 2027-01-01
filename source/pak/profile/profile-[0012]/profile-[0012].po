@@ -1,0 +1,67 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ？？？
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "???"
+msgstr ""
+
+#. ？？？
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "???"
+msgstr ""
+
+#. １００ｃｍ
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "3'3\""
+msgstr ""
+
+#. ？？？
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "???"
+msgstr ""
+
+#. ？？？
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "???"
+msgstr ""
+
+#. 世界平和
+#. お花畑
+msgctxt "0006 | EMPTY SPEAKER"
+msgid ""
+"World Peace\n"
+"Flower meadows"
+msgstr ""
+
+#. ケンカ
+#. 悪口
+msgctxt "0007 | EMPTY SPEAKER"
+msgid ""
+"Fighting\n"
+"Verbal Abuse"
+msgstr ""
+
+#. レジスタンスのメンバーから好かれる大
+#. 人達のアイドル。地上に出ては傷付いた
+#. 大人を助け、秘密基地に匿っている。
+#. 子供と大人はわかり合えるはずだと、信
+#. じて疑わない平和主義者。
+msgctxt "0008 | EMPTY SPEAKER"
+msgid ""
+"Idol of the adults and loved by the\n"
+"Resistance members. Whenever he goes\n"
+"outside, he rescues injured adults\n"
+"and brings them to the secret base.\n"
+"A pacifist who believes in peace."
+msgstr ""

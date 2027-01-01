@@ -1,0 +1,189 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. な、何こいつ…？　何してんの…？
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "Wh-What's with this kid?"
+msgstr ""
+
+#. お店…みたいだね。
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Looks like...a shop."
+msgstr ""
+
+#. …いらっしゃーい
+msgctxt "0003 | KID SHOP MANAGER"
+msgid "...Welcome."
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "<CLT 06>It's time for a tutorial.<CLT>"
+msgstr ""
+
+#. <CLT 06>ここではモノクマメダルを使って、<CLT>
+#. <CLT 06>デコダマの購入、ハサミの強化を行う事ができます。<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Here, you use Monocoins to purchase Bling<CLT>\n"
+"<CLT 06>Bullets and boosts for your scissors.<CLT>"
+msgstr ""
+
+#. <CLT 06>まずは、デコダマの購入から、
+#. <CLT 06>ご説明させていただきます。<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>First off, let me explain purchasing<CLT>\n"
+"<CLT 06>Bling Bullets.<CLT>"
+msgstr ""
+
+#. <CLT 06>ここでは、デコダマを購入する事ができます。<CLT>
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "<CLT 06>Here, you can purchase Bling Bullets.<CLT>"
+msgstr ""
+
+#. <CLT 06>デコダマとは、コトダマに装着する事で<CLT>
+#. <CLT 06>性能強化が行える追加プログラムです。<CLT>
+msgctxt "0008 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Think of Bling Bullets as special add-on<CLT>\n"
+"<CLT 06>effects that attach to Truth Bullets.<CLT>"
+msgstr ""
+
+#. <CLT 06>何を買えば良いか迷ってしまう、そんなあなた様には<CLT>
+#. <CLT 06>冠マークのついた商品がオススメとなっております。<CLT>
+msgctxt "0009 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you're overwhelmed by all the choices,<CLT>\n"
+"<CLT 06>the items with crown marks are a good buy.<CLT>"
+msgstr ""
+
+#. <CLT 06>新しいデコダマは随時入荷されますので、<CLT>
+#. <CLT 06>定期的にショップを覗いて下さいませ。<CLT>
+msgctxt "0010 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>New Bling Bullets arrive occasionally, so<CLT>\n"
+"<CLT 06>be sure to check in periodically.<CLT>"
+msgstr ""
+
+#. <CLT 06>デコダマは<CLT><CLT 03>ＯＰＴＩＯＮＳボタン<CLT><CLT 06>のメニューの中にある<CLT>
+#. <CLT 06>コトダマ画面で脱着できます。<CLT>
+msgctxt "0011 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Bling Bullets can be attached in the Truth<CLT>\n"
+"<CLT 06>Bullets screen in the menu with the<CLT> <CLT 03>OPTIONS button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>デコダマは<CLT><CLT 03>ＳＴＡＲＴボタン<CLT><CLT 06>のメニューの中にある<CLT>
+#. <CLT 06>コトダマ画面で脱着できます。<CLT>
+msgctxt "0012 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Bling Bullets can be attached in the Truth<CLT>\n"
+"<CLT 06>Bullets screen in the menu with the<CLT> <CLT 03>START button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>デコダマは<CLT><CLT 03>Ｅｓｃキー<CLT><CLT 06>のメニューの中にある<CLT>
+#. <CLT 06>コトダマ画面で脱着できます。<CLT>
+msgctxt "0013 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Bling Bullets can be attached in the Truth<CLT>\n"
+"<CLT 06>Bullets screen in the menu with the<CLT> <CLT 03>Esc Key<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>デコダマを脱着したいコトダマを選択した上で、<CLT>
+#. <CLT 06>対象のデコダマをお選び下さい。<CLT>
+msgctxt "0014 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>After selecting a Truth Bullet, choose<CLT>\n"
+"<CLT 06>the Bling Bullet you want to attach.<CLT>"
+msgstr ""
+
+#. <CLT 06>１つのコトダマにつき、<CLT>
+#. <CLT 06>２つまでのデコダマを装着することができます。<CLT>
+msgctxt "0015 | EMPTY SPEAKER"
+msgid "<CLT 06>Each Truth Bullet can take 2 Bling Bullets.<CLT>"
+msgstr ""
+
+#. <CLT 06>組み合わせによっては、特別な効果を発揮する物も<CLT>
+#. <CLT 06>あるとかないとか…<CLT>
+msgctxt "0016 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>I've heard that, depending on the combination,<CLT>\n"
+"<CLT 06>you can activate a super special effect!<CLT>"
+msgstr ""
+
+#. <CLT 06>色んな組み合わせを試して、<CLT>
+#. <CLT 06>あなた様だけのコトダマをお作り下さいませ。<CLT>
+msgctxt "0017 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Try out various combinations to make the<CLT>\n"
+"<CLT 06>ultimate blinged-up Truth Bullet.<CLT>"
+msgstr ""
+
+#. <CLT 06>さて、次はハサミ強化について、<CLT>
+#. <CLT 06>ご説明させていただきます。<CLT>
+msgctxt "0018 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Now that that's out of the way, let's talk<CLT>\n"
+"<CLT 06>about boosting the scissors next.<CLT>"
+msgstr ""
+
+#. <CLT 06>ここではジェノサイダー翔が使用する、<CLT>
+#. <CLT 06>ハサミの強化を行う事ができます。<CLT>
+msgctxt "0019 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Here, you can increase the effectiveness of<CLT>\n"
+"<CLT 06>the scissors Genocide Jack uses.<CLT>"
+msgstr ""
+
+#. <CLT 06>一口にハサミ強化と申しましても、<CLT>
+#. <CLT 06>様々な切り口の項目をご用意しております。<CLT>
+msgctxt "0020 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Lucky for you, we've prepared a few different<CLT>\n"
+"<CLT 06>kinds of boosts for the scissors.<CLT>"
+msgstr ""
+
+#. <CLT 06>風の吹くまま、気の向くまま、<CLT>
+#. <CLT 06>ごゆるりとご検討下さい。<CLT>
+msgctxt "0021 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>However the wind may blow, you need not worry.<CLT>\n"
+"<CLT 06>Take as much time as you need to decide.<CLT>"
+msgstr ""
+
+#. <CLT 06>ハサミ強化はデコダマと異なり、<CLT>
+#. <CLT 06>装着の必要はありません。<CLT>
+msgctxt "0022 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Unlike Bling Bullets, scissor boosts<CLT>\n"
+"<CLT 06>do not need to be attached.<CLT>"
+msgstr ""
+
+#. <CLT 06>ここで強化した結果が、自動的に反映されます。<CLT>
+#. <CLT 06>ゆとり世代にも優しいシステムなのでございます。<CLT>
+msgctxt "0023 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>When you buy a boost, it's automatically<CLT>\n"
+"<CLT 06>applied. Perfect for the laid back generation.<CLT>"
+msgstr ""
+
+#. <CLT 06>これで、チュートリアルは以上となります。<CLT>
+msgctxt "0024 | EMPTY SPEAKER"
+msgid "<CLT 06>And that concludes this tutorial.<CLT>"
+msgstr ""
+
+#. <CLT 06>ご自由にショッピングをお楽しみ下さいませ。<CLT>
+msgctxt "0025 | EMPTY SPEAKER"
+msgid "<CLT 06>Enjoy the shop!<CLT>"
+msgstr ""

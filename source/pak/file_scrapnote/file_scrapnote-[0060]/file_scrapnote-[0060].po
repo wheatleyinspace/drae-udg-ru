@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 決して死ぬ訳にはいかない
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "I Must Not Die"
+msgstr ""
+
+#. 一体何が起こっているんだろう。
+#. 判断するには情報が少なすぎる。
+#. とにかく、僕は生きてこの街を出なくちゃいけない。
+#. 息子と妻の安否を確認できないままじゃ、
+#. 何度死んでも死にきれない。
+#. だって夫や親として、
+#. 十分な役割を果たせた気がしない。
+#. こんなに早く死んだんじゃ、
+#. 息子にも妻にも恩返しができない。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"What in the world is going on?\n"
+"There's not enough information out there to say\n"
+"for sure. But I know one thing: I have to\n"
+"make it out of this town. Until I know for sure\n"
+"that my wife and child are safe, I can't die.\n"
+"As a husband, as a father...I haven't done\n"
+"my job yet. If I die here, I can't give my\n"
+"wife and my beautiful child the life they deserve."
+msgstr ""

@@ -1,0 +1,1517 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ――２章――
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Chapter 2"
+msgstr ""
+
+#. 【葉隠康比呂】
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "【Yasuhiro Hagakure】"
+msgstr ""
+
+#. 地獄のようなオレンジ色に染まった窓。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "The windows are dyed with a hellish orange."
+msgstr ""
+
+#. オレンジ色の向こうで変容する鉄骨の形。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "I can see the steel building slowly change shape."
+msgstr ""
+
+#. 真空管が弾け跳ぶような短い破裂音。
+msgctxt "0005 | EMPTY SPEAKER"
+msgid ""
+"The short sound of an explosion like a\n"
+"vacuum tube bursting breaks out."
+msgstr ""
+
+#. 俺達を乗せたヘリが停泊していたビルは、轟々と燃え
+#. て――
+msgctxt "0006 | EMPTY SPEAKER"
+msgid ""
+"The building where the helicopter landed was\n"
+"roaring and burning..."
+msgstr ""
+
+#. いや、燃やされていた。
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "Burning and burning."
+msgstr ""
+
+#. ＣＧみたいに終わっていくビルの周囲には、手を繋いだ
+#. ガキとモノクマの姿。
+msgctxt "0008 | EMPTY SPEAKER"
+msgid ""
+"The scene doesn't even look real. Children\n"
+"and Monokumas are holding hands."
+msgstr ""
+
+#. さながらキャンプファイヤーのように、歌声を上げなが
+#. ら踊っている。
+msgctxt "0009 | EMPTY SPEAKER"
+msgid "Dancing and singing around it like a campfire."
+msgstr ""
+
+#. ビルに火をつけたのは、あいつらで間違いねぇはずだ。
+msgctxt "0010 | EMPTY SPEAKER"
+msgid ""
+"No two ways about it. They must have set\n"
+"fire to the whole building."
+msgstr ""
+
+#. そこまで２０メートルほどの距離がある路地の影から、
+#. 花音っちと共にその地獄絵図を確認した。
+msgctxt "0011 | EMPTY SPEAKER"
+msgid ""
+"Kanon and I watch from the shadows, about\n"
+"65 feet away."
+msgstr ""
+
+#. 「…冗談だろ」
+msgctxt "0012 | EMPTY SPEAKER"
+msgid "\"You've got to be kidding me...\""
+msgstr ""
+
+#. 「…だったらいいんだけどねぇ」
+msgctxt "0013 | EMPTY SPEAKER"
+msgid "\"I sure hope this is just a joke.\""
+msgstr ""
+
+#. どうやら俺の夢や妄想ではないようだった。
+msgctxt "0014 | EMPTY SPEAKER"
+msgid "But it wasn't a dream or illusion."
+msgstr ""
+
+#. 火の手は最上階にまで上がっている。
+msgctxt "0015 | EMPTY SPEAKER"
+msgid "The flames reach all the way to the top floor."
+msgstr ""
+
+#. 同僚は無事だろうか…
+msgctxt "0016 | EMPTY SPEAKER"
+msgid "Are my comrades safe...?"
+msgstr ""
+
+#. 「…そうだべ！」
+msgctxt "0017 | EMPTY SPEAKER"
+msgid "\"Oh, that's right!\""
+msgstr ""
+
+#. 安否を確認しようと、スーツのポケットから携帯電話を
+#. 取り出す。
+msgctxt "0018 | EMPTY SPEAKER"
+msgid ""
+"I remember my cell phone inside my suit pocket.\n"
+"I have to call them to make sure they're okay."
+msgstr ""
+
+#. しかし圏外。
+msgctxt "0019 | EMPTY SPEAKER"
+msgid "But there's no reception."
+msgstr ""
+
+#. ならばと未来機関が常用している小型の通信機を取り出
+#. すも、どういう訳か電波を拾えねぇ。
+msgctxt "0020 | EMPTY SPEAKER"
+msgid ""
+"So I take out the compact communicator Future\n"
+"Foundation uses, but that's no good either."
+msgstr ""
+
+#. 「多分、妨害電波でも流されてるんじゃん？」
+msgctxt "0021 | EMPTY SPEAKER"
+msgid "\"Something's blocking the radio waves...?\""
+msgstr ""
+
+#. 「そんな…」
+msgctxt "0022 | EMPTY SPEAKER"
+msgid "\"Are you sure?\""
+msgstr ""
+
+#. 「わかんないけど、普通に考えたらそうでしょ」
+msgctxt "0023 | EMPTY SPEAKER"
+msgid ""
+"\"Not completely, but there's no other\n"
+"explanation.\""
+msgstr ""
+
+#. 他人事にしたって極端なくらいに、花音っちの声はけろ
+#. りとしていた。
+msgctxt "0024 | EMPTY SPEAKER"
+msgid ""
+"Kanon doesn't seem worried about this at all. I\n"
+"know they weren't her friends, but still..."
+msgstr ""
+
+#. しかし、その軽快さに同調することはできねぇ。
+msgctxt "0025 | EMPTY SPEAKER"
+msgid "I can't share her lighthearted optimism."
+msgstr ""
+
+#. その場にガクンと膝をついちまう。
+msgctxt "0026 | EMPTY SPEAKER"
+msgid "I collapse on my knees."
+msgstr ""
+
+#. 「どうしろってんだよ…」
+msgctxt "0027 | EMPTY SPEAKER"
+msgid "\"What am I supposed to do...?\""
+msgstr ""
+
+#. ヘリも使えずに、同僚に連絡も取れねぇなんて…
+msgctxt "0028 | EMPTY SPEAKER"
+msgid "Can't use the helicopter, can't call anyone..."
+msgstr ""
+
+#. そんなの、モノクマに殺されるのを、ただただ待ち続け
+#. るみたいなもんだ…
+msgctxt "0029 | EMPTY SPEAKER"
+msgid ""
+"At this point I'm just a sitting duck, waiting\n"
+"for Monokumas to come and kill me..."
+msgstr ""
+
+#. 「とりあえずはさ、そこそこ日も暮れて来たし、今日は
+#. 安全な場所で夜を越すべきじゃん？」
+msgctxt "0030 | EMPTY SPEAKER"
+msgid ""
+"\"The sun's going down. Why don't we find a safe\n"
+"place to spend the night for now?\""
+msgstr ""
+
+#. 「安全な場所なんてある訳ねぇべ…」
+msgctxt "0031 | EMPTY SPEAKER"
+msgid "\"Does a place like that even exist?\""
+msgstr ""
+
+#. 俺が背中を丸めると、花音っちは腰から下げていたハッ
+#. キング銃を構えてみせた。
+msgctxt "0032 | EMPTY SPEAKER"
+msgid ""
+"I stood up, and Kanon readied the Hacking Gun\n"
+"hanging from her waist."
+msgstr ""
+
+#. 「これで私が安全にしてあげるって言ってんのー」
+msgctxt "0033 | EMPTY SPEAKER"
+msgid "\"I'll make it safe. With this.\""
+msgstr ""
+
+#. 「…………」
+msgctxt "0034 | EMPTY SPEAKER"
+msgid "\"...\""
+msgstr "\"...\""
+
+#. 確かに…花音っちになら難しくねぇだろう。
+msgctxt "0035 | EMPTY SPEAKER"
+msgid ""
+"Well, she has a point. Probably best not to\n"
+"be difficult with her now."
+msgstr ""
+
+#. ここに来るまでに４体のモノクマに襲われたが、それら
+#. はすべて、花音っちがハッキング銃でバラしてくれた。
+msgctxt "0036 | EMPTY SPEAKER"
+msgid ""
+"The 4 Monokumas we met on the way here are just\n"
+"smoking bits of metal now, thanks to her."
+msgstr ""
+
+#. どうやら花音っちには、狙撃の才能があるようだった。
+msgctxt "0037 | EMPTY SPEAKER"
+msgid "It seems her special talent is sniping."
+msgstr ""
+
+#. 「ほら、大きなネーフーに乗ったつもりでさ。とっとと
+#. 寝床を探そーよ」
+msgctxt "0038 | EMPTY SPEAKER"
+msgid ""
+"\"Relax. Just leave it to me. Let's look for\n"
+"a place to get some sleep.\""
+msgstr ""
+
+#. 「お前は良い奴だべ…花音っちに会えてよかったべ…」
+msgctxt "0039 | EMPTY SPEAKER"
+msgid "\"You're a good person... I'm glad I met you.\""
+msgstr ""
+
+#. ぶわぁと涙が湧いてくる。
+msgctxt "0040 | EMPTY SPEAKER"
+msgid "Tears fill my eyes."
+msgstr ""
+
+#. 「ちょっと！　おっさんが泣かないでよ！」
+msgctxt "0041 | EMPTY SPEAKER"
+msgid "\"Hey, don't cry! Come on, you're a grown man!\""
+msgstr ""
+
+#. 「ちょべりばがダサいとか言って悪かったべぇええ！」
+msgctxt "0042 | EMPTY SPEAKER"
+msgid "\"I'm so sorry I said saying 'wack' was laaame!\""
+msgstr ""
+
+#. 「だからなんとも思ってないって！」
+msgctxt "0043 | EMPTY SPEAKER"
+msgid "\"I already told you, that was no big deal!\""
+msgstr ""
+
+#. ひとまず今日の寝床を探すために、花音っちと共に大通
+#. りへと出る。
+msgctxt "0044 | EMPTY SPEAKER"
+msgid ""
+"Looking for a place to bunk for the night, we\n"
+"head to the main street."
+msgstr ""
+
+#. 映画館やスポーツ施設をかねた、巨大なショッピングモ
+#. ールが見える。
+msgctxt "0045 | EMPTY SPEAKER"
+msgid ""
+"I see a huge shopping mall with a movie\n"
+"theater and a sports training facility."
+msgstr ""
+
+#. あそこを今日の寝床にすることに決まる。
+msgctxt "0046 | EMPTY SPEAKER"
+msgid "We decide to head in that direction."
+msgstr ""
+
+#. 電気系統がイカれちまってんのか、店内は半停電状態だ。
+msgctxt "0047 | EMPTY SPEAKER"
+msgid ""
+"The inside is dimly-lit, probably because the\n"
+"electrical system is screwed up."
+msgstr ""
+
+#. 薄暗いフロアを、パチパチと明滅する電灯が照らしてい
+#. る。
+msgctxt "0048 | EMPTY SPEAKER"
+msgid ""
+"The flickering lights flash on and off in\n"
+"the darkness."
+msgstr ""
+
+#. カラフルな雑貨や文具が、闇の中に浮かんでは消えてを
+#. 繰り返す。
+msgctxt "0049 | EMPTY SPEAKER"
+msgid ""
+"The colorful signs and goods that line the\n"
+"shelves appear and reappear as the light flashes."
+msgstr ""
+
+#. 「…き、気をつけて進むべ」
+msgctxt "0050 | EMPTY SPEAKER"
+msgid "\"W-We gotta be careful moving through here.\""
+msgstr ""
+
+#. 「じょーぶだーい、任しといて」
+msgctxt "0051 | EMPTY SPEAKER"
+msgid "\"Ain't no thang, leave it to me.\""
+msgstr ""
+
+#. そんな頼もしい言葉にウソはなく、花音っちは店内のす
+#. べてのモノクマを、華麗な手際でバラしてみせた。
+msgctxt "0052 | EMPTY SPEAKER"
+msgid ""
+"And she wasn't kidding. With her remarkable skill,\n"
+"she handled all the Monokumas inside easily."
+msgstr ""
+
+#. 『踊るように』なんて表現がしっくりきた。
+msgctxt "0053 | EMPTY SPEAKER"
+msgid "How does the phrase go? \"Like she was dancing\"?"
+msgstr ""
+
+#. 「…お前は一体何者なんだ？」
+msgctxt "0054 | EMPTY SPEAKER"
+msgid "\"Just what in the world are you...?\""
+msgstr ""
+
+#. 「何者って、言ったでしょ？　しがない野球部ジャーマ
+#. ネだって」
+msgctxt "0055 | EMPTY SPEAKER"
+msgid ""
+"\"Huh? Didn't I tell you? Manager of a\n"
+"baseball team.\""
+msgstr ""
+
+#. 「しがない野球部のジャーマネが、あんな身体能力を持
+#. っているのはおかしいだろって」
+msgctxt "0056 | EMPTY SPEAKER"
+msgid ""
+"\"No way a regular baseball team manager is\n"
+"as skilled as you.\""
+msgstr ""
+
+#. 「うーん、じゃあ、こう言い換えればいい？
+msgctxt "0057 | EMPTY SPEAKER"
+msgid "\"Hm, then maybe I should have said..."
+msgstr ""
+
+#. しがない野球部のジャーマネ、兼、ストーカー」
+msgctxt "0058 | EMPTY SPEAKER"
+msgid "A humble baseball team manager...and stalker.\""
+msgstr ""
+
+#. 「…は？」
+msgctxt "0059 | EMPTY SPEAKER"
+msgid "\"...Huh?\""
+msgstr ""
+
+#. 「まあまあ、別にどうでもいいじゃん。そんなことより
+#. お腹空かない？」
+msgctxt "0060 | EMPTY SPEAKER"
+msgid "\"Oh come on, who cares? You hungry?\""
+msgstr ""
+
+#. 確かに、朝飯のサンドイッチ以降、何も食べてねぇ。
+msgctxt "0061 | EMPTY SPEAKER"
+msgid ""
+"Now that she mentions it, I am hungry. I haven't\n"
+"eaten anything since breakfast."
+msgstr ""
+
+#. Ｂ１の食品売り場で適当な食料を確保して、４階の家
+#. 具・寝具売り場に移動する。
+msgctxt "0062 | EMPTY SPEAKER"
+msgid ""
+"We grab any food we can scavenge, then head to\n"
+"where they keep the furniture and beds."
+msgstr ""
+
+#. 並んだベッドにそれぞれ腰掛けて食事をとりながら、
+#. 今までのことと、これからのことを整理する。
+msgctxt "0063 | EMPTY SPEAKER"
+msgid ""
+"We grab a seat on some beds and talk about\n"
+"all the craziness we've experienced up until now."
+msgstr ""
+
+#. 「塔和シティがこんなになっちまってるのは、ガキのテ
+#. ロのせいだって言ったよな？」
+msgctxt "0064 | EMPTY SPEAKER"
+msgid ""
+"\"You said that Towa City ended up like this\n"
+"because of something the kids did, right?\""
+msgstr ""
+
+#. 「うん、言ったけど」
+msgctxt "0065 | EMPTY SPEAKER"
+msgid "\"Yeah, something like that.\""
+msgstr ""
+
+#. 「なんでガキ共は、こんな物騒な真似をすんだ？　それ
+#. に、なんでモノクマなんかを操れんだよ」
+msgctxt "0066 | EMPTY SPEAKER"
+msgid ""
+"\"Why are the kids acting like this? And how\n"
+"are they controlling Monokumas?\""
+msgstr ""
+
+#. 「わかんない、幹部っぽい子達は『ボクらの楽園を作る
+#. ため』だとか言ってたけど、全然さっぱり。
+msgctxt "0067 | EMPTY SPEAKER"
+msgid ""
+"\"Dunno. The leader said something about a\n"
+"paradise or whatever, but I don't really know."
+msgstr ""
+
+#. 街をウヨウヨしている子に聞こうにも、あの子達は仲間
+#. としか喋らないみたいだし…
+msgctxt "0068 | EMPTY SPEAKER"
+msgid ""
+"I've tried asking some of the kids, but it\n"
+"seems like they only talk to each other."
+msgstr ""
+
+#. あとモノクマに関してもさっぱりサパサパ。まあ、穏や
+#. かじゃないのだけは確かだねー」
+msgctxt "0069 | EMPTY SPEAKER"
+msgid ""
+"And about the Monokumas? You got me. All I\n"
+"know for sure is, they ain't nice.\""
+msgstr ""
+
+#. 穏やかじゃない。
+msgctxt "0070 | EMPTY SPEAKER"
+msgid "They aren't nice."
+msgstr ""
+
+#. それしかわからない。
+msgctxt "0071 | EMPTY SPEAKER"
+msgid "That's the only thing she knows."
+msgstr ""
+
+#. そんなの、何もわからないのと変わらねぇ…
+msgctxt "0072 | EMPTY SPEAKER"
+msgid "...Pretty much the same as not knowing anything."
+msgstr ""
+
+#. 「だあああっ！　もう意味わかんねええぇぇ！」
+msgctxt "0073 | EMPTY SPEAKER"
+msgid "\"Argh, dammit, I don't understand this at all!\""
+msgstr ""
+
+#. ついつい大きな声を上げちまう。
+msgctxt "0074 | EMPTY SPEAKER"
+msgid "I can't help but to shout in frustration."
+msgstr ""
+
+#. そんな俺とは対象的に、花音っちは落ち着きはらった顔
+#. で言う。
+msgctxt "0075 | EMPTY SPEAKER"
+msgid ""
+"But Kanon on the other hand talks with\n"
+"total composure."
+msgstr ""
+
+#. 「そう言えばだけど、未来機関って一体なんなの？」
+msgctxt "0076 | EMPTY SPEAKER"
+msgid ""
+"\"That reminds me, just what exactly is\n"
+"Future Foundation?\""
+msgstr ""
+
+#. 「だから、俺らは世界を絶望から立ち直らせるため
+#. に――」
+msgctxt "0077 | EMPTY SPEAKER"
+msgid ""
+"\"Well like I said, to help the world recover\n"
+"from the despair...\""
+msgstr ""
+
+#. 「じゃなくて、ハッキング銃について聞いてんの」
+msgctxt "0078 | EMPTY SPEAKER"
+msgid "\"No, I mean the Hacking Gun, specifically.\""
+msgstr ""
+
+#. 「ん？　どういうことだべ？」
+msgctxt "0079 | EMPTY SPEAKER"
+msgid "\"What do you mean?\""
+msgstr ""
+
+#. 「葉隠に会う前に色々試してみたんだけど、あの銃はど
+#. んな機械にでも効く訳じゃないでしょ？　でも、何故か
+#. モノクマには効く。
+msgctxt "0080 | EMPTY SPEAKER"
+msgid ""
+"\"I tried it out a bunch before I bumped into you.\n"
+"It's really effective against the Monokumas."
+msgstr ""
+
+#. 未来機関の今回の任務は、マンションからの救助要請に
+#. 応えることだったんだよね？
+msgctxt "0081 | EMPTY SPEAKER"
+msgid ""
+"Future Foundation's goal was to respond to some\n"
+"kinda rescue signal from the apartments, right?"
+msgstr ""
+
+#. それなのに、なんでモノクマに効く武器なんかを持って
+#. た訳？
+msgctxt "0082 | EMPTY SPEAKER"
+msgid ""
+"But why were you guys carrying around weapons\n"
+"that are so effective against the Monokumas?"
+msgstr ""
+
+#. 初めから、モノクマが現れるってわかってたの？」
+msgctxt "0083 | EMPTY SPEAKER"
+msgid ""
+"Did you somehow know the Monokumas would\n"
+"be here from the start?\""
+msgstr ""
+
+#. 日本語が不自由な割に、花音っちは勘の鋭いＪＫのよう
+#. だった。
+msgctxt "0084 | EMPTY SPEAKER"
+msgid ""
+"Well, she might use old slang, but her brain\n"
+"is obviously still sharp."
+msgstr ""
+
+#. 「なんでモノクマに効くのか…
+msgctxt "0085 | EMPTY SPEAKER"
+msgid "\"Why it's effective against Monokumas...?"
+msgstr ""
+
+#. それに関しては、俺も不思議に思ってたんだ」
+msgctxt "0086 | EMPTY SPEAKER"
+msgid "To be honest, I'm kinda wondering that too.\""
+msgstr ""
+
+#. 「なんで未来機関の葉隠が不思議に思うのさ」
+msgctxt "0087 | EMPTY SPEAKER"
+msgid ""
+"\"Why would you be wondering that? You're\n"
+"with Future Foundation.\""
+msgstr ""
+
+#. 「だって、ハッキング銃は対モノクマ用の武器じゃなく
+#. て…対塔和の機器用に作られた武器なんだべ」
+msgctxt "0088 | EMPTY SPEAKER"
+msgid ""
+"\"The Hacking Gun wasn't built specifically for\n"
+"Monokumas. It was built for Towa machinery.\""
+msgstr ""
+
+#. 「…は？」
+msgctxt "0089 | EMPTY SPEAKER"
+msgid "\"...Huh?\""
+msgstr ""
+
+#. 本当は箝口令が敷かれているのだが、まあいいか。
+msgctxt "0090 | EMPTY SPEAKER"
+msgid ""
+"I was told to keep this a secret, but I\n"
+"guess it's okay to tell her."
+msgstr ""
+
+#. ハッキング銃の設定について語る。
+msgctxt "0091 | EMPTY SPEAKER"
+msgid "I explain to her the settings of the Hacking Gun."
+msgstr ""
+
+#. 「えーっと、ここだけの話なんだが、塔和グループの上
+#. 層部は“超高校級の絶望”と繋がっていた可能性がある
+#. んだべ。
+msgctxt "0092 | EMPTY SPEAKER"
+msgid ""
+"\"Between you and me, it's possible that the\n"
+"higher-ups at Towa are connected to the despair."
+msgstr ""
+
+#. だから未来機関は、対塔和の機器用の武器をあらかじめ
+#. 作って、様子を窺ってたんだが――
+msgctxt "0093 | EMPTY SPEAKER"
+msgid ""
+"Future Foundation built a weapon to use against\n"
+"Towa machines, just to be safe, but..."
+msgstr ""
+
+#. モノクマに効くってことは、どうやらビンゴだったみた
+#. いだべ」
+msgctxt "0094 | EMPTY SPEAKER"
+msgid ""
+"If it works on these Monokumas, looks like\n"
+"that theory was a bullseye.\""
+msgstr ""
+
+#. 「もしかして…」
+msgctxt "0095 | EMPTY SPEAKER"
+msgid "\"Could it be...?\""
+msgstr ""
+
+#. 「ああ、ハッキング銃が効くってことは、塔和グループ
+#. はモノクマの製造に関与してる可能性が高ぇな…」
+msgctxt "0096 | EMPTY SPEAKER"
+msgid ""
+"\"Yeah. If the Hacking Gun works on Monokumas, they\n"
+"must have been manufactured by Towa Group.\""
+msgstr ""
+
+#. 「テロを起こしてるのは、子供じゃなくて塔和グループ
+#. ってこと！？」
+msgctxt "0097 | EMPTY SPEAKER"
+msgid ""
+"\"So does that mean the ones starting the\n"
+"riots here are Towa Group, not the children!?\""
+msgstr ""
+
+#. 「そこまではわかんねぇ。でも、そんな可能性も多いに
+#. ありえるべ」
+msgctxt "0098 | EMPTY SPEAKER"
+msgid ""
+"\"Can't say for sure. But it seems like a\n"
+"pretty safe bet.\""
+msgstr ""
+
+#. 「あはははは！　怖すぎーっ！」
+msgctxt "0099 | EMPTY SPEAKER"
+msgid "\"Ahahahaha! Scaryyy!\""
+msgstr ""
+
+#. まるで冗談みたいに叫んで、花音っちは展示用のベッド
+#. にバフンと横になった。
+msgctxt "0100 | EMPTY SPEAKER"
+msgid ""
+"Kanon laughs it off as if it were a joke, then\n"
+"jumps back onto one of the display beds."
+msgstr ""
+
+#. そんなふざけたリアクションを取っちまうのも、まあ、
+#. わからなくはねぇ。
+msgctxt "0101 | EMPTY SPEAKER"
+msgid ""
+"I guess I can't blame her for having that\n"
+"kind of reaction."
+msgstr ""
+
+#. 現実感が湧かねぇんだ。
+msgctxt "0102 | EMPTY SPEAKER"
+msgid "She doesn't know what to believe anymore."
+msgstr ""
+
+#. 今俺達のいる街のトップが“絶望”に手を貸していただ
+#. なんて、いきなり言葉で言われても、心の芯で信じんの
+#. は難しい。
+msgctxt "0103 | EMPTY SPEAKER"
+msgid ""
+"A story like that isn't something\n"
+"you can just take in so quick."
+msgstr ""
+
+#. 「とりあえず、小難しい話はここまでにするべ。自分で
+#. 喋ってても頭がこんがらがって、明日に響いちまいそう
+#. だ」
+msgctxt "0104 | EMPTY SPEAKER"
+msgid ""
+"\"Let's just leave all that talk out for now. It's\n"
+"confusing. I don't want it to bug me all night.\""
+msgstr ""
+
+#. 「そう？　私の頭のパーキャーは余裕だけどね」
+msgctxt "0105 | EMPTY SPEAKER"
+msgid "\"Really? This stuff isn't bugging me at all.\""
+msgstr ""
+
+#. 「だったら、もっと他にも考えることがあんだろ」
+msgctxt "0106 | EMPTY SPEAKER"
+msgid "\"Then maybe you should consider...something else.\""
+msgstr ""
+
+#. 「考えること？」
+msgctxt "0107 | EMPTY SPEAKER"
+msgid "\"Something else?\""
+msgstr ""
+
+#. 「隣同士でいいのか？　なんだったら、俺はフロアを変
+#. えてもいいべ」
+msgctxt "0108 | EMPTY SPEAKER"
+msgid ""
+"\"Is it really okay to sleep next to each other...?\n"
+"I mean, if you want, I'll go to another floor.\""
+msgstr ""
+
+#. 「もしかして歯ぎしりがスゴいとか？　だったら、ちょっ
+#. と距離を開けて欲しいけど」
+msgctxt "0109 | EMPTY SPEAKER"
+msgid ""
+"\"Oh, do you grind your teeth when you sleep? If\n"
+"that's the case, then yeah, keep your distance.\""
+msgstr ""
+
+#. 「いんや、そういうことじゃなくてだな…
+msgctxt "0110 | EMPTY SPEAKER"
+msgid "\"No, that's not what I mean."
+msgstr ""
+
+#. なんていうか、ほら、あれだ。仮にこんな緊急事態と言
+#. えど、ひとつ屋根の下で男女が一夜を明かすことに対し
+#. て警戒心はないのか？　そういう当たり前のことを聞い
+#. てんだべ」
+msgctxt "0111 | EMPTY SPEAKER"
+msgid ""
+"You know, even though it's an emergency and\n"
+"everything, a man and a girl sleeping together...\""
+msgstr ""
+
+#. 「ああ、それなら大丈夫。私こう見えて意外と痩せマッ
+#. チョだし。いざとなったら葉隠を花瓶にしちゃうのも楽
+#. 勝だから」
+msgctxt "0112 | EMPTY SPEAKER"
+msgid ""
+"\"Oh don't worry about that. I'm pretty ripped.\n"
+"Pull anything, and I turn you into a flower vase.\""
+msgstr ""
+
+#. 「…どこに何の花をいけるつもりだべ」
+msgctxt "0113 | EMPTY SPEAKER"
+msgid "\"...And where exactly...would the flower go?\""
+msgstr ""
+
+#. 「そりゃもちろん菊の花を――」
+msgctxt "0114 | EMPTY SPEAKER"
+msgid "\"Well, obviously I'd flip you upside-down and--\""
+msgstr ""
+
+#. 「やっぱり聞きたくねえぇぇっ！」
+msgctxt "0115 | EMPTY SPEAKER"
+msgid "\"Never mind, I don't wanna know!\""
+msgstr ""
+
+#. おうえ…
+msgctxt "0116 | EMPTY SPEAKER"
+msgid "Ugh..."
+msgstr ""
+
+#. 自分が花瓶になった姿を想像しちまった…
+msgctxt "0117 | EMPTY SPEAKER"
+msgid "I just imagined myself...being a flower vase..."
+msgstr ""
+
+#. 花音っちの想像力に顔を青く染める俺を見て、当の花音
+#. っちはケラケラと笑う。
+msgctxt "0118 | EMPTY SPEAKER"
+msgid "But she's just laughing her ass off."
+msgstr ""
+
+#. 「あはは、自分で聞いたんじゃーん」
+msgctxt "0119 | EMPTY SPEAKER"
+msgid "\"Ahahaha, hey, you asked!\""
+msgstr ""
+
+#. 「…こういう時にそういうことを聞くのは、男のマナー
+#. だべ」
+msgctxt "0120 | EMPTY SPEAKER"
+msgid ""
+"\"It's chivalrous for a man to ask that in\n"
+"times like this!\""
+msgstr ""
+
+#. 「ほえー、意外と紳士なんだね」
+msgctxt "0121 | EMPTY SPEAKER"
+msgid "\"Oooh, such a gentleman.\""
+msgstr ""
+
+#. 「でも、リアルな話、俺もお前に手を出すつもりはない
+#. から安心するべ。俺の占いにもそう出てるしな」
+msgctxt "0122 | EMPTY SPEAKER"
+msgid ""
+"\"But being real here, honestly, I won't try\n"
+"anything. I didn't see it in my fortune.\""
+msgstr ""
+
+#. 「占い？」
+msgctxt "0123 | EMPTY SPEAKER"
+msgid "\"Fortune?\""
+msgstr ""
+
+#. 「ああ、言ってなかったか？　俺には占いの才能がある
+#. んだべ」
+msgctxt "0124 | EMPTY SPEAKER"
+msgid ""
+"\"Oh, I didn't tell you? My talent is\n"
+"telling fortunes.\""
+msgstr ""
+
+#. 俺の占いは３割当たる。
+msgctxt "0125 | EMPTY SPEAKER"
+msgid ""
+"My fortunes come true about 30 percent\n"
+"of the time, too."
+msgstr ""
+
+#. 意識的に、あるいは無意識的に頭に浮かんだ鮮明なイメ
+#. ージが、３割の確率で現実のこととなる。俺にはそうい
+#. う才能がある。
+msgctxt "0126 | EMPTY SPEAKER"
+msgid ""
+"I see things, sometimes consciously, sometimes\n"
+"unconsciously, which come true. Sometimes."
+msgstr ""
+
+#. その才能のおかげで（せいで？）、希望ヶ峰学園からス
+#. カウトされた。
+msgctxt "0127 | EMPTY SPEAKER"
+msgid ""
+"Thanks to that talent, I fortunately\n"
+"(or unfortunately?) got scouted by Hope's Peak."
+msgstr ""
+
+#. 未来機関の正式な隊員としてスーツに袖を通せているの
+#. も、その恩恵に与るところが大部分を占める。
+msgctxt "0128 | EMPTY SPEAKER"
+msgid ""
+"So that's pretty much why I can wear this\n"
+"Future Foundation uniform as a proud member."
+msgstr ""
+
+#. 俺が鼻高々とそんなことを説明すると、花音っちはガバ
+#. リと上半身を起こして、爛々と目を輝かせた。
+msgctxt "0129 | EMPTY SPEAKER"
+msgid ""
+"As I explain this to her, Kanon's eyes light\n"
+"up, and she sits up quickly."
+msgstr ""
+
+#. 「う、占い！？　葉隠は占いができんの！？」
+msgctxt "0130 | EMPTY SPEAKER"
+msgid "\"F-Fortune telling!? You can tell fortunes!?\""
+msgstr ""
+
+#. 「おうよ、どんな未来でも３割の確率で、ズバンと照ら
+#. してみせるんだべ！」
+msgctxt "0131 | EMPTY SPEAKER"
+msgid ""
+"\"Damn right I can! I can make the future shine\n"
+"for you with a 30 percent success rate!\""
+msgstr ""
+
+#. 「…３割？　って、ビミョーじゃない？」
+msgctxt "0132 | EMPTY SPEAKER"
+msgid ""
+"\"30 percent... I dunno man, that seems low.\n"
+"Like, at that point, it's just chance.\""
+msgstr ""
+
+#. 「全然まったくもって微妙じゃねぇって！
+msgctxt "0133 | EMPTY SPEAKER"
+msgid "\"Not at all!"
+msgstr ""
+
+#. 確かに的中率としては高くないかもだけどな、俺の占い
+#. が的中する時は、超詳細に現実をなぞるように当たるん
+#. だべ！」
+msgctxt "0134 | EMPTY SPEAKER"
+msgid ""
+"Now maybe it is true that the success rate is\n"
+"low, but when it happens, it's in vivid detail!\""
+msgstr ""
+
+#. 「もうそれ、占いっていうより、未来よ――」
+msgctxt "0135 | EMPTY SPEAKER"
+msgid ""
+"\"So that's not really fortune telling, that's\n"
+"more like predicting the fut--\""
+msgstr ""
+
+#. 「それは言わないお約束だべ！」
+msgctxt "0136 | EMPTY SPEAKER"
+msgid "\"It's frowned upon to say it like that!\""
+msgstr ""
+
+#. 「あはは、まあ、なんでもいいからさ、私の未来も占っ
+#. てよ」
+msgctxt "0137 | EMPTY SPEAKER"
+msgid ""
+"\"Aha, well, works for me. I wanna know the\n"
+"fortune of my future, or whatever.\""
+msgstr ""
+
+#. やっぱりだ。
+msgctxt "0138 | EMPTY SPEAKER"
+msgid "Just like I thought."
+msgstr ""
+
+#. 花音っちの目の輝きはそういうことだ。
+msgctxt "0139 | EMPTY SPEAKER"
+msgid "Kanon's eyes don't lie."
+msgstr ""
+
+#. 女子供は占いが好きだ。
+msgctxt "0140 | EMPTY SPEAKER"
+msgid "Girls love fortune telling."
+msgstr ""
+
+#. しかし、女子供は金がねぇ。
+msgctxt "0141 | EMPTY SPEAKER"
+msgid "However, girls do not have money."
+msgstr ""
+
+#. 俺に取っては良客じゃねぇ。
+msgctxt "0142 | EMPTY SPEAKER"
+msgid "They are not good customers."
+msgstr ""
+
+#. 「占うのはいいけど、料金は１回１０万円、ここからは
+#. びた一文まけらんねぇべ！」
+msgctxt "0143 | EMPTY SPEAKER"
+msgid ""
+"\"Alright. But it'll cost 100,000, no\n"
+"haggling!\""
+msgstr ""
+
+#. いつもの客なら、俺のこんな一言で舌打ちと共に踵を返
+#. すところだが――
+msgctxt "0144 | EMPTY SPEAKER"
+msgid ""
+"Normal customers would have turned their backs\n"
+"and cursed me under their breaths, but..."
+msgstr ""
+
+#. 「うん、じゃあこれで」
+msgctxt "0145 | EMPTY SPEAKER"
+msgid "\"Okay, here.\""
+msgstr ""
+
+#. 花音っちは俺の腰掛けるベッドに札束を置いた。
+msgctxt "0146 | EMPTY SPEAKER"
+msgid "Kanon places a wad of bills on the bed."
+msgstr ""
+
+#. 「…は？」
+msgctxt "0147 | EMPTY SPEAKER"
+msgid "\"...Huh?\""
+msgstr ""
+
+#. 「足りなかった？」
+msgctxt "0148 | EMPTY SPEAKER"
+msgid "\"What, it's not enough? Count it.\""
+msgstr ""
+
+#. 「じゃなくてだな――」
+msgctxt "0149 | EMPTY SPEAKER"
+msgid "\"No, no, I just mean...\""
+msgstr ""
+
+#. 俺はひったくりの速度で札束を拾い上げ、親指に唾をつ
+#. けて音速で勘定する。
+msgctxt "0150 | EMPTY SPEAKER"
+msgid ""
+"With the speed of a purse snatcher, I grab the\n"
+"bills, lick my thumb, and count the cash quickly."
+msgstr ""
+
+#. 「ひーふーみーよー…」
+msgctxt "0151 | EMPTY SPEAKER"
+msgid "\"1, 2, 3, 4...\""
+msgstr ""
+
+#. 間違いねぇ…
+msgctxt "0152 | EMPTY SPEAKER"
+msgid "No doubt about it."
+msgstr ""
+
+#. 過不足なくぴったり１０万円だ。
+msgctxt "0153 | EMPTY SPEAKER"
+msgid "Not too much, not too little. Exactly 100,000."
+msgstr ""
+
+#. 「…なんで女子高生が、こんな大金を持ってんだよ」
+msgctxt "0154 | EMPTY SPEAKER"
+msgid ""
+"\"How the hell did a high schooler get\n"
+"this much money!?\""
+msgstr ""
+
+#. 「あ、エンコーとかリフレ的な何かを想像してるでしょ？
+msgctxt "0155 | EMPTY SPEAKER"
+msgid ""
+"\"What, you think I'm a prostitute or doing\n"
+"'happy ending' massages or something?"
+msgstr ""
+
+#. 確かに私はそんなのをしそうな風貌かもしんないけど、
+#. 全然違うし。
+msgctxt "0156 | EMPTY SPEAKER"
+msgid ""
+"Maybe I do look like I'd do something like\n"
+"that... But that's not it."
+msgstr ""
+
+#. 葉隠ったら、人のことを見た目で判断しちゃいけないん
+#. だー」
+msgctxt "0157 | EMPTY SPEAKER"
+msgid "Don't judge people by how they look, man.\""
+msgstr ""
+
+#. 「だったら、なんでこんな大金…」
+msgctxt "0158 | EMPTY SPEAKER"
+msgid "\"Then how did you get it?\""
+msgstr ""
+
+#. 「普通にさ、私のパパはちょっとしたお金持ちなの。
+msgctxt "0159 | EMPTY SPEAKER"
+msgid "\"The usual way. Rich daddy."
+msgstr ""
+
+#. あ、パパっつっても、マンションなりバッグなりを買っ
+#. てくれる愛人的なのじゃなくて、普通に血縁者のパパね。
+msgctxt "0160 | EMPTY SPEAKER"
+msgid ""
+"Oh, and I don't mean 'daddy' in the pervy,\n"
+"role-playing way. My biological daddy."
+msgstr ""
+
+#. 知らない？　ＴＡＴテレビって。パパはそこの重役なんだ」
+msgctxt "0161 | EMPTY SPEAKER"
+msgid ""
+"TAT Television, maybe you've heard of it.\n"
+"Daddy is a director there.\""
+msgstr ""
+
+#. …ＴＡＴテレビ。
+msgctxt "0162 | EMPTY SPEAKER"
+msgid "...TAT Television."
+msgstr ""
+
+#. 全国ネットの放送網を持つ、国内最大級のテレビ局だべ…
+msgctxt "0163 | EMPTY SPEAKER"
+msgid "The largest television conglomerate in the world."
+msgstr ""
+
+#. そこの重役の娘となれば、確かに１０万をポンと出せて
+#. も不思議じゃねぇ。
+msgctxt "0164 | EMPTY SPEAKER"
+msgid ""
+"So it's definitely not that weird for the daughter\n"
+"of a director there to throw cash around."
+msgstr ""
+
+#. 「まあ、そんなのはどうでもいいじゃん。そんなことよ
+#. り私の恋愛を占ってよ。恋愛にまつわる私の未来をさ」
+msgctxt "0165 | EMPTY SPEAKER"
+msgid ""
+"\"But anyway, who cares about that noise? I wanna\n"
+"know my love fortune.\""
+msgstr ""
+
+#. 「ま、任せるべ…」
+msgctxt "0166 | EMPTY SPEAKER"
+msgid "\"Y-Yeah, sure...\""
+msgstr ""
+
+#. ＴＡＴテレビという衝撃的なワードを一時的に無視して、
+#. 八掛盤、水晶玉、タロットカード…
+msgctxt "0167 | EMPTY SPEAKER"
+msgid ""
+"I try to forget the TAT Television thing and\n"
+"take my fortune telling tools out of my pocket."
+msgstr ""
+
+#. ポケットから占い道具を取り出す。
+msgctxt "0168 | EMPTY SPEAKER"
+msgid "Ouija board, crystal ball, tarot cards..."
+msgstr ""
+
+#. 「すごっ！　本格的じゃん！　どれで占ってくれんの？」
+msgctxt "0169 | EMPTY SPEAKER"
+msgid ""
+"\"So you really have all this stuff!? Slammin'!\n"
+"Which one tells my fortune?\""
+msgstr ""
+
+#. 「いや、どれも使わないべ。俺の占いはインスピレーショ
+#. ン頼りの直感占いだからな」
+msgctxt "0170 | EMPTY SPEAKER"
+msgid ""
+"\"Oh, it doesn't work like that. My fortune\n"
+"telling is based on intuition and inspiration.\""
+msgstr ""
+
+#. 「…は？　じゃあ、なんでこんなの持ってるの？　って
+#. 言うか、なんで出したの？」
+msgctxt "0171 | EMPTY SPEAKER"
+msgid ""
+"\"...So then why do you carry around this stuff?\n"
+"And why did you take it out?\""
+msgstr ""
+
+#. 「せっかく買ったんだから、占いん時くらいは出さないと
+#. 勿体ねーだろ！」
+msgctxt "0172 | EMPTY SPEAKER"
+msgid "\"Well I bought them, might as well use them!\""
+msgstr ""
+
+#. 「…ちょっと、信用できなくなってきたかも」
+msgctxt "0173 | EMPTY SPEAKER"
+msgid "\"...I'm starting to have my doubts about you.\""
+msgstr ""
+
+#. 「なっ、黙って見てるべ！　とっとと占ってやっから！」
+msgctxt "0174 | EMPTY SPEAKER"
+msgid ""
+"\"Oh just shut up and watch! I'll lay your\n"
+"fortune on ya!\""
+msgstr ""
+
+#. 脳みそを凝縮するみたいに力を込める。
+msgctxt "0175 | EMPTY SPEAKER"
+msgid ""
+"I focus my energy, as if condensing my\n"
+"entire brain."
+msgstr ""
+
+#. 逆に内側から、倍の力で押されるような感覚に襲われる。
+msgctxt "0176 | EMPTY SPEAKER"
+msgid ""
+"I feel the energy folding, turning inside-out,\n"
+"pushing away."
+msgstr ""
+
+#. 花音っちの未来が見える。
+msgctxt "0177 | EMPTY SPEAKER"
+msgid "I can see Kanon's future."
+msgstr ""
+
+#. 「広い庭に面した縁側で、運命の男性とお茶をすする花
+#. 音っちが見えたべ！」
+msgctxt "0178 | EMPTY SPEAKER"
+msgid ""
+"\"I see Kanon sipping tea with your destined lover\n"
+"in a veranda overlooking a beautiful garden!\""
+msgstr ""
+
+#. そこまで言い切って、俺はそそくさと札束をスーツのポ
+#. ケットに納める。
+msgctxt "0179 | EMPTY SPEAKER"
+msgid ""
+"And with that, I slip the wad of cash\n"
+"into my pocket."
+msgstr ""
+
+#. 「も、もしも外れたとしても、占い料金は返さねぇから
+#. な！」
+msgctxt "0180 | EMPTY SPEAKER"
+msgid ""
+"\"No remember, even if it turns out to be wrong,\n"
+"no refunds!\""
+msgstr ""
+
+#. 「それはいいけどさぁ…」
+msgctxt "0181 | EMPTY SPEAKER"
+msgid "\"That's fine, but...\""
+msgstr ""
+
+#. そう言う花音っちの顔には、何故だろう。
+msgctxt "0182 | EMPTY SPEAKER"
+msgid "As she said that, I don't know why, but..."
+msgstr ""
+
+#. 物憂げな表情が浮かんでいる。
+msgctxt "0183 | EMPTY SPEAKER"
+msgid "She has such a gloomy expression on her face."
+msgstr ""
+
+#. 「うん？　どうしたんたべ？」
+msgctxt "0184 | EMPTY SPEAKER"
+msgid "\"Hm? Are you okay?\""
+msgstr ""
+
+#. 「いや、きっと今の占いは７割のほう――外れてんだろ
+#. うなぁって」
+msgctxt "0185 | EMPTY SPEAKER"
+msgid ""
+"\"No, it's just that... I think that fortune was\n"
+"one of the 70 percent that's wrong.\""
+msgstr ""
+
+#. 「な、何を根拠にそんなことを言うんだべ！　やっぱり
+#. お前はいちゃもんをつけて、倍の金額を俺から取り返す
+#. つもりだろっ！？」
+msgctxt "0186 | EMPTY SPEAKER"
+msgid ""
+"\"Wh-What do you mean!? You tryin' to pick a\n"
+"fight and get your money back or somethin'!?\""
+msgstr ""
+
+#. 「だからそうじゃないっつーの！」
+msgctxt "0187 | EMPTY SPEAKER"
+msgid "\"No, that's not it!\""
+msgstr ""
+
+#. 「だったら、なんだっつーんだべ！」
+msgctxt "0188 | EMPTY SPEAKER"
+msgid "\"Then what's wrong!?\""
+msgstr ""
+
+#. 「…だって、なんつーか、ほら…
+msgctxt "0189 | EMPTY SPEAKER"
+msgid "\"I know your fortune is wrong because..."
+msgstr ""
+
+#. 私の運命の人は死んでるから」
+msgctxt "0190 | EMPTY SPEAKER"
+msgid "...My destined lover is already dead.\""
+msgstr ""
+
+#. 「…は？」
+msgctxt "0191 | EMPTY SPEAKER"
+msgid "\"...Huh?\""
+msgstr ""
+
+#. 「まぁいいや。フツーに楽しかったし」
+msgctxt "0192 | EMPTY SPEAKER"
+msgid ""
+"\"Oh well, that's the breaks, I guess. It\n"
+"was fun.\""
+msgstr ""
+
+#. 花音っちの顔には全然「まぁいいや」なんて雰囲気は漂
+#. っていなくて、どこまでも不満そうだ。
+msgctxt "0193 | EMPTY SPEAKER"
+msgid ""
+"She looks like she's trying to be cheerful, but\n"
+"I can tell it's bothering her deeply."
+msgstr ""
+
+#. ちょべりばに続いて、またもや何か地雷を踏んじまった
+#. のだろうか。
+msgctxt "0194 | EMPTY SPEAKER"
+msgid ""
+"Did I step on another land mine again? Like\n"
+"with the whole \"wack\" thing?"
+msgstr ""
+
+#. いや、そんなことより――
+msgctxt "0195 | EMPTY SPEAKER"
+msgid "...But anyway."
+msgstr ""
+
+#. ＴＡＴテレビ！
+msgctxt "0196 | EMPTY SPEAKER"
+msgid "TAT Television!"
+msgstr ""
+
+#. 超金持ち！
+msgctxt "0197 | EMPTY SPEAKER"
+msgid "Rich! Super Rich!"
+msgstr ""
+
+#. 「仲島花音さん！」
+msgctxt "0198 | EMPTY SPEAKER"
+msgid "\"Miss Kanon Nakajima!\""
+msgstr ""
+
+#. 「…なんで急にさん付け？」
+msgctxt "0199 | EMPTY SPEAKER"
+msgid ""
+"\"...Why are you getting all formal\n"
+"out of nowhere?\""
+msgstr ""
+
+#. 「肩は凝っていませんか！？」
+msgctxt "0200 | EMPTY SPEAKER"
+msgid "\"Are your shoulders stiff, perhaps!?\""
+msgstr ""
+
+#. 「別に凝ってないけど…」
+msgctxt "0201 | EMPTY SPEAKER"
+msgid "\"...No, not really.\""
+msgstr ""
+
+#. 「喉の乾きはありませんか！？」
+msgctxt "0202 | EMPTY SPEAKER"
+msgid "\"Thirsty, maybe!?\""
+msgstr ""
+
+#. 「…マジで急になんなの！？」
+msgctxt "0203 | EMPTY SPEAKER"
+msgid "\"Seriously, where is this coming from!?\""
+msgstr ""
+
+#. 「お、女子供に気を使うのは普通のことだろ！
+msgctxt "0204 | EMPTY SPEAKER"
+msgid ""
+"\"It's normal for me to be so considerate\n"
+"with ladies!"
+msgstr ""
+
+#. 別に花音っちが金持ちだとわかったから媚を売ってると
+#. か、そんな下心は１ミリだってねぇべ！」
+msgctxt "0205 | EMPTY SPEAKER"
+msgid ""
+"It's not like I'm trying to suck up to you or\n"
+"anything because you're rich! Not that at all!\""
+msgstr ""
+
+#. 「…ふぅん」
+msgctxt "0206 | EMPTY SPEAKER"
+msgid "\"...I see.\""
+msgstr ""
+
+#. 「ウソじゃねぇって！　ゾウの顔をしたインドの神様、
+#. ガネーシャに誓うべ！」
+msgctxt "0207 | EMPTY SPEAKER"
+msgid ""
+"\"No, really, it's the truth! I swear it on\n"
+"Ganesha, the Hindu god with the elephant's face!\""
+msgstr ""
+
+#. 「なんでそんな遠いとこのに誓うんだっつーの…」
+msgctxt "0208 | EMPTY SPEAKER"
+msgid "\"Why would you swear on that random god...?\""
+msgstr ""
+
+#. 「そ、それは…」
+msgctxt "0209 | EMPTY SPEAKER"
+msgid "\"W-Well...\""
+msgstr ""
+
+#. そりゃ当然、近場の神様にウソをつくのは気が引けるか
+#. らだ。
+msgctxt "0210 | EMPTY SPEAKER"
+msgid ""
+"To be honest, I didn't want to lie to a god\n"
+"I actually knew something about."
+msgstr ""
+
+#. 俺は花音っちに――正確には花音っちのパパに、８００
+#. 万の借金を肩代わりして貰うつもりになっている。
+msgctxt "0211 | EMPTY SPEAKER"
+msgid ""
+"I need Kanon, or more specifically, Kanon's\n"
+"daddy, to help me with my little debt problem."
+msgstr ""
+
+#. ８００万なんて大金の返済方法は、それ以外にないよう
+#. に思える。
+msgctxt "0212 | EMPTY SPEAKER"
+msgid ""
+"I can't think of any other workable\n"
+"option at this point for my kinda debt."
+msgstr ""
+
+#. 花音っちを街の外まで避難させることができたら、謝礼
+#. で８００万を貰うのも、そんなに難しくねぇはずだ。
+msgctxt "0213 | EMPTY SPEAKER"
+msgid ""
+"If I can save Kanon from this town, maybe I\n"
+"can get a big, fat reward..."
+msgstr ""
+
+#. しかし、今ここで約束を取り付けることはしねぇ。
+msgctxt "0214 | EMPTY SPEAKER"
+msgid "But I can't overplay my hand."
+msgstr ""
+
+#. もしも花音っち本人に断られたら、元も子もねぇ。
+msgctxt "0215 | EMPTY SPEAKER"
+msgid ""
+"If she declines my heroic offer and goes it\n"
+"alone, I lose everything."
+msgstr ""
+
+#. こういう取引というのは、後だしジャンケンの方が上手
+#. くいく。
+msgctxt "0216 | EMPTY SPEAKER"
+msgid "It's all in the art of negotiation."
+msgstr ""
+
+#. 「俺はあんたの娘さんを、死の街と化した塔和シティか
+#. ら無事助けだしたんだべ。
+msgctxt "0217 | EMPTY SPEAKER"
+msgid ""
+"\"I, Yasuhiro Hagakure, heroically rescued your\n"
+"daughter from Towa City, the Town of Death."
+msgstr ""
+
+#. ということは、わかってるべ…？」
+msgctxt "0218 | EMPTY SPEAKER"
+msgid ""
+"Sooo... How about a little something\n"
+"for the effort?\""
+msgstr ""
+
+#. こんな調子だ。
+msgctxt "0219 | EMPTY SPEAKER"
+msgid "Yeah, just like that."
+msgstr ""
+
+#. こんな調子で、俺は花音っちのパパ上様から８００万を
+#. 獲得する。
+msgctxt "0220 | EMPTY SPEAKER"
+msgid ""
+"It's the perfect plan. That 8 million\n"
+"is practically mine."
+msgstr ""
+
+#. そのためにも、俺は年長者らしく花音っちを先導しなく
+#. ちゃなんねぇ。
+msgctxt "0221 | EMPTY SPEAKER"
+msgid ""
+"I just have to guide Kanon safely through\n"
+"the city, as her senior and guardian."
+msgstr ""
+
+#. 何か、この子をかっちょよく救い出す方法はないだろう
+#. か。
+msgctxt "0222 | EMPTY SPEAKER"
+msgid ""
+"Hm, what would the absolute coolest way to\n"
+"rescue this girl be...?"
+msgstr ""
+
+#. 「…ぬぅーん」
+msgctxt "0223 | EMPTY SPEAKER"
+msgid "\"Hm...\""
+msgstr ""
+
+#. 眉間に皺を寄せて無い知恵を絞っていると、花音っちが
+#. 言う。
+msgctxt "0224 | EMPTY SPEAKER"
+msgid ""
+"I furrow my brow and stare into space, trying\n"
+"to work up a plan, when Kanon speaks."
+msgstr ""
+
+#. 「思ってたんだけどさ。ここって埋め立て地でしょ？
+msgctxt "0225 | EMPTY SPEAKER"
+msgid ""
+"\"I've been thinking about something. This city\n"
+"was built on reclaimed land, right?"
+msgstr ""
+
+#. だったら、橋から街の外に出られるんじゃない？
+msgctxt "0226 | EMPTY SPEAKER"
+msgid ""
+"That means it's an island. There should be a\n"
+"bridge out of here, right?"
+msgstr ""
+
+#. あ、ヤバ。私って天才？」
+msgctxt "0227 | EMPTY SPEAKER"
+msgid "Hot damn, am I a genius or what!?\""
+msgstr ""
+
+#. 「そ、それは俺が言いたかったんだべ！」
+msgctxt "0228 | EMPTY SPEAKER"
+msgid "\"I-I was just gonna say that!\""
+msgstr ""
+
+#. 「…は？」
+msgctxt "0229 | EMPTY SPEAKER"
+msgid "\"...Huh?\""
+msgstr ""
+
+#. 「むしろ俺が言おうとしてたとこだったんだ！
+msgctxt "0230 | EMPTY SPEAKER"
+msgid "\"I also had that plan!"
+msgstr ""
+
+#. 言おうとしてたってことは言ったも同然ってことで、花
+#. 音っちは俺の提案で、橋に向かうことになったんだべ！」
+msgctxt "0231 | EMPTY SPEAKER"
+msgid ""
+"But I thought of it before you did. So that means\n"
+"going for the bridge is technically my idea.\""
+msgstr ""
+
+#. 「…な、なんなのさ」
+msgctxt "0232 | EMPTY SPEAKER"
+msgid "\"...What is your problem?\""
+msgstr ""
+
+#. 「だべ！？」
+msgctxt "0233 | EMPTY SPEAKER"
+msgid "\"Am I wrong!?\""
+msgstr ""
+
+#. 「う、うん…」
+msgctxt "0234 | EMPTY SPEAKER"
+msgid "\"N-No, you're right...\""
+msgstr ""
+
+#. きっとどうにかなる。
+msgctxt "0235 | EMPTY SPEAKER"
+msgid "Oh yeah, I'm sure things are gonna be alright."
+msgstr ""
+
+#. はずだ。
+msgctxt "0236 | EMPTY SPEAKER"
+msgid "...They should be, anyway."
+msgstr ""

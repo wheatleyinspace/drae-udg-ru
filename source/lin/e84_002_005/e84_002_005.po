@@ -1,0 +1,179 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ドリルがカムバックで…略してドリカムだ！
+msgctxt "0001 | KUROKUMA"
+msgid "Yeah, you know the fuckin' drill!"
+msgstr ""
+
+#. これはオトナに虐待されてた…
+#. 名前忘れちゃったけど…“勇者”の彼の分ーっ！
+msgctxt "0002 | MONACA"
+msgid ""
+"This is for the sake of... I forgot his name,\n"
+"um... That \"Hero\" guy who got bullied by adults!"
+msgstr ""
+
+#. ミサイルの中に核があるかもな！
+#. クロクマってやるだろ！
+msgctxt "0003 | KUROKUMA"
+msgid ""
+"Watch out! It might be a nucular warhead! Or\n"
+"was it \"nuclear\"...?"
+msgstr ""
+
+#. これはオトナに差別されてた…
+#. 名前忘れちゃったけど…“僧侶”の彼の分ーっ！
+msgctxt "0004 | MONACA"
+msgid ""
+"This is for the sake of... I forget his name, the\n"
+"\"Priest\" guy the adults all hated!"
+msgstr ""
+
+#. 悪い子はいねぇがー。良い子はいねぇがー。
+#. 普通の子はいねぇがー。
+msgctxt "0005 | KUROKUMA"
+msgid ""
+"Who's a bad boy!? Who's a good boy!? Who's\n"
+"a...normal boy!?"
+msgstr ""
+
+#. これはロリコン文化の餌食になった…
+#. また忘れちゃったけど…“戦士”の子の分ーっ！
+msgctxt "0006 | MONACA"
+msgid ""
+"This is for the sake of... What's her name? Um...\n"
+"The \"Fighter\" who fell victim to the male gaze!"
+msgstr ""
+
+#. １日が２４時間って誰が決めたんだ！
+#. 短すぎるぜ！　不眠症になりてー！
+msgctxt "0007 | KUROKUMA"
+msgid ""
+"One day is 24 hours!? Aw, too damn short! I need\n"
+"some insomnia, cuz sleep is the cousin of death!"
+msgstr ""
+
+#. これは期待に潰されてペッチャンコになった…
+#. えっと…“賢者”の誰かの分ーっ！
+msgctxt "0008 | MONACA"
+msgid ""
+"This is for the sake of... The \"Sage\" guy...\n"
+"The one who got crushed by his heavy burdens!"
+msgstr ""
+
+#. あの下品なモノクマが出て来たわよっ！
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "The vulgar one came out!"
+msgstr ""
+
+#. あれを狙うんだねっ！
+msgctxt "0010 | KOMARU NAEGI"
+msgid "I gotta aim for him!"
+msgstr ""
+
+#. ま、待ってくれ！
+#. 今からコンビニの募金箱に１万円入れるトコなんだ！
+msgctxt "0011 | KUROKUMA"
+msgid ""
+"Wait, don't shoot! I was just about to\n"
+"go donate to charity!"
+msgstr ""
+
+#. こ、こいつは刺激的なビフォー・アフターだぜ…
+#. なんという事でしょう！
+msgctxt "0012 | KUROKUMA"
+msgid ""
+"Now this is straight-up stimulating! What a\n"
+"shocking turn of events!"
+msgstr ""
+
+#. お姉ちゃん、頑張るねー。
+#. そんなにオトナを救いたい？
+msgctxt "0013 | MONACA"
+msgid ""
+"You sure try hard. Do you really want\n"
+"to save the adults that badly?"
+msgstr ""
+
+#. そんなに…この街に希望をもたらしたい？
+msgctxt "0014 | MONACA"
+msgid ""
+"Do you really want the burden of hope\n"
+"on your shoulders?"
+msgstr ""
+
+#. シロとかクロとかクマとか関係ねーんだ！
+#. オレ様はクロクマってジャンルなんだ！
+msgctxt "0015 | KUROKUMA"
+msgid ""
+"Black bear? White bear? Hell naw, I'm my\n"
+"*own* bear!"
+msgstr ""
+
+#. さすがラスボスね…
+#. 今までのロボとはちょっと違うみたいよ。
+msgctxt "0016 | TOUKO FUKAWA"
+msgid ""
+"As expected of a Final Boss... This one's\n"
+"different than the other robots."
+msgstr ""
+
+#. とりあえず…ガッと頑張って、
+#. ドキャーンってやっつけちゃおう！
+msgctxt "0017 | KOMARU NAEGI"
+msgid ""
+"Now let's do our best with the \"boom boom\"\n"
+"and beat this thing with a \"kablam\"!"
+msgstr ""
+
+#. ミスターばりのハッパだけど…
+#. 不思議とやる気になったわ。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid ""
+"...Well, that's not how I would have said it, but\n"
+"nevertheless, I am feeling pretty fired up!"
+msgstr ""
+
+#. 体の光ってる部分が怪しいわね…
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "The blinking part looks suspicious..."
+msgstr ""
+
+#. こまる、一気に決めるわよっ！
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "Komaru, let's end this!"
+msgstr ""
+
+#. 家族への感謝をラップで語ってもいいかい？
+msgctxt "0021 | KUROKUMA"
+msgid ""
+"Yo, can I give thanks to my fam\n"
+"with a sick rap?"
+msgstr ""
+
+#. ノーベルモノクマ賞ってのがあれば、
+#. オレ様は間違いなく受賞だな！
+msgctxt "0022 | KUROKUMA"
+msgid ""
+"If there's a Nobel Prize for Monokumas, I\n"
+"got it in the bag!"
+msgstr ""
+
+#. あれ…？　まさかモナカ負けちゃう？
+#. いやぁ、そんなはずないよね…
+msgctxt "0023 | MONACA"
+msgid ""
+"Huh...? Is Monaca...about to lose?\n"
+"No...that can't be..."
+msgstr ""

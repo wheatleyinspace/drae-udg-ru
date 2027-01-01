@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. <CLT 06>橋までやって来た２人は、<CLT>
+#. <CLT 06>そこで<CLT><CLT 03>『朝日奈悠太』<CLT><CLT 06>という少年と合流する。<CLT>
+msgctxt "0001 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>The heroines go to the bridge and meet up<CLT>\n"
+"<CLT 06>with a boy called<CLT> <CLT 03>Yuta Asahina<CLT> <CLT 06>there.<CLT>"
+msgstr ""
+
+#. <CLT 06>３人で意気揚々と橋を渡るものの、<CLT>
+#. <CLT 06>途中でその橋は崩れてしまう。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Though the three run across the bridge in high<CLT>\n"
+"<CLT 06>spirits, the bridge collapses halfway.<CLT>"
+msgstr ""
+
+#. <CLT 06>慌てて橋のふもとまで戻って来た３人。<CLT>
+#. <CLT 06>だが、諦めない朝日奈は海を泳いで渡ると言う。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>The three rush back to the foot of the bridge.<CLT>\n"
+"<CLT 06>Yuta comes up with a plan: swim across the gap!<CLT>"
+msgstr ""
+
+#. <CLT 06>こまると腐川は、<CLT>
+#. <CLT 06>そんな勇気ある朝日奈を送り出すのだが…<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Komaru and Toko send off the<CLT>\n"
+"<CLT 06>courageous Yuta, but...<CLT>"
+msgstr ""
+
+#. <CLT 06>直後、海を泳いでいた朝日奈が爆発する。<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "<CLT 06>Yuta's wristband explodes in the attempt.<CLT>"
+msgstr ""
+
+#. <CLT 06>周囲に水しぶきが舞い落ちる中、<CLT>
+#. <CLT 06>苗木こまるは茫然とその場に立ち尽くすのであった。<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>With water from the explosion raining down on<CLT>\n"
+"<CLT 06>her, Komaru just stares, dumbfounded.<CLT>"
+msgstr ""

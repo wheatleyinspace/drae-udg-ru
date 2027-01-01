@@ -1,0 +1,90 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. さ、さんざっぱらカッコつけた挙句…
+#. やっぱりモノクマに殺されちゃったって訳ね…
+msgctxt "0001 | TOUKO FUKAWA"
+msgid ""
+"Y-You talked big but... You ended up killed by\n"
+"Monokumas, just like the others..."
+msgstr ""
+
+#. そ、そんな……
+msgctxt "0002 | SHIROKUMA"
+msgid "H-How horrible..."
+msgstr ""
+
+#. 何？　もしかして知り合いだったとか？
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Hm? Did you know this guy or something?"
+msgstr ""
+
+#. ううん…どこのどなたかも存じません…
+msgctxt "0004 | SHIROKUMA"
+msgid "No... I have no idea who he is..."
+msgstr ""
+
+#. でも、なんの罪もなかったオトナが、
+#. 無差別にコドモに殺されてしまったんだよ…
+msgctxt "0005 | SHIROKUMA"
+msgid ""
+"But an adult killed by children... He didn't\n"
+"do anything wrong..."
+msgstr ""
+
+#. こんなに悲しい事はないよ…
+#. 現代の産んだ悲劇そのものだよ…
+msgctxt "0006 | SHIROKUMA"
+msgid ""
+"I never get used to seeing it. It's the worst\n"
+"tragedy our society has ever seen..."
+msgstr ""
+
+#. …やけに感傷的なモノクマね。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "...You're a sentimental one."
+msgstr ""
+
+#. うぅっ…ボクが、ボクが…
+#. もっと力を持っていなかったばっかりに…
+msgctxt "0008 | SHIROKUMA"
+msgid "Ugh, if only... If only I had more power..."
+msgstr ""
+
+#. ボクが最強だったら、
+#. こんな悲劇は起こらないで済んだのにぃ…
+msgctxt "0009 | SHIROKUMA"
+msgid ""
+"If I was stronger I... I could have\n"
+"prevented this."
+msgstr ""
+
+#. シロクマのせいじゃないよ？
+#. ほら、元気出して。
+msgctxt "0010 | KOMARU NAEGI"
+msgid ""
+"It's not your fault, Shirokuma.\n"
+"C'mon, cheer up."
+msgstr ""
+
+#. うぅっ、ありがとうね…
+msgctxt "0011 | SHIROKUMA"
+msgid "Th-Thank you..."
+msgstr ""
+
+#. なんだかこいつ、妙に馴染んでるわね…
+msgctxt "0012 | TOUKO FUKAWA"
+msgid ""
+"Strange that this guy is already so\n"
+"close with her..."
+msgstr ""

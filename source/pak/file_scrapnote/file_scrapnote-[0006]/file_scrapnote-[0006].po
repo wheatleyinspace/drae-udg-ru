@@ -1,0 +1,78 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 塔和シティの成り立ち
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "The Founding of Towa City"
+msgstr ""
+
+#. 塔和グループの前身となったのは、
+#. 今から２００年以上も前に設立された
+#. 『塔和製鉄所』という小さな工場でした。
+#. この塔和製鉄所を１人で立ち上げたのが、
+#. 事実上の塔和グループの初代会長、
+#. 塔和得慈なのは言うまでもないでしょう。
+#. 当時は国内に製鉄のノウハウが普及していなかったこと
+#. もあり、塔和製鉄所は設立から間もなくして、
+#. 国内の鉄製品のシェア７割超を担うようになりました。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"The predecessor to the corporation Towa Group was\n"
+"a small factory called \"Towa Ironworks,\" which\n"
+"first opened its doors 200 years ago. Tokushige\n"
+"Towa, who became the 1st chairman of Towa Group,\n"
+"established Towa Ironworks entirely by himself.\n"
+"\n"
+"Because iron manufacturing was a new, blossoming\n"
+"industry, Towa Ironworks soon dominated 70% of\n"
+"the market."
+msgstr ""
+
+#. しかし塔和得慈は、製鉄業での成功にあぐらをかかず、
+#. 竹林から貿易まで様々な事業に手を伸ばし、
+#. どの分野でも繁栄と勝利を掴み続けます。
+#. そのスピードたるや末恐ろしく、
+#. ３０歳から享年６４歳まで、
+#. なんと２０日に１つのペースで、
+#. 新たな事業を開拓していたというのです。
+#. 塔和得慈の夫人・塔和智子は、
+#. 当時の塔和得慈についてこう語っています。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"But Tokushige Towa was not yet satisfied. He also\n"
+"had a hand in other business ventures, such as\n"
+"bamboo forests and foreign trade, and continued\n"
+"to show his strong will and brilliant business\n"
+"sense. Incredibly, from age 30 to his death at\n"
+"64, he established a new business once every\n"
+"20 days.\n"
+"Tokushige's wife, Tomoko Towa, had this to\n"
+"say about her husband:"
+msgstr ""
+
+#. 「なぜそこまで無理をするのかと尋ねると、主人はこの
+#. ように答えました。」
+#. 「人類の繁栄の為である、と。」
+#. 塔和得慈のたゆみなき行動力と人類への慈愛の心なくし
+#. て、現在の塔和グループ及び塔和シティは存在し得なか
+#. ったでしょう。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"\"When I asked him why he always pushes himself,\n"
+"he would always say that 'it's for the sake\n"
+"of the prosperity of mankind.'\"\n"
+"\n"
+"Without Tokushige Towa's unflagging devotion to\n"
+"the advancement of mankind, neither Towa Group\n"
+"nor Towa City would exist today."
+msgstr ""

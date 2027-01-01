@@ -1,0 +1,359 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. あの…シロクマさんはどこですか？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Um... Where is Shirokuma?"
+msgstr ""
+
+#. ………………
+msgctxt "0002 | ADULT E"
+msgid "..."
+msgstr "..."
+
+#. え…？　な、なんで…？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Umm... Hello?"
+msgstr ""
+
+#. ………………
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. おーい！　２人ともー！！
+msgctxt "0005 | SHIROKUMA"
+msgid "Heeey! You two!"
+msgstr ""
+
+#. わーい、わーい！
+#. 無事だったんだね、良かったぁ！
+msgctxt "0006 | SHIROKUMA"
+msgid "Yay! Yaaay! You made it back safe! I'm glad!"
+msgstr ""
+
+#. うん、色々と聞きたい事はあるけど、
+#. とりあえずは…
+msgctxt "0007 | SHIROKUMA"
+msgid ""
+"Now, I want to hear the whole story,\n"
+"but first..."
+msgstr ""
+
+#. さぁ、いらっしゃいな！
+#. ボクの胸に飛び込んでおいで！
+msgctxt "0008 | SHIROKUMA"
+msgid "Welcome back! Come, leap into my arms!"
+msgstr ""
+
+#. こいつ…前ので味をしめたわね…！
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "Jeez, this guy developed a taste for hugs fast!"
+msgstr ""
+
+#. ………………
+msgctxt "0010 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. ささっ、遠慮せずに！
+#. ドゥイナッ！　ドゥイナッ！
+msgctxt "0011 | SHIROKUMA"
+msgid "C'mon, don't be modest! Do it! Do iiit!"
+msgstr ""
+
+#. し、仕方ないわね…しばらくお風呂に入ってないから、
+#. ちょっとベタ付くわよ…
+msgctxt "0012 | TOUKO FUKAWA"
+msgid ""
+"I-I guess I can... I haven't taken a bath for\n"
+"a while, so I might be a little sticky..."
+msgstr ""
+
+#. あ、えーっと…髪をとかして全身の泥と垢を落として、
+#. 下着と服を替えてからにしようか…
+msgctxt "0013 | SHIROKUMA"
+msgid ""
+"Oh. How about you comb out your hair, take a bath,\n"
+"and change your clothes and undergarments first?"
+msgstr ""
+
+#. 注文が多いわよ…！
+#. 最後には、西洋料理にして食べる気？
+msgctxt "0014 | TOUKO FUKAWA"
+msgid ""
+"Geez, pushy! Why don't I just wrap\n"
+"myself in a bow for you, too?"
+msgstr ""
+
+#. まぁ、今のはホワイトなボクのブラックジョークだよ。
+#. 息抜きになるかと思ってさ。
+msgctxt "0015 | SHIROKUMA"
+msgid ""
+"Well, I was trying to do a dirty joke, since\n"
+"usually I'm very clean. As a change of pace."
+msgstr ""
+
+#. それより、２人とも疲れてるでしょ？
+#. まずはゆっくり休んでよ。
+msgctxt "0016 | SHIROKUMA"
+msgid ""
+"Anyway... You two must be tired. Why don't\n"
+"you just rest for a while?"
+msgstr ""
+
+#. こんな雰囲気じゃ…休もうにも休めないわよ。
+msgctxt "0017 | TOUKO FUKAWA"
+msgid ""
+"With the mood in here, I don't think\n"
+"I could sleep even if I wanted to."
+msgstr ""
+
+#. あんたはともかく…他の連中は明らかに
+#. あたし達を歓迎してないみたいだし…
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "Aside from you, everyone seems...unwelcoming."
+msgstr ""
+
+#. そ、そんな事ないよ！
+#. みんな…ちょっと照れ屋さんなだけだって！
+msgctxt "0019 | SHIROKUMA"
+msgid "Th-That's not it! They're just...shy!"
+msgstr ""
+
+#. セーラー服が、一気に２人も来たもんだから、
+#. 心臓バクバクで上手く息ができないんじゃないかな！？
+msgctxt "0020 | SHIROKUMA"
+msgid ""
+"I mean, not just one, but two girls in school\n"
+"uniforms? That's enough to make a man's heart burst!"
+msgstr ""
+
+#. ほら、女子高生の本当の価値がわかるのは、
+#. 高校を卒業してからだって聞いた事もあるし…
+msgctxt "0021 | SHIROKUMA"
+msgid ""
+"I've heard that you only appreciate being high\n"
+"school age after you've graduated high school..."
+msgstr ""
+
+#. ねー、みんなー！
+#. 若い子が戻って来てくれて、嬉しいよねー？
+msgctxt "0022 | SHIROKUMA"
+msgid ""
+"Hey everyone! Aren't you glad these young\n"
+"girls came back to us!?"
+msgstr ""
+
+#. ほら、大歓迎だって言ってるよ！
+msgctxt "0023 | SHIROKUMA"
+msgid "See, totally welcoming!"
+msgstr ""
+
+#. 幻聴よ！　あんた、壊れてんじゃないの！？
+msgctxt "0024 | TOUKO FUKAWA"
+msgid ""
+"What the hell are you talking about!? Are your\n"
+"ears busted or something?"
+msgstr ""
+
+#. あのね、シロクマ…
+#. 気持ちは嬉しいけど、今は休んでる気分じゃないんだ。
+msgctxt "0025 | KOMARU NAEGI"
+msgid ""
+"Hey, Shirokuma... Thanks for the offer, but I\n"
+"really don't feel like resting right now."
+msgstr ""
+
+#. こまるちゃん…どうしたの？
+#. もしかして、通信が上手くいかなかった？
+msgctxt "0026 | SHIROKUMA"
+msgid ""
+"Komaru...what happened? Did the connection\n"
+"not work?"
+msgstr ""
+
+#. ううん、通信は上手くいったんだけど…
+#. ただ、肝心の未来機関がアテになるかわかんなくてさ。
+msgctxt "0027 | KOMARU NAEGI"
+msgid ""
+"No, the connection worked fine. But I'm just not\n"
+"sure Future Foundation is going to come through."
+msgstr ""
+
+#. ………………
+msgctxt "0028 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. そうだったんだね…
+#. それで、こまるちゃんは落ち込んでるんだね…
+msgctxt "0029 | SHIROKUMA"
+msgid "I see... So that's why you're so down..."
+msgstr ""
+
+#. 可哀想に…頭をナデナデしてあげようか？
+msgctxt "0030 | SHIROKUMA"
+msgid "I'm sorry... Do you want me to pat your head?"
+msgstr ""
+
+#. そうやって…何人の無防備な頭を
+#. ザクロのように握り潰してきたのかしら…？
+msgctxt "0031 | TOUKO FUKAWA"
+msgid ""
+"Pat her head? How many heads have you\n"
+"crushed with a hand like that?"
+msgstr ""
+
+#. だ、だからボクはそんな事しないって！
+msgctxt "0032 | SHIROKUMA"
+msgid "L-Like I said, I don't do anything like that!"
+msgstr ""
+
+#. うん、わかってる…
+#. わたしはシロクマの事を信用してるよ。
+msgctxt "0033 | KOMARU NAEGI"
+msgid "Yeah, I know. I trust you, Shirokuma."
+msgstr ""
+
+#. て言うか…もうシロクマしか信用できないよ。
+msgctxt "0034 | KOMARU NAEGI"
+msgid "...You're the only one I can trust anymore."
+msgstr ""
+
+#. フン…
+msgctxt "0035 | TOUKO FUKAWA"
+msgid "Hmph..."
+msgstr ""
+
+#. ねぇ、シロクマ…
+#. これから、わたしはどうしたらいいのかな？
+msgctxt "0036 | KOMARU NAEGI"
+msgid "Hey, Shirokuma... What should I do now?"
+msgstr ""
+
+#. なんかもう…わからなくなっちゃったよ。
+msgctxt "0037 | KOMARU NAEGI"
+msgid "I... I don't know what to do anymore."
+msgstr ""
+
+#. ………………
+msgctxt "0038 | SHIROKUMA"
+msgid "..."
+msgstr "..."
+
+#. 実はちょうど今…灰慈クン達が
+#. 今後についての会議をしているところなんだ。
+msgctxt "0039 | SHIROKUMA"
+msgid ""
+"To tell you the truth, Haiji and the others are\n"
+"in a conference discussing exactly that."
+msgstr ""
+
+#. 思い切って…そこに混ぜて貰うのはどうかな？
+msgctxt "0040 | SHIROKUMA"
+msgid "Why don't you go on in and join them?"
+msgstr ""
+
+#. えっ？　で、でも…
+msgctxt "0041 | KOMARU NAEGI"
+msgid "Huh? B-But..."
+msgstr ""
+
+#. やめた方がいいわよ…あいつの反対を無視して
+#. 未来機関に連絡取ったのを忘れたの？
+msgctxt "0042 | TOUKO FUKAWA"
+msgid ""
+"That's not a good idea. Have you already forgotten\n"
+"you ignored his warning and went to Towa Tower?"
+msgstr ""
+
+#. それくらい、どうって事ないよ！
+msgctxt "0043 | SHIROKUMA"
+msgid "Oh, that's nothing!"
+msgstr ""
+
+#. たとえ、小さな行き違いがあったとしても、
+#. ボクらの目的は一緒なんだからさ！
+msgctxt "0044 | SHIROKUMA"
+msgid ""
+"That was just a small misunderstanding, we still\n"
+"have the same goal!"
+msgstr ""
+
+#. 暴走するコドモを止め、
+#. 虐げられているオトナを解放する事…そうでしょう？
+msgctxt "0045 | SHIROKUMA"
+msgid ""
+"To stop these out of control kids, and free the\n"
+"mistreated adults... Isn't that right?"
+msgstr ""
+
+#. え？　わたし…そこまでは…
+msgctxt "0046 | KOMARU NAEGI"
+msgid "I...didn't really think it through that far."
+msgstr ""
+
+#. …ううん、キミならできるはずだよ。
+msgctxt "0047 | SHIROKUMA"
+msgid "No, really. I know you can do it."
+msgstr ""
+
+#. えっ！？
+msgctxt "0048 | KOMARU NAEGI"
+msgid "Huh?"
+msgstr ""
+
+#. むしろ…キミはやらなくちゃいけないんだ。
+#. きっとキミならオトナ達を救えるはずだよ。
+msgctxt "0049 | SHIROKUMA"
+msgid ""
+"Rather... You have to do it. You have to be\n"
+"able to save the adults."
+msgstr ""
+
+#. な、何言ってんのよ…こいつは助けるとか救うとか、
+#. そういうのとは最も縁遠いキャラなのよ…？
+msgctxt "0050 | TOUKO FUKAWA"
+msgid ""
+"Wh-What're you saying? She's the complete\n"
+"opposite kind of girl you want for this!"
+msgstr ""
+
+#. ………………
+msgctxt "0051 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. ボク達にとってのアルマゲドンは、今なんだ！
+#. 互いに協力して、コドモという小惑星に立ち向かおう！
+msgctxt "0052 | SHIROKUMA"
+msgid ""
+"This is Armageddon! And we gotta band together\n"
+"and destroy that Kid asteroid!"
+msgstr ""
+
+#. ささっ、ボク達の未来はあっちだよ！
+msgctxt "0053 | SHIROKUMA"
+msgid "C'mon, our future is in there!"
+msgstr ""
+
+#. あいつ…本気で壊れてるんじゃないの…？
+msgctxt "0054 | TOUKO FUKAWA"
+msgid "Jeez, what's wrong with him?"
+msgstr ""
+
+#. ………………
+msgctxt "0055 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."

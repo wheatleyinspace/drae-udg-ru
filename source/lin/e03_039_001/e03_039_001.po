@@ -1,0 +1,80 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ンーフフー、ンーフー♪
+msgctxt "0001 | MONACA"
+msgid "Mmmfufu, mmmfu!♪"
+msgstr ""
+
+#. よーし、できたぞー。
+msgctxt "0002 | MONACA"
+msgid "Alright, all done!"
+msgstr ""
+
+#. わーい、モナカちゃん特製の魔法陣なりー。
+msgctxt "0003 | MONACA"
+msgid ""
+"Yaaay! Monaca's very own, special-made,\n"
+"magic circle."
+msgstr ""
+
+#. ぶふふ…やけに上機嫌じゃねぇかよ。
+msgctxt "0004 | KUROKUMA"
+msgid "Ohoho... You're awfully chipper."
+msgstr ""
+
+#. そりゃそうだよー。何もかも絶好調だからねー。
+msgctxt "0005 | MONACA"
+msgid "Well, of course. Everything is going swimmingly."
+msgstr ""
+
+#. 回る回るー。世界がモナカを中心に回ってるー。
+msgctxt "0006 | MONACA"
+msgid ""
+"Spinny spin spin... The world is spinning,\n"
+"and Monaca is at the center..."
+msgstr ""
+
+#. それもこれも、みーんな、
+#. 素敵な仲間が頑張ってくれてるお陰だよー。
+msgctxt "0007 | MONACA"
+msgid ""
+"Everything is all thanks to my wonderful\n"
+"allies playing their part and doing their best."
+msgstr ""
+
+#. どうやら…もうすぐみてーだな。
+msgctxt "0008 | KUROKUMA"
+msgid "Looks like time's windin' down."
+msgstr ""
+
+#. もうすぐ、あいつの遺志を継ぐ<CLT 03>“２代目”<CLT>が
+#. 孵化するみてーだな。
+msgctxt "0009 | KUROKUMA"
+msgid ""
+"Just a little bit longer and we'll have\n"
+"a brand-new \"<CLT 03>Successor<CLT>\" on our hands!"
+msgstr ""
+
+#. ぶふふ、<CLT 03>“２代目江ノ島盾子”<CLT>か。
+#. 面白くなってきやがったぜ…
+msgctxt "0010 | KUROKUMA"
+msgid ""
+"Oh, a <CLT 03>2nd Generation Junko Enoshima<CLT>, huh? Well,\n"
+"things are gettin' pretty interestin' around here!"
+msgstr ""
+
+#. ギャーッハッハッハッハッハ！！
+msgctxt "0011 | KUROKUMA"
+msgid "Hahahaha!"
+msgstr ""

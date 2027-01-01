@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 挑戦状…？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "A written challenge...?"
+msgstr ""
+
+#. この子が出す<CLT 03>“なぞなぞ”<CLT>を解けって事みたいだね。
+msgctxt "0002 | SHIROKUMA"
+msgid ""
+"Looks like we have to solve the <CLT 03>riddle<CLT>\n"
+"this kid is going to give us."
+msgstr ""
+
+#. 多分、正解ならアイテムが貰えて、
+#. 不正解ならモノクマが襲い掛かってくるんだよ。
+msgctxt "0003 | SHIROKUMA"
+msgid ""
+"To what I can discern, you get an item if you're\n"
+"right, and Monokumas attack you if you're wrong..."
+msgstr ""
+
+#. ふざけた遊びね…無視して戻るわよ。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"Sounds like a pretty shitty game to me. Let's\n"
+"just ignore the brat and turn around."
+msgstr ""
+
+#. それだとさ…この子の挑戦から逃げた事にならない？
+msgctxt "0005 | KOMARU NAEGI"
+msgid ""
+"Wouldn't that just be running away from this\n"
+"kid's challenge?"
+msgstr ""
+
+#. て言うか…なるよね！
+msgctxt "0006 | KOMARU NAEGI"
+msgid "It would be shameful!"
+msgstr ""
+
+#. あんた…なんでガキとの対決になると、
+#. そんなにムキになるのよ…！
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "...Why do you care so much about this!?"
+msgstr ""

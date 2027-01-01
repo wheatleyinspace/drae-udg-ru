@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. わっ！　またいるよ！？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Whoa! Another one!"
+msgstr ""
+
+#. このモノクマキッズちゃん…
+#. プレゼントを持って来てくれたみたいよ。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Looks like this Monokuma Kid has a gift for us..."
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 06>Time for a tutorial!<CLT>"
+msgstr ""
+
+#. <CLT 03>『オドレ』<CLT><CLT 06>を手に入れたようでございますね。<CLT>
+#. <CLT 03>『オドレ』<CLT><CLT 06>は、モノクマを強制的に踊らせるコトダマです。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>It appears you have obtained<CLT> <CLT 03>Dance<CLT><CLT 06>.<CLT>\n"
+"<CLT 03>Dance<CLT> <CLT 06>is another kind of Truth Bullet.<CLT>"
+msgstr ""
+
+#. <CLT 06>踊っている最中のモノクマは、<CLT>
+#. <CLT 06>移動も攻撃もできません。<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "<CLT 06>Enemies hit with it can't move or attack.<CLT>"
+msgstr ""
+
+#. <CLT 06>つまりは、赤子も同然なのでございます。<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "<CLT 06>In other words, they're weak as a baby!<CLT>"
+msgstr ""
+
+#. <CLT 06>これだけでも十分に強力なコトダマですが、<CLT>
+#. <CLT 06>サイレンモノクマに当てた際には、なんと更なる効果が！<CLT>
+msgctxt "0007 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>It's a powerful Truth Bullet, but it's even<CLT>\n"
+"<CLT 06>more effective against Siren Monokumas!<CLT>"
+msgstr ""
+
+#. <CLT 06>周囲のモノクマが、<CLT>
+#. <CLT 03>『オドレ』<CLT><CLT 06>で発動したサイレンに集まってくるのです！<CLT>
+msgctxt "0008 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Nearby Monokumas will be drawn to the<CLT>\n"
+"<CLT 06>Siren hit by<CLT> <CLT 03>Dance<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>これらの効果と、電気自動車を組み合わせると…<CLT>
+msgctxt "0009 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Now, throw a fast-moving electric car into<CLT>\n"
+"<CLT 06>that party...<CLT>"
+msgstr ""
+
+#. <CLT 06>これ以降は、あなた様の手でお試し下さい。<CLT>
+msgctxt "0010 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Well, I'll let you figure out what<CLT>\n"
+"<CLT 06>happens after that.<CLT>"
+msgstr ""
+
+#. クスクス…！
+msgctxt "0011 | MONOKUMA KID"
+msgid "Tee hee...!"
+msgstr ""
+
+#. でも、あの子達って…敵なんだよね？
+#. どうして、わたし達を助けてくれるのかな？
+msgctxt "0012 | KOMARU NAEGI"
+msgid ""
+"Those kids are our enemies, right? Why are\n"
+"they helping us?"
+msgstr ""
+
+#. ………………
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."

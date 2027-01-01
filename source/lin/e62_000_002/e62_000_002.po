@@ -1,0 +1,156 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 連続ボムボムの刑だぞ～！
+msgctxt "0001 | JATARO KEMURI"
+msgid "Serial Killer Bomb Punishment!"
+msgstr ""
+
+#. 汚い魔物は消毒しちゃうよ～！
+msgctxt "0002 | JATARO KEMURI"
+msgid "Dirty Demons get sterilized!"
+msgstr ""
+
+#. 通り魔ボムボムの刑ー！
+msgctxt "0003 | JATARO KEMURI"
+msgid "Killing Spree Bomb Punishment!"
+msgstr ""
+
+#. もー、こっち来ないでよぉ。
+msgctxt "0004 | JATARO KEMURI"
+msgid "Jeez, don't come this way..."
+msgstr ""
+
+#. ストーカーボムボムの刑だよ～ん。
+msgctxt "0005 | JATARO KEMURI"
+msgid "Stalker Bomb Punishment."
+msgstr ""
+
+#. ボクちんから逃げても無駄だよ～！
+msgctxt "0006 | JATARO KEMURI"
+msgid "You can't get away from me!"
+msgstr ""
+
+#. 必殺！　無差別ボムボムの刑なのだッ！
+msgctxt "0007 | JATARO KEMURI"
+msgid "Ultimate attack! Mass Murder Bomb Punishment!"
+msgstr ""
+
+#. お姉ちゃんがバラバラになっても
+#. ボクちんが素敵なオブジェにしてあげるよ！
+msgctxt "0008 | JATARO KEMURI"
+msgid ""
+"Even cut up into pieces, you'd make such\n"
+"a pretty work of art!"
+msgstr ""
+
+#. き、希望の戦士が…
+#. 魔物なんかに負けるはずないんだよ…
+msgctxt "0009 | JATARO KEMURI"
+msgid ""
+"Th-There's no way the Warriors of Hope...\n"
+"Will lose to a Demon..."
+msgstr ""
+
+#. ほら、もっとボクちんを嫌いなよ。
+#. 汚い言葉で罵りなよ。
+msgctxt "0010 | JATARO KEMURI"
+msgid ""
+"That's it, hate me! Hate me more!\n"
+"Abuse me with your dirty words..."
+msgstr ""
+
+#. ボクちんが『デモンズハンティング』で優勝したら、
+#. モナカちゃんは残念がるだろうね。
+msgctxt "0011 | JATARO KEMURI"
+msgid ""
+"If *I* win the \"Demon Hunting\"... I think\n"
+"Monaca would be pretty disappointed..."
+msgstr ""
+
+#. あー、モナカちゃんの汚い物を見る目を浴びながら、
+#. 冷めた粉っぽいココアが飲みたいなー
+msgctxt "0012 | JATARO KEMURI"
+msgid ""
+"Ah, I want to drink day-old cocoa, and have\n"
+"Monaca look at me like a piece of filth..."
+msgstr ""
+
+#. 前のヤツみたいな弱点が見当たらないわね…
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "I can't see the weak point on this one..."
+msgstr ""
+
+#. と、とりあえず敵の攻撃をしのぐわよ！
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "F-For now we should just hold out!"
+msgstr ""
+
+#. そんな銃…誰からどうやって手に入れたの？
+#. 狩られるだけの魔物に相応しくないよ
+msgctxt "0015 | JATARO KEMURI"
+msgid ""
+"A gun? How did you get that? That doesn't\n"
+"seem very nice, a Demon using a gun like that..."
+msgstr ""
+
+#. あの爆弾…弾き返して当てられないの！？
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "The bomb... Is there some way we can repel it!?"
+msgstr ""
+
+#. そっか、その手があったね！
+msgctxt "0017 | KOMARU NAEGI"
+msgid "You're right! I totally forgot!"
+msgstr ""
+
+#. おまる！　頭のてっぺんよ！
+#. あそこがあいつの弱点よ！"
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "Omaru! The top of the head! That's the weak spot!"
+msgstr ""
+
+#. なんで！？
+msgctxt "0019 | JATARO KEMURI"
+msgid "Why!?"
+msgstr ""
+
+#. えぇっ！？
+msgctxt "0020 | JATARO KEMURI"
+msgid "Huh!?"
+msgstr ""
+
+#. あいてっ！
+msgctxt "0021 | JATARO KEMURI"
+msgid "Ow!"
+msgstr ""
+
+#. …あ…りゃ？
+msgctxt "0022 | JATARO KEMURI"
+msgid "...Huh...?"
+msgstr ""
+
+#. 嫌いになった？
+msgctxt "0023 | JATARO KEMURI"
+msgid "Do you...hate me?"
+msgstr ""
+
+#. えへへへへへへ…
+msgctxt "0024 | JATARO KEMURI"
+msgid "Ehehehehehehehe..."
+msgstr ""
+
+#. ほれほれ～
+msgctxt "0025 | JATARO KEMURI"
+msgid "Come on... Come on..."
+msgstr ""

@@ -1,0 +1,46 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. アイスクリームを上手に積む修行
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "In the Training of Stacking Ice Cream"
+msgstr ""
+
+#. 『アイスクリームを上手に積む修行』
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "\"In the Training of Stacking Ice Cream\""
+msgstr ""
+
+#. なんの才能も持たない自分に失望して、
+#. 現世を諦めた少女・天利コノミ。
+#. 死に際の彼女は苦節１７年、自分の特別性に気づく。
+#. 私には“他人の才能を壊す才能”がある…
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"Thinking that she had no special talents\n"
+"whatsoever, Konomi Tenri gave up on her current\n"
+"life. After hanging on for 17 years, she finally\n"
+"realizes her special ability on the brink of her\n"
+"death. \"I have the talent to destroy other\n"
+"people's talents\"…"
+msgstr ""
+
+#. 他人の才能を壊す少女と、
+#. 才能を持たない自分を認めない少年。
+#. 互いを必要としない彼らが辿りつく先は…
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"A girl who destroys other people's talents, and a\n"
+"boy who doesn't think he has any talent at all...\n"
+"Just what road will these two take?"
+msgstr ""

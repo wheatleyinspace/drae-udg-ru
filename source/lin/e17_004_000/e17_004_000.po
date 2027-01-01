@@ -1,0 +1,205 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. …胸糞の悪くなりそうな本ね。
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "...This novel *sickens* me."
+msgstr ""
+
+#. 気持ちのいい終わり方はしなさそうだね。
+msgctxt "0002 | KOMARU NAEGI"
+msgid ""
+"Doesn't look like it's gonna have\n"
+"a happy ending..."
+msgstr ""
+
+#. きっと最後には主人公サイドが勝利して、
+#. こんな風に叫ぶのよ。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"Let me guess. The main character wins in the end,\n"
+"and they stand up and say something stupid like:"
+msgstr ""
+
+#. <CLT 03>『狂ってても異常でも、わたしたちは幸せなんだー』<CLT>
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "<CLT 03>\"We may be crazy, but at least we're happy!\"<CLT>"
+msgstr ""
+
+#. 確かに、そんな終わり方をしそうかも。
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Yeah, that sounds pretty plausible."
+msgstr ""
+
+#. まぁ、ラストシーンの想像が付くからって
+#. クソ本だとは限らないけど。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid ""
+"Well, just because I can predict the ending\n"
+"doesn't automatically make it suck, I guess."
+msgstr ""
+
+#. あたしにとって純文学以外の小説は、
+#. すべてクソだから関係ないわ。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid ""
+"But it doesn't really matter. Anything other\n"
+"than the purest literature is shit anyway."
+msgstr ""
+
+#. そこまで割り切れると、むしろ気持ちいいね。
+msgctxt "0008 | KOMARU NAEGI"
+msgid ""
+"That's rather cut-and-dry... Kind of a\n"
+"refreshing point of view, actually."
+msgstr ""
+
+#. 想像が付くと言えば、あんたの家もそうよね。
+#. どこまでも普通の家で育ったんでしょ？
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"Speaking of predictions, I'm guessing your\n"
+"family was \"normal\" to a T, right?"
+msgstr ""
+
+#. それがね…案外そんな事もないんだよ。
+msgctxt "0010 | KOMARU NAEGI"
+msgid ""
+"Well, actually...we weren't really that\n"
+"normal at all."
+msgstr ""
+
+#. わたしとお兄ちゃんと両親の４人家族なんだけど…
+msgctxt "0011 | KOMARU NAEGI"
+msgid ""
+"We're a family of four. My parents,\n"
+"my brother, and me, but..."
+msgstr ""
+
+#. その辺で狩った犬を４人で食べたり？
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "What? Were you a family of cannibals or something?"
+msgstr ""
+
+#. こ、怖い事を言わないでよ…！
+msgctxt "0013 | KOMARU NAEGI"
+msgid "D-Don't say something scary!"
+msgstr ""
+
+#. えーっと、例えばお母さんは、
+#. お昼になるといっつも同じワイドショーを見てるし。
+msgctxt "0014 | KOMARU NAEGI"
+msgid ""
+"No, I mean... For example, Mom always watches the\n"
+"same variety show at lunchtime."
+msgstr ""
+
+#. お父さんは用事のない土日は髭を剃らないし、
+#. お兄ちゃんは凄い高校に入学しちゃうし。
+msgctxt "0015 | KOMARU NAEGI"
+msgid ""
+"Dad never shaves on weekends if he doesn't have\n"
+"plans, and my brother goes to an amazing school."
+msgstr ""
+
+#. 家族４人で夕飯を食べてる時なんて、
+#. テレビを見ながらどうでもいい話をしたりして…
+msgctxt "0016 | KOMARU NAEGI"
+msgid ""
+"When we're eating dinner and it's just the four\n"
+"of us, we basically just watch TV and small talk."
+msgstr ""
+
+#. …どこをとっても、ザ・普通じゃない。
+msgctxt "0017 | TOUKO FUKAWA"
+msgid ""
+"...Nothing you just said makes me think you're\n"
+"anything but completely and obviously normal."
+msgstr ""
+
+#. でも、ここまで普通だと、
+#. 逆に普通すぎて普通じゃない気がしない！？
+msgctxt "0018 | KOMARU NAEGI"
+msgid ""
+"But if that's normal, isn't it kinda...*not*\n"
+"normal, because it's *too* normal?"
+msgstr ""
+
+#. そんな事より気になるのは、
+#. あんたとお兄さまの関係性よ。
+msgctxt "0019 | TOUKO FUKAWA"
+msgid ""
+"I'm really more interested in the relationship\n"
+"between you and your brother."
+msgstr ""
+
+#. クソライトノベルみたいに、
+#. 風呂も布団も一緒だったりはしない訳？
+msgctxt "0020 | TOUKO FUKAWA"
+msgid ""
+"Do you guys share a bed or bathe together like\n"
+"in those trashy light novels?"
+msgstr ""
+
+#. きょ、兄妹だよ！
+#. そんな事する訳ないじゃん！
+msgctxt "0021 | KOMARU NAEGI"
+msgid "W-We're siblings! We'd never do that!"
+msgstr ""
+
+#. むしろ仲が悪いくらいだよ！
+msgctxt "0022 | KOMARU NAEGI"
+msgid "We actually don't get along well at all!"
+msgstr ""
+
+#. 話す時と言ったら、一緒におやつを食べる時とか、
+#. マンガの貸し借りして感想を言い合う時くらいだし…
+msgctxt "0023 | KOMARU NAEGI"
+msgid ""
+"The only time we even talk is when we're snacking\n"
+"together, or talking about manga we like..."
+msgstr ""
+
+#. …そこらへんのカップルより仲がいいじゃない。
+msgctxt "0024 | TOUKO FUKAWA"
+msgid ""
+"...You guys get along better than most\n"
+"couples I know."
+msgstr ""
+
+#. そうかな？　世間の兄妹って、
+#. もっとベタベタしてるものだと思ってたけど。
+msgctxt "0025 | KOMARU NAEGI"
+msgid ""
+"Really? I figured other siblings would\n"
+"be much closer than we are..."
+msgstr ""
+
+#. あんたら以上ベタベタするには、
+#. 法律の壁が邪魔になってくるわよ…
+msgctxt "0026 | TOUKO FUKAWA"
+msgid "Any closer and it'd be illegal."
+msgstr ""
+
+#. なんか…思い出したら心配になってきちゃった…
+msgctxt "0027 | KOMARU NAEGI"
+msgid ""
+"But now that...you mention my family...\n"
+"I'm starting to get worried..."
+msgstr ""
+
+#. お父さんもお母さんもお兄ちゃんも、
+#. みんな無事だといいんだけど…
+msgctxt "0028 | KOMARU NAEGI"
+msgid "I hope Mom, Dad, and Makoto are all safe..."
+msgstr ""

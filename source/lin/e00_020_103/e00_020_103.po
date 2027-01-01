@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. オッスメッス！　でございます。
+msgctxt "0001 | KOTOKO UTSUGI"
+msgid "Ahoy! A girl!"
+msgstr ""
+
+#. <CLT 03>“希望の戦士”<CLT>で<CLT 03>“戦士”<CLT>を担当しております、
+#. 空木言子と申します。
+msgctxt "0002 | KOTOKO UTSUGI"
+msgid ""
+"My name is Kotoko Utsugi, and I play the\n"
+"<CLT 03>Fighter<CLT> in the <CLT 03>Warriors of Hope<CLT>!"
+msgstr ""
+
+#. <CLT 03>“戦士”<CLT>なんて男の子みたいですけど、
+#. 私はちゃーんと生物学的にメスなのですよ！
+msgctxt "0003 | KOTOKO UTSUGI"
+msgid ""
+"You might think the <CLT 03>Fighter<CLT> would be a boy,\n"
+"but nope! I'm totally a girl!"
+msgstr ""
+
+#. キャワイイ物と、剥いてある栗がラブの、
+#. 割とベタな女の子なのでーす！
+msgctxt "0004 | KOTOKO UTSUGI"
+msgid ""
+"I love girly things and peeled chestnuts! If it's\n"
+"totally adorbs, I looove it!"
+msgstr ""
+
+#. 小学校では<CLT 03>“超小学生級の学芸会の時間”<CLT>と呼ばれて、
+#. ちやほやされていましたが…
+msgctxt "0005 | KOTOKO UTSUGI"
+msgid ""
+"And I was pampered as the <CLT 03>Li'l Ultimate Drama<CLT>\n"
+"in elementary school."
+msgstr ""
+
+#. まぁ、昔話はどうでもいいのです！
+#. 以後お見知りおきをお願いしまーす！
+msgctxt "0006 | KOTOKO UTSUGI"
+msgid ""
+"But who cares about that old stuff? I'm so\n"
+"happy to meet you!"
+msgstr ""

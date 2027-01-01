@@ -1,0 +1,37 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 通気口が…４つもあるよ？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "There's...four vent holes."
+msgstr ""
+
+#. よくわからないけど…片っ端から入ってみれば？
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"I don't really get it, but... Why not try going\n"
+"inside them, one after the other?"
+msgstr ""
+
+#. そ、それは危険じゃないかな？
+#. コドモ達の罠だったら大変だよ？
+msgctxt "0003 | SHIROKUMA"
+msgid ""
+"W-Wouldn't that be dangerous? What if those kids\n"
+"booby-trapped them or something?"
+msgstr ""
+
+#. じゃあ…無視が賢明ね。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Oh, then I guess ignoring it for now is best."
+msgstr ""

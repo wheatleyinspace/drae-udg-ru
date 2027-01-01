@@ -1,0 +1,50 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 夜の子供達について
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "About the Children at Night"
+msgstr ""
+
+#. 仲間と交代制で夜通し外の様子を見張って、
+#. ひとつわかったことがある。
+#. あのトンチキな被りモノをしたガキ共は、
+#. どいつも一睡もしていない。
+#. そう言えば、あいつらが食事をしているところも
+#. 見た事がない。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"There's only one thing I could tell for sure\n"
+"after taking the night shift as lookout. The\n"
+"children are all wearing those idiotic helmets.\n"
+"None of them look like they're sleeping. And\n"
+"I've never seen them eat, either."
+msgstr ""
+
+#. 本当にあいつらは人間の子供なのか？
+#. モノクマと同じ、機械仕掛けの人形なんて事はないか？
+#. いや、なんにしろだ…
+#. あいつらが人間だろうが機械仕掛けだろうが、
+#. 俺らにとって悪魔である事には違いない。
+#. 車で引き殺した際に飛び散るのが、
+#. ネジか肉かの違いでしかない。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"Are they really human children? Isn't it possible\n"
+"that they're just mechanical dolls, like\n"
+"Monokumas?\n"
+"Well, regardless...\n"
+"Whether they're humans or robots, they're\n"
+"devils in our eyes. The only difference is\n"
+"what liquid they bleed when we run them over."
+msgstr ""

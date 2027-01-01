@@ -1,0 +1,106 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. も、もういないよね…？　全部倒したよね…？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Th-There's no more, right? That's all of them?"
+msgstr ""
+
+#. あの気持ち悪いガキもいないわよ…
+#. ドサクサに紛れて…消えやがったわ。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"Looks like that gross-looking brat is gone, too.\n"
+"He must have gotten away in all the confusion..."
+msgstr ""
+
+#. あいつ…まさかこの中で
+#. 待ち伏せてたりしないでしょうね…
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "He better not be waiting for us inside..."
+msgstr ""
+
+#. ねぇ…やっぱり、
+#. あの白いモノクマの罠だったんじゃないの？
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"Hey... Don't you think this was that\n"
+"white Monokuma's trap?"
+msgstr ""
+
+#. そ、それは違うって！
+#. シロクマがそんな事するはずないもん！
+msgctxt "0005 | KOMARU NAEGI"
+msgid "N-No way! Shirokuma wouldn't do that!"
+msgstr ""
+
+#. だとしても…危険なのは間違いないわよ。
+#. それでも…行くつもり？
+msgctxt "0006 | TOUKO FUKAWA"
+msgid ""
+"Either way, this is definitely dangerous. \n"
+"Are you *sure* you want to do this?"
+msgstr ""
+
+#. だって…引き返して行く所なんてないし…
+#. 他に…どうしたらいいかもわかんないし…
+msgctxt "0007 | KOMARU NAEGI"
+msgid ""
+"I mean, there's no place to go even if we turn\n"
+"back... And I don't know what else to do."
+msgstr ""
+
+#. だったら…もう進むしかないかなって。
+msgctxt "0008 | KOMARU NAEGI"
+msgid ""
+"So if that's the case, the only thing we\n"
+"can do is move forward."
+msgstr ""
+
+#. フン…後ろ向きな前向きさね。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "Hmph, a pessimistic optimist."
+msgstr ""
+
+#. でも…どうして腐川さんは、そんなに嫌そうなの？
+msgctxt "0010 | KOMARU NAEGI"
+msgid ""
+"But... Why do you look like you don't \n"
+"want to do this?"
+msgstr ""
+
+#. えっ？　な、何がよ…？
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "Huh? Wh-What do you mean?"
+msgstr ""
+
+#. だって…塔和タワーに行きたくなさそうなんだもん。
+#. 何か心配事でもあるの？
+msgctxt "0012 | KOMARU NAEGI"
+msgid ""
+"I mean... You don't look like you want to\n"
+"go to Towa Tower. Are you worried about something?"
+msgstr ""
+
+#. そ、そんな事ないわよ…
+#. あんたの…気のせいよ…
+msgctxt "0013 | TOUKO FUKAWA"
+msgid ""
+"I-It's not like that... You're just...thinking\n"
+"too much..."
+msgstr ""
+
+#. だったら…いいんだけど。
+msgctxt "0014 | KOMARU NAEGI"
+msgid "I hope so..."
+msgstr ""

@@ -1,0 +1,398 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. どうやら、この街に<CLT 03>“要救助民”<CLT>がいるって情報は
+#. 確かだったみたいね。
+msgctxt "0001 | FUTURE FONDATION D"
+msgid ""
+"Looks like that information about a <CLT 03>Captive<CLT>\n"
+"in this town was correct."
+msgstr ""
+
+#. それで…十神白夜はどこだ？
+#. 無事なのか？
+msgctxt "0002 | FUTURE FONDATION E"
+msgid ""
+"So... Where is Byakuya Togami?\n"
+"Is he safe?"
+msgstr ""
+
+#. わ、わたしは先に逃げろって言われて…
+#. それっきりなんで…
+msgctxt "0003 | KOMARU NAEGI"
+msgid ""
+"H-He told me to run, so I...\n"
+"I haven't seen him since..."
+msgstr ""
+
+#. そう…連絡も取れないし、
+#. ちょっと心配だけど…
+msgctxt "0004 | FUTURE FONDATION D"
+msgid ""
+"I see... I can't reach him, so I thought\n"
+"he might be in danger..."
+msgstr ""
+
+#. まぁ、彼の事だし、
+#. よっぽどの事がない限りは大丈夫でしょう。
+msgctxt "0005 | FUTURE FONDATION D"
+msgid ""
+"But then again, this is Byakuya Togami we're\n"
+"talking about. I'm sure he can handle himself..."
+msgstr ""
+
+#. で、でも…あっちのファミレスで
+#. 同じスーツの人が襲われてて…
+msgctxt "0006 | KOMARU NAEGI"
+msgid ""
+"B-But, there was someone from Future Foundation\n"
+"getting attacked in the restaurant back there!"
+msgstr ""
+
+#. だから…助けに行ってあげてください！
+#. お願いしますっ！
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Please! You have to go save him!"
+msgstr ""
+
+#. …わかった、私が行ってこよう！
+msgctxt "0008 | FUTURE FONDATION E"
+msgid "Understood. I'll go back for him!"
+msgstr ""
+
+#. 間に合うといいけど…
+msgctxt "0009 | FUTURE FONDATION D"
+msgid "I hope he can make it in time..."
+msgstr ""
+
+#. あの…これって何が起きてるんですか？
+#. わたし…全然わからなくて…
+msgctxt "0010 | KOMARU NAEGI"
+msgid ""
+"Um... What exactly is going on here? I still\n"
+"have no idea what's happening..."
+msgstr ""
+
+#. みなさんの事とか…ここがどこなのかも…
+#. 全然…何もわからなくて…
+msgctxt "0011 | KOMARU NAEGI"
+msgid ""
+"I don't know who you are, or where I am,\n"
+"or anything..."
+msgstr ""
+
+#. そうか…では、あまり時間はないが
+#. 簡単に説明しておこう。
+msgctxt "0012 | FUTURE FONDATION C"
+msgid ""
+"I see... Well, we don't have much time, so\n"
+"I'll give you the short version."
+msgstr ""
+
+#. まず、我々は<CLT 03>『未来機関』<CLT>という組織の人間だ。
+msgctxt "0013 | FUTURE FONDATION C"
+msgid ""
+"First off, we're from an organization called\n"
+"<CLT 03>Future Foundation<CLT>."
+msgstr ""
+
+#. あの事件から世界を立ち直らせようとしている組織…
+#. そう言えば、理解して貰えるかな？
+msgctxt "0014 | FUTURE FONDATION C"
+msgid ""
+"We're trying to help the world recover from the\n"
+"incident. You know what I'm referring to?"
+msgstr ""
+
+#. あの事件って…
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Incident..."
+msgstr ""
+
+#. もちろん、キミの監禁のきっかけにもなった、
+#. <CLT 03>“人類史上最大最悪の絶望的事件”<CLT>だ。
+msgctxt "0016 | FUTURE FONDATION B"
+msgid ""
+"It's behind your imprisonment. <CLT 03>The Biggest, Most<CLT>\n"
+"<CLT 03>Awful, Most Tragic Event in Human History<CLT>."
+msgstr ""
+
+#. あれは…事件というよりはもはや現象だ。
+msgctxt "0017 | FUTURE FONDATION B"
+msgid ""
+"It was more than just an incident... It shook\n"
+"the foundations of society to the core..."
+msgstr ""
+
+#. １つの事件ではなく、
+#. 世界で同時多発的に起こった複数の事件…そして戦争。
+msgctxt "0018 | FUTURE FONDATION B"
+msgid ""
+"And it wasn't just one. Various incidents\n"
+"broke out all over the world."
+msgstr ""
+
+#. <CLT 03>“人類史上最大最悪の絶望的事件”<CLT>は、
+#. それらすべてをひっくるめた名称なんだ。
+msgctxt "0019 | FUTURE FONDATION B"
+msgid ""
+"And then the war... <CLT 03>The Biggest, Most Awful, Most<CLT>\n"
+"<CLT 03>Tragic Event in Human History<CLT> includes that, too."
+msgstr ""
+
+#. あの事件によって、
+#. 世界は壊滅的なダメージを受けてしまったが…
+msgctxt "0020 | FUTURE FONDATION B"
+msgid ""
+"Because of all this, the world just crumbled...\n"
+"But, in all that chaos..."
+msgstr ""
+
+#. <CLT 03>『未来機関』<CLT>はそんな世界に再び希望の光を灯す為に
+#. 奮闘しているという訳だ。
+msgctxt "0021 | FUTURE FONDATION B"
+msgid ""
+"<CLT 03>Future Foundation<CLT> is trying the best we can\n"
+"to bring hope back to this world."
+msgstr ""
+
+#. じゃあ…次はこの街について説明しておくぞ。
+msgctxt "0022 | FUTURE FONDATION C"
+msgid "Oh, and as for this town..."
+msgstr ""
+
+#. ………………
+msgctxt "0023 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. …大丈夫？　聞いてる？
+msgctxt "0024 | FUTURE FONDATION D"
+msgid "Are you alright? Are you following?"
+msgstr ""
+
+#. あ…す、すみません。
+#. なんか話が大き過ぎて…聞いてるだけで精一杯で…
+msgctxt "0025 | KOMARU NAEGI"
+msgid ""
+"Ah, y-yeah... It's just a lot to take in,\n"
+"that's all. It's...hard to hear."
+msgstr ""
+
+#. …悪いが時間がないんだ、続けるぞ。
+msgctxt "0026 | FUTURE FONDATION B"
+msgid "I'm sorry, but you need to know."
+msgstr ""
+
+#. この街は世界有数のＩＴ企業が支配する、
+#. 海に浮かぶ巨大な埋め立て地で…
+msgctxt "0027 | FUTURE FONDATION B"
+msgid ""
+"This town is an island off the coast and\n"
+"controlled by a powerful IT corporation."
+msgstr ""
+
+#. …通称<CLT 03>“塔和シティ”<CLT>と呼ばれている。
+msgctxt "0028 | FUTURE FONDATION B"
+msgid "It's commonly called <CLT 03>Towa City<CLT>."
+msgstr ""
+
+#. <CLT 03>“塔和シティ”<CLT>というのはあくまで通称だが、
+#. 今となっては、その名前の方が有名だな。
+msgctxt "0029 | FUTURE FONDATION B"
+msgid ""
+"<CLT 03>Towa City<CLT> used to just be a nickname, but now,\n"
+"it's what everyone calls it."
+msgstr ""
+
+#. 例の<CLT 03>“人類史上最大最悪の絶望的事件”<CLT>で、
+#. 政府の機能が失われて以降…
+msgctxt "0030 | FUTURE FONDATION C"
+msgid ""
+"Ever since the government stopped functioning,\n"
+"due to <CLT 03>The Tragedy<CLT>..."
+msgstr ""
+
+#. 世界最新鋭のＩＴ技術を誇る<CLT 03>“塔和グループ”<CLT>が
+#. 独自に、この街を統治しているんだ。
+msgctxt "0031 | FUTURE FONDATION C"
+msgid ""
+"<CLT 03>Towa Group<CLT> and their cutting-edge technology\n"
+"are running the show here."
+msgstr ""
+
+#. 塔和グループはね…
+#. 世界の再建に、多大なる貢献をしてくれた企業なのよ。
+msgctxt "0032 | FUTURE FONDATION D"
+msgid ""
+"Towa Group is a corporation that played a huge\n"
+"role in rebuilding the world."
+msgstr ""
+
+#. 人類史上最大最悪の絶望的事件の際に、
+#. 世界各地で、深刻な大気汚染が発生したんだけど…
+msgctxt "0033 | FUTURE FONDATION D"
+msgid ""
+"Ever since The Tragedy, air pollution has made\n"
+"a lot of the planet uninhabitable."
+msgstr ""
+
+#. 塔和グループは、その毒ガスに有効な空気清浄機を
+#. 開発してくれたのよ。
+msgctxt "0034 | FUTURE FONDATION D"
+msgid ""
+"But Towa Group developed an air purifier that\n"
+"can clean massive quantities of air at a time."
+msgstr ""
+
+#. しかも、外出禁止令が敷かれてから
+#. たったの３ヶ月でね。
+msgctxt "0035 | FUTURE FONDATION D"
+msgid ""
+"They invented it only three months after the safety\n"
+"order to stay indoors was given."
+msgstr ""
+
+#. お陰で、今も世界中から塔和グループに、
+#. 空気清浄機を求める声が多数届いているらしいわ。
+msgctxt "0036 | FUTURE FONDATION D"
+msgid ""
+"Even after all this time, people all over the\n"
+"world are still clamoring for it."
+msgstr ""
+
+#. だが、被害が少ないのは空気だけじゃない。
+#. この街自体もそうなんだ…
+msgctxt "0037 | FUTURE FONDATION B"
+msgid ""
+"But the clean air isn't the only thing that\n"
+"draws people to this town."
+msgstr ""
+
+#. 塔和グループの威光のお陰か…
+#. この街は<CLT 03>“あの事件”<CLT>の被害をほぼ受けていない。
+msgctxt "0038 | FUTURE FONDATION B"
+msgid ""
+"Because of Towa Group's influence, this city\n"
+"has suffered far less damage than others."
+msgstr ""
+
+#. それもあって…この塔和シティーは、
+#. 未来機関にとっても特別な街だったのよ。
+msgctxt "0039 | FUTURE FONDATION D"
+msgid ""
+"Because it's relatively unaffected by\n"
+"<CLT 03>The Incident<CLT>, it's of special interest to us."
+msgstr ""
+
+#. そんな街で…まさかこんな暴動が起きるとはな…！
+#. クソッ、一体どうなってるんだ！
+msgctxt "0040 | FUTURE FONDATION C"
+msgid ""
+"But this kind of riot going on in Towa City...\n"
+"This is something we never anticipated..."
+msgstr ""
+
+#. これって…暴動なんですか？
+#. どうして、こんな事になってるんですか？
+msgctxt "0041 | KOMARU NAEGI"
+msgid ""
+"So it's a riot? Why is something\n"
+"like this happening?"
+msgstr ""
+
+#. 残念ながら…ここで起きている事については、
+#. 我々にもまだ何もわかっていないんだ。
+msgctxt "0042 | FUTURE FONDATION B"
+msgid ""
+"Honestly, even we have no clue whatsoever\n"
+"about what's happening here."
+msgstr ""
+
+#. あのモノクマはどこから現れたのか？
+#. なぜ塔和シティーを襲うのか…
+msgctxt "0043 | FUTURE FONDATION B"
+msgid ""
+"Where those Monokumas came from, why\n"
+"they're attacking the city..."
+msgstr ""
+
+#. それに…あの不気味な子供達の放送についても、
+#. 何もかもわからない事だらけだ。
+msgctxt "0044 | FUTURE FONDATION B"
+msgid ""
+"And that broadcast by those creepy kids! None\n"
+"of it makes any sense at all."
+msgstr ""
+
+#. わかってる事は１つだけ…
+#. この街で、おぞましい何かが始まっているって事だ。
+msgctxt "0045 | FUTURE FONDATION C"
+msgid ""
+"The only thing we know for sure is that something\n"
+"horrible is happening here..."
+msgstr ""
+
+#. けど、今は情報の収集より逃げる方が先よ。
+#. いったん、私達もこの街から離れた方がいいわ。
+msgctxt "0046 | FUTURE FONDATION D"
+msgid ""
+"We need to get more intel, but our priority\n"
+"is to escape. We need to leave, at least for now."
+msgstr ""
+
+#. そ、そうですよ…早く逃げた方がいいですよ…
+#. こんな所にいたら…きっと殺されちゃうし…
+msgctxt "0047 | KOMARU NAEGI"
+msgid ""
+"Y-You're right... We need to hurry and escape,\n"
+"we'd probably get killed in a place like this..."
+msgstr ""
+
+#. それに、わたし…早く家族に会いたいんです。
+#. ずっと…離れ離れのままだったから…
+msgctxt "0048 | KOMARU NAEGI"
+msgid ""
+"And I'm... I mean, I want to see my family\n"
+"again. It's been so long, I..."
+msgstr ""
+
+#. あぁ、キミの家族の事なら…
+msgctxt "0049 | FUTURE FONDATION B"
+msgid "Oh... About your family..."
+msgstr ""
+
+#. …ちょっと待って。
+msgctxt "0050 | FUTURE FONDATION D"
+msgid "Hold it. What was that?"
+msgstr ""
+
+#. ………………
+msgctxt "0051 | FUTURE FONDATION D"
+msgid "..."
+msgstr "..."
+
+#. 何か…聞こえない？
+msgctxt "0052 | FUTURE FONDATION D"
+msgid "Do you hear that?"
+msgstr ""
+
+#. これって…歌声？
+msgctxt "0053 | KOMARU NAEGI"
+msgid "Is that...singing?"
+msgstr ""
+
+#. …あそこだっ！
+msgctxt "0054 | FUTURE FONDATION C"
+msgid "Over there!"
+msgstr ""

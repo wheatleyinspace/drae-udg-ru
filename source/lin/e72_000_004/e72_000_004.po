@@ -1,0 +1,134 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 本気出さねーと、マジで殺っちまうぞ！
+msgctxt "0001 | GENOCIDER SHOU"
+msgid ""
+"If you don't get serious, I'm seriously\n"
+"gonna kill ya!"
+msgstr ""
+
+#. も、もうやめてよ、腐川さんっ！
+msgctxt "0002 | KOMARU NAEGI"
+msgid "S-Stop it already, Toko!"
+msgstr ""
+
+#. 逃がさないよ、苗木こまるさん…
+#. キミには希望を背負って貰わないと困るんだ。
+msgctxt "0003 | SERVANT"
+msgid ""
+"I won't let you escape, Komaru Naegi... It would\n"
+"be troublesome if you did not play your role."
+msgstr ""
+
+#. アタシを倒さねー限り、
+#. オメーはこの街から出られねーんだよ！
+msgctxt "0004 | GENOCIDER SHOU"
+msgid ""
+"If you don't defeat me, you'll never\n"
+"be able to leave this town!"
+msgstr ""
+
+#. …ほら、どうすんの？
+msgctxt "0005 | GENOCIDER SHOU"
+msgid "...See? Now what are you gonna do!?"
+msgstr ""
+
+#. 生き残る為には、何かを犠牲にしなきゃなんねーんだ…
+msgctxt "0006 | GENOCIDER SHOU"
+msgid "To survive... You have to sacrifice something."
+msgstr ""
+
+#. 学校の中だろうと外の世界だろうと…一緒なんだよ。
+msgctxt "0007 | GENOCIDER SHOU"
+msgid ""
+"Whether it's school or the outside world...\n"
+"It's all the same."
+msgstr ""
+
+#. どーした、もう終わりか！？
+msgctxt "0008 | GENOCIDER SHOU"
+msgid "What, you done already!?"
+msgstr ""
+
+#. 家族との再会は諦めて、
+#. この街でボロ雑巾みたいになって死ぬってか！？
+msgctxt "0009 | GENOCIDER SHOU"
+msgid ""
+"Gonna give up on seeing your family again!? Just\n"
+"be another piece of debris in this town!?"
+msgstr ""
+
+#. あれ、おかしいなぁ…
+msgctxt "0010 | SERVANT"
+msgid "Huh, that's strange..."
+msgstr ""
+
+#. 未来機関のハッキング銃があるとは言え、
+#. こまるさんが腐川さんに太刀打ちできるはずないのに…
+msgctxt "0011 | SERVANT"
+msgid ""
+"Even with the Hacking Gun, Komaru should be\n"
+"easily outmatched by Toko."
+msgstr ""
+
+#. あのスタンガンが未来機関の物なら、
+#. きっと、このハッキング銃でも…！
+msgctxt "0012 | KOMARU NAEGI"
+msgid ""
+"If Future Foundation made that stun gun, then\n"
+"my Hacking Gun should be able to..."
+msgstr ""
+
+#. やった、スタンガンに効いてるんだ！
+msgctxt "0013 | KOMARU NAEGI"
+msgid "Yes! It works on the stun gun!"
+msgstr ""
+
+#. アタシを倒さねー限り、
+#. オメーはこの街から出られねーんだよ！
+msgctxt "0014 | GENOCIDER SHOU"
+msgid ""
+"If you don't defeat me, you'll never\n"
+"be able to leave this town!"
+msgstr ""
+
+#. …ほら、どうすんの？
+msgctxt "0015 | GENOCIDER SHOU"
+msgid "...See? Now what are you gonna do!?"
+msgstr ""
+
+#. 何すんのっ…やめてよっ！
+msgctxt "0016 | KOMARU NAEGI"
+msgid "What are you doing!? Stop!"
+msgstr ""
+
+#. どーした、もう終わりか！？
+msgctxt "0017 | GENOCIDER SHOU"
+msgid "What, you done already!?"
+msgstr ""
+
+#. 本気出さねーと、マジで殺っちまうぞ！
+msgctxt "0018 | GENOCIDER SHOU"
+msgid ""
+"If you don't get serious, I'm seriously\n"
+"gonna kill ya!"
+msgstr ""
+
+#. アタシを倒さねー限り、
+#. オメーはこの街から出られねーんだよ！
+msgctxt "0019 | GENOCIDER SHOU"
+msgid ""
+"If you don't defeat me, you'll never\n"
+"be able to leave this town!"
+msgstr ""

@@ -1,0 +1,161 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ………………
+msgctxt "0001 | MONOKUMA KID"
+msgid "..."
+msgstr "..."
+
+#. わたし、この子見た事あるよ…！
+msgctxt "0002 | KOMARU NAEGI"
+msgid "I've seen this kid before!"
+msgstr ""
+
+#. きっと別のヤツよ…この妙な被り物をしたガキ連中は、
+#. 街のあっちこっちにいるから…
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"No, it's probably just another one. Those brats\n"
+"are all wearing helmets like this."
+msgstr ""
+
+#. えっ、そうなの？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Huh? Really?"
+msgstr ""
+
+#. クスクス…
+msgctxt "0005 | MONOKUMA KID"
+msgid "Tee hee..."
+msgstr ""
+
+#. でも、この子達って…
+#. なんで、こんな被り物してるの？
+msgctxt "0006 | KOMARU NAEGI"
+msgid "But why are they...wearing helmets?"
+msgstr ""
+
+#. し、知らないわよ…
+#. こいつら…ガキ同士じゃないとロクに喋らないし…
+msgctxt "0007 | TOUKO FUKAWA"
+msgid ""
+"I-I don't know! These kids only ever talk\n"
+"to each other!"
+msgstr ""
+
+#. こんな状況なのに、バカみたいに遊び回って…
+#. まったく何を考えてんだか…
+msgctxt "0008 | TOUKO FUKAWA"
+msgid ""
+"Even at a time like this, they're playing around\n"
+"like a bunch of idiots! S-Stupid brats..."
+msgstr ""
+
+#. でも、危ないよね？
+#. こんな所にいてモノクマに襲われたら大変だよ？
+msgctxt "0009 | KOMARU NAEGI"
+msgid ""
+"But isn't it dangerous? What if they get\n"
+"attacked by Monokumas?"
+msgstr ""
+
+#. 逆よ…こいつらはモノクマと一緒になって、
+#. 街の大人達を殺してるのよ。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid ""
+"No, you don't get it. These brats are working\n"
+"with the Monokumas to kill all the adults."
+msgstr ""
+
+#. この子達が…大人を！？
+msgctxt "0011 | KOMARU NAEGI"
+msgid "They're what!?"
+msgstr ""
+
+#. 子供が大人を殺すなんて…完全に狂ってるわね。
+#. とは言え、ガキを攻撃する訳にはいかないし…
+msgctxt "0012 | TOUKO FUKAWA"
+msgid ""
+"Kids killing adults...it's completely insane!\n"
+"But we can't just *attack* these brats..."
+msgstr ""
+
+#. ホント厄介よ。
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "It's so...frustrating!"
+msgstr ""
+
+#. クスクス…
+msgctxt "0014 | MONOKUMA KID"
+msgid "Tee hee..."
+msgstr ""
+
+#. ところでさ、腐川さん…
+#. その子の横にある箱って…何かな？
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Anyway, Toko... What's that box next to that kid?"
+msgstr ""
+
+#. さぁ？　開けてみれば…わかるんじゃない？
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "Who knows? Maybe you should open it."
+msgstr ""
+
+#. ………………
+msgctxt "0017 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0018 | EMPTY SPEAKER"
+msgid "<CLT 06>Time for a tutorial!<CLT>"
+msgstr ""
+
+#. <CLT 06>すでに、お気付きかと思いますが、<CLT>
+#. <CLT 06>コトダマは所持している弾数分しか撃てません。<CLT>
+msgctxt "0019 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>I'm sure a smart gamer like you already knows,<CLT>\n"
+"<CLT 06>but Truth Bullets are a limited resource.<CLT>"
+msgstr ""
+
+#. <CLT 03>『ウゴケ』<CLT><CLT 06>や、一部のコトダマは例外ですが…<CLT>
+#. <CLT 06>例外を気にしてもしょうがないのは、世の常であります。<CLT>
+msgctxt "0020 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>But, there are exceptions like<CLT> <CLT 03>Move<CLT><CLT 06>.<CLT>\n"
+"<CLT 06>But worrying about exceptions is no way to live.<CLT>"
+msgstr ""
+
+#. <CLT 06>コトダマは、目の前にあるアイテムボックスや、<CLT>
+#. <CLT 06>モノクマを倒すと落とす弾を拾う事で補給できます。<CLT>
+msgctxt "0021 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Truth Bullets are replenished with item boxes,<CLT>\n"
+"<CLT 06>or by picking up the ones dropped by Monokumas.<CLT>"
+msgstr ""
+
+#. <CLT 06>アイテムは弾以外にも、体力回復のハート、<CLT>
+#. <CLT 06>ジェノサイダー翔用のバッテリー等をご用意。<CLT>
+msgctxt "0022 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Other than bullets, you might find hearts to<CLT>\n"
+"<CLT 06>heal HP, or batteries for Genocide Jack.<CLT>"
+msgstr ""
+
+#. <CLT 06>アイテムを上手に補給して、ゲームを有利にお進め下さい。<CLT>
+msgctxt "0023 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Resupply yourself skillfully so you don't find<CLT>\n"
+"<CLT 06>yourself full of one item but empty of another!<CLT>"
+msgstr ""

@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. あっさり入って来られたね。
+#. ビッグバンモノクマが暴れてくれたお陰かな。
+msgctxt "0001 | KOMARU NAEGI"
+msgid ""
+"We got in pretty easy, huh? Maybe it's because\n"
+"Big Bang Monokuma is making such a mess..."
+msgstr ""
+
+#. …腐川さん？　何キョロキョロしてるの？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "...Toko? What're you looking around for?"
+msgstr ""
+
+#. ま、間違いない…白夜様はここにいるわ…！
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Th-There's no mistaking it... Master is here!"
+msgstr ""
+
+#. 白夜様と結ばれた小指の赤い糸が…
+#. ビクンビクンと感じてるもの！
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"The red string tied to my pinky... I can\n"
+"feel it tugging!"
+msgstr ""
+
+#. でも…これだけ大きな建物だと、
+#. 捜すのも大変そうだね…
+msgctxt "0005 | KOMARU NAEGI"
+msgid ""
+"But in a building this big... It's gonna\n"
+"be hard to find him."
+msgstr ""
+
+#. そんなの…ガキのボスをとっちめて、
+#. 居場所を吐かせればいいだけじゃない…
+msgctxt "0006 | TOUKO FUKAWA"
+msgid ""
+"Well obviously, all we have to do is\n"
+"catch the head brat and make them spill..."
+msgstr ""
+
+#. ついでに、モノクマの操作を止めさせれば…
+#. 一石二鳥なんでしょ？
+msgctxt "0007 | TOUKO FUKAWA"
+msgid ""
+"And while we're at it, we can make them stop\n"
+"controlling the Monokumas. Two birds, one stone."
+msgstr ""
+
+#. きっと…あのガキ共の事だから、
+#. 見晴らしのいい上の方を本拠地にしてるはずよ。
+msgctxt "0008 | TOUKO FUKAWA"
+msgid ""
+"Knowing those brats, I bet they're somewhere\n"
+"up high where they can watch it all go down."
+msgstr ""
+
+#. うん、いかにもあの子供達が好きそうな
+#. シチュエーションだよね。
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Yeah, that seems likely..."
+msgstr ""
+
+#. けど…ここから先は油断ならないわよ。
+#. モノクマを操る装置ともなれば警備も厚いでしょうしね…
+msgctxt "0010 | TOUKO FUKAWA"
+msgid ""
+"But from here on, we can't let our guard down.\n"
+"The Monokuma controller has to be well protected."
+msgstr ""
+
+#. …気合いを入れて進むわよ。
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "Let's buckle up and get moving."
+msgstr ""
+
+#. 気合いを入れつつ…ちょっと拍子抜けくらいに
+#. あっさり全部終わらせちゃおっか。
+msgctxt "0012 | KOMARU NAEGI"
+msgid ""
+"Yeah... Let's end this. Personally, I'm hoping\n"
+"for an easy ending."
+msgstr ""
+
+#. フフ、それはいいわね…賛成よ。
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "Heh, yeah, that sounds good."
+msgstr ""
+
+#. そして…熱く抱擁する白夜様とあたしを、
+#. あんたが指をくわえて見てるエンドロールって訳ね。
+msgctxt "0014 | TOUKO FUKAWA"
+msgid ""
+"And while the credits roll, you'll be all jealous\n"
+"watching Master and me passionately embrace..."
+msgstr ""
+
+#. 指は…くわえないと思うけど。
+msgctxt "0015 | KOMARU NAEGI"
+msgid "...Yeah, I don't think I'll be jealous of that..."
+msgstr ""

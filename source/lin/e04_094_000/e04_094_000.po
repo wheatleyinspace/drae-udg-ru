@@ -1,0 +1,128 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ほら、この線路をハシゴにして下りれば、
+#. 下に行けそうだよ？
+msgctxt "0001 | KOMARU NAEGI"
+msgid ""
+"C'mon, if we go down this ladder,\n"
+"we can get down to the sewers."
+msgstr ""
+
+#. そ、それはいいけど…
+#. あんた、本気であの連中の所に行くの？
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"Y-Yeah, but... Do you really intend to\n"
+"go back to those guys?"
+msgstr ""
+
+#. あたし達は…脱獄犯なのよ？
+#. 戻ったら…問答無用で捕まるかもしれないじゃない。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"We're...fugitives, y'know? If we go back there,\n"
+"we'll be captured with no questions asked."
+msgstr ""
+
+#. そうかもしれないけど…
+#. そうじゃないかもしれない…
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Well, maybe... But maybe not."
+msgstr ""
+
+#. どっちよ…！
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Which one is it!?"
+msgstr ""
+
+#. でも、ちゃんと説得すれば、
+#. きっと、わかってくれると思うんだ。
+msgctxt "0006 | KOMARU NAEGI"
+msgid ""
+"If we explain ourselves, I'm sure they'll\n"
+"understand!"
+msgstr ""
+
+#. だって、わたし達もあの人達も、
+#. <CLT 03>『暴れてる子供を止めたい』<CLT>って目的は一緒なんだし。
+msgctxt "0007 | KOMARU NAEGI"
+msgid ""
+"We have the same goal! We all <CLT 03>want to stop<CLT>\n"
+"<CLT 03>those out-of-control kids<CLT>, right?"
+msgstr ""
+
+#. その為なら、きっと力を貸してくれるって！
+#. 十神さんの救出だって手伝ってくれるはずだよ！
+msgctxt "0008 | KOMARU NAEGI"
+msgid ""
+"And if it's for that cause, I bet they'll lend\n"
+"us a hand. And they'll rescue Byakuya, too!"
+msgstr ""
+
+#. まったく…あんたの変わりっぷりには驚かされるわね。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "Wow... You've changed quite a bit."
+msgstr ""
+
+#. けど…あの根性なしの連中が、
+#. 危険を冒してまで、わたし達に協力するかしら…？
+msgctxt "0010 | TOUKO FUKAWA"
+msgid ""
+"You really think those spineless cowards are\n"
+"going to risk it and cooperate with us?"
+msgstr ""
+
+#. 大丈夫だよ、もっと根性なしのわたしでさえ
+#. こうやって頑張れるんだし。
+msgctxt "0011 | KOMARU NAEGI"
+msgid ""
+"It will be fine! I'm more of a coward than they\n"
+"are, but I'm still doing my best!"
+msgstr ""
+
+#. まぁ…あんたがそこまで言うなら、
+#. あたしも信じる事にするわ…
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "Well...if you say so. I believe you."
+msgstr ""
+
+#. ぐへっ、ぐへへへ…
+#. だ、だって…<CLT 03>『友達同士』<CLT>だもんね。
+msgctxt "0013 | TOUKO FUKAWA"
+msgid ""
+"Gehe...gehehehe...\n"
+"A-After all we're...<CLT 03>friends<CLT>."
+msgstr ""
+
+#. なんか…怖いよ？
+msgctxt "0014 | KOMARU NAEGI"
+msgid "...You look really scary when you say that."
+msgstr ""
+
+#. こ、怖いとは…何よぉ！
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Wh-What do you mean I'm scary!?"
+msgstr ""
+
+#. も、もういい…さっさと行くわよ。
+msgctxt "0016 | TOUKO FUKAWA"
+msgid ""
+"F-Fine, be that way. Let's just hurry up\n"
+"and get over there."
+msgstr ""
+
+#. 待ってよ、腐川さーん。嘘だってー。
+msgctxt "0017 | KOMARU NAEGI"
+msgid "Hey, wait, Toko! I was just kiddiiing!"
+msgstr ""

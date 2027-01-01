@@ -1,0 +1,336 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ………………
+msgctxt "0001 | ???"
+msgid "..."
+msgstr "..."
+
+#. ………………
+msgctxt "0002 | ???"
+msgid "..."
+msgstr "..."
+
+#. ねぇ……
+msgctxt "0003 | ???"
+msgid "Hey..."
+msgstr ""
+
+#. 聞こえる……？
+msgctxt "0004 | ???"
+msgid "Can you hear me...?"
+msgstr ""
+
+#. ………………
+msgctxt "0005 | ???"
+msgid "..."
+msgstr "..."
+
+#. ねぇ、大丈夫？
+msgctxt "0006 | ???"
+msgid "Are you okay?"
+msgstr ""
+
+#. この街なら安全だって聞いて避難して来たのに、
+#. こんな暴動に巻き込まれちゃってさ…
+msgctxt "0007 | SERVANT"
+msgid ""
+"I had heard this town would be safe, so I came\n"
+"here to seek refuge. But then, the riots..."
+msgstr ""
+
+#. その上<CLT 03>“彼ら”<CLT>に捕まって…
+#. ホントついてないよね。
+msgctxt "0008 | SERVANT"
+msgid ""
+"And on top of that, I get captured by <CLT 03>them<CLT>.\n"
+"I've seriously got no luck at all."
+msgstr ""
+
+#. でも、必死で命乞いしたお陰で、
+#. <CLT 03>“召使い”<CLT>になれば助けて貰える事になったんだ。
+msgctxt "0009 | SERVANT"
+msgid ""
+"But because I pleaded for my life, they allowed\n"
+"me to live...as their <CLT 03>servant<CLT>."
+msgstr ""
+
+#. あ、あの…えっと…
+msgctxt "0010 | KOMARU NAEGI"
+msgid "U-Um..."
+msgstr ""
+
+#. そうだね…ボクの話なんかよりキミの話をしようか。
+msgctxt "0011 | SERVANT"
+msgid ""
+"Ah, I'm being rude. Enough about me, let's\n"
+"talk about you."
+msgstr ""
+
+#. キミ、よっぽど参ってたんだね。
+#. あるいは現実逃避に夢中だったのか…
+msgctxt "0012 | SERVANT"
+msgid ""
+"Either you truly are completely exhausted, or\n"
+"you're simply afraid to wake up and face reality."
+msgstr ""
+
+#. 丸２日間グッスリ眠ってたんだよ。
+msgctxt "0013 | SERVANT"
+msgid "You were asleep a full two days."
+msgstr ""
+
+#. ふ、２日もっ！？
+msgctxt "0014 | KOMARU NAEGI"
+msgid "A-A full two days!?"
+msgstr ""
+
+#. 丸２日…世界が様変わりするには、
+#. 十分過ぎる時間だよね…
+msgctxt "0015 | SERVANT"
+msgid ""
+"A full two days. More than enough time for the\n"
+"world to change completely."
+msgstr ""
+
+#. 世界なんて、崩壊する時はあっという間だからね。
+#. はかない水彩画みたいなものだよ。
+msgctxt "0016 | SERVANT"
+msgid ""
+"Yes, even our world can change just that quickly.\n"
+"Like a watercolor painting caught in the rain."
+msgstr ""
+
+#. けど、キミは世界の事なんかより、
+#. 自分の事の方が心配なんだよね？
+msgctxt "0017 | SERVANT"
+msgid ""
+"Ah, but you're more concerned about yourself\n"
+"than the world right now, correct?"
+msgstr ""
+
+#. こんな牢屋みたいな所に入れられて、
+#. これからどうなっちゃうのかってさ。
+msgctxt "0018 | SERVANT"
+msgid ""
+"You're wondering what's to become of you, now\n"
+"that you're trapped here, in this place."
+msgstr ""
+
+#. …ど、どうなるんですか？
+msgctxt "0019 | KOMARU NAEGI"
+msgid "...Wh-What's going to happen to me?"
+msgstr ""
+
+#. ………………
+msgctxt "0020 | SERVANT"
+msgid "..."
+msgstr "..."
+
+#. はぁ～あ…
+msgctxt "0021 | SERVANT"
+msgid "*sigh*..."
+msgstr ""
+
+#. えっ？
+msgctxt "0022 | KOMARU NAEGI"
+msgid "Huh?"
+msgstr ""
+
+#. あぁ、ゴメン…キミのリアクションが普通過ぎて、
+#. ちょっと驚いちゃって。
+msgctxt "0023 | SERVANT"
+msgid ""
+"Ah, apologies. Your reaction was so...normal...\n"
+"It surprised me a little."
+msgstr ""
+
+#. あははっ、キミって本当に…キャラが立ってないね。
+msgctxt "0024 | SERVANT"
+msgid ""
+"Ahah, you honestly...don't have a single\n"
+"unique characteristic."
+msgstr ""
+
+#. あ、あの…？
+msgctxt "0025 | KOMARU NAEGI"
+msgid "U-Um...?"
+msgstr ""
+
+#. まぁ、でも落ち込む必要はないよ。
+#. 世界の９割は、平凡で退屈な人達で構成されてるんだし…
+msgctxt "0026 | SERVANT"
+msgid ""
+"Well, no need to be depressed about it. This\n"
+"world is filled with unremarkable people."
+msgstr ""
+
+#. それにね、そんな平凡で退屈でつまらない連中が
+#. 感情移入できるのも…
+msgctxt "0027 | SERVANT"
+msgid ""
+"And the only one capable of empathizing with\n"
+"common, boring people..."
+msgstr ""
+
+#. やっぱり、平凡で退屈でつまらない
+#. キミみたいな存在なんだよね。
+msgctxt "0028 | SERVANT"
+msgid "...is a common, boring person like yourself."
+msgstr ""
+
+#. …うん、だから…合格だよ。
+msgctxt "0029 | SERVANT"
+msgid "...So that's why you pass."
+msgstr ""
+
+#. な、なんの話…してるんですか？
+msgctxt "0030 | KOMARU NAEGI"
+msgid "Wh-What are you talking about?"
+msgstr ""
+
+#. でもね、それはボクの視点から語った話だから、
+#. 彼らにとっては関係ないんだ。
+msgctxt "0031 | SERVANT"
+msgid ""
+"Well, that is just my personal opinion. It\n"
+"doesn't matter to them at all."
+msgstr ""
+
+#. だから…キミにはちゃんとテストを受けて貰わないと
+#. いけないんだよ。
+msgctxt "0032 | SERVANT"
+msgid "Which means I'll need you to take a proper test."
+msgstr ""
+
+#. …テスト？
+msgctxt "0033 | KOMARU NAEGI"
+msgid "...A test?"
+msgstr ""
+
+#. あ、その前に…これを返しておくよ。
+msgctxt "0034 | SERVANT"
+msgid "Ah, but before that, I'll return this to you..."
+msgstr ""
+
+#. こ、この銃って…！
+msgctxt "0035 | KOMARU NAEGI"
+msgid "Th-The Hacking Gun!"
+msgstr ""
+
+#. 勝手に借りちゃってゴメンね。
+#. でも、個人的にどうしても解析しておきたかったんだ。
+msgctxt "0036 | SERVANT"
+msgid ""
+"I borrowed it from you without permission, sorry.\n"
+"But I absolutely had to analyze its capabilities."
+msgstr ""
+
+#. いやー、それにしても素晴らしい機械だね。
+msgctxt "0037 | SERVANT"
+msgid "It sure is an amazing little machine."
+msgstr ""
+
+#. 電波でプログラムを飛ばして、
+#. 強制的にハッキングする装置なんて…
+msgctxt "0038 | SERVANT"
+msgid ""
+"A device that forcibly hacks machines by shooting\n"
+"program codes with electromagnetism..."
+msgstr ""
+
+#. ただ、ちょっと強過ぎるから制御しておいたよ。
+#. ゲームバランス的にね。
+msgctxt "0039 | SERVANT"
+msgid ""
+"However, it was a bit...too powerful. I made a few\n"
+"modifications. For game balance purposes."
+msgstr ""
+
+#. …ゲームバランス？
+msgctxt "0040 | KOMARU NAEGI"
+msgid "Game...balance?"
+msgstr ""
+
+#. まぁ、心配いらないよ。
+#. 後でアップデートできる機会は作っておくからさ。
+msgctxt "0041 | SERVANT"
+msgid ""
+"Oh, no need to worry. You'll have the opportunity\n"
+"to upgrade it later."
+msgstr ""
+
+#. あ、あの…どういう事か…
+#. さっぱりわからないんですけど…
+msgctxt "0042 | KOMARU NAEGI"
+msgid ""
+"U-Um... I have no idea what you're talking\n"
+"about..."
+msgstr ""
+
+#. 気持ちはわかるけど…
+#. そろそろ、テストを始めないといけないんだよね。
+msgctxt "0043 | SERVANT"
+msgid ""
+"I understand how you feel, but...it's about\n"
+"time you started the test."
+msgstr ""
+
+#. ほら、ここからスタートして、
+#. 無事に<CLT 03>“みんな”<CLT>の元まで辿り着けたら合格だよ。
+msgctxt "0044 | SERVANT"
+msgid ""
+"If you can safely make it all the way\n"
+"to where <CLT 03>everyone<CLT> is waiting, you pass."
+msgstr ""
+
+#. みんな…？
+msgctxt "0045 | KOMARU NAEGI"
+msgid "Everyone...?"
+msgstr ""
+
+#. …行けばわかるよ。
+msgctxt "0046 | SERVANT"
+msgid "...You'll meet them when you get there."
+msgstr ""
+
+#. ただし<CLT 03>“みんな”<CLT>と会っても、
+#. 銃を返して貰った事はくれぐれも内緒にしておいてね。
+msgctxt "0047 | SERVANT"
+msgid ""
+"However, even after you meet <CLT 03>everyone<CLT>, be sure\n"
+"to keep that gun of yours a secret."
+msgstr ""
+
+#. 死にたくなかったら…さ。
+msgctxt "0048 | SERVANT"
+msgid "If you don't want to die, that is."
+msgstr ""
+
+#. じゃあ、ボクは先に行ってるよ。
+msgctxt "0049 | SERVANT"
+msgid "I'll be going on ahead."
+msgstr ""
+
+#. ………………
+msgctxt "0050 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. な、なんなの…？
+#. 今度は…どういう事になってるの…？
+msgctxt "0051 | KOMARU NAEGI"
+msgid ""
+"Wh-What the heck...?\n"
+"What is going on now?"
+msgstr ""

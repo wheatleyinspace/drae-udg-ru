@@ -1,0 +1,9 @@
+files:
+  - source: /source/lin/**/*.po
+    translation: /translations/%two_letters_code%/lin/**/%original_file_name%
+  - source: /source/bnd/**/*.po
+    translation: /translations/%two_letters_code%/bnd/**/%original_file_name%
+  - source: /source/pak/**/*.po
+    translation: /translations/%two_letters_code%/pak/**/%original_file_name%
+  - source: /source/srt/**/*.srt
+    translation: /translations/%two_letters_code%/srt/**/%original_file_name%

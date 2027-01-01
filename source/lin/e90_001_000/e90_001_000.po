@@ -1,0 +1,148 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. <CLT 06>苗木こまるは、<CLT>
+#. <CLT 06>なんの変哲もない普通の女子高生…<CLT>
+msgctxt "0001 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Komaru Naegi is just an ordinary<CLT>\n"
+"<CLT 06>high school girl...<CLT>"
+msgstr ""
+
+#. <CLT 06>そんな彼女は、モノクマの集団によって拉致られ、<CLT>
+#. <CLT 06>巨大なヘリへと連行されてしまいました。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>She is suddenly abducted by Monokumas<CLT>\n"
+"<CLT 06>and is taken to the enormous airship.<CLT>"
+msgstr ""
+
+#. <CLT 06>そこには<CLT><CLT 03>“希望の戦士”<CLT><CLT 06>を名乗る、<CLT>
+#. <CLT 06>薄気味悪い５人の子供達が待っていました。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Waiting for her are 5 disturbing children who<CLT>\n"
+"<CLT 06>call themselves the<CLT> <CLT 03>\"Warriors of Hope\"<CLT> <CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>そこで、こまるは子供達が考案したゲームの<CLT>
+#. <CLT 06>モンスター役として任命されてしまいます。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>There, Komaru is assigned the role of Demon<CLT>\n"
+"<CLT 06>in the game the children have planned.<CLT>"
+msgstr ""
+
+#. <CLT 06>そして、彼らの支配する街へと<CLT>
+#. <CLT 06>パラシュートで落されてしまいました。<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>And thus, she is thrown into the town<CLT>\n"
+"<CLT 06>the children rule over via parachute.<CLT>"
+msgstr ""
+
+#. <CLT 06>しかし、こまるが落下したビルの屋上には、<CLT>
+#. <CLT 06>すでにモノクマがうようよしていたのです。<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>However, the rooftop Komaru landed on<CLT>\n"
+"<CLT 06>was already swarming with Monokumas.<CLT>"
+msgstr ""
+
+#. <CLT 06>絶体絶命のピンチ！<CLT>
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "<CLT 06>Extremely dangerous situation! What a pinch!<CLT>"
+msgstr ""
+
+#. <CLT 06>そんな危機に現れたのは、<CLT>
+#. <CLT 06>ハサミを持った奇妙な１人の少女でした。<CLT>
+msgctxt "0008 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>And the one who came to the rescue was a<CLT>\n"
+"<CLT 06>strange girl wielding scissors.<CLT>"
+msgstr ""
+
+#. <CLT 06>彼女は素早い身のこなしでモノクマを蹴散らすと、<CLT>
+#. <CLT 06>こまるの手を引いて、物陰へと隠れていくのでした。<CLT>
+msgctxt "0009 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>As she scattered the Monokumas with her swift<CLT>\n"
+"<CLT 06>moves, she takes Komaru's hand and runs.<CLT>"
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0010 | EMPTY SPEAKER"
+msgid "<CLT 06>It's time for a tutorial.<CLT>"
+msgstr ""
+
+#. <CLT 03>左スティック<CLT><CLT 06>で<CLT><CLT 03>歩く<CLT><CLT 06>ことができます。<CLT>
+msgctxt "0011 | EMPTY SPEAKER"
+msgid "<CLT 06>You can<CLT> <CLT 03>walk<CLT> <CLT 06>with the<CLT> <CLT 03>left stick<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>左スティック<CLT><CLT 06>で<CLT><CLT 03>歩く<CLT><CLT 06>ことができます。<CLT>
+msgctxt "0012 | EMPTY SPEAKER"
+msgid "<CLT 06>You can<CLT> <CLT 03>walk<CLT> <CLT 06>with the<CLT> <CLT 03>left stick<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>Ａ、Ｓ、Ｗ、Ｄキー<CLT><CLT 06>で<CLT><CLT 03>歩く<CLT><CLT 06>ことができます。<CLT>
+msgctxt "0013 | EMPTY SPEAKER"
+msgid "<CLT 06>You can<CLT> <CLT 03>walk<CLT> <CLT 06>with the<CLT> <CLT 03>A,S,W,D Key<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>×ボタンと同時に左スティック<CLT><CLT 06>を動かすと、<CLT>
+#. <CLT 03>走る<CLT><CLT 06>ことができます。@@@<CLT>
+msgctxt "0014 | EMPTY SPEAKER"
+msgid "<CLT 06>If you hold the<CLT> <CLT 03>× button while tilting the<CLT> <CLT 03>left stick<CLT><CLT 06>, you can<CLT><CLT 03>run<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>×ボタンと同時に左スティック<CLT><CLT 06>を動かすと、<CLT>
+#. <CLT 03>走る<CLT><CLT 06>ことができます。<CLT>
+msgctxt "0015 | EMPTY SPEAKER"
+msgid "<CLT 06>If you hold the<CLT> <CLT 03>○ button while tilting the<CLT> <CLT 03>left stick<CLT><CLT 06>, you can<CLT><CLT 03>run<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>Ａボタンと同時に左スティック<CLT><CLT 06>を動かすと、<CLT>
+#. <CLT 03>走る<CLT><CLT 06>ことができます。<CLT>
+msgctxt "0016 | EMPTY SPEAKER"
+msgid "<CLT 06>If you hold the<CLT> <CLT 03>B button while tilting the<CLT> <CLT 03>left stick<CLT><CLT 06>, you can<CLT><CLT 03>run<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>Shiftキーと同時にＡ、Ｓ、Ｗ、Ｄキー<CLT><CLT 06>を動かすと、<CLT>
+#. <CLT 03>走る<CLT><CLT 06>ことができます。<CLT>
+msgctxt "0017 | EMPTY SPEAKER"
+msgid "<CLT 06>If you hold the<CLT> <CLT 03>Shift Key while tilting the<CLT> <CLT 03>A,S,W,D Key<CLT><CLT 06>, you can<CLT><CLT 03>run<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>右スティック<CLT><CLT 06>を動かすと、<CLT><CLT 03>カメラを操作<CLT><CLT 06>できます。<CLT>
+msgctxt "0018 | EMPTY SPEAKER"
+msgid "<CLT 06>The<CLT> <CLT 03>right stick<CLT> <CLT 06>controls the<CLT> <CLT 03>camera<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>右スティック<CLT><CLT 06>を動かすと、<CLT><CLT 03>カメラを操作<CLT><CLT 06>できます。<CLT>
+msgctxt "0019 | EMPTY SPEAKER"
+msgid "<CLT 06>The<CLT> <CLT 03>right stick<CLT> <CLT 06>controls the<CLT> <CLT 03>camera<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>マウス<CLT><CLT 06>を動かすと、<CLT><CLT 03>カメラを操作<CLT><CLT 06>できます。<CLT>
+msgctxt "0020 | EMPTY SPEAKER"
+msgid "<CLT 06>The<CLT> <CLT 03>Mouse<CLT> <CLT 06>controls the<CLT> <CLT 03>camera<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>まずは真っ直ぐ進んで、扉の中に入り、<CLT>
+#. <CLT 06>階段を降りてみましょう。<CLT>
+msgctxt "0021 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>First, you have to go through the door.<CLT>\n"
+"<CLT 06>Let's try climbing down the stairs.<CLT>"
+msgstr ""

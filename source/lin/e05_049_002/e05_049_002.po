@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 腐川さん、何するの！？
+#. せっかく大事な話を聞いてたのにっ！
+msgctxt "0001 | KOMARU NAEGI"
+msgid ""
+"Toko, what are you doing!? I was just\n"
+"about to hear something important!"
+msgstr ""
+
+#. ようやく…正気に戻ったみたいね。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Phew, looks like you're back to your senses..."
+msgstr ""
+
+#. あんな無茶苦茶なお経で消える霊なんていないわよっ！
+#. 全部…あんたの妄想よ！
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"There's no way that stupid chant would work on\n"
+"a *real* ghost! You were dreaming it!"
+msgstr ""
+
+#. も、妄想…？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Dreaming...?"
+msgstr ""
+
+#. でも…塔和家の事情とか…
+#. 色々教えてくれて…
+msgctxt "0005 | KOMARU NAEGI"
+msgid ""
+"But he told me a lot of things! About\n"
+"the Towa family..."
+msgstr ""
+
+#. だから…それも含めて妄想なのよ！
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "Argh, it was all just a delusion!"
+msgstr ""
+
+#. ………………
+msgctxt "0007 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. え…？　そう…なの？
+#. 本当に…妄想なの？
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Really...? A delusion...?"
+msgstr ""
+
+#. 疲れてるのはわかるけど…
+#. 夢を見るのは一件落着した後のベッドにしなさい。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"Look, you're tired. Dream about stuff when\n"
+"you're in bed after this is all over."
+msgstr ""
+
+#. な、なんか腑に落ちないけど…わかったよ。
+msgctxt "0010 | KOMARU NAEGI"
+msgid "I-I still don't get it, but...okay."
+msgstr ""

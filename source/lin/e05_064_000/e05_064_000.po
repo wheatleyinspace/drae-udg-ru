@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. なんか不気味なドアだね…どうする？
+msgctxt "0001 | KOMARU NAEGI"
+msgid ""
+"Well, that's a pretty creepy door... What\n"
+"should we do?"
+msgstr ""
+
+#. どうするって…中に入る気？
+#. こんな…明らかに不吉そうな場所に？
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"What should we do? Are you actually planning to\n"
+"open this obviously creepy-looking door?"
+msgstr ""
+
+#. だって…何か大事な物とか、
+#. 役に立つ物があるかもしれないし…
+msgctxt "0003 | KOMARU NAEGI"
+msgid ""
+"I mean, there might be something important\n"
+"or useful in here..."
+msgstr ""
+
+#. し、知らないわよ…？
+#. さっきみたいな生首がゴロゴロしてても…
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"I-I'm not gonna help you out if a head starts\n"
+"rolling on the floor like last time!"
+msgstr ""
+
+#. 怖い事言わないでよ…
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Don't say that, it's scary..."
+msgstr ""

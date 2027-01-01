@@ -1,0 +1,50 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. あの人達…し、死んでるの…？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Are those people...d-dead...?"
+msgstr ""
+
+#. ………………
+msgctxt "0002 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. 電源が入ってないせいで暗いわね…
+#. 暗いのは…苦手よ。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"Th-The p-power's out... I don't like\n"
+"dark places..."
+msgstr ""
+
+#. あの子…完全にからかってるね…
+msgctxt "0004 | KOMARU NAEGI"
+msgid "This kid is taunting us..."
+msgstr ""
+
+#. ぜ、絶対に逃がさないわよ…！
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"Oh, he's *definitely* not gonna get away\n"
+"with this!"
+msgstr ""
+
+#. どこかで電源を入れないと、
+#. シャッターが動かないんだね…
+msgctxt "0006 | KOMARU NAEGI"
+msgid ""
+"So the shutter won't move unless we turn\n"
+"on the power somewhere..."
+msgstr ""

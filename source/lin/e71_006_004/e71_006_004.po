@@ -1,0 +1,49 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 律儀に標識が立ってるわね…地下鉄はあっちみたいよ。
+msgctxt "0001 | TOUKO FUKAWA"
+msgid ""
+"Ah, signs, reliable as always... Looks like the\n"
+"subway is that way."
+msgstr ""
+
+#. あっ、青いビルがあったよ！
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Ah, there's the blue building!"
+msgstr ""
+
+#. まとめて爆発させないと…
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "We need them *all* to blow..."
+msgstr ""
+
+#. わああっ！　間違えた！
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Waaah! I messed up!"
+msgstr ""
+
+#. わああっ！　間違えた！
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Waaah! I messed up!"
+msgstr ""
+
+#. わああっ！　間違えた！
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Waaah! I messed up!"
+msgstr ""
+
+#. あ、あんた何やってんのよぉ！！
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Wh-What the heck are you doing!?"
+msgstr ""

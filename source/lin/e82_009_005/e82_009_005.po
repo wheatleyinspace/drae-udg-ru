@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 夢中で吠えてるタイミングが移動のチャンスね…
+msgctxt "0001 | TOUKO FUKAWA"
+msgid ""
+"When the Beast Monokumas are focused on\n"
+"her, that's your chance."
+msgstr ""
+
+#. いやーん！　獣に汚辱されちゃいまーす！
+#. まだコドモなのにー！
+msgctxt "0002 | KOTOKO UTSUGI"
+msgid ""
+"Noooes! I'm gonna be humiliated by a beast!\n"
+"But I'm still a kiiid!"
+msgstr ""
+
+#. 早く助けてくださーい！
+#. もう腕の感覚が…きゃー、落ちちゃうー！
+msgctxt "0003 | KOTOKO UTSUGI"
+msgid ""
+"Please, hurry and save me! I'm losing feeling\n"
+"in my aaarms! Kyaaa! I'm falling!"
+msgstr ""
+
+#. わぁっ、見つかちゃったよ！
+msgctxt "0004 | KOMARU NAEGI"
+msgid "We Got Caught!"
+msgstr ""
+
+#. な、何やってんのよぉ…！
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Wh-What're you doing!?"
+msgstr ""
+
+#. ゴメン！　間違っちゃった！
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Sorry! My bad!"
+msgstr ""
+
+#. 仕方ないわね…戦うわよっ！
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Looks like we have no choice... Let's fight!"
+msgstr ""
+
+#. あははっ、オーバーヒートしている内に、
+#. 一気に鉄クズにしてやるわぁ…！
+msgctxt "0008 | TOUKO FUKAWA"
+msgid ""
+"While they're overheated, I'm gonna go\n"
+"shred them into scrap metal!"
+msgstr ""
+
+#. あそこ…誰かぶら下がってるね。
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Over there... Someone's hanging from the ceiling."
+msgstr ""
+
+#. 夢中で吠えてるタイミングが移動のチャンスね…
+msgctxt "0010 | TOUKO FUKAWA"
+msgid ""
+"When the Beast Monokumas are focused on\n"
+"her, that's your chance."
+msgstr ""

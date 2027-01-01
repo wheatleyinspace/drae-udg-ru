@@ -1,0 +1,169 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. …着いたぞ、この神社だ。
+msgctxt "0001 | NAGISA SHINGETSU"
+msgid "...We're here. It's at this shrine."
+msgstr ""
+
+#. わたし達も…行こうか。
+msgctxt "0002 | KOMARU NAEGI"
+msgid "We should get going..."
+msgstr ""
+
+#. ねぇ、おまる…ちょっといい？
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Hey, Omaru...do you have a second?"
+msgstr ""
+
+#. …え？　う、うん。
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Huh? Y-Yeah..."
+msgstr ""
+
+#. あんた…本当にこれでいいの？
+#. このまま逃げて終わりで…それでいいの？
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"Are you really sure this is okay? To end it\n"
+"like this, running away..."
+msgstr ""
+
+#. それでいいって言うか…
+#. わたしはずっと…逃げる為に頑張ってたんだし…
+msgctxt "0006 | KOMARU NAEGI"
+msgid ""
+"You're asking this now? All this time, I've\n"
+"been trying to escape..."
+msgstr ""
+
+#. それに…お父さんとかお母さんの事も心配だし…
+msgctxt "0007 | KOMARU NAEGI"
+msgid ""
+"And not just that, I'm still worried about\n"
+"my Dad and Mom..."
+msgstr ""
+
+#. ………………
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. 腐川さんは…どうするの？
+#. やっぱり、この街に残るの？
+msgctxt "0009 | KOMARU NAEGI"
+msgid ""
+"What are you gonna do, Toko? Are\n"
+"you really gonna stay here?"
+msgstr ""
+
+#. あ、当たり前じゃない…
+#. あたしは…白夜様を助けないといけないんだから。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "O-Of course. I have to save Master Byakuya."
+msgstr ""
+
+#. そう…だよね…
+msgctxt "0011 | KOMARU NAEGI"
+msgid "Right..."
+msgstr ""
+
+#. ねぇ…腐川さんはどう思う？
+#. わたし、この街に残った方がいいかな？
+msgctxt "0012 | KOMARU NAEGI"
+msgid ""
+"Hey... What do you think, honestly? Is it\n"
+"better for me to stay in this city?"
+msgstr ""
+
+#. な、なんで…あたしに聞くのよ…
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "Wh-Why are you asking me?"
+msgstr ""
+
+#. だって…わたしが行っちゃったら、
+#. 腐川さんが１人になっちゃうし…
+msgctxt "0014 | KOMARU NAEGI"
+msgid "I mean, if I go...you'll be alone."
+msgstr ""
+
+#. ねぇ…腐川さんはわたしに残って欲しい？
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Toko... Do you want me to stay?"
+msgstr ""
+
+#. あ、あんたなんかに…心配される筋合いないわよ…
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "Y-You...have no reason to worry about me."
+msgstr ""
+
+#. あんたがいなくたって…
+#. あたしだけで…なんとでもなるし…
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "I'm capable of surviving on my own..."
+msgstr ""
+
+#. そ、そうだよね…あたしなんかがいたって、
+#. むしろ足手まといになるだけだもんね。
+msgctxt "0018 | KOMARU NAEGI"
+msgid ""
+"Yeah, you're right. When I'm around, I'm just\n"
+"a burden to you."
+msgstr ""
+
+#. 腐川さんは…わたしなんかと違って、
+#. 凄い人なんだもんね。
+msgctxt "0019 | KOMARU NAEGI"
+msgid "Unlike me, you're truly amazing, Toko."
+msgstr ""
+
+#. ………………
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. ねぇ、おまる…
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "Hey, Omaru..."
+msgstr ""
+
+#. …ん？
+msgctxt "0022 | KOMARU NAEGI"
+msgid "...Hm?"
+msgstr ""
+
+#. 巻き込んで…悪かったわね…
+msgctxt "0023 | TOUKO FUKAWA"
+msgid "Sorry...for getting you involved in all this."
+msgstr ""
+
+#. えっ？　巻き込んでって…どういう意味？
+msgctxt "0024 | KOMARU NAEGI"
+msgid "Involved...? What do you mean?"
+msgstr ""
+
+#. …な、なんでもない。
+msgctxt "0025 | TOUKO FUKAWA"
+msgid "...N-Nothing."
+msgstr ""
+
+#. それより…あいつの気が変わらない内に、
+#. 行った方がいいんじゃないの…？
+msgctxt "0026 | TOUKO FUKAWA"
+msgid "Just...leave. Before he changes his mind."
+msgstr ""
+
+#. ………………
+msgctxt "0027 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."

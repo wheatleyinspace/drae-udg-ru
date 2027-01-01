@@ -1,0 +1,460 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ………………
+msgctxt "0001 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. …どうした？　さっさと行けよ。
+msgctxt "0002 | NAGISA SHINGETSU"
+msgid "...What are you doing? Hurry up and leave."
+msgstr ""
+
+#. ………………
+msgctxt "0003 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. おい、どうしたんだよ…
+#. ここを進めば、もう街の外なんだぞ？
+msgctxt "0004 | NAGISA SHINGETSU"
+msgid ""
+"Hey, what's the hold up? If you just go through\n"
+"here, you'll be outside of the city."
+msgstr ""
+
+#. お前は逃げたかったんじゃないのか！？
+#. この街から出たかったんじゃないのかよ！？
+msgctxt "0005 | NAGISA SHINGETSU"
+msgid ""
+"Didn't you want to run away!? Didn't you\n"
+"want to escape this town!?"
+msgstr ""
+
+#. そ、そうだよ…
+#. わたしはずっとこの街から逃げたいと思ってたよ。
+msgctxt "0006 | KOMARU NAEGI"
+msgid ""
+"Th-That's right, that's...what I've always\n"
+"wanted."
+msgstr ""
+
+#. 思ってた…けど…
+msgctxt "0007 | KOMARU NAEGI"
+msgid "At least that's...what I thought..."
+msgstr ""
+
+#. ねぇ、腐川さん…
+#. 本当に…行っちゃっていいの？
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Toko... Is it really okay for me to go?"
+msgstr ""
+
+#. す、好きにすればいいじゃない…
+#. もうあたしには…関係ないし。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"D-Do whatever you want. It has nothing\n"
+"to do with me... Not anymore."
+msgstr ""
+
+#. ………………
+msgctxt "0010 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. …ふぅ、なんとか間に合ったみたいだね。
+msgctxt "0011 | SERVANT"
+msgid "Oh my! Seems like I made it just in time!"
+msgstr ""
+
+#. いやー、危なかった。
+#. まさしく間一髪ってところだね。
+msgctxt "0012 | SERVANT"
+msgid "Man that was close. Truly a last-minute save."
+msgstr ""
+
+#. お前っ…何しに来たんだ！？
+msgctxt "0013 | NAGISA SHINGETSU"
+msgid "You? Why are you here?"
+msgstr ""
+
+#. 何って…もちろん、説得だよ。
+msgctxt "0014 | SERVANT"
+msgid ""
+"Why am I here...? To persuade her to stay,\n"
+"of course."
+msgstr ""
+
+#. キャラの立っていない平凡で退屈な主人公さんが、
+#. 中途半端なところでゲームを投げ出さないようにね。
+msgctxt "0015 | SERVANT"
+msgid ""
+"So that our boring and common protagonist who has\n"
+"no distinct characteristics doesn't just quit."
+msgstr ""
+
+#. …えっ？
+msgctxt "0016 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. ………………
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. 苗木こまるさん…いくらキミが
+#. 未来機関でも超高校級でもない普通の女の子だからって…
+msgctxt "0018 | SERVANT"
+msgid ""
+"Komaru Naegi... Though you are \"normal,\" not an\n"
+"Ultimate, or even a part of Future Foundation..."
+msgstr ""
+
+#. 何度も助けてくれた友達を見捨てて、
+#. １人で逃げ出すのはどうかと思うな。
+msgctxt "0019 | SERVANT"
+msgid ""
+"I really do think quite poorly of the idea that\n"
+"you would abandon your friend and run off alone."
+msgstr ""
+
+#. ねぇ、本当にこのまま逃げちゃうの？
+#. 何もかも投げ出して終わりなんて…それでいいの？
+msgctxt "0020 | SERVANT"
+msgid ""
+"Are you really going to just run away like this?\n"
+"Is your conscience clear?"
+msgstr ""
+
+#. やめろよ！　何言ってんだ！
+#. せっかく、この街から出て行ってくれそうなのにっ！
+msgctxt "0021 | NAGISA SHINGETSU"
+msgid ""
+"Stop it! What are you saying!? She's about\n"
+"to leave for good!"
+msgstr ""
+
+#. それが困るから…説得してるんだけど？
+msgctxt "0022 | SERVANT"
+msgid ""
+"That would be quite bothersome for me, y'know?\n"
+"That is why I must convince her to stay."
+msgstr ""
+
+#. …え？
+msgctxt "0023 | NAGISA SHINGETSU"
+msgid "...Huh?"
+msgstr ""
+
+#. ゲームは最後までクリアして貰わないと困るんだよ。
+#. こっちはそれを前提で作ってるんだからさ。
+msgctxt "0024 | SERVANT"
+msgid ""
+"It would be disappointing if she did not see the\n"
+"game through to the end. How it was meant to be."
+msgstr ""
+
+#. か、勝手な事言うなっ！　召使いの分際でっ！
+msgctxt "0025 | NAGISA SHINGETSU"
+msgid ""
+"D-Don't just go speaking your mind without\n"
+"permission! You're a servant!"
+msgstr ""
+
+#. いいか！　ボクらの楽園を実現させる為には、
+#. こいつに出て行って貰った方がいいに決まってるんだ！
+msgctxt "0026 | NAGISA SHINGETSU"
+msgid ""
+"Listen to me! In order to see our paradise, this\n"
+"girl cannot stay here!"
+msgstr ""
+
+#. あのさ、<CLT 03>“希望の戦士”<CLT>にとって本当に大切なのって、
+#. ゲームと楽園のどっちなのかな？
+msgctxt "0027 | SERVANT"
+msgid ""
+"So then I must ask, which is more important to the\n"
+"<CLT 03>Warriors of Hope<CLT>? Paradise or the game?"
+msgstr ""
+
+#. な、何言ってるんだ。そんなの…
+msgctxt "0028 | NAGISA SHINGETSU"
+msgid ""
+"Wh-What are you talking about? It's\n"
+"obviously--"
+msgstr ""
+
+#. もちろん、ゲームなんだよ。
+msgctxt "0029 | SERVANT"
+msgid "The game, of course."
+msgstr ""
+
+#. なッ…！
+msgctxt "0030 | NAGISA SHINGETSU"
+msgid "What?"
+msgstr ""
+
+#. キミは賢い子だから、薄々勘付いてたんじゃないの？
+#. じゃなかったら…コソコソとこんな事してないよね？
+msgctxt "0031 | SERVANT"
+msgid ""
+"You're a smart one, you must be at least vaguely\n"
+"aware. Otherwise, you wouldn't be sneaking about."
+msgstr ""
+
+#. 楽園の為にゲームを中止しようって、
+#. みんなに堂々と提案すれば良いだけだもんね。
+msgctxt "0032 | SERVANT"
+msgid ""
+"You *could* have openly proposed a halt to these\n"
+"slayings, to focus entirely on building paradise."
+msgstr ""
+
+#. ………………
+msgctxt "0033 | NAGISA SHINGETSU"
+msgid "..."
+msgstr "..."
+
+#. キミがそれをしなかったのは…
+#. やっぱり、どこかで勘付いてたからなんだよね？
+msgctxt "0034 | SERVANT"
+msgid ""
+"And the reason you did not do exactly that, and\n"
+"are instead going behind their backs..."
+msgstr ""
+
+#. キミの大好きな<CLT 03>“魔法使いさん”<CLT>は、
+#. 楽園よりもゲームを選ぶって。
+msgctxt "0035 | SERVANT"
+msgid ""
+"Is because you realize your favorite <CLT 03>Miss Mage<CLT>\n"
+"would choose the game over paradise."
+msgstr ""
+
+#. …うぐッ！
+msgctxt "0036 | NAGISA SHINGETSU"
+msgid "...Ugh..."
+msgstr ""
+
+#. それがわかった上で、自分勝手な目的の為に動く人間を
+#. なんて呼ぶか知ってるかい？
+msgctxt "0037 | SERVANT"
+msgid ""
+"Do you know what you call someone who behaves\n"
+"like you're behaving?"
+msgstr ""
+
+#. …裏切り者。
+msgctxt "0038 | SERVANT"
+msgid "...A traitor."
+msgstr ""
+
+#. ち、違う…僕は誰よりもみんなの事を思ってる…
+#. みんなも…僕に期待してくれてるんだ…
+msgctxt "0039 | NAGISA SHINGETSU"
+msgid ""
+"You're wrong... I care about them more than\n"
+"anyone... They all have high hopes for me..."
+msgstr ""
+
+#. だって…僕はリーダーなんだぞ。
+msgctxt "0040 | NAGISA SHINGETSU"
+msgid "I mean, I am the leader..."
+msgstr ""
+
+#. ねぇ、新月クン…
+msgctxt "0041 | SERVANT"
+msgid "Nagisa..."
+msgstr ""
+
+#. 少し頭を冷やしてきた方がいいんじゃない？
+#. 後は、ボクに任せてくれればいいからさ。
+msgctxt "0042 | SERVANT"
+msgid ""
+"Isn't it best if you just calm down a little?\n"
+"You can leave the rest to me."
+msgstr ""
+
+#. …ッ！！
+msgctxt "0043 | NAGISA SHINGETSU"
+msgid "Ugh!"
+msgstr ""
+
+#. ね？　そうしなよ。
+msgctxt "0044 | SERVANT"
+msgid "Okay? I really think you should."
+msgstr ""
+
+#. …ク、クソッ！
+msgctxt "0045 | NAGISA SHINGETSU"
+msgid "...D-Dammit!"
+msgstr ""
+
+#. うん、このシーンに必要のない人間には、
+#. さっさと退場して貰わないとね。
+msgctxt "0046 | SERVANT"
+msgid ""
+"That's right... People who are not needed in\n"
+"this scene should go and make their exit."
+msgstr ""
+
+#. ………………
+msgctxt "0047 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. …な、何？　どうなってるの？
+msgctxt "0048 | KOMARU NAEGI"
+msgid "Wh-What are you talking about?"
+msgstr ""
+
+#. それにしても…キミにはちょっと幻滅だな。
+msgctxt "0049 | SERVANT"
+msgid "I must admit, I am a little disappointed."
+msgstr ""
+
+#. 今やヒーローとなった<CLT 03>“彼”<CLT>の妹さんって聞いたから、
+#. 楽しみにしてたんだけど…
+msgctxt "0050 | SERVANT"
+msgid ""
+"When I heard that she was <CLT 03>his<CLT> little sister,\n"
+"I was intrigued..."
+msgstr ""
+
+#. 彼って…お兄ちゃんの事？
+#. あなたも…知ってるの？
+msgctxt "0051 | KOMARU NAEGI"
+msgid "His...? Makoto? Do you know him?"
+msgstr ""
+
+#. ねぇ、ここまでお膳立てしたんだからさ…
+#. ちゃんと最後までゲームをクリアしてよ。
+msgctxt "0052 | SERVANT"
+msgid ""
+"Now listen, since I've planned the game out this\n"
+"far... I would like it to be completed."
+msgstr ""
+
+#. いや…キミを責めるのは、お門違いかもしれないね。
+msgctxt "0053 | SERVANT"
+msgid ""
+"Of course, perhaps I am being somewhat\n"
+"unfair to you, Komaru."
+msgstr ""
+
+#. むしろ、ボクをがっかりさせたのは
+#. 腐川さんの方だもんね。
+msgctxt "0054 | SERVANT"
+msgid "Rather, the one who disappointed me was Toko."
+msgstr ""
+
+#. えっ？
+msgctxt "0055 | KOMARU NAEGI"
+msgid "Huh?"
+msgstr ""
+
+#. …ううっ！
+msgctxt "0056 | TOUKO FUKAWA"
+msgid "...Ugh!"
+msgstr ""
+
+#. ねぇ、約束したよね？
+#. 彼女を子供達の本拠地までエスコートしてくれるって。
+msgctxt "0057 | SERVANT"
+msgid ""
+"Now perhaps I am mistaken, but I believe we made\n"
+"a promise. You were to escort her to headquarters."
+msgstr ""
+
+#. 約束？　エスコート…って何？
+msgctxt "0058 | KOMARU NAEGI"
+msgid "Promise? E-Escort...? What are you talking about?"
+msgstr ""
+
+#. ………………
+msgctxt "0059 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. うーん、今の質問には
+#. 腐川さんが答えてあげるべきだと思うんだけどな…
+msgctxt "0060 | SERVANT"
+msgid ""
+"Oh, I really think it should be Toko who\n"
+"answers that question."
+msgstr ""
+
+#. ま、言い辛いなら代わりに答えてあげるよ。
+#. 誰かが言葉を返さないと、話が進まないしね。
+msgctxt "0061 | SERVANT"
+msgid ""
+"But if you continue to be silent, the story\n"
+"cannot progress. So I will speak."
+msgstr ""
+
+#. あのね…ボクは腐川さんと取引をしてたんだよ。
+msgctxt "0062 | SERVANT"
+msgid "I made a deal with Toko."
+msgstr ""
+
+#. キミを子供達の本拠地までエスコートしてくれたら、
+#. 十神クンを釈放するって。
+msgctxt "0063 | SERVANT"
+msgid ""
+"If she escorts you to the children's main\n"
+"base, I will release Byakuya Togami."
+msgstr ""
+
+#. 要は人質の交換だよ…
+#. こまるさんと十神クンを交換する段取りだったんだ。
+msgctxt "0064 | SERVANT"
+msgid ""
+"Consider it exchanging hostages. The plan was to\n"
+"trade you and Byakuya."
+msgstr ""
+
+#. …は？　何…言ってるの？
+msgctxt "0065 | KOMARU NAEGI"
+msgid "...What? What are you talking about?"
+msgstr ""
+
+#. あーあ、結構好条件な取引のはずだったんだけど…
+#. なんでこんな事になっちゃってるのかな。
+msgctxt "0066 | SERVANT"
+msgid ""
+"And it was such a good deal, too... Why did\n"
+"it have to come to this?"
+msgstr ""
+
+#. う、嘘だよね？　今の…デタラメだよね？
+msgctxt "0067 | KOMARU NAEGI"
+msgid ""
+"Th-That's a lie, right? You're lying right\n"
+"now, aren't you? You're just making it up..."
+msgstr ""
+
+#. ………………
+msgctxt "0068 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. それが嘘じゃないって事は…
+#. キミ達の出会いを思い返してみればわかるはずだよ。
+msgctxt "0069 | SERVANT"
+msgid ""
+"If you believe it to be a lie, think back on\n"
+"when you two first met..."
+msgstr ""

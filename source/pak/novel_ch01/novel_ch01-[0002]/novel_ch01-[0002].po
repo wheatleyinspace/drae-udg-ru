@@ -1,0 +1,629 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 【仲島花音】
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "【Kanon Nakajima】"
+msgstr ""
+
+#. 私はライトノベルが好きだ。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "I love light novels."
+msgstr ""
+
+#. 独特な世界観や緻密なプロットを売りにしているもので
+#. はなく――
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"Not the ones that have like, an interesting\n"
+"perspective, or a deep plot..."
+msgstr ""
+
+#. 主人公が妹や幼なじみから恋愛感情を抱かれて、ハチャ
+#. メチャなアプローチを喰らう、俗に言うハーレムものが
+#. 好きだ。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"I like the ones where the main character gets\n"
+"romantically involved with his sister. Harem stuff."
+msgstr ""
+
+#. それこそ、どこぞのライトノベルのヒロインみたく、私
+#. がオタク趣味を持っている訳ではなくて――
+msgctxt "0005 | EMPTY SPEAKER"
+msgid ""
+"But it's not like I'm super nerdy about it or\n"
+"anything, like a heroine from one of those novels..."
+msgstr ""
+
+#. ギャル的な風貌なのに、オタク趣味に理解のある私可愛
+#. いでしょ？
+msgctxt "0006 | EMPTY SPEAKER"
+msgid ""
+"I might not look like it, but I know a lot\n"
+"about anime and manga and stuff. Aren't I cute?"
+msgstr ""
+
+#. でもなくて――
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "Well... It's not quite like that, either."
+msgstr ""
+
+#. 単純な話、私はそういうライトノベルに出てくるヒロイ
+#. ンと、自分を重ねて見ているのだ。
+msgctxt "0008 | EMPTY SPEAKER"
+msgid ""
+"I think I just like to see a part of myself in\n"
+"the heroines that show up in light novels."
+msgstr ""
+
+#. 近親者でも、愛があれば恋愛的に結ばれることの許され
+#. る、ゆるゆるの世界観に憧れているのだ。
+msgctxt "0009 | EMPTY SPEAKER"
+msgid ""
+"I admire the worldview that even close relatives\n"
+"can tie the knot, as long as there's love..."
+msgstr ""
+
+#. 近親者――
+msgctxt "0010 | EMPTY SPEAKER"
+msgid "Close relatives..."
+msgstr ""
+
+#. 私はレオンお兄ちゃんが好きだ。
+msgctxt "0011 | EMPTY SPEAKER"
+msgid "I like Big Brother Leon."
+msgstr ""
+
+#. 私はレオンお兄ちゃんを愛している。
+msgctxt "0012 | EMPTY SPEAKER"
+msgid "...I love Big Brother Leon."
+msgstr ""
+
+#. 私の人生はレオンお兄ちゃんの為にある。
+msgctxt "0013 | EMPTY SPEAKER"
+msgid "Everything I do is for the sake of Big Brother Leon."
+msgstr ""
+
+#. 『お兄ちゃん』とは言っても、別に私とレオンお兄ちゃ
+#. んは兄妹の関係にある訳じゃない。
+msgctxt "0014 | EMPTY SPEAKER"
+msgid ""
+"Well, I call him \"Big Brother,\" but it's not\n"
+"like he and I are actually siblings."
+msgstr ""
+
+#. いとこだ。
+msgctxt "0015 | EMPTY SPEAKER"
+msgid "We're just cousins."
+msgstr ""
+
+#. 私のお父さんは、レオンお兄ちゃんのお父さんの弟。
+msgctxt "0016 | EMPTY SPEAKER"
+msgid "My dad is the younger brother of Leon's dad."
+msgstr ""
+
+#. そういう関係性。
+msgctxt "0017 | EMPTY SPEAKER"
+msgid "So it's that kind of relationship."
+msgstr ""
+
+#. だからレオンお兄ちゃんは、私を女として見てくれない。
+msgctxt "0018 | EMPTY SPEAKER"
+msgid "So Leon doesn't really see me as a woman..."
+msgstr ""
+
+#. 「なんつーんかな。お前がオレのことをお兄ちゃんって
+#. 呼ぶみてぇによ、オレはお前のことを妹みたいに見てん
+#. だな。
+msgctxt "0019 | EMPTY SPEAKER"
+msgid ""
+"\"How can I put this...? You always call me 'Big\n"
+"Brother,' and to me, you're just my little sister."
+msgstr ""
+
+#. だから、オレがお前とそういう関係になるのは無理なん
+#. だって」
+msgctxt "0020 | EMPTY SPEAKER"
+msgid "So we can't have...that kind of relationship.\""
+msgstr ""
+
+#. 「無理じゃないし！　愛があれば関係ないし！　ていう
+#. か！　いとこは法律的にもセーフだし！」
+msgctxt "0021 | EMPTY SPEAKER"
+msgid ""
+"\"But we can! As long as there's love, it doesn't\n"
+"matter! There's no law against it, either!\""
+msgstr ""
+
+#. 「だーかーらー、そういうんじゃねぇって。法律的にじ
+#. ゃなくて俺的にアウトなんだよ。
+msgctxt "0022 | EMPTY SPEAKER"
+msgid ""
+"\"L-Like I said, it's not like that! Even if\n"
+"it's okay law-wise, it's not gonna happen."
+msgstr ""
+
+#. だってよ、ほら、法律的に犬や猫を殺しても器物破損に
+#. しかならないって言われたって、やっぱり花瓶と猫ちゃ
+#. んは別モンだろ？
+msgctxt "0023 | EMPTY SPEAKER"
+msgid ""
+"Like, if you kill a dog, the law says that's\n"
+"property damage, but a dog's more than property."
+msgstr ""
+
+#. 俺が言ってんのは、そういう話なんだな。たはー、オレ
+#. の説明上手具合ヤバくね？」
+msgctxt "0024 | EMPTY SPEAKER"
+msgid ""
+"What I'm trying to say is that the law\n"
+"isn't always right, y'know?\""
+msgstr ""
+
+#. 「でも――」
+msgctxt "0025 | EMPTY SPEAKER"
+msgid "\"But...\""
+msgstr ""
+
+#. 「つかオレには、高校を出たらバンドを組んでモテ街道
+#. を突っ走るっつー目標があっからよ。お前みたいなちん
+#. ちくりんには、構ってらんねぇんだよ。あ、もちろんファ
+#. ンになるってんなら大歓迎だけどな」
+msgctxt "0026 | EMPTY SPEAKER"
+msgid ""
+"\"I mean hell, right now, my plan is to get a band\n"
+"together and get a lot of groupies! So I can't...\""
+msgstr ""
+
+#. 「…………」
+msgctxt "0027 | EMPTY SPEAKER"
+msgid "\"...\""
+msgstr "\"...\""
+
+#. いくら真剣に告白したって、お兄ちゃんはのらりくらりと
+#. かわして、それを受けてくれなくて――
+msgctxt "0028 | EMPTY SPEAKER"
+msgid ""
+"No matter how many times I try to share my love,\n"
+"he just dodges me and leaves me hanging..."
+msgstr ""
+
+#. 現実はライトノベルじゃなくて現実で――
+msgctxt "0029 | EMPTY SPEAKER"
+msgid "Reality isn't anything like light novels..."
+msgstr ""
+
+#. 最悪なことに、お兄ちゃんも現実的な人間だった。
+msgctxt "0030 | EMPTY SPEAKER"
+msgid "And unfortunately, Leon was a realistic man."
+msgstr ""
+
+#. だから、私も現実的に頑張った。
+msgctxt "0031 | EMPTY SPEAKER"
+msgid "So I tried my best to keep it real."
+msgstr ""
+
+#. 私が中学１年生の夏――
+msgctxt "0032 | EMPTY SPEAKER"
+msgid "One Summer, when I was in 6th grade..."
+msgstr ""
+
+#. 当時中学３年生だったお兄ちゃんは、おじさんと一緒に
+#. 何かの用事でウチに来ていて、私愛読のお洒落ティーン
+#. 誌を見て言った。
+msgctxt "0033 | EMPTY SPEAKER"
+msgid ""
+"Leon, in 8th grade at the time, came over to my\n"
+"place with Uncle, and picked up one of my magazines."
+msgstr ""
+
+#. 「あ、この子とかヤバい可愛いな！」
+msgctxt "0034 | EMPTY SPEAKER"
+msgid ""
+"He saw this model and couldn't stop talking\n"
+"about how cute she was..."
+msgstr ""
+
+#. お兄ちゃんがヤバい可愛いと言ったのは、最近ブレイク
+#. したてのギャル系の読者モデルで――
+msgctxt "0035 | EMPTY SPEAKER"
+msgid ""
+"The girl he was talking about was a popular\n"
+"supermodel, wearing heavy makeup and jewelry..."
+msgstr ""
+
+#. 私は絶望した。
+msgctxt "0036 | EMPTY SPEAKER"
+msgid "And I just felt despair."
+msgstr ""
+
+#. 当時の私は眉毛を剃ったこともなければ化粧をしたこと
+#. もないモサ山モサ子で、ギャルだなんて記号とは、最も
+#. ほど遠いカテゴリに属していたのだ。
+msgctxt "0037 | EMPTY SPEAKER"
+msgid ""
+"At the time, I was a fashion disaster. The farthest\n"
+"possible thing from a model like that."
+msgstr ""
+
+#. しかし、お兄ちゃんが好きだと言うなら仕方ない。
+msgctxt "0038 | EMPTY SPEAKER"
+msgid ""
+"But if that's the kind of girl Big Brother\n"
+"Leon likes...I have no choice."
+msgstr ""
+
+#. 私はその日の晩にお年玉を叩いて、通販サイトでそうい
+#. う洋服１式と化粧品のセットを注文した。
+msgctxt "0039 | EMPTY SPEAKER"
+msgid ""
+"Literally that night, I used my allowance to buy\n"
+"one trendy outfit and make-up online."
+msgstr ""
+
+#. ２日後に届いたそれに着替えて、見よう見まねで化粧を
+#. 整えてみた。
+msgctxt "0040 | EMPTY SPEAKER"
+msgid ""
+"2 days later, I tried on the outfit and\n"
+"learned how to apply make-up."
+msgstr ""
+
+#. 「…はっはーん」
+msgctxt "0041 | EMPTY SPEAKER"
+msgid "\"Hm...\""
+msgstr ""
+
+#. 鏡の中の私は、なかなかどうしてイケていた。
+msgctxt "0042 | EMPTY SPEAKER"
+msgid "The girl in the mirror looked super hot."
+msgstr ""
+
+#. なかなかどうして似合っていた。
+msgctxt "0043 | EMPTY SPEAKER"
+msgid "I was totally killing it."
+msgstr ""
+
+#. 私がギャル属性を獲得するのは、いわば必然だったんじゃ
+#. ない！？
+msgctxt "0044 | EMPTY SPEAKER"
+msgid ""
+"Maybe with a little more practice, I can totally\n"
+"nail the look Leon likes!"
+msgstr ""
+
+#. そんな風に自信満々に、私は新しい自分をお兄ちゃんの
+#. 家にお披露目に行った。
+msgctxt "0045 | EMPTY SPEAKER"
+msgid ""
+"Overflowing with confidence, I went over to Leon's\n"
+"place to show off the new me."
+msgstr ""
+
+#. しかし、お兄ちゃんは目を丸くしてこんなリアクション。
+msgctxt "0046 | EMPTY SPEAKER"
+msgid "But when he saw me, his eyes went wide..."
+msgstr ""
+
+#. 「あ？　なんだよ、お前その格好」
+msgctxt "0047 | EMPTY SPEAKER"
+msgid ""
+"\"Huh!? What the hell is this...? What did\n"
+"you do to yourself...?\""
+msgstr ""
+
+#. 「何ってギャルだよ！　ザギンでシースーでテッペンだ
+#. よ！」
+msgctxt "0048 | EMPTY SPEAKER"
+msgid "\"What do you mean? I'm a model, see!? Party hard!\""
+msgstr ""
+
+#. 「…は？」
+msgctxt "0049 | EMPTY SPEAKER"
+msgid "\"...What?\""
+msgstr ""
+
+#. 「知らないの？　ギャルはこんな風に喋るんだよ？」
+msgctxt "0050 | EMPTY SPEAKER"
+msgid "\"Don't all those fashionistas talk like this...?\""
+msgstr ""
+
+#. 「いやいや、きっと何かが間違ってんだろ！」
+msgctxt "0051 | EMPTY SPEAKER"
+msgid "\"No, I don't think so...\""
+msgstr ""
+
+#. 「まあまあ、ギャル語は置いといてさ、お兄ちゃんは好
+#. きでしょ？　こういう格好」
+msgctxt "0052 | EMPTY SPEAKER"
+msgid ""
+"\"Okay, well forget about the lingo then. You like\n"
+"this, right? Girls with this kind of look?\""
+msgstr ""
+
+#. 「別にオレ、ギャルが好きとかじゃなくて、可愛い女の
+#. 子が好きなだけだしな。可愛い女の子だったらバスタオ
+#. ル１枚でも気にしないっつーか、あ、むしろバスタオル
+#. １枚ってご褒美じゃね？」
+msgctxt "0053 | EMPTY SPEAKER"
+msgid ""
+"\"No, it's not that look in particular. I like all\n"
+"cute girls. They can pull off any look.\""
+msgstr ""
+
+#. なんだそれ！
+msgctxt "0054 | EMPTY SPEAKER"
+msgid "What the heck!?"
+msgstr ""
+
+#. 私が可愛くないみたいじゃんか！
+msgctxt "0055 | EMPTY SPEAKER"
+msgid "He makes it sound like I'm not cute at all!"
+msgstr ""
+
+#. 「私これでも結構モテるもん！　ちょべりばだよ！」
+msgctxt "0056 | EMPTY SPEAKER"
+msgid ""
+"\"Well, even though I don't look it, I'm super\n"
+"popular! Don't be so wack!\""
+msgstr ""
+
+#. 「つかお前ギャルとか言ってなんか古ぃし。最近のギャ
+#. ルはちょべりばとか言わねぇよ」
+msgctxt "0057 | EMPTY SPEAKER"
+msgid ""
+"\"Okay, this look just...doesn't suit you at all.\n"
+"And no one says 'wack' anymore.\""
+msgstr ""
+
+#. 「高校生にもなって、坊主頭のお兄ちゃんに言われたく
+#. ないっ！」
+msgctxt "0058 | EMPTY SPEAKER"
+msgid ""
+"\"You're one to talk! Your head is shaved, even\n"
+"though you're in high school!\""
+msgstr ""
+
+#. 「なっ！　これはオレだって不本意だっつーの！」
+msgctxt "0059 | EMPTY SPEAKER"
+msgid "\"What!? Oh come on, that wasn't my decision!\""
+msgstr ""
+
+#. 私のイメチェン計画は、完全なる失敗に終わった。
+msgctxt "0060 | EMPTY SPEAKER"
+msgid ""
+"So Operation: Makeover didn't go exactly\n"
+"as planned..."
+msgstr ""
+
+#. いや、イメチェン計画だけじゃない。
+msgctxt "0061 | EMPTY SPEAKER"
+msgid "No, it wasn't just a makeover..."
+msgstr ""
+
+#. お兄ちゃんと結ばれる為に私が企てた計画は、１つの例
+#. 外もなく実を結ぶことはなかった。
+msgctxt "0062 | EMPTY SPEAKER"
+msgid ""
+"I was planning on tying the knot with Leon, but\n"
+"that totally failed."
+msgstr ""
+
+#. しかし、それでも――
+msgctxt "0063 | EMPTY SPEAKER"
+msgid "But even so..."
+msgstr ""
+
+#. 私はお兄ちゃんのことが、好きで好きで好きだった。
+msgctxt "0064 | EMPTY SPEAKER"
+msgid ""
+"I kept loving him. I loved, loved, loved\n"
+"Big Brother Leon so much."
+msgstr ""
+
+#. なんでいつどこで好きになったのかは、自分でもイマイ
+#. チわからないけど、お兄ちゃんのどこが好きなのかなら
+#. １億個挙げられる。
+msgctxt "0065 | EMPTY SPEAKER"
+msgid ""
+"I don't know why I fell for him, but I can list\n"
+"a hundred million things I like about him."
+msgstr ""
+
+#. たとえば、野球の試合で活躍するお兄ちゃん。
+msgctxt "0066 | EMPTY SPEAKER"
+msgid "For example, when he's playing in a baseball game."
+msgstr ""
+
+#. ４番打者でピッチャーで、まるでマンガのヒーローみた
+#. いなお兄ちゃん。
+msgctxt "0067 | EMPTY SPEAKER"
+msgid ""
+"4th in the lineup, the starting pitcher... It's\n"
+"like he's the hero in a manga."
+msgstr ""
+
+#. ２アウト満塁９回裏――
+msgctxt "0068 | EMPTY SPEAKER"
+msgid "2 outs, bases loaded, bottom of the 9th..."
+msgstr ""
+
+#. ここで打たなきゃリーグ敗退だなんて絶対的にピリつく
+#. 状況でも、お兄ちゃんがバッターボックスに立つと、チ
+#. ームメイトの全員はほっと胸を撫で下ろした。
+msgctxt "0069 | EMPTY SPEAKER"
+msgid ""
+"Even though the season's over if he strikes out,\n"
+"everyone is totally confident with Leon batting."
+msgstr ""
+
+#. お兄ちゃんは皆の期待通りにホームランを打って、
+#. 「なんで回んなきゃいけねぇんだよ」とか適当言いな
+#. がらベースを回った。
+msgctxt "0070 | EMPTY SPEAKER"
+msgid ""
+"And just like everyone expected, Leon hits a grand\n"
+"slam, trotting around the bases like it was nothing."
+msgstr ""
+
+#. 格好良すぎて失神するかと思った。
+msgctxt "0071 | EMPTY SPEAKER"
+msgid "He was so cool I thought I was gonna faint..."
+msgstr ""
+
+#. 他にも９９９９万９９９９個、私はお兄ちゃんの好きな
+#. ところを挙げられる――
+msgctxt "0072 | EMPTY SPEAKER"
+msgid ""
+"And that's just one thing. I can still come up with\n"
+"another 99,999,999 things I like about Leon."
+msgstr ""
+
+#. って…こんな数字はやっぱり比喩だけど、こんな比喩で
+#. も足りるかわからないくらいには、私はお兄ちゃんが大
+#. 好きだ。
+msgctxt "0073 | EMPTY SPEAKER"
+msgid ""
+"Maybe you think I'm just exaggerating, but honestly,\n"
+"I don't even think I'm doing him justice."
+msgstr ""
+
+#. だからお兄ちゃんに告白する。
+msgctxt "0074 | EMPTY SPEAKER"
+msgid "So I tried to confess my love again."
+msgstr ""
+
+#. 「とにかくだよ！　お兄ちゃん！　ラブラーブ！　今日
+#. も１番大好きだよ！」
+msgctxt "0075 | EMPTY SPEAKER"
+msgid ""
+"\"Well anyway, Big Brother, I love you! Love, love\n"
+"love you! Today and always!\""
+msgstr ""
+
+#. 「だーかーらー、何回言やわかんだよ。オレはお前をそ
+#. ういう目じゃ見れねぇんだって」
+msgctxt "0076 | EMPTY SPEAKER"
+msgid ""
+"\"How many times do I have to tell you before you\n"
+"understand? I just don't see you that way!\""
+msgstr ""
+
+#. 「やだよ！　そういう目で見てよ！　結婚しようよ！」
+msgctxt "0077 | EMPTY SPEAKER"
+msgid "\"No! Look at me that way! Let's get married!\""
+msgstr ""
+
+#. 「だから無理だし嫌だっつーの！」
+msgctxt "0078 | EMPTY SPEAKER"
+msgid "\"Impossible! And I don't want to!\""
+msgstr ""
+
+#. 「嫌じゃないし！　お兄ちゃんは自分の気持ちを測り間
+#. 違えてるだけ！　ホントは私と結婚したくてしょうがな
+#. いはずだし！」
+msgctxt "0079 | EMPTY SPEAKER"
+msgid ""
+"\"Yes you do! You just don't know it yet! I know\n"
+"you really do want to marry me!\""
+msgstr ""
+
+#. 「…ホント頼むって。マジで何回言やわかんだよ」
+msgctxt "0080 | EMPTY SPEAKER"
+msgid ""
+"\"Okay, seriously, stop. How many times do I have\n"
+"to reject you until you get it?\""
+msgstr ""
+
+#. 「うぅっ…」
+msgctxt "0081 | EMPTY SPEAKER"
+msgid "\"Ugh...\""
+msgstr ""
+
+#. お兄ちゃんに振られる度に、私はわんわん泣いた。
+msgctxt "0082 | EMPTY SPEAKER"
+msgid ""
+"Every time Leon rejected me, I cried\n"
+"like a little baby."
+msgstr ""
+
+#. お兄ちゃんに告白して振られるまでが、いつものセット
+#. になっていた。
+msgctxt "0083 | EMPTY SPEAKER"
+msgid ""
+"But, the cycle of confession and rejection\n"
+"continued, until it became kind of routine."
+msgstr ""
+
+#. 「無理じゃないもぉん！　お兄ちゃんと私だったら絶対
+#. 幸せになえうもぉん！　うぉぉぉん！　私達は結婚する
+#. べきなんだもぉぉおおん！　おんおんおぉぉぉん！」
+msgctxt "0084 | EMPTY SPEAKER"
+msgid ""
+"\"It's not impossible! We're meant to be together,\n"
+"don't you see!? Waaaaaaah!\""
+msgstr ""
+
+#. 「ああ、ったく、面倒くせぇな。ごめんって」
+msgctxt "0085 | EMPTY SPEAKER"
+msgid "\"But we're cousins! I'm sorry, no.\""
+msgstr ""
+
+#. 私が泣く度、面倒臭がりながらではありつつも、お兄ち
+#. ゃんは私の頭を撫でてくれた。
+msgctxt "0086 | EMPTY SPEAKER"
+msgid ""
+"When I cried, Leon would pat my head, but I could\n"
+"tell he kinda thought I was being annoying."
+msgstr ""
+
+#. 普段はごつごつして見えるのに、私の頭を撫でるそれは、
+#. とっても温かくて柔らかくて――
+msgctxt "0087 | EMPTY SPEAKER"
+msgid ""
+"It looked so rough, but the hand that patted my\n"
+"head was always so super soft and warm..."
+msgstr ""
+
+#. 私はお兄ちゃんに頭を撫でられる度に、さらにお兄ちゃ
+#. んのことが好きになってしまった。
+msgctxt "0088 | EMPTY SPEAKER"
+msgid ""
+"Every time he pat my head, I just liked\n"
+"him even more."
+msgstr ""
+
+#. 私とお兄ちゃんの歳は２つ差で、私がお兄ちゃんに始め
+#. て告白したのは６歳の夏で、それから私は１５歳の冬ま
+#. で――
+msgctxt "0089 | EMPTY SPEAKER"
+msgid ""
+"Leon and I are 2 years apart. I first confessed to\n"
+"him when I was 6, and now, at 15..."
+msgstr ""
+
+#. 計３９０９回、お兄ちゃんに告白した。
+msgctxt "0090 | EMPTY SPEAKER"
+msgid "I've confessed to him a total of 3,909 times."
+msgstr ""
+
+#. ３９０９戦、３９０９敗――
+msgctxt "0091 | EMPTY SPEAKER"
+msgid "3,909 fights, 3,909 TKOs."
+msgstr ""
+
+#. 私の恋は実らなかった。
+msgctxt "0092 | EMPTY SPEAKER"
+msgid "My love did not come true."
+msgstr ""

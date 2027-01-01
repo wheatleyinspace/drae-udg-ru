@@ -1,0 +1,113 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. お願い、みんなを助けて！
+#. このままだと全員殺されちゃうよ！
+msgctxt "0001 | SHIROKUMA"
+msgid ""
+"Please, save everyone! Everyone's going\n"
+"to be killed!"
+msgstr ""
+
+#. なんで…急にモノクマが襲って来たの？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "How did the Monokumas get here!?"
+msgstr ""
+
+#. そんな事気にしてる場合じゃないわよっ！
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Now's not the time to worry about that!"
+msgstr ""
+
+#. あぁ…光が広がってゆく…
+msgctxt "0004 | SHIROKUMA"
+msgid "Ah, the light...is getting brighter..."
+msgstr ""
+
+#. た、助けてくれーッ！
+msgctxt "0005 | ADULT"
+msgid "H-Help meee!"
+msgstr ""
+
+#. 嫌だーッ！　死にたくないー！
+msgctxt "0006 | ADULT"
+msgid "No! Stop! I don't want to die!"
+msgstr ""
+
+#. 嫌っ…やめてーーーーッ！
+msgctxt "0007 | ADULT"
+msgid "No! Please stop!"
+msgstr ""
+
+#. お願い！　助けてっ！
+msgctxt "0008 | ADULT"
+msgid "Please, save me!"
+msgstr ""
+
+#. ゆ、許して…なんでもするから…っ！
+msgctxt "0009 | ADULT"
+msgid "F-Forgive me, I'll do anything!"
+msgstr ""
+
+#. お父さんとお母さんとお兄ちゃんに会うまでは…
+#. まだ死にたくないっ！
+msgctxt "0010 | KOMARU NAEGI"
+msgid ""
+"Until I see my parents and Makoto... I\n"
+"can't die yet!"
+msgstr ""
+
+#. もう…キリがないよっ！
+msgctxt "0011 | KOMARU NAEGI"
+msgid "No... It just won't stop!"
+msgstr ""
+
+#. 大丈夫だよ、こまるちゃん！
+#. もう少しだから、頑張って！
+msgctxt "0012 | SHIROKUMA"
+msgid ""
+"It's going to be okay, Komaru! Just a little\n"
+"bit more! Do your best!"
+msgstr ""
+
+#. みんなを守ってくれてありがとう！
+msgctxt "0013 | SHIROKUMA"
+msgid "Thank you for saving everyone!"
+msgstr ""
+
+#. えっ？　し、死んじゃったの…？
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Huh? A-Are they...dead?"
+msgstr ""
+
+#. あっちはもう…手遅れみたいね…
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Looks like...it's too late for some of them."
+msgstr ""
+
+#. …そんなっ！
+msgctxt "0016 | KOMARU NAEGI"
+msgid "No..."
+msgstr ""
+
+#. 助けてあげられなくて…ごめんなさいっ。
+msgctxt "0017 | KOMARU NAEGI"
+msgid "I'm sorry...I couldn't save you..."
+msgstr ""
+
+#. 血を見るのは嫌だけど…人が死ぬ瞬間はもっと嫌ね。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid ""
+"I'm afraid of blood, but...I dislike watching\n"
+"people die even more."
+msgstr ""

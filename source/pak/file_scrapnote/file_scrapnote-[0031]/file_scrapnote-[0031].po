@@ -1,0 +1,82 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. “あの事件”は未来機関の自作自演
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "The Tragedy Was A Future Foundation Conspiracy"
+msgstr ""
+
+#. “人類史上最大最悪の絶望的事件”から
+#. 世界を立ち直らせる事を目的に発足した未来機関だが、
+#. “あの事件”を起こしたのは未来機関であるという
+#. タレこみが、本編集部に届いた。
+#. なんと、未来機関のトップは“真の超高校級の絶望”
+#. だったというのである。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"Although Future Foundation's stated mission is\n"
+"to help the world recover from \"The Tragedy,\" our\n"
+"editorial department has received a tip that\n"
+"claims Future Foundation themselves caused the\n"
+"incident in the first place. To no one at this\n"
+"publication's surprise, the \"true Ultimate\n"
+"Despair\" is at the top of Future Foundation."
+msgstr ""
+
+#. 世界を大いなる絶望に陥れる事を大目的とする
+#. “真の超高校級の絶望”は、
+#. 自らの対抗勢力を作り上げる事で事態を複雑化させ、
+#. 世界を更なる絶望に陥れようと考えた。
+#. そうして出来たのが、未来機関という訳である。
+#. もちろん、そんな出自を持つ機関が、
+#. まともに機能するはずがなく、未来機関は陰湿な策略で
+#. “絶望”をフォローし続けてきた。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"The true Ultimate Despair's grand ambition was to\n"
+"reduce the world to a state of total despair. By\n"
+"inventing an opponent, they significantly\n"
+"complicated the situation to further plunge the\n"
+"world into despair. This \"opponent\" is Future\n"
+"Foundation. That organization was intentionally\n"
+"built to be dysfunctional and try to combat the\n"
+"despair with increasingly drastic measures."
+msgstr ""
+
+#. “あの事件”が収束するまでにこれだけの年月が
+#. かかったのは、未来機関が“絶望”を保護し続けていた
+#. からに他ならない。
+#. 未来機関は絶望の一派である。
+#. その証拠に、世界中に散布された毒ガスに有効な
+#. 空気清浄機を開発したのは、
+#. 未来機関ではなく塔和グループであった。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"The reason why it took so long for the incident\n"
+"to settle down was because Future Foundation was\n"
+"protecting the \"despair.\" There can be no other\n"
+"explanation. Consider this: the ones who\n"
+"developed the air purifier was not Future\n"
+"Foundation, but Towa Group."
+msgstr ""
+
+#. 塔和グループが業界きっての技術力を誇るとは言え、
+#. 世界の明暗を託されている未来機関の技術力が
+#. 一企業に劣ると言うのは、
+#. 甚だ不自然な話ではないだろうか。
+msgctxt "0005 | EMPTY SPEAKER"
+msgid ""
+"Isn't it strange to think that Future Foundation,\n"
+"on whom the fate of the world relies, are\n"
+"technologically inferior to a single company?"
+msgstr ""

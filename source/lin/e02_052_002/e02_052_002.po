@@ -1,0 +1,147 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. やぁ、キミは新入りだね。
+#. これからよろしく頼むよ。
+msgctxt "0001 | ADULT C"
+msgid ""
+"Why, hello there! You must be new. I hope\n"
+"we get along well together."
+msgstr ""
+
+#. はい、よろしくお願いします。
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Yeah, same here."
+msgstr ""
+
+#. さわやかに挨拶してる場合？
+#. 大の大人が…こんな埃まみれの地下に押し込まれて…
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"Is now really the time for friendly greetings?\n"
+"Stuffed inside this dust-covered hole..."
+msgstr ""
+
+#. し、仕方ないじゃないか。
+#. キミらだってあいつらの恐ろしさは知ってるだろ？
+msgctxt "0004 | ADULT C"
+msgid ""
+"Well, there's nowhere else to go. You guys\n"
+"saw how terrible they are, right?"
+msgstr ""
+
+#. 遊び半分に人を殺すなんて…あいつら滅茶苦茶だ。
+#. 俺は…あいつらが憎い。
+msgctxt "0005 | ADULT C"
+msgid ""
+"To actually...kill people for *fun*...\n"
+"They're all insane. I hate them."
+msgstr ""
+
+#. いくら子供だからって…これ以上はもう…！
+msgctxt "0006 | ADULT C"
+msgid "Even if they're kids, if they push me..."
+msgstr ""
+
+#. 許せない？　だから反撃の機会を窺ってる？
+#. で、窺ってるだけなの？
+msgctxt "0007 | TOUKO FUKAWA"
+msgid ""
+"You what? You're just sitting around waiting for\n"
+"an opportunity to fight back? Is that it?"
+msgstr ""
+
+#. そ、そう言うけど…あいつらにはモノクマがいるんだぞ？
+#. 戦っても敵う訳が…
+msgctxt "0008 | ADULT C"
+msgid ""
+"No! It'd be reckless to attack now, they have an\n"
+"army of Monokumas. We couldn't win..."
+msgstr ""
+
+#. フン…やっぱり口だけね。
+#. まぁ、そんな事だろうとは思ってたけど。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"Yeah, so just as I thought. You're all talk.\n"
+"I figured."
+msgstr ""
+
+#. キ、キミらはなんなんだよ！
+#. 嫌味を聞かせたいだけなら…失礼する！
+msgctxt "0010 | ADULT C"
+msgid ""
+"What's with you guys!? If you're just here to\n"
+"offend people then...goodbye!"
+msgstr ""
+
+#. フン、ああいう連中は見てるだけでイライラするわね。
+#. 諦めてばっかで自分では何もしないで…
+msgctxt "0011 | TOUKO FUKAWA"
+msgid ""
+"Hmph, just looking at those kinds of people\n"
+"frustrate me. They're just giving up."
+msgstr ""
+
+#. でも…仕方ないんじゃないかな。
+msgctxt "0012 | KOMARU NAEGI"
+msgid "But that's...probably because it can't be helped."
+msgstr ""
+
+#. し、仕方ないって…なんでよ？
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "It can't be helped? Why?"
+msgstr ""
+
+#. きっと…自分の無力さを知ってるから…
+#. だから、何もできないって諦めるしかなくて…
+msgctxt "0014 | KOMARU NAEGI"
+msgid ""
+"They...know how powerless they are. The only thing\n"
+"they can do...is admit they can't do anything."
+msgstr ""
+
+#. フン、そんなんだから、
+#. こんな埃っぽい場所に押し込まれる羽目に…
+msgctxt "0015 | TOUKO FUKAWA"
+msgid ""
+"And that's why we're all cooped up inside this\n"
+"dust-covered dungeon--"
+msgstr ""
+
+#. …って……ここ、本当に埃っぽいわね。
+#. クシャ…ミ……が……
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "I mean...this place is...really dusty. I... I might just...sneeze..."
+msgstr ""
+
+#. ダ、ダメだよ！　今はガマンしてっ！！
+msgctxt "0017 | KOMARU NAEGI"
+msgid "N-No, don't! Hold it in!"
+msgstr ""
+
+#. ………………
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. お、治まった…
+#. 今のは…危なかったわ…！
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "I-It's okay. I got it, I got it... That was close!"
+msgstr ""
+
+#. 良かったぁ…
+msgctxt "0020 | KOMARU NAEGI"
+msgid "What a relief..."
+msgstr ""

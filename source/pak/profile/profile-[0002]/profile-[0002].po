@@ -1,0 +1,67 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ３月３日
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "March-3"
+msgstr ""
+
+#. Ｏ型
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Blood Type O"
+msgstr ""
+
+#. １６４ｃｍ
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "5'3\""
+msgstr ""
+
+#. ４７ｋｇ
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "104 lbs"
+msgstr ""
+
+#. ７９ｃｍ
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "31\""
+msgstr ""
+
+#. 十神白夜
+#. 萌える男子
+msgctxt "0006 | EMPTY SPEAKER"
+msgid ""
+"Byakuya Togami\n"
+"Adorable boys"
+msgstr ""
+
+#. 萌えない男子
+#. 萌えない女子
+msgctxt "0007 | EMPTY SPEAKER"
+msgid ""
+"Unadorable boys\n"
+"Unadorable girls"
+msgstr ""
+
+#. 腐川冬子の中に潜むもう１つの人格。
+#. かつてはイケメンばかりを狙う連続殺人
+#. 鬼だった。エキセントリックな性格で常
+#. にハイテンション。腐川冬子と同じく、
+#. 十神白夜に恋心を抱いている。
+msgctxt "0008 | EMPTY SPEAKER"
+msgid ""
+"The other personality that lurks\n"
+"inside Toko Fukawa. A former serial\n"
+"killer that solely targeted \"adorable\n"
+"little men.\" Eccentric, energetic,\n"
+"and also in love with Byakuya Togami."
+msgstr ""

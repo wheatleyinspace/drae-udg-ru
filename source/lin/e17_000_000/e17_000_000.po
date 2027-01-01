@@ -1,0 +1,145 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 暖炉にくべる価値もなさそうな本ね。
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "This book isn't even worth throwing into the fire."
+msgstr ""
+
+#. そうかな、結構おもしろそうだと思ったけど。
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Really? I thought it looked pretty good..."
+msgstr ""
+
+#. あんたみたいなバカには丁度いいんでしょうけど…
+#. あたしは純文学しか認めないのよ。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"I'm sure an idiot like you would enjoy it, but\n"
+"I only acknowledge pure literature."
+msgstr ""
+
+#. そもそも、多重人格を題材にしてる所からして、
+#. 気に食わないわ！
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"I mean, look at this! He's using dissociative\n"
+"identity disorder as a plot point, the hack!"
+msgstr ""
+
+#. 本人の気持ちも考えないで面白おかしく書いて…
+#. プロ意識が足りな過ぎよ！
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"Poking fun at his subject without even considering\n"
+"how they feel... This is *not* professional!"
+msgstr ""
+
+#. 腐川さんの事を書いてる訳じゃないと思うけど…
+msgctxt "0006 | KOMARU NAEGI"
+msgid ""
+"I'm sure he's not writing about\n"
+"you, specifically..."
+msgstr ""
+
+#. あ、多重人格と言えばさ…
+#. いっこ確認しておきたいんだけど…
+msgctxt "0007 | KOMARU NAEGI"
+msgid ""
+"Oh, and speaking of dissociative identities,\n"
+"I wanted to ask you something..."
+msgstr ""
+
+#. ジェノサイダー翔さんはわたしを殺したりしないよね？
+#. 大丈夫だよね？
+msgctxt "0008 | KOMARU NAEGI"
+msgid ""
+"Genocide Jack isn't gonna kill me...right? I'm\n"
+"totally safe, right?"
+msgstr ""
+
+#. 殺さないわよ…あいつが殺すのは、
+#. 萌える男子ってこだわりがあるみたいだし。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"No, she won't. She has a special thing about\n"
+"killing cute men."
+msgstr ""
+
+#. モノクマに関しては…まぁ、殺すってより、
+#. 壊すって感覚なんでしょうね。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid ""
+"When it comes to Monokumas, I think she sees it\n"
+"as \"breaking\" them, not really \"killing\" them..."
+msgstr ""
+
+#. でもわたし、屋上で<CLT 03>『殺すぞ』<CLT>って脅されたような…
+msgctxt "0011 | KOMARU NAEGI"
+msgid ""
+"But she threatened me and told\n"
+"me <CLT 03>she'd kill me<CLT>..."
+msgstr ""
+
+#. ただの脅しか、あるいは…
+#. あんたが萌える男子だったかでしょうね。
+msgctxt "0012 | TOUKO FUKAWA"
+msgid ""
+"Maybe it was just a threat... Or maybe\n"
+"you're actually a cute guy."
+msgstr ""
+
+#. わ、わたしは女の子だよ！
+msgctxt "0013 | KOMARU NAEGI"
+msgid "I-I'm a girl!"
+msgstr ""
+
+#. 果たしてそう言い切れるかしら？
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "Oh? I'm not so sure."
+msgstr ""
+
+#. あたしの事を騙しているのかもしれないし、
+#. あんたが男じゃないって証拠もないわよね。
+msgctxt "0015 | TOUKO FUKAWA"
+msgid ""
+"You could be lying to me. There's no proof\n"
+"you're *not* a guy..."
+msgstr ""
+
+#. そ、そんな意味のない嘘はつかないよ！
+msgctxt "0016 | KOMARU NAEGI"
+msgid "Wh-Why would I lie like that for no reason!?"
+msgstr ""
+
+#. なんなら見せようか！？
+#. わたしが女の子だって証拠！
+msgctxt "0017 | KOMARU NAEGI"
+msgid ""
+"What, you want me to show you!? Proof\n"
+"that I'm a girl!?"
+msgstr ""
+
+#. な、何をムキになってんのよ！
+#. 冗談に決まってるじゃない！
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "Wh-What'd you get all serious for!? I was kidding!"
+msgstr ""
+
+#. 知り合って間もない人の冗談ほど、
+#. わかりにくいものはないよ…
+msgctxt "0019 | KOMARU NAEGI"
+msgid ""
+"Well sorry! We just met, I'm not used to\n"
+"your brand of humor yet!"
+msgstr ""

@@ -1,0 +1,37 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. コドモの楽園　鉄の掟１億箇条②
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Children's Paradise Commandments 2"
+msgstr ""
+
+#. １つ。食事の前には手を洗うべし。
+#. １つ。ゲームは１日８時間までに控えるべし。
+#. １つ。魔物へと転生する兆候を感じた際は、
+#. 責任を持って自ら命を絶つべし。
+#. 　
+#. 以上の心得を破った者は、
+#. 『焼き肉の次の日にウンチ我慢の懲罰』を科す。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"1. Wash hands before a meal.\n"
+"1. Play video games no longer than 8 hours daily.\n"
+"1. If you ever feel like you are showing signs\n"
+"of reincarnating into a Demon, take responsibility\n"
+"and end your own life.\n"
+"\n"
+"Anybody who breaks the rules will suffer\n"
+"the punishment: \"Hold in their poo all day\n"
+"after a big barbecue.\""
+msgstr ""

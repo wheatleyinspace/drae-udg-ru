@@ -1,0 +1,67 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ４月２８日
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "April-28"
+msgstr ""
+
+#. Ｏ型
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Blood Type O"
+msgstr ""
+
+#. １８０ｃｍ
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "5'9\""
+msgstr ""
+
+#. ６５ｋｇ
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "143 lbs"
+msgstr ""
+
+#. ８４ｃｍ
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "33\""
+msgstr ""
+
+#. 綺麗なもの
+#. 美しい人
+msgctxt "0006 | EMPTY SPEAKER"
+msgid ""
+"Beautiful things\n"
+"Beautiful people"
+msgstr ""
+
+#. うるさい場所
+#. 美しくない人
+msgctxt "0007 | EMPTY SPEAKER"
+msgid ""
+"Noisy places\n"
+"Ugly people"
+msgstr ""
+
+#. 希望の戦士に捕まり、彼らの“召使い”
+#. を務めている。しかしその一方では、こ
+#. まるに『拡声器型ハッキング銃』を渡し
+#. たりと、何やら思惑があるようだ。この
+#. 世で最も尊いのは希望だと考えている。
+msgctxt "0008 | EMPTY SPEAKER"
+msgid ""
+"Ever since he was captured by the \n"
+"Warriors of Hope, he serves as their\n"
+"\"Servant\". However, he appears to have\n"
+"ulterior motives. He believes hope to\n"
+"be the most precious thing on Earth."
+msgstr ""

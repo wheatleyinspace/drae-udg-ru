@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. あの、灰慈さんの言う奥の手って、
+#. なんの事なんですか？
+msgctxt "0001 | KOMARU NAEGI"
+msgid ""
+"What did Mister Haiji mean when he said\n"
+"he had a trump card?"
+msgstr ""
+
+#. ううん、私達も初めて聞いたのよ。
+#. 本人に聞いた方がいいんじゃない？
+msgctxt "0002 | ADULT"
+msgid ""
+"Beats me, first I've heard of it either.\n"
+"Shouldn't you just ask him?"
+msgstr ""
+
+#. あ、怪しいわね…奥の手を使うタイミングなんて、
+#. 今まで腐るほどあったはずなのに…
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"I-It's suspicious... He's had plenty of chances\n"
+"to use a trump card before now..."
+msgstr ""
+
+#. なんで今の今まで、ここの大人にも隠してたのよ。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"Why didn't he even tell any of the other\n"
+"adults about it?"
+msgstr ""
+
+#. さぁ？　でも、灰慈さんの事だもの。
+#. きっと何か、どうしても言えない事情があったのよ。
+msgctxt "0005 | ADULT"
+msgid ""
+"Who knows? But it is Haiji, after all. I'm sure\n"
+"the man has secrets."
+msgstr ""
+
+#. どうしても言えない事情…ですか…
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Secrets, huh..."
+msgstr ""
+
+#. …大した事情じゃないといいけど。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "I hope those secrets don't come back to haunt us."
+msgstr ""

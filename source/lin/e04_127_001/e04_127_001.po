@@ -1,0 +1,558 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. あ、あの…
+#. えーっと…ですね。
+msgctxt "0001 | KOMARU NAEGI"
+msgid "U-Um... Um..."
+msgstr ""
+
+#. わたしは…なんの才能もなくって…
+#. 特別でもなんでもない…普通の人間で…
+msgctxt "0002 | KOMARU NAEGI"
+msgid ""
+"I...don't have any talent... I'm just a normal\n"
+"girl, not special or anything..."
+msgstr ""
+
+#. そんなわたしが…こんな風に偉そうに人前で喋るのは
+#. どうかって思うんですけど…
+msgctxt "0003 | KOMARU NAEGI"
+msgid ""
+"And I know you guys don't have any reason\n"
+"to listen to someone like me..."
+msgstr ""
+
+#. あ、そうじゃなくて…
+#. だから…って言うか…
+msgctxt "0004 | KOMARU NAEGI"
+msgid "B-But, well... Ah, how do I put it...?"
+msgstr ""
+
+#. えっと…なんの才能もない普通の人間だから…
+#. 言っておきたいって言うか…
+msgctxt "0005 | KOMARU NAEGI"
+msgid ""
+"There's something I want to say... B-Because\n"
+"I'm a normal human with no talent...ummm..."
+msgstr ""
+
+#. あ…す、すみません…
+#. なんか…上手く言えないんですけど…
+msgctxt "0006 | KOMARU NAEGI"
+msgid ""
+"Ah, I-I'm sorry, I really don't know\n"
+"how to put it..."
+msgstr ""
+
+#. ちょ、ちょっと！　こまるっ！
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "H-Hey! Komaru!"
+msgstr ""
+
+#. 腐川さん…どうしよう。
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Toko! What do I do?"
+msgstr ""
+
+#. どうしようって…ノープラン！？
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"Why are you asking me!? You didn't\n"
+"plan this out!?"
+msgstr ""
+
+#. あんた…な、何がしたいのよぉ…！
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "Then what are you up there for?"
+msgstr ""
+
+#. それが…自分でもわかんなくなっちゃって…
+msgctxt "0011 | KOMARU NAEGI"
+msgid "Yeah I... I don't really know..."
+msgstr ""
+
+#. と、とりあえず…これだけは言っておくわ。
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "F-For now, let me just say this."
+msgstr ""
+
+#. …あたしが付いてるから、頑張んなさいっ！！
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "...I'm with you...so do your best!"
+msgstr ""
+
+#. 腐川さん…
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Toko..."
+msgstr ""
+
+#. …うんっ。
+msgctxt "0015 | KOMARU NAEGI"
+msgid "...Y-Yeah."
+msgstr ""
+
+#. わたしは…ここのみなさんと一緒なんです。
+msgctxt "0016 | KOMARU NAEGI"
+msgid "I... I'm just like everyone here."
+msgstr ""
+
+#. 訳わからない事にいきなり巻き込まれて…
+#. 怯えているだけで…何もできなくて…
+msgctxt "0017 | KOMARU NAEGI"
+msgid ""
+"I got caught up in something I didn't understand\n"
+"at all, and I couldn't do anything..."
+msgstr ""
+
+#. だから…そんな自分に言うつもりで喋ります。
+msgctxt "0018 | KOMARU NAEGI"
+msgid ""
+"So I... I guess I'll just say to you what I\n"
+"wish I said to myself."
+msgstr ""
+
+#. おいっ、いつまで被害者面してんだよっ！
+msgctxt "0019 | KOMARU NAEGI"
+msgid ""
+"...Hey! How much longer are you going\n"
+"to be just another victim!?"
+msgstr ""
+
+#. …ッ！？
+msgctxt "0020 | HAIJI TOUWA"
+msgid "...Huh!?"
+msgstr ""
+
+#. 普通だからとか弱いからとか…
+#. そんなのただの言い訳じゃねーか！
+msgctxt "0021 | KOMARU NAEGI"
+msgid ""
+"You're \"normal,\" you're \"weak\"... How much longer\n"
+"are you going to use those damn excuses!?"
+msgstr ""
+
+#. そうやって、自分は被害者ぶって、
+#. 周りの事は見て見ぬ振りかよ。
+msgctxt "0022 | KOMARU NAEGI"
+msgid ""
+"You're just happy to be a victim and ignore\n"
+"everything around you!"
+msgstr ""
+
+#. それでいいのか、この卑怯者っ！
+msgctxt "0023 | KOMARU NAEGI"
+msgid "Are you really okay with that, you coward!?"
+msgstr ""
+
+#. 才能がどうとか、そんなの関係ない。
+msgctxt "0024 | KOMARU NAEGI"
+msgid "Talent or whatever, that doesn't even matter."
+msgstr ""
+
+#. いくら才能や力があったって、
+#. 怖くて痛くて苦しいのはみんな一緒なんだよ？
+msgctxt "0025 | KOMARU NAEGI"
+msgid ""
+"No matter how much talent or power you have, you\n"
+"can't avoid being scared or hurt!"
+msgstr ""
+
+#. それなのに…<CLT 03>『自分は普通だから』<CLT>って言い訳で、
+#. 怖い事は他人に押し付けようとして…
+msgctxt "0026 | KOMARU NAEGI"
+msgid ""
+"You let everyone else handle things that scare you\n"
+"and say, \"I can't help it, <CLT 03>I'm normal<CLT>\"..."
+msgstr ""
+
+#. 本当にそれでいいのかよっ！
+msgctxt "0027 | KOMARU NAEGI"
+msgid "Are you really going to stay that way forever!?"
+msgstr ""
+
+#. ………………
+msgctxt "0028 | HAIJI TOUWA"
+msgid "..."
+msgstr "..."
+
+#. 普通なのは今更変えられないけど…
+#. いつまでもそれに甘えてちゃ…ダメだよ！
+msgctxt "0029 | KOMARU NAEGI"
+msgid ""
+"Maybe you can't help being normal... But you\n"
+"can't just keep using that as an excuse!"
+msgstr ""
+
+#. そうしないと…
+msgctxt "0030 | KOMARU NAEGI"
+msgid "If you do..."
+msgstr ""
+
+#. そうしないと…
+#. 本当に大切なものを失っちゃうんだよ？
+msgctxt "0031 | KOMARU NAEGI"
+msgid ""
+"If you do, someday... You're gonna lose\n"
+"something that's important to you, y'know?"
+msgstr ""
+
+#. 失ってからじゃ遅いんだよっ！
+msgctxt "0032 | KOMARU NAEGI"
+msgid "And after that...it'll be too late!"
+msgstr ""
+
+#. 怖いのは当たり前だよ…
+#. わたしだって…怖くて怖くて仕方ないけど…
+msgctxt "0033 | KOMARU NAEGI"
+msgid ""
+"It's obvious that we're all afraid...\n"
+"I'm just as scared as you are..."
+msgstr ""
+
+#. それでも…わたしが腐川さんと一緒に残ったのは、
+#. 間違いじゃなかったって思ってる…
+msgctxt "0034 | KOMARU NAEGI"
+msgid ""
+"But even though I'm afraid... I know I made the\n"
+"right decision. To stay here, with Toko."
+msgstr ""
+
+#. だって…あのまま腐川さんを置いてったら、
+#. わたしはきっと後悔したもん…
+msgctxt "0035 | KOMARU NAEGI"
+msgid ""
+"Because if I just went and left her... I\n"
+"think I would have regretted it."
+msgstr ""
+
+#. こまる…
+msgctxt "0036 | TOUKO FUKAWA"
+msgid "Komaru..."
+msgstr ""
+
+#. わたしは、腐川さんやここのみんなと一緒に、
+#. ハッピーエンドを迎えたいんです！
+msgctxt "0037 | KOMARU NAEGI"
+msgid ""
+"I, along with Toko and everyone here, want\n"
+"a happy ending!"
+msgstr ""
+
+#. ベタで王道でみんな笑顔の…
+#. ちゃんとしたハッピーエンドを迎えたいんです！
+msgctxt "0038 | KOMARU NAEGI"
+msgid ""
+"A proper happy ending that's super cliché and\n"
+"predictable, where everyone's smiling..."
+msgstr ""
+
+#. だから…お願いします！
+#. わたし達に力を貸してくださいっ！！
+msgctxt "0039 | KOMARU NAEGI"
+msgid ""
+"So please... Please, let's make that\n"
+"ending happen!"
+msgstr ""
+
+#. 一緒に…この絶望に立ち向かってください！
+msgctxt "0040 | KOMARU NAEGI"
+msgid "Let's stand up against this despair together!"
+msgstr ""
+
+#. それだけです…
+#. うるさくして…ごめんなさい…
+msgctxt "0041 | KOMARU NAEGI"
+msgid ""
+"...Th-That's it... That's all I have to say.\n"
+"Sorry for being so loud..."
+msgstr ""
+
+#. ………………
+msgctxt "0042 | HAIJI TOUWA"
+msgid "..."
+msgstr "..."
+
+#. 悔しくないの…？
+#. あんな…ただの女子高生なんかに言われて…
+msgctxt "0043 | TOUKO FUKAWA"
+msgid ""
+"Well? Feel stupid now? You just got told\n"
+"by a normal high school chick!"
+msgstr ""
+
+#. …ここで待ってろ。
+#. オレはちょっと準備をしてくる。
+msgctxt "0044 | HAIJI TOUWA"
+msgid "...Wait here. I'm going to make some preparations."
+msgstr ""
+
+#. 準備って…何よ。
+msgctxt "0045 | TOUKO FUKAWA"
+msgid "Preparations? For what?"
+msgstr ""
+
+#. 奥の手がある…そいつに賭けてみるぞ。
+msgctxt "0046 | HAIJI TOUWA"
+msgid ""
+"Well, I have a trump card... And I might\n"
+"as well bet the house on it."
+msgstr ""
+
+#. お、奥の手…？
+msgctxt "0047 | TOUKO FUKAWA"
+msgid "A trump card...?"
+msgstr ""
+
+#. ううっ、腐川さん…
+msgctxt "0048 | KOMARU NAEGI"
+msgid "Ugh, Toko..."
+msgstr ""
+
+#. なんか…いい事言おうとして失敗して、
+#. 痛い子みたくなっちゃったよぉ…
+msgctxt "0049 | KOMARU NAEGI"
+msgid ""
+"I feel like one of those lame kids who try to\n"
+"motivate everyone and fail completely..."
+msgstr ""
+
+#. フン、上出来だったわよ…
+#. 初めて…ちょっとだけあんたに感心したわ。
+msgctxt "0050 | TOUKO FUKAWA"
+msgid ""
+"Hmph, it was good enough. Not bad for your first\n"
+"try. Hell, I even feel a little...impressed."
+msgstr ""
+
+#. …ホントにっ！？
+msgctxt "0051 | KOMARU NAEGI"
+msgid "Really!?"
+msgstr ""
+
+#. …痛かったけど。
+msgctxt "0052 | TOUKO FUKAWA"
+msgid "...Though it was painful to listen to."
+msgstr ""
+
+#. やっぱり、痛かったんだね！
+msgctxt "0053 | KOMARU NAEGI"
+msgid "So it *was* awful!"
+msgstr ""
+
+#. ただ、少なくとも…
+#. あの臆病者共の気持ちは…ちょっぴり動かせたみたいよ。
+msgctxt "0054 | TOUKO FUKAWA"
+msgid ""
+"But! It looks like you were able to motivate\n"
+"the cowards here a little bit."
+msgstr ""
+
+#. …驚いたよ、いきなりあんな演説を始めるなんてな。
+msgctxt "0055 | ADULT V"
+msgid ""
+"...You inspired me. I never expected you\n"
+"to start a speech like that."
+msgstr ""
+
+#. きっと、後で思い出す度に、
+#. 大声出したりして誤魔化しちゃうと思います…
+msgctxt "0056 | KOMARU NAEGI"
+msgid ""
+"Oh, I'm sure I'll try to forget this ever\n"
+"happened later..."
+msgstr ""
+
+#. けど、キミの言う通りかもしれないな。
+msgctxt "0057 | ADULT W"
+msgid "But... Y'know, you might be right, after all."
+msgstr ""
+
+#. …えっ？
+msgctxt "0058 | KOMARU NAEGI"
+msgid "Huh?"
+msgstr ""
+
+#. ちょ、ちょっと待って…！
+#. その前に、あんた…何持ってるの？
+msgctxt "0059 | TOUKO FUKAWA"
+msgid "W-Wait, hold on! What's that you're holding?"
+msgstr ""
+
+#. …ん？　何って…シロクマだけど。
+msgctxt "0060 | ADULT X"
+msgid "What, this? It's Shirokuma, of course."
+msgstr ""
+
+#. こまるちゃんに腐川さん！　さっきはありがとう！
+#. 今の演説もとっても素敵だったよ！
+msgctxt "0061 | SHIROKUMA"
+msgid ""
+"Komaru and Toko! Thank you for earlier. And\n"
+"your speech just now was splendid, too!"
+msgstr ""
+
+#. シロクマ！？　生きてたのっ！？
+msgctxt "0062 | KOMARU NAEGI"
+msgid "Shirokuma! You're alive!?"
+msgstr ""
+
+#. 頭だけになっちゃったけど、
+#. 奇跡的にＡＩチップが無事で…
+msgctxt "0063 | SHIROKUMA"
+msgid ""
+"The only thing left is my head, but my AI\n"
+"chip is in there, safe and sound! It's a miracle!"
+msgstr ""
+
+#. えへへ、恥ずかしながら帰って参りました。
+msgctxt "0064 | SHIROKUMA"
+msgid ""
+"Hehe, it's not exactly a triumphant resurrection,\n"
+"but here I am, nonetheless."
+msgstr ""
+
+#. <CLT 03>『犠牲になった』<CLT>って聞いたから…てっきり…
+msgctxt "0065 | KOMARU NAEGI"
+msgid "I heard you <CLT 03>sacrificed yourself<CLT>, so I thought..."
+msgstr ""
+
+#. まったく…紛らわしいわね…
+msgctxt "0066 | TOUKO FUKAWA"
+msgid "Well, that was pretty misleading."
+msgstr ""
+
+#. でも、良かった…
+#. 生きててくれたならなんでもいいよ。
+msgctxt "0067 | KOMARU NAEGI"
+msgid ""
+"But I'm relieved. If you're alive, then\n"
+"everything's fine!"
+msgstr ""
+
+#. こいつのせいで、トラウマものの演説までしたのに？
+msgctxt "0068 | TOUKO FUKAWA"
+msgid ""
+"Looks like you made that traumatizing speech\n"
+"for nothing, then."
+msgstr ""
+
+#. そんなに酷かった！？
+msgctxt "0069 | KOMARU NAEGI"
+msgid "Was it that bad!?"
+msgstr ""
+
+#. ううん、立派だったよ。
+#. お陰で希望の光がみんなに灯ったんじゃないかな。
+msgctxt "0070 | SHIROKUMA"
+msgid ""
+"No, no, it was great! I feel like you gave\n"
+"everyone a little light of hope..."
+msgstr ""
+
+#. けど、今はまだ小さな光でしかない…
+#. それを大きくする為にはもっと強力な何かが…
+msgctxt "0071 | SHIROKUMA"
+msgid ""
+"But it's still a small light... In order to make\n"
+"it grow, we need to do something more..."
+msgstr ""
+
+#. おい、準備ができたぞ。さっさと出発だ。
+msgctxt "0072 | HAIJI TOUWA"
+msgid ""
+"Hey, the preparation's done. We gotta\n"
+"hurry and get out of here."
+msgstr ""
+
+#. …出発？
+msgctxt "0073 | KOMARU NAEGI"
+msgid "Get out of here...?"
+msgstr ""
+
+#. ようやく…立ち向かう気になったらしいわよ。
+msgctxt "0074 | TOUKO FUKAWA"
+msgid "Looks like he's finally gonna start fighting back."
+msgstr ""
+
+#. 灰慈クン、そうなの！？
+msgctxt "0075 | SHIROKUMA"
+msgid "Is it true, Haiji!?"
+msgstr ""
+
+#. …シロクマ、お前のお陰だ。
+msgctxt "0076 | HAIJI TOUWA"
+msgid "...It's all thanks to you, Shirokuma."
+msgstr ""
+
+#. お前の身を呈した行動のお陰で、
+#. オレもやっと自分のやるべき事を思い出せた。
+msgctxt "0077 | HAIJI TOUWA"
+msgid ""
+"You risked your life for us... I finally\n"
+"realize what I need to do."
+msgstr ""
+
+#. …感謝するぜ。
+msgctxt "0078 | HAIJI TOUWA"
+msgid "...So thanks, bear."
+msgstr ""
+
+#. は、灰慈クン…！
+msgctxt "0079 | SHIROKUMA"
+msgid "H-Haiji!"
+msgstr ""
+
+#. あんたの演説は…特に影響なかったみたいね。
+msgctxt "0080 | TOUKO FUKAWA"
+msgid "Looks like your speech wasn't that memorable..."
+msgstr ""
+
+#. …言わないでっ！
+msgctxt "0081 | KOMARU NAEGI"
+msgid "Aw, don't say that!"
+msgstr ""
+
+#. これから、お前らには、
+#. オレと一緒に<CLT 03>“ある場所”<CLT>に向かって貰う。
+msgctxt "0082 | HAIJI TOUWA"
+msgid ""
+"From here on, I want you two to follow me\n"
+"to a <CLT 03>certain place<CLT>."
+msgstr ""
+
+#. そこには、この状況を打破できる奥の手が
+#. 隠されている…
+msgctxt "0083 | HAIJI TOUWA"
+msgid ""
+"It's where our game-changing trump card\n"
+"is hidden."
+msgstr ""
+
+#. けど、一筋縄じゃいかねーぞ。
+#. お前らも腹をくくれよ…
+msgctxt "0084 | HAIJI TOUWA"
+msgid ""
+"But it's not gonna be easy. You guys\n"
+"better prepare yourselves."
+msgstr ""
+
+#. …ま、言うまでもねーだろうけどな。
+msgctxt "0085 | HAIJI TOUWA"
+msgid "...Well, I guess I hardly have to tell *you* that."
+msgstr ""
+
+#. じゃあ、オレは先に入り口の所で待ってるぞ。
+msgctxt "0086 | HAIJI TOUWA"
+msgid "I'll be waiting for you at the entrance."
+msgstr ""

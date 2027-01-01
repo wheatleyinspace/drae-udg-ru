@@ -1,0 +1,47 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. じゃあ…行くわよ…
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "Okay then, let's go..."
+msgstr ""
+
+#. あ、あのさ…腐川さん。
+msgctxt "0002 | KOMARU NAEGI"
+msgid "U-Um, Toko?"
+msgstr ""
+
+#. この十神さんの銃って…わたしなんかより、
+#. 腐川さんが使った方がいいんじゃないかな？
+msgctxt "0003 | KOMARU NAEGI"
+msgid ""
+"About this gun... Wouldn't it be better\n"
+"if you used it?"
+msgstr ""
+
+#. ………………
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. あたし…機械アレルギーなの。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "I'm...allergic. To machines."
+msgstr ""
+
+#. そ、そっか…アレルギーじゃしょうがないね。
+msgctxt "0006 | KOMARU NAEGI"
+msgid ""
+"O-Oh. Well, if you have allergies, then...\n"
+"I guess it can't be helped..."
+msgstr ""

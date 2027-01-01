@@ -1,0 +1,101 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ポーション（イチゴ味）
+msgctxt "0002"
+msgid "Potion (Strawberry flavor)"
+msgstr ""
+
+#. バッテリー
+msgctxt "0006"
+msgid "Battery"
+msgstr ""
+
+#. 『コワレロ』
+msgctxt "0010"
+msgid "Break"
+msgstr ""
+
+#. 『オドレ』
+msgctxt "0014"
+msgid "Dance"
+msgstr ""
+
+#. 『フキトベ』
+msgctxt "0018"
+msgid "Knockback"
+msgstr ""
+
+#. 『シビレロ』
+msgctxt "0022"
+msgid "Paralyze"
+msgstr ""
+
+#. 『モエロ』
+msgctxt "0026"
+msgid "Burn"
+msgstr ""
+
+#. 『ツナガレ』
+msgctxt "0030"
+msgid "Link"
+msgstr ""
+
+#. 『カンサツ』
+msgctxt "0034"
+msgid "Detect"
+msgstr ""
+
+#. 『ウゴケ』
+msgctxt "0038"
+msgid "Move"
+msgstr ""
+
+#. ハズレ
+msgctxt "0042"
+msgid "Miss"
+msgstr ""
+
+#. コトダマ
+msgctxt "0046"
+msgid "Truth Bullet"
+msgstr ""
+
+#. コトダマ
+msgctxt "0050"
+msgid "Truth Bullet"
+msgstr ""
+
+#. コトダマ
+msgctxt "0054"
+msgid "Truth Bullet"
+msgstr ""
+
+#. ファイル
+msgctxt "0058"
+msgid "File"
+msgstr ""
+
+#. メダル
+msgctxt "0062"
+msgid "Coin"
+msgstr ""
+
+#. メダル
+msgctxt "0066"
+msgid "Coin"
+msgstr ""
+
+#. メダル
+msgctxt "0070"
+msgid "Coin"
+msgstr ""
+
+#. スキル
+msgctxt "0074"
+msgid "Skill"
+msgstr ""

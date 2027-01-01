@@ -1,0 +1,89 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ト、トンネルが崩れそうだよっ！
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Th-The tunnel's about to collapse!"
+msgstr ""
+
+#. 右足と左足を交互に出すだけの簡単なお仕事でーす！
+msgctxt "0002 | GENOCIDER SHOU"
+msgid ""
+"No problem! Just put one foot in front \n"
+"of the other! Right! Left! Right! Left!"
+msgstr ""
+
+#. ダッシュ、ダッシュ、ダーッシュ！
+msgctxt "0003 | GENOCIDER SHOU"
+msgid "Dash, dash, daaash!"
+msgstr ""
+
+#. あの子達…わたし達を通さない気だよ。
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Those kids aren't gonna let us through."
+msgstr ""
+
+#. 誰の子かしら…？
+#. ア、アタシの子じゃないわよ！
+msgctxt "0005 | GENOCIDER SHOU"
+msgid "Who's kid is this, anyway? Definitely not mine!"
+msgstr ""
+
+#. モノクマ…凄い数だよっ！
+msgctxt "0006 | KOMARU NAEGI"
+msgid "More Monokumas... They're everywhere!"
+msgstr ""
+
+#. えー、あいつらを蹴散らさないといけないのー？
+#. メンドクセー！
+msgctxt "0007 | GENOCIDER SHOU"
+msgid ""
+"Whaaat? We really gotta trample all of them!?\n"
+"Damn that's annoying!"
+msgstr ""
+
+#. このピンチを切り抜けたら…
+#. アタシ、白夜様と結婚するんだ。
+msgctxt "0008 | GENOCIDER SHOU"
+msgid ""
+"If we make it out of here alive, \n"
+"I'm definitely gonna marry Master!"
+msgstr ""
+
+#. 死亡フラグだよ、それ！
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Stop raising your death flag!"
+msgstr ""
+
+#. 本当にもう崩れちゃうって！
+msgctxt "0010 | KOMARU NAEGI"
+msgid "It's seriously going to collapse!"
+msgstr ""
+
+#. 大丈夫よ。コンティニューすればいいだけじゃない。
+msgctxt "0011 | GENOCIDER SHOU"
+msgid "Chill out, all ya gotta do is press continue!"
+msgstr ""
+
+#. なんの話っ！？
+msgctxt "0012 | KOMARU NAEGI"
+msgid "What are you talking about!?"
+msgstr ""
+
+#. アタシのストレス発散に協力してくれて、
+#. 本当にありがとうございます！
+msgctxt "0013 | GENOCIDER SHOU"
+msgid ""
+"Thank you very much for being\n"
+"a good little stress reliever!"
+msgstr ""

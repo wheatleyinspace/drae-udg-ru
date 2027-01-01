@@ -1,0 +1,138 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. …さてと。
+msgctxt "0001 | KOMARU NAEGI"
+msgid "...Alright then."
+msgstr ""
+
+#. ………………
+msgctxt "0002 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. ねー、まだー！？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Heyyy, you aren't ready yet!?"
+msgstr ""
+
+#. あ、朝っぱらから大声出さないでよ…！
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "D-Don't shout so early in the morniiing..."
+msgstr ""
+
+#. 腐川さんって、朝弱いよね…
+#. わたしに内緒で夜更かしでもしてるんじゃないの？
+msgctxt "0005 | KOMARU NAEGI"
+msgid ""
+"You're not really a morning person, are you?\n"
+"Are you secretly staying up late without me!?"
+msgstr ""
+
+#. あ、あんたの寝相とイビキのせいで…
+#. 安眠できないのよっ！
+msgctxt "0006 | TOUKO FUKAWA"
+msgid ""
+"Th-Thanks to your jimmy legs and snoring, I\n"
+"can't get a good night's sleep!"
+msgstr ""
+
+#. イビキなんかかいてないよ！
+#. 寝相は…悪いかもしれないけどさぁ！
+msgctxt "0007 | KOMARU NAEGI"
+msgid ""
+"I'm so not snoring! But... It's true,\n"
+"I might toss and turn while I'm asleep."
+msgstr ""
+
+#. あぁ…イビキだけじゃなくて寝言もだったわね…
+#. <CLT 03>『お兄ちゃーん』<CLT>だって。
+msgctxt "0008 | TOUKO FUKAWA"
+msgid ""
+"And it wasn't just snoring! You were talking in\n"
+"your sleep! Saying <CLT 03>\"Makotooo\"<CLT>..."
+msgstr ""
+
+#. う、嘘だよ、絶対！
+msgctxt "0009 | KOMARU NAEGI"
+msgid "L-Lies! Definitely lies!"
+msgstr ""
+
+#. 大体…そんなに安眠したいなら、
+#. わたしと一緒じゃなくて、１人で寝ればいいじゃん。
+msgctxt "0010 | KOMARU NAEGI"
+msgid ""
+"And if you want to get a good night's sleep, why\n"
+"don't you go sleep in your own bed!?"
+msgstr ""
+
+#. ホテルなんだから…部屋はいくらでもあるんだし。
+msgctxt "0011 | KOMARU NAEGI"
+msgid "We're in a hotel, there's plenty of other rooms..."
+msgstr ""
+
+#. バ、バカ言ってんじゃないわよ！
+#. 幽霊が出たら…どうすんのよ！
+msgctxt "0012 | TOUKO FUKAWA"
+msgid ""
+"D-Don't be an idiot, what happens if\n"
+"a ghost shows up!?"
+msgstr ""
+
+#. 幽霊…すっかり信じるようになっちゃったんだね。
+msgctxt "0013 | KOMARU NAEGI"
+msgid "Ah, so you're into occult stuff now!"
+msgstr ""
+
+#. だって…あんたがとり憑かれたのは本当なんでしょ？
+#. ゆ、ゆ、幽霊は…本当にいるんでしょ？
+msgctxt "0014 | TOUKO FUKAWA"
+msgid ""
+"W-Well...you really *did* get possessed, right?\n"
+"So g-g-ghosts *do* exist...right?"
+msgstr ""
+
+#. 苦手な物…またいっこ増えちゃったね。
+msgctxt "0015 | KOMARU NAEGI"
+msgid ""
+"Well, I guess that's just one more thing\n"
+"you're afraid of now."
+msgstr ""
+
+#. あんたのせいじゃない…！
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "It's all your fault!"
+msgstr ""
+
+#. ほ、ほら…さっさと行くわよ。
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "C-C'mon, let's go."
+msgstr ""
+
+#. あたしらが目を光らせてないと…
+#. 連中はすぐに争いを始めるんだから…
+msgctxt "0018 | TOUKO FUKAWA"
+msgid ""
+"If we don't keep a watchful eye, these\n"
+"people are gonna start fighting again."
+msgstr ""
+
+#. …さぼってるヒマはないわよ。
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "No time to slack off."
+msgstr ""
+
+#. えー、寝坊したのはそっちなのにー。
+msgctxt "0020 | KOMARU NAEGI"
+msgid "What? But you're the one who woke up late!"
+msgstr ""

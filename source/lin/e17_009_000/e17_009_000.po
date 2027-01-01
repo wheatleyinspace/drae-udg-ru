@@ -1,0 +1,183 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. JAPANESE LINE NOT FOUND
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "[EMPTY_LINE]"
+msgstr "[EMPTY_LINE]"
+
+#. とんでもないクソ本臭がするのは、
+#. この際いいとして…
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"Well, putting aside the fact that I can\n"
+"practically *smell* how crappy this book is..."
+msgstr ""
+
+#. あんた…霊感があるって言ってたわよね？
+#. 具体的には…見えざるものが見えたりする訳？
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"I remember you said earlier that you can see\n"
+"ghosts. Or things that can't be seen?"
+msgstr ""
+
+#. 見えるって言うより、
+#. わかるって方が近いかな。
+msgctxt "0004 | KOMARU NAEGI"
+msgid ""
+"Well, it's not really about seeing, it's\n"
+"more like... I just *know*."
+msgstr ""
+
+#. この場所はなんだか嫌な感じがするな、
+#. きっと幽霊がいるんだろうな…って。
+msgctxt "0005 | KOMARU NAEGI"
+msgid ""
+"Like, I'm feeling a pretty bad aura in this\n"
+"place, so I know ghosts must be around."
+msgstr ""
+
+#. …なんで見えないクセに、
+#. 嫌な予感と幽霊をイコールで繋いでるのよ。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid ""
+"...But you can't see them. What makes you think\n"
+"you're sensing ghosts?"
+msgstr ""
+
+#. 結局はただの思い込みでしょ？
+msgctxt "0007 | TOUKO FUKAWA"
+msgid ""
+"In the end, you're just making an\n"
+"assumption, right?"
+msgstr ""
+
+#. ううん、１回だけだけど、
+#. はっきりと見えた事もあるんだよ！
+msgctxt "0008 | KOMARU NAEGI"
+msgid ""
+"No, there was a time when, just once... I\n"
+"was able to actually see a ghost!"
+msgstr ""
+
+#. わたしが小学３年生の頃だったかな、
+#. 深夜に変な声がして目が覚めたの。
+msgctxt "0009 | KOMARU NAEGI"
+msgid ""
+"It was in 3rd grade. I heard a strange sound in\n"
+"the night, so I woke up."
+msgstr ""
+
+#. そしたら、枕元に塾の先生がいて…
+#. わたしは気づいたんだ。
+msgctxt "0010 | KOMARU NAEGI"
+msgid ""
+"I turned my head, and then BAM! My teacher from\n"
+"cram school was at my bedside! That's when I knew."
+msgstr ""
+
+#. これは先生の生霊なんだって。
+msgctxt "0011 | KOMARU NAEGI"
+msgid "It was the living spirit of my old teacher."
+msgstr ""
+
+#. なんで生霊だってわかるのよ？
+#. 他人の空似の泥棒かもしれないじゃない。
+msgctxt "0012 | TOUKO FUKAWA"
+msgid ""
+"What makes you think it was a living spirit and\n"
+"not just a burglar who looked like him?"
+msgstr ""
+
+#. だってその生霊、なぜかわたしの名前を知ってて、
+#. こまる…こまる…って呟いてたし…
+msgctxt "0013 | KOMARU NAEGI"
+msgid ""
+"No, this spirit knew my name. He kept whispering,\n"
+"Komaru... Komaru..."
+msgstr ""
+
+#. わたしが起きたのに気づいて、
+#. この事は誰にも言わないでくれ…って謝ってきたし…
+msgctxt "0014 | KOMARU NAEGI"
+msgid ""
+"And when he noticed I was awake, he apologized\n"
+"to me and asked me not to tell anyone what I saw."
+msgstr ""
+
+#. 本当の先生はあんな事しないから、
+#. 生霊で間違いないよ！
+msgctxt "0015 | KOMARU NAEGI"
+msgid ""
+"My real teacher would obviously never do something\n"
+"like that, so it must have been his ghost!"
+msgstr ""
+
+#. ………………
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. …それ以降、その先生に会った事は？
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "...And did you um...ever see that teacher again?"
+msgstr ""
+
+#. それがね…次に塾に行ったら突然辞めちゃってたんだ。
+#. なぜか、他の先生に聞いても理由は教えて貰えなくて…
+msgctxt "0018 | KOMARU NAEGI"
+msgid ""
+"Well that's the thing! When I went back to school,\n"
+"I found out he mysteriously quit! Spooky, right?"
+msgstr ""
+
+#. もしかしたら、先生の気持ちが生霊になって、
+#. さよならを言いに来てくれたのかもだよね！
+msgctxt "0019 | KOMARU NAEGI"
+msgid ""
+"The teacher's feelings must have become a\n"
+"living spirit to say goodbye to me before he quit!"
+msgstr ""
+
+#. どう考えても…
+#. 不法侵入者の性犯罪者じゃない。
+msgctxt "0020 | TOUKO FUKAWA"
+msgid ""
+"...Yeah, I think he was probably just a\n"
+"trespassing sex offender."
+msgstr ""
+
+#. あんたの塾の先生とやらは、
+#. 小学生の寝顔を見て興奮する変態だったのよ。
+msgctxt "0021 | TOUKO FUKAWA"
+msgid ""
+"Some teacher who gets off watching grade\n"
+"schoolers sleep."
+msgstr ""
+
+#. やだなぁ、腐川さんってば、
+#. 冗談きついんだから。
+msgctxt "0022 | KOMARU NAEGI"
+msgid ""
+"No way, Toko. You shouldn't even joke\n"
+"about that."
+msgstr ""
+
+#. …生霊なんかより、
+#. あんたのアホ具合の方が、よっぽどレアよ。
+msgctxt "0023 | TOUKO FUKAWA"
+msgid ""
+"Your kind of genuine stupidity is even more\n"
+"rare than actual ghosts."
+msgstr ""

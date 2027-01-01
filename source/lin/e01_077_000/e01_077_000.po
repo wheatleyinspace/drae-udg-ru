@@ -1,0 +1,214 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. はぁ…はぁ……
+msgctxt "0001 | KOMARU NAEGI"
+msgid "*pant, pant*"
+msgstr ""
+
+#. さ、さすがに…死ぬかと思ったわ…
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "I-I thought we were gonna die..."
+msgstr ""
+
+#. なんとか…無事だったけど…
+msgctxt "0003 | YUUTA ASAHINA"
+msgid "We're safe for now..."
+msgstr ""
+
+#. これじゃあ…橋を渡るのは完璧に無理だな。
+msgctxt "0004 | YUUTA ASAHINA"
+msgid ""
+"But with the bridge like this, there's no\n"
+"way we can get across."
+msgstr ""
+
+#. こ、これでもう…
+#. 本当に逃げられなくなっちゃったんだね。
+msgctxt "0005 | KOMARU NAEGI"
+msgid "N-Now we have...no chance of escape..."
+msgstr ""
+
+#. ………………
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. …いや、まだだ！　オレはまだ諦めねーぞ！
+msgctxt "0007 | YUUTA ASAHINA"
+msgid "No! Not yet! I'm not gonna give up yet!"
+msgstr ""
+
+#. な、何よ…いきなり大声出して…
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "Wh-Why are you yelling!?"
+msgstr ""
+
+#. なんつーか…ここまで絶望的な事が続くと、
+#. 逆に腹をくくるしかねーっつか…
+msgctxt "0009 | YUUTA ASAHINA"
+msgid ""
+"How do I explain it...? Well, with all the\n"
+"despair I've felt so far, I've prepared myself..."
+msgstr ""
+
+#. やっぱさ、自分がやれる事をやり切らねーと、
+#. こういう状況はどうにもなんねーよな。
+msgctxt "0010 | YUUTA ASAHINA"
+msgid ""
+"And if I don't do everything I can, I know that\n"
+"nothin's gonna get solved!"
+msgstr ""
+
+#. …何やってるの？
+msgctxt "0011 | KOMARU NAEGI"
+msgid "What're you doing?"
+msgstr ""
+
+#. 決まってんだろ、泳ぐんだよ！
+msgctxt "0012 | YUUTA ASAHINA"
+msgid "Isn't it obvious? I'll swim!"
+msgstr ""
+
+#. …えっ？　泳ぐ！？
+msgctxt "0013 | KOMARU NAEGI"
+msgid "What!? Swim!?"
+msgstr ""
+
+#. オレ、陸上は得意なんだけど、
+#. 泳ぐ方はあんまり自信がなくってさ…
+msgctxt "0014 | YUUTA ASAHINA"
+msgid ""
+"Yeah! I mean, my specialty is more track and\n"
+"field... I'm not that confident in swimming..."
+msgstr ""
+
+#. いや、自信がねーっつーか、
+#. 近くに凄いヤツがいたせいで避けてたっつーか…
+msgctxt "0015 | YUUTA ASAHINA"
+msgid ""
+"Well, it's not that I'm not a good swimmer, it's\n"
+"just... There was always someone better."
+msgstr ""
+
+#. けど、そんな事言ってる場合じゃねーよな！
+#. ビビってる場合じゃねーもんな！
+msgctxt "0016 | YUUTA ASAHINA"
+msgid ""
+"But now's not the time for that! Can't chicken\n"
+"out now!"
+msgstr ""
+
+#. でも、泳ぐって言っても…
+#. 向こう岸まで、かなり距離あるよ？
+msgctxt "0017 | KOMARU NAEGI"
+msgid ""
+"Wait! Even if you are gonna swim... It looks\n"
+"really far to the other side."
+msgstr ""
+
+#. …だな、結構しんどそうだ。
+msgctxt "0018 | YUUTA ASAHINA"
+msgid "...Yeah, that looks pretty tiring."
+msgstr ""
+
+#. あのねぇ…このへんの水温は思った以上に冷たいし、
+#. 環境汚染とかで変な生き物だって…
+msgctxt "0019 | TOUKO FUKAWA"
+msgid ""
+"But the water is freezing, and with all the\n"
+"pollution, there are weird creatures in there..."
+msgstr ""
+
+#. じゃあ、気を付けねーとな。
+msgctxt "0020 | YUUTA ASAHINA"
+msgid "Then I guess I'll just be extra careful."
+msgstr ""
+
+#. そうじゃなくって…やめた方がいいって言ってるのよ！
+#. どうしてわからないの、この水泳バカ！
+msgctxt "0021 | TOUKO FUKAWA"
+msgid ""
+"No, it's not that! I'm telling you not to try it,\n"
+"you idiot swimmer! D-Don't be a hero!"
+msgstr ""
+
+#. …水泳バカ？　なんだそりゃ。
+#. オレは陸上部だぜ。
+msgctxt "0022 | YUUTA ASAHINA"
+msgid "Idiot swimmer...? But I'm on the track team!"
+msgstr ""
+
+#. と、とにかく…考え直すなら今の内よ！
+msgctxt "0023 | TOUKO FUKAWA"
+msgid ""
+"Grr, anyway! This isn't the time to rush into\n"
+"things. Let's think this out."
+msgstr ""
+
+#. 心配してくれんのはありがてーけど、
+#. オレはもう決めちまったんだ！
+msgctxt "0024 | YUUTA ASAHINA"
+msgid ""
+"I'm honored that you worry about me, but\n"
+"I've already made up my mind."
+msgstr ""
+
+#. 聞く耳持たず…って訳ね。
+msgctxt "0025 | TOUKO FUKAWA"
+msgid ""
+"S-So you're just going to refuse to listen\n"
+"to reason!?"
+msgstr ""
+
+#. で、向こう岸に着いたら<CLT 03>“未来機関”<CLT>ってのに
+#. 助けを求めりゃあいいんだよな？
+msgctxt "0026 | YUUTA ASAHINA"
+msgid ""
+"Look, all I have to do is ask for help from those\n"
+"<CLT 03>Future Foundation<CLT> guys after I cross, right?"
+msgstr ""
+
+#. じゃあ、意地でもそいつらを連れて来るからさ、
+#. それまで待っててくれよな。
+msgctxt "0027 | YUUTA ASAHINA"
+msgid ""
+"I'll bring back help, I promise. No matter what\n"
+"it takes! So just wait for me until then, okay?"
+msgstr ""
+
+#. あ、朝日奈くん…！
+msgctxt "0028 | KOMARU NAEGI"
+msgid "Ah, Yuta!"
+msgstr ""
+
+#. …ん？
+msgctxt "0029 | YUUTA ASAHINA"
+msgid "Hm?"
+msgstr ""
+
+#. あの…気を付けてね。
+#. 無理だと思ったら…すぐに戻って来てね。
+msgctxt "0030 | KOMARU NAEGI"
+msgid ""
+"Um... Be careful... I-If you run into any\n"
+"trouble, come back right away, okay?"
+msgstr ""
+
+#. 心配いらねーって！
+#. 意地でも向こう岸まで泳いでやるさ！
+msgctxt "0031 | YUUTA ASAHINA"
+msgid ""
+"Hey, no need to worry! I'll get to the other\n"
+"side any way I can!"
+msgstr ""

@@ -1,0 +1,40 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ふ、振り切るわよっ！
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "W-We gotta run!"
+msgstr ""
+
+#. こ、こんなに暗いなんて…聞いてないわよ。
+#. やっぱり…来なきゃ良かった…
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"I-I didn't know it'd be this dark... I knew\n"
+"it, I shouldn't have come here..."
+msgstr ""
+
+#. きっと街の外に出られる…んだよね？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "We can get out of town from here, right?"
+msgstr ""
+
+#. もう…追って来ないね…
+msgctxt "0004 | KOMARU NAEGI"
+msgid "They're...not chasing us anymore..."
+msgstr ""
+
+#. 道…こっちで合ってるのかな？
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Is this the right way...?"
+msgstr ""

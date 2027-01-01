@@ -1,0 +1,80 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. し、死体！？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "A-A body!?"
+msgstr ""
+
+#. …やっぱりな。
+msgctxt "0002 | HAIJI TOUWA"
+msgid "...Just like I thought."
+msgstr ""
+
+#. やっぱりって…何がやっぱりよ！
+#. どういう事か説明しなさいよ…！
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "What, you expected this!? Explain!"
+msgstr ""
+
+#. こいつはガキにやられたんじゃねー。
+#. 制御を失った警備のモノクマにやられたんだ。
+msgctxt "0004 | HAIJI TOUWA"
+msgid ""
+"This guy wasn't killed by a kid. He was killed\n"
+"by a Guard Monokuma that went haywire."
+msgstr ""
+
+#. けど、厄介だな。
+msgctxt "0005 | HAIJI TOUWA"
+msgid "But this is a problem..."
+msgstr ""
+
+#. サーチライトを止めるパスワードは、
+#. ここの管理人しか知らねーってのに…
+msgctxt "0006 | HAIJI TOUWA"
+msgid ""
+"He's the only one who knows the password\n"
+"to turn off the lasers."
+msgstr ""
+
+#. だったら…どうすんのよ！
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Then what are we gonna do!?"
+msgstr ""
+
+#. なんとかしてパスワードを突き止めるしかねーだろ。
+msgctxt "0008 | HAIJI TOUWA"
+msgid "We gotta find that password somehow..."
+msgstr ""
+
+#. きっと、この部屋の中に手掛かりがあるはずだ。
+#. オレは絶対に諦めねーぞ…
+msgctxt "0009 | HAIJI TOUWA"
+msgid ""
+"I'm sure there's a clue or something in here.\n"
+"We can't just give up..."
+msgstr ""
+
+#. ほら、ギャーギャー喚いてねーで…
+#. さっさとやるぞ。
+msgctxt "0010 | HAIJI TOUWA"
+msgid ""
+"Oh, c'mon, don't start complaining... Let's\n"
+"just do this."
+msgstr ""
+
+#. ………………
+msgctxt "0011 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."

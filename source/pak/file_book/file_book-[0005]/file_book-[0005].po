@@ -1,0 +1,44 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 竜巻戦隊マワルンジャー
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Tornado Sentai Spin Ranger"
+msgstr ""
+
+#. 『竜巻戦隊マワルンジャー』
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "\"Tornado Sentai Spin Ranger\""
+msgstr ""
+
+#. おでん屋を営みながら旅を続ける仲良し５人組。
+#. アケボノ、イレモノ、ウリモノ、ホノボノ、タベモノ。
+#. しかし選ばれた戦士は、
+#. いつまでもおでん屋ではいられない。
+#. 彼らはＡＲＡＳＨＩパワーで、
+#. 竜巻戦隊マワルンジャーへと変身し、
+#. 怪人達と日夜めまぐるしいバトルを繰り広げる。
+#. ――ここがエンタメの台風の目！
+#. ――マワルンジャーと世界を回そう！
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"Dawn, Container, Salable, Mellow, Food.\n"
+"These 5 friends run a small, unassuming soup shop. \n"
+"However, the chosen warriors cannot stay soup\n"
+"salesmen forever.\n"
+"With the mighty STORM power, they transform into \n"
+"Tornado Sentai Spin Rangers, and battle tirelessly\n"
+"day and night against the evil Phantoms.\n"
+"This is the eye of the tornado entertainment!\n"
+"Spin the world with Spin Ranger!"
+msgstr ""

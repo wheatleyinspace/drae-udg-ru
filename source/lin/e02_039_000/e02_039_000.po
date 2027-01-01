@@ -1,0 +1,47 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ここも、渡れないね…
+msgctxt "0001 | KOMARU NAEGI"
+msgid "We can't get across here, either..."
+msgstr ""
+
+#. 大丈夫！　またもやボクに任せて！
+msgctxt "0002 | SHIROKUMA"
+msgid "It's alright! Once again, just leave it to me!"
+msgstr ""
+
+#. な、なんか…嫌な予感がするわね…
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"Y-Yeah, I thought you'd say that... I have\n"
+"a bad feeling about this..."
+msgstr ""
+
+#. 少し待っててー。
+#. こっちから橋を掛けるからさー。
+msgctxt "0004 | SHIROKUMA"
+msgid ""
+"Just wait a bit here. I can extend the bridge\n"
+"just like last time."
+msgstr ""
+
+#. ほ、ほらねっ！　やっぱり出たっ！
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "S-See! I knew it! They came out!"
+msgstr ""
+
+#. なんで嬉しそうなのっ！？
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Why do you look so happy about that!?"
+msgstr ""

@@ -1,0 +1,221 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. …ッ！？
+msgctxt "0001 | NAGISA SHINGETSU"
+msgid "...Ah!?"
+msgstr ""
+
+#. …んっ…チュ………んんっ…
+msgctxt "0002 | MONACA"
+msgid "Mmm...chu...mmm..."
+msgstr ""
+
+#. えへへ…新月くんの初チュー貰っちゃったー。
+msgctxt "0003 | MONACA"
+msgid "Ehee... I totally stole Nagisa's first kiiiss!"
+msgstr ""
+
+#. な、何…するんだよ…
+msgctxt "0004 | NAGISA SHINGETSU"
+msgid "Wh-What are you doing?"
+msgstr ""
+
+#. だってー、新月くんってモナカが好きなんでしょー？
+#. モナカなしじゃダメなんでしょー？
+msgctxt "0005 | MONACA"
+msgid ""
+"You love Monaca, right? You can't live\n"
+"without Monaca, riiight?"
+msgstr ""
+
+#. モナカが好きで好きで堪らなくて、
+#. 時々エッチな妄想をしたりしてるんだよねー？
+msgctxt "0006 | MONACA"
+msgid ""
+"You love me sooo much, sometimes you even\n"
+"have perverted thoughts about me, riiight?"
+msgstr ""
+
+#. や、やめて…やめてよぉ…！
+msgctxt "0007 | NAGISA SHINGETSU"
+msgid "S-Stop... Please, stop!"
+msgstr ""
+
+#. ね、モナカとちゅーできて嬉しいでしょ？
+msgctxt "0008 | MONACA"
+msgid "You're glad you got to kiss Monaca, right?"
+msgstr ""
+
+#. もっと頑張ってくれたら、
+#. もっともっとこれ以上の事をしてあげるよ？
+msgctxt "0009 | MONACA"
+msgid ""
+"If you work hard, I can do other\n"
+"things too, y'know..."
+msgstr ""
+
+#. だから…モナカのお願い聞いてくれるよね？
+msgctxt "0010 | MONACA"
+msgid ""
+"So you'll listen to Monaca's\n"
+"little request, right?"
+msgstr ""
+
+#. く、来るな…来ないでよ…！
+msgctxt "0011 | NAGISA SHINGETSU"
+msgid "D-Don't come near me! Get away from me!"
+msgstr ""
+
+#. 新月くんって大変だよねー。
+#. 優秀なせいで、いっつもみんなから期待されてさー。
+msgctxt "0012 | MONACA"
+msgid ""
+"You have such a hard time, everyone has high\n"
+"expectations of you because you're so smart."
+msgstr ""
+
+#. そんな自分に自分でも期待して…
+#. いっつもそれに苦しんでるんだもんね？
+msgctxt "0013 | MONACA"
+msgid ""
+"And you even have high expectations for yourself.\n"
+"And you're always suffering from that, right?"
+msgstr ""
+
+#. く、来るなってぇぇぇぇぇぇぇぇっ！！
+msgctxt "0014 | NAGISA SHINGETSU"
+msgid "I said, don't come near meee!"
+msgstr ""
+
+#. …でも、モナカは何も期待してないよ。
+msgctxt "0015 | MONACA"
+msgid "But Monaca won't expect anything of you."
+msgstr ""
+
+#. …ッ！
+msgctxt "0016 | NAGISA SHINGETSU"
+msgid "...What?"
+msgstr ""
+
+#. 最初から新月くんなんかに期待してないんだよ。
+#. だから<CLT 03>“２代目江ノ島盾子”<CLT>の事も内緒にしてたし。
+msgctxt "0017 | MONACA"
+msgid ""
+"From the very start I never expected anything of\n"
+"you. That’s why I kept <CLT 03>the Successor<CLT> a secret."
+msgstr ""
+
+#. だって、新月くんは弱い弱い<CLT 03>“コドモ”<CLT>だもん。
+#. 期待する価値なんかないよねー。
+msgctxt "0018 | MONACA"
+msgid ""
+"After all, you're just a weak, weak little\n"
+"<CLT 03>child<CLT> that no one expects anything from."
+msgstr ""
+
+#. 来るなって言ってんだろぉぉぉッ！！
+msgctxt "0019 | NAGISA SHINGETSU"
+msgid "I-I said get back!"
+msgstr ""
+
+#. て言うか…最初から誰も期待してなかったんじゃない？
+#. 新月くんが期待されてるって勝手に思ってただけでさ。
+msgctxt "0020 | MONACA"
+msgid ""
+"Maybe nobody ever expected anything of you in the\n"
+"first place. You probably just *thought* they did."
+msgstr ""
+
+#. 全部…新月くんの勘違いだったんじゃない？
+msgctxt "0021 | MONACA"
+msgid "Maybe it was all a misunderstanding."
+msgstr ""
+
+#. 来るなッ！　来るなッ！　来るなーッ！！
+msgctxt "0022 | NAGISA SHINGETSU"
+msgid "Don't come near me! Get back, get back!"
+msgstr ""
+
+#. あーあ、相変わらずモナカちゃんはエゲツねぇな…
+msgctxt "0023 | KUROKUMA"
+msgid "Jeez, Monaca! So vulgar, as usual!"
+msgstr ""
+
+#. まったくだよ…
+msgctxt "0024 | SERVANT"
+msgid "Seriously..."
+msgstr ""
+
+#. 女の子をぶつなんて…新月くんはカッコ悪いね。
+msgctxt "0025 | MONACA"
+msgid "You hit a girl... How uncool."
+msgstr ""
+
+#. でもね…
+msgctxt "0026 | MONACA"
+msgid "But..."
+msgstr ""
+
+#. そんなカッコ悪くて誰にも期待されてない新月くんが、
+#. モナカは超絶大好きなんだよ。
+msgctxt "0027 | MONACA"
+msgid ""
+"Monaca loves how uncool and worthless\n"
+"you are, Nagisa!"
+msgstr ""
+
+#. 世界で１番愛してるんだよ。
+msgctxt "0028 | MONACA"
+msgid "Monaca loves you most in the whole wide world."
+msgstr ""
+
+#. …ん…んぐぅっ！！
+msgctxt "0029 | NAGISA SHINGETSU"
+msgid "Mmm! Mgh!"
+msgstr ""
+
+#. …チュ…ん……んんっ…
+msgctxt "0030 | MONACA"
+msgid "Chu...mmm...mmm..."
+msgstr ""
+
+#. …ん……んんん…っ。
+msgctxt "0031 | NAGISA SHINGETSU"
+msgid "Mmm...mmmnnn..."
+msgstr ""
+
+#. モナカに期待されたかったら、
+#. もっともっと、モナカのお願いを聞いてね。
+msgctxt "0032 | MONACA"
+msgid ""
+"If you want Monaca to have high expectations of\n"
+"you...you gotta listen to Monaca's requests, okay?"
+msgstr ""
+
+#. モナカの為に…死ぬ気でオトナを殺しまくってね。
+msgctxt "0033 | MONACA"
+msgid ""
+"For Monaca's sake... Kill all the adults.\n"
+"Risk your life for Monaca."
+msgstr ""
+
+#. …ね、新月くん？
+msgctxt "0034 | MONACA"
+msgid "Isn't that nice, Nagisa?"
+msgstr ""
+
+#. ………………
+msgctxt "0035 | NAGISA SHINGETSU"
+msgid "..."
+msgstr "..."

@@ -1,0 +1,4565 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. #=
+msgctxt "0002"
+msgid "#="
+msgstr ""
+
+#. #e
+msgctxt "0006"
+msgid "#e"
+msgstr ""
+
+#. #c008
+msgctxt "0010"
+msgid "#c009"
+msgstr ""
+
+#. #e#d300#c800
+msgctxt "0014"
+msgid "#e#d300#c800"
+msgstr ""
+
+#. #e#d440#c882
+msgctxt "0018"
+msgid "#e#d440#c882"
+msgstr ""
+
+#. #d044#c288
+msgctxt "0022"
+msgid "#d044#c288"
+msgstr ""
+
+#. #d440#c882
+msgctxt "0026"
+msgid "#d440#c882"
+msgstr ""
+
+#. #d040#c282
+msgctxt "0030"
+msgid "#d040#c282"
+msgstr ""
+
+#. 章選択へ戻る
+msgctxt "0034"
+msgid "Return to Chapter Select"
+msgstr ""
+
+#. メインメニューへ戻る
+msgctxt "0038"
+msgid "Return to Main Menu"
+msgstr ""
+
+#. ページにしおりをはさんで#nセーブなさいますか？
+msgctxt "0042"
+msgid "Insert Bookmark#nand save?"
+msgstr ""
+
+#. はい
+msgctxt "0046"
+msgid "Yes"
+msgstr ""
+
+#. いいえ
+msgctxt "0050"
+msgid "No"
+msgstr ""
+
+#. ＯＫ
+msgctxt "0054"
+msgid "OK"
+msgstr ""
+
+#. しおりをはさみました
+msgctxt "0058"
+msgid "Bookmark Inserted"
+msgstr ""
+
+#. 新しいセーブデータ
+msgctxt "0062"
+msgid "NEW SAVE DATA"
+msgstr ""
+
+#. これまでの状況をセーブデータに保存しますか？
+msgctxt "0066"
+msgid "Save your progress?"
+msgstr ""
+
+#. はい
+msgctxt "0070"
+msgid "Yes"
+msgstr ""
+
+#. いいえ
+msgctxt "0074"
+msgid "No"
+msgstr ""
+
+#. 絶対絶望少女
+msgctxt "0078"
+msgid "Ultra Despair Girls"
+msgstr ""
+
+#. CHAPTER 1
+msgctxt "0082"
+msgid "CHAPTER 1"
+msgstr ""
+
+#. CHAPTER 2
+msgctxt "0086"
+msgid "CHAPTER 2"
+msgstr ""
+
+#. CHAPTER 3
+msgctxt "0090"
+msgid "CHAPTER 3"
+msgstr ""
+
+#. CHAPTER 4
+msgctxt "0094"
+msgid "CHAPTER 4"
+msgstr ""
+
+#. CHAPTER 5
+msgctxt "0098"
+msgid "CHAPTER 5"
+msgstr ""
+
+#. プロローグ
+msgctxt "0102"
+msgid "Prologue"
+msgstr ""
+
+#. エピローグ
+msgctxt "0106"
+msgid "Epilogue"
+msgstr ""
+
+#. モノクマメダル①枚
+msgctxt "0110"
+msgid "Monocoins ① Coins"
+msgstr ""
+
+#. プレイ時間 ①：②：③
+msgctxt "0114"
+msgid "Play Time ①：②：③"
+msgstr ""
+
+#. こまるＬＶ
+msgctxt "0118"
+msgid "Komaru LV"
+msgstr ""
+
+#. ノベル
+msgctxt "0122"
+msgid "Novel"
+msgstr ""
+
+#. ★
+msgctxt "0126"
+msgid "★"
+msgstr ""
+
+#. ／
+msgctxt "0130"
+msgid "/"
+msgstr ""
+
+#. ??
+msgctxt "0134"
+msgid "??"
+msgstr ""
+
+#. ?????
+msgctxt "0138"
+msgid "?????"
+msgstr ""
+
+#. #R1#c000「#R34#c000#.
+msgctxt "0142"
+msgid "#R1#c000#R1#c000#."
+msgstr ""
+
+#. #R1#c000」
+msgctxt "0146"
+msgid "#R1#c000"
+msgstr ""
+
+#. セーブデータのサイズが正しくありません
+msgctxt "0150"
+msgid "Savedata Illigal Size"
+msgstr ""
+
+#. システムセーブデータのバージョンが異なります
+msgctxt "0154"
+msgid "Savedata System Version Different "
+msgstr ""
+
+#. ゲーム用セーブデータのバージョンが異なります
+msgctxt "0158"
+msgid "Savedata Game Version Different "
+msgstr ""
+
+#. セーブデータに関係するExcelファイルの内容が変更されました
+msgctxt "0162"
+msgid "Savedata Excel Update"
+msgstr ""
+
+#. 不正なセーブデータです
+msgctxt "0166"
+msgid "Savedata Invalid"
+msgstr ""
+
+#. 言語を選択してください
+msgctxt "0170"
+msgid "Please select a language"
+msgstr ""
+
+#. テキスト
+msgctxt "0174"
+msgid "Text"
+msgstr ""
+
+#. ボイス
+msgctxt "0178"
+msgid "Voice"
+msgstr ""
+
+#. ムービー
+msgctxt "0182"
+msgid "Movie"
+msgstr ""
+
+#. 日本語
+msgctxt "0186"
+msgid "Japanese"
+msgstr ""
+
+#. 英語
+msgctxt "0190"
+msgid "English"
+msgstr ""
+
+#. 繁体字
+msgctxt "0194"
+msgid "Chinese"
+msgstr ""
+
+#. ハングル
+msgctxt "0198"
+msgid "ハングル"
+msgstr ""
+
+#. 塔和総合病院
+msgctxt "0202"
+msgid "Towa General Hospital"
+msgstr ""
+
+#. アーバンホテル塔和
+msgctxt "0206"
+msgid "Urban Hotel Towa"
+msgstr ""
+
+#. ベイエリア
+msgctxt "0210"
+msgid "Bay Area"
+msgstr ""
+
+#. コロシアム
+msgctxt "0214"
+msgid "Colosseum"
+msgstr ""
+
+#. コロシアム
+msgctxt "0218"
+msgid "Colosseum"
+msgstr ""
+
+#. 地下鉄西駅
+msgctxt "0222"
+msgid "Subway Station West"
+msgstr ""
+
+#. 地下街
+msgctxt "0226"
+msgid "Underground Shopping Center"
+msgstr ""
+
+#. 下水道
+msgctxt "0230"
+msgid "Sewer"
+msgstr ""
+
+#. 地下秘密基地
+msgctxt "0234"
+msgid "Underground Secret Base"
+msgstr ""
+
+#. モール街
+msgctxt "0238"
+msgid "Mall District"
+msgstr ""
+
+#. 塔和タワー
+msgctxt "0242"
+msgid "Towa Tower"
+msgstr ""
+
+#. モノレール
+msgctxt "0246"
+msgid "Monorail"
+msgstr ""
+
+#. 1F
+msgctxt "0250"
+msgid "1F"
+msgstr ""
+
+#. 2F
+msgctxt "0254"
+msgid "2F"
+msgstr ""
+
+#. 屋上
+msgctxt "0258"
+msgid "Rooftop"
+msgstr ""
+
+#. 1F
+msgctxt "0262"
+msgid "1F"
+msgstr ""
+
+#. 2F
+msgctxt "0266"
+msgid "2F"
+msgstr ""
+
+#. 1F
+msgctxt "0270"
+msgid "1F"
+msgstr ""
+
+#. 2F
+msgctxt "0274"
+msgid "2F"
+msgstr ""
+
+#. 3F
+msgctxt "0278"
+msgid "3F"
+msgstr ""
+
+#. 展望台
+msgctxt "0282"
+msgid "Sightseeing Tower"
+msgstr ""
+
+#. 廊下
+msgctxt "0286"
+msgid "Hallway"
+msgstr ""
+
+#. 診断室C
+msgctxt "0290"
+msgid "Diagnosis Room C"
+msgstr ""
+
+#. 診断室(大)
+msgctxt "0294"
+msgid "Diagnosis Room (L)"
+msgstr ""
+
+#. 手術室
+msgctxt "0298"
+msgid "Operating Room"
+msgstr ""
+
+#. 診断室A
+msgctxt "0302"
+msgid "Diagnosis Room A"
+msgstr ""
+
+#. ロビー
+msgctxt "0306"
+msgid "Lobby"
+msgstr ""
+
+#. 廊下
+msgctxt "0310"
+msgid "Hallway"
+msgstr ""
+
+#. 病室（大）
+msgctxt "0314"
+msgid "Patient's Ward (L)"
+msgstr ""
+
+#. 電源室
+msgctxt "0318"
+msgid "Power Supply Room"
+msgstr ""
+
+#. 病室C
+msgctxt "0322"
+msgid "Patient's Ward C"
+msgstr ""
+
+#. 院長室
+msgctxt "0326"
+msgid "Director's Room"
+msgstr ""
+
+#. ナースステーション
+msgctxt "0330"
+msgid "Nurse Station"
+msgstr ""
+
+#. 屋上
+msgctxt "0334"
+msgid "Rooftop"
+msgstr ""
+
+#. エントランスロビー
+msgctxt "0338"
+msgid "Entrance Lobby"
+msgstr ""
+
+#. ロビー
+msgctxt "0342"
+msgid "Lobby"
+msgstr ""
+
+#. ダンスホウル
+msgctxt "0346"
+msgid "Dance Hall"
+msgstr ""
+
+#. 廊下
+msgctxt "0350"
+msgid "Hallway"
+msgstr ""
+
+#. 廊下
+msgctxt "0354"
+msgid "Hallway"
+msgstr ""
+
+#. 客室A
+msgctxt "0358"
+msgid "Guestroom A"
+msgstr ""
+
+#. 客室B
+msgctxt "0362"
+msgid "Guestroom B"
+msgstr ""
+
+#. 客室D
+msgctxt "0366"
+msgid "Guestroom C"
+msgstr ""
+
+#. 客室C
+msgctxt "0370"
+msgid "Guestroom D"
+msgstr ""
+
+#. 病院前
+msgctxt "0374"
+msgid "Hospital Front"
+msgstr ""
+
+#. 工事現場
+msgctxt "0378"
+msgid "Construction Site"
+msgstr ""
+
+#. ホテル裏
+msgctxt "0382"
+msgid "Hotel Rear"
+msgstr ""
+
+#. 病院裏
+msgctxt "0386"
+msgid "Hospital Rear"
+msgstr ""
+
+#. 地下鉄西駅前
+msgctxt "0390"
+msgid "West Subway Station Front"
+msgstr ""
+
+#. 駐車場
+msgctxt "0394"
+msgid "Parking Lot"
+msgstr ""
+
+#. 工事現場
+msgctxt "0398"
+msgid "Construction Site"
+msgstr ""
+
+#. 塔和ブリッヂ前
+msgctxt "0402"
+msgid "Towa Bridge Front"
+msgstr ""
+
+#. 塔和ブリッヂ前
+msgctxt "0406"
+msgid "Towa Bridge Front"
+msgstr ""
+
+#. 塔和ブリッヂ
+msgctxt "0410"
+msgid "Towa Bridge"
+msgstr ""
+
+#. 勇者のアリーナ
+msgctxt "0414"
+msgid "Hero's Arena"
+msgstr ""
+
+#. 改札
+msgctxt "0418"
+msgid "Ticket Gate"
+msgstr ""
+
+#. 構内
+msgctxt "0422"
+msgid "Yard"
+msgstr ""
+
+#. 構内
+msgctxt "0426"
+msgid "Yard"
+msgstr ""
+
+#. 構内
+msgctxt "0430"
+msgid "Yard"
+msgstr ""
+
+#. 南通路
+msgctxt "0434"
+msgid "South Passage"
+msgstr ""
+
+#. 商店A
+msgctxt "0438"
+msgid "Shop A"
+msgstr ""
+
+#. 東連絡通路
+msgctxt "0442"
+msgid "East Accessway"
+msgstr ""
+
+#. 北出口
+msgctxt "0446"
+msgid "North Exit"
+msgstr ""
+
+#. 商店B
+msgctxt "0450"
+msgid "Shop B"
+msgstr ""
+
+#. 商店C
+msgctxt "0454"
+msgid "Shop C"
+msgstr ""
+
+#. 空調室
+msgctxt "0458"
+msgid "Air Conditioning Room"
+msgstr ""
+
+#. 西連絡通路
+msgctxt "0462"
+msgid "West Accessway"
+msgstr ""
+
+#. 西通路
+msgctxt "0466"
+msgid "West Passage"
+msgstr ""
+
+#. 管理室
+msgctxt "0470"
+msgid "Control Room"
+msgstr ""
+
+#. 下水点検口
+msgctxt "0474"
+msgid "Sewage Inspection Door"
+msgstr ""
+
+#. 東区画
+msgctxt "0478"
+msgid "E Ward Intersection"
+msgstr ""
+
+#. 北区画
+msgctxt "0482"
+msgid "N Ward Intersection"
+msgstr ""
+
+#. 南区画
+msgctxt "0486"
+msgid "S Ward Intersection"
+msgstr ""
+
+#. ポンプ室
+msgctxt "0490"
+msgid "Pump Room"
+msgstr ""
+
+#. 東区画
+msgctxt "0494"
+msgid "E Ward Intersection"
+msgstr ""
+
+#. 調整池
+msgctxt "0498"
+msgid "Pondage"
+msgstr ""
+
+#. 大広間
+msgctxt "0502"
+msgid "Large Hall"
+msgstr ""
+
+#. 大広間
+msgctxt "0506"
+msgid "Large Hall"
+msgstr ""
+
+#. 会議室
+msgctxt "0510"
+msgid "Conference Room"
+msgstr ""
+
+#. 会議室
+msgctxt "0514"
+msgid "Conference Room"
+msgstr ""
+
+#. 墓地
+msgctxt "0518"
+msgid "Graveyard"
+msgstr ""
+
+#. メインストリート
+msgctxt "0522"
+msgid "Main Street"
+msgstr ""
+
+#. メインストリート
+msgctxt "0526"
+msgid "Main Street"
+msgstr ""
+
+#. ブックストア
+msgctxt "0530"
+msgid "Bookstore"
+msgstr ""
+
+#. ブティック
+msgctxt "0534"
+msgid "Boutique"
+msgstr ""
+
+#. エントランス
+msgctxt "0538"
+msgid "Entrance"
+msgstr ""
+
+#. エントランス
+msgctxt "0542"
+msgid "Entrance"
+msgstr ""
+
+#. ブックストア
+msgctxt "0546"
+msgid "Bookstore"
+msgstr ""
+
+#. ブティック
+msgctxt "0550"
+msgid "Boutique"
+msgstr ""
+
+#. ブティック
+msgctxt "0554"
+msgid "Boutique"
+msgstr ""
+
+#. ブティック
+msgctxt "0558"
+msgid "Boutique"
+msgstr ""
+
+#. エントランスホール
+msgctxt "0562"
+msgid "Entrance Hall"
+msgstr ""
+
+#. ショッピングエリア
+msgctxt "0566"
+msgid "Shopping Area"
+msgstr ""
+
+#. レストランエリア
+msgctxt "0570"
+msgid "Restaurant Area"
+msgstr ""
+
+#. 部屋A
+msgctxt "0574"
+msgid "Room A"
+msgstr ""
+
+#. 部屋B
+msgctxt "0578"
+msgid "Room B"
+msgstr ""
+
+#. 部屋C
+msgctxt "0582"
+msgid "Room C"
+msgstr ""
+
+#. 部屋D
+msgctxt "0586"
+msgid "Room D"
+msgstr ""
+
+#. 部屋E
+msgctxt "0590"
+msgid "Room E"
+msgstr ""
+
+#. 部屋F
+msgctxt "0594"
+msgid "Room F"
+msgstr ""
+
+#. メインフロア
+msgctxt "0598"
+msgid "Main Floor"
+msgstr ""
+
+#. ドリンクコーナー
+msgctxt "0602"
+msgid "Drink Corner"
+msgstr ""
+
+#. ゴンドラ
+msgctxt "0606"
+msgid "Gondola"
+msgstr ""
+
+#. デッキ
+msgctxt "0610"
+msgid "Deck"
+msgstr ""
+
+#. 非常階段
+msgctxt "0614"
+msgid "Emergency Stairs"
+msgstr ""
+
+#. 管理室
+msgctxt "0618"
+msgid "Management Room"
+msgstr ""
+
+#. 僧侶のアリーナ
+msgctxt "0622"
+msgid "Priest's Arena"
+msgstr ""
+
+#. タワー西駅
+msgctxt "0626"
+msgid "Tower West Station"
+msgstr ""
+
+#. 先頭車両
+msgctxt "0630"
+msgid "First Carriage"
+msgstr ""
+
+#. 車両内
+msgctxt "0634"
+msgid "Inner Carriage"
+msgstr ""
+
+#. 戦士のアリーナ
+msgctxt "0638"
+msgid "Warrior's Arena"
+msgstr ""
+
+#. ナエギ　コマル
+msgctxt "0642"
+msgid "Komaru Naegi"
+msgstr ""
+
+#. フカワ　トウコ
+msgctxt "0646"
+msgid "Toko Fukawa"
+msgstr ""
+
+#. ジェノサイダー　ショウ
+msgctxt "0650"
+msgid "Genocide Jack"
+msgstr ""
+
+#. ダイモン　マサル
+msgctxt "0654"
+msgid "Masaru Daimon"
+msgstr ""
+
+#. ケムリ　ジャタロウ
+msgctxt "0658"
+msgid "Kemuri Jataro"
+msgstr ""
+
+#. ウツギ　コトコ
+msgctxt "0662"
+msgid "Kotoko Utsugi"
+msgstr ""
+
+#. シンゲツ　ナギサ
+msgctxt "0666"
+msgid "Nagisa Shingetsu"
+msgstr ""
+
+#. モナカ
+msgctxt "0670"
+msgid "Monaca"
+msgstr ""
+
+#. メシツカイ
+msgctxt "0674"
+msgid "Servant"
+msgstr ""
+
+#. クロクマ
+msgctxt "0678"
+msgid "Kurokuma"
+msgstr ""
+
+#. トウワ　ハイジ
+msgctxt "0682"
+msgid "Haiji Towa"
+msgstr ""
+
+#. トウワ　トクイチ
+msgctxt "0686"
+msgid "Tokuichi Towa"
+msgstr ""
+
+#. シロクマ
+msgctxt "0690"
+msgid "Shirokuma"
+msgstr ""
+
+#. アサヒナ　ユウタ
+msgctxt "0694"
+msgid "Yuta Asahina"
+msgstr ""
+
+#. ハガクレ　ヒロコ
+msgctxt "0698"
+msgid "Hiroko Hagakure"
+msgstr ""
+
+#. ？？？
+msgctxt "0702"
+msgid "???"
+msgstr ""
+
+#. ナエギ　マコト
+msgctxt "0706"
+msgid "Makoto Naegi"
+msgstr ""
+
+#. トガミ　ビャクヤ
+msgctxt "0710"
+msgid "Byakuya Togami"
+msgstr ""
+
+#. モノクマキッズ
+msgctxt "0714"
+msgid "Monokuma Kid "
+msgstr ""
+
+#. モノクマキッズ
+msgctxt "0718"
+msgid "Monokuma Kid"
+msgstr ""
+
+#. ミライキカン
+msgctxt "0722"
+msgid "Future Foundation"
+msgstr ""
+
+#. ミライキカンＡ
+msgctxt "0726"
+msgid "Future Foundation A "
+msgstr ""
+
+#. ミライキカンＢ
+msgctxt "0730"
+msgid "Future Foundation B"
+msgstr ""
+
+#. ミライキカンＣ
+msgctxt "0734"
+msgid "Future Foundation C "
+msgstr ""
+
+#. ミライキカンＤ
+msgctxt "0738"
+msgid "Future Foundation D "
+msgstr ""
+
+#. ミライキカンＥ
+msgctxt "0742"
+msgid "Future Foundation E "
+msgstr ""
+
+#. ミライキカンＦ
+msgctxt "0746"
+msgid "Future Foundation F"
+msgstr ""
+
+#. オトナ
+msgctxt "0750"
+msgid "Adult"
+msgstr ""
+
+#. オトナA
+msgctxt "0754"
+msgid "Adult A"
+msgstr ""
+
+#. オトナB
+msgctxt "0758"
+msgid "Adult B"
+msgstr ""
+
+#. オトナC
+msgctxt "0762"
+msgid "Adult C"
+msgstr ""
+
+#. オトナD
+msgctxt "0766"
+msgid "Adult D"
+msgstr ""
+
+#. オトナE
+msgctxt "0770"
+msgid "Adult E"
+msgstr ""
+
+#. オトナF
+msgctxt "0774"
+msgid "Adult F"
+msgstr ""
+
+#. オトナG
+msgctxt "0778"
+msgid "Adult G"
+msgstr ""
+
+#. オトナＨ
+msgctxt "0782"
+msgid "Adult H"
+msgstr ""
+
+#. オトナI
+msgctxt "0786"
+msgid "Adult I"
+msgstr ""
+
+#. オトナJ
+msgctxt "0790"
+msgid "Adult J"
+msgstr ""
+
+#. オトナK
+msgctxt "0794"
+msgid "Adult K"
+msgstr ""
+
+#. オトナL
+msgctxt "0798"
+msgid "Adult L"
+msgstr ""
+
+#. オトナM
+msgctxt "0802"
+msgid "Adult M"
+msgstr ""
+
+#. オトナN
+msgctxt "0806"
+msgid "Adult N"
+msgstr ""
+
+#. オトナO
+msgctxt "0810"
+msgid "Adult O"
+msgstr ""
+
+#. オトナP
+msgctxt "0814"
+msgid "Adult P"
+msgstr ""
+
+#. オトナＱ
+msgctxt "0818"
+msgid "Adult Q"
+msgstr ""
+
+#. オトナＲ
+msgctxt "0822"
+msgid "Adult R"
+msgstr ""
+
+#. オトナＳ
+msgctxt "0826"
+msgid "Adult S"
+msgstr ""
+
+#. オトナＴ
+msgctxt "0830"
+msgid "Adult T"
+msgstr ""
+
+#. オトナＵ
+msgctxt "0834"
+msgid "Adult U"
+msgstr ""
+
+#. オトナＶ
+msgctxt "0838"
+msgid "Adult V"
+msgstr ""
+
+#. オトナＷ
+msgctxt "0842"
+msgid "Adult W"
+msgstr ""
+
+#. オトナＸ
+msgctxt "0846"
+msgid "Adult X"
+msgstr ""
+
+#. オトナＹ
+msgctxt "0850"
+msgid "Adult Y"
+msgstr ""
+
+#. オトナＺ
+msgctxt "0854"
+msgid "Adult Z"
+msgstr ""
+
+#. オトナタチ
+msgctxt "0858"
+msgid "Adults"
+msgstr ""
+
+#. オトナ
+msgctxt "0862"
+msgid "Adult"
+msgstr ""
+
+#. オトナ
+msgctxt "0866"
+msgid "Adult"
+msgstr ""
+
+#. ダミー
+msgctxt "0870"
+msgid "Dummy"
+msgstr ""
+
+#. ダミー
+msgctxt "0874"
+msgid "Dummy"
+msgstr ""
+
+#. ダミー
+msgctxt "0878"
+msgid "Dummy"
+msgstr ""
+
+#. ダミー
+msgctxt "0882"
+msgid "Dummy"
+msgstr ""
+
+#. ダミー
+msgctxt "0886"
+msgid "Dummy"
+msgstr ""
+
+#. ダミー
+msgctxt "0890"
+msgid "Dummy"
+msgstr ""
+
+#. ダミー
+msgctxt "0894"
+msgid "Dummy"
+msgstr ""
+
+#. ダミー
+msgctxt "0898"
+msgid "Dummy"
+msgstr ""
+
+#. ダミー
+msgctxt "0902"
+msgid "Dummy"
+msgstr ""
+
+#. ダミー
+msgctxt "0906"
+msgid "Dummy"
+msgstr ""
+
+#. ダミー
+msgctxt "0910"
+msgid "Dummy"
+msgstr ""
+
+#. チュートリアル
+msgctxt "0914"
+msgid "Tutorial"
+msgstr ""
+
+#. エノシマ　ジュンコ
+msgctxt "0918"
+msgid "Junko Enoshima"
+msgstr ""
+
+#. キボウノセンシ
+msgctxt "0922"
+msgid "Warriors of Hope"
+msgstr ""
+
+#. コドモテンチョウ
+msgctxt "0926"
+msgid "Shop Manager"
+msgstr ""
+
+#. ？？？
+msgctxt "0934"
+msgid "???"
+msgstr ""
+
+#. ？？？
+msgctxt "0938"
+msgid "???"
+msgstr ""
+
+#. でハートが
+msgctxt "0942"
+msgid "Picked up "
+msgstr ""
+
+#. つ回復した
+msgctxt "0946"
+msgid "□ heart(s)."
+msgstr ""
+
+#. ハートは減っていません
+msgctxt "0950"
+msgid "Health full."
+msgstr ""
+
+#. を
+msgctxt "0954"
+msgid "Picked up"
+msgstr ""
+
+#. 個拾いました。
+msgctxt "0958"
+msgid "□ ○ ammo."
+msgstr ""
+
+#. はこれ以上持てません
+msgctxt "0962"
+msgid "○ ammo full."
+msgstr ""
+
+#. を
+msgctxt "0966"
+msgid "Picked up"
+msgstr ""
+
+#. 拾いました。
+msgctxt "0970"
+msgid "○(s)."
+msgstr ""
+
+#. はこれ以上持てません
+msgctxt "0974"
+msgid "○ ammo full."
+msgstr ""
+
+#. を
+msgctxt "0978"
+msgid "Picked up "
+msgstr ""
+
+#. 枚拾いました。
+msgctxt "0982"
+msgid "□ coin(s)."
+msgstr ""
+
+#. はこれ以上持てません
+msgctxt "0986"
+msgid "You cannot pick up any more coins."
+msgstr ""
+
+#. を
+msgctxt "0990"
+msgid "Picked up "
+msgstr ""
+
+#. 拾いました。
+msgctxt "0994"
+msgid "○."
+msgstr ""
+
+#. を
+msgctxt "0998"
+msgid "Picked up □"
+msgstr ""
+
+#. 個拾いました。
+msgctxt "1002"
+msgid "○(s)."
+msgstr ""
+
+#. はこれ以上持てません
+msgctxt "1006"
+msgid "○ full."
+msgstr ""
+
+#. 残念！　ハズレです
+msgctxt "1010"
+msgid "Sorry!"
+msgstr ""
+
+#. ＢＧＭ音量
+msgctxt "1014"
+msgid "BGM  Volume"
+msgstr ""
+
+#. ＳＥ音量
+msgctxt "1018"
+msgid "SE Volume"
+msgstr ""
+
+#. ボイス音量
+msgctxt "1022"
+msgid "Voice Volume"
+msgstr ""
+
+#. カメラ上下
+msgctxt "1026"
+msgid "Camera Up Down"
+msgstr ""
+
+#. カメラ左右
+msgctxt "1030"
+msgid "Camera Left Right"
+msgstr ""
+
+#. カメラモード
+msgctxt "1034"
+msgid "Camera Mode"
+msgstr ""
+
+#. イベントスキップ確認
+msgctxt "1038"
+msgid "Confirm Event Skip"
+msgstr ""
+
+#. 初期設定に戻す
+msgctxt "1042"
+msgid "Reset to Default Settings"
+msgstr ""
+
+#. これまでの進行状況を
+msgctxt "1046"
+msgid "Save your progress"
+msgstr ""
+
+#. セーブデータに保存しますか？
+msgctxt "1050"
+msgid "in save data?"
+msgstr ""
+
+#. 変更された内容を
+msgctxt "1054"
+msgid "Save changes"
+msgstr ""
+
+#. はい
+msgctxt "1058"
+msgid "Yes"
+msgstr ""
+
+#. いいえ
+msgctxt "1062"
+msgid "No"
+msgstr ""
+
+#. イベントをスキップしますか？
+msgctxt "1066"
+msgid "Skip event?"
+msgstr ""
+
+#. はい
+msgctxt "1070"
+msgid "Yes"
+msgstr ""
+
+#. いいえ
+msgctxt "1074"
+msgid "No"
+msgstr ""
+
+#. ＢＧＭの音量を変更して頂くことができます。
+msgctxt "1078"
+msgid "Change BGM volume."
+msgstr ""
+
+#. ＳＥの音量を変更して頂くことができます。
+msgctxt "1082"
+msgid "Change SE volume."
+msgstr ""
+
+#. ボイスの音量を変更して頂くことができます。
+msgctxt "1086"
+msgid "Change the voice volume."
+msgstr ""
+
+#. 上下方向のカメラ移動を反転して頂くことができます。
+#. 反転しますと下方向で上側にカメラが向きます。
+msgctxt "1090"
+msgid "Inverse up-down direction of camera movement."
+msgstr ""
+
+#. 左右方向のカメラ移動を反転して頂くことができます。
+#. 反転しますと右方向で左側にカメラが向きます。
+msgctxt "1094"
+msgid "Inverse left-right direction of camera movement."
+msgstr ""
+
+#. カメラの操作を変更して頂くことができます。
+#. オートにしますと自動でカメラが後ろについてきます。
+msgctxt "1098"
+msgid ""
+"Change the camera controls.\n"
+"If you choose \"auto\", the camera automatically follows you."
+msgstr ""
+
+#. イベントスキップ確認のダイアログを表示するかを
+#. 設定して頂くことができます。
+msgctxt "1102"
+msgid ""
+"Set whether or not to \n"
+"display the skip event confirmation dialogue."
+msgstr ""
+
+#. 全ての設定を最初の状態にお戻し頂くことができます。
+msgctxt "1106"
+msgid "Return all settings back to default settings."
+msgstr ""
+
+#. ジェノサイダーがやる気を出しすぎたモード
+#. ※さくさく進めたい方はお選びください
+msgctxt "1110"
+msgid ""
+"Super Ultra Pumped Genocide Jack Mode\n"
+"*For those who just want to enjoy the story"
+msgstr ""
+
+#. 普通の少女で普通に頑張るモード
+msgctxt "1114"
+msgid "Working Hard for a Normal Girl Mode"
+msgstr ""
+
+#. 絶対に絶望できちゃうモード
+msgctxt "1118"
+msgid "Ultra Despair Mode"
+msgstr ""
+
+#. 難易度を１つ下げてリトライなさいますか？
+#. （下げた難易度を戻すことはできません）
+msgctxt "1122"
+msgid ""
+"Lower difficulty level and retry? \n"
+"(You can't change difficulty in-game)"
+msgstr ""
+
+#. ゲームを終了してタイトルに戻られますか？
+#. （現在のゲーム状態はセーブされません）
+msgctxt "1126"
+msgid ""
+"End game and return to title?\n"
+"(Unsaved progress will be lost)"
+msgstr ""
+
+#. セーブした場所からゲームを始めます
+msgctxt "1130"
+msgid "Start game from where you saved."
+msgstr ""
+
+#. 章を選んで途中からゲームを始めます
+msgctxt "1134"
+msgid "Choose the chapter you'd like to start."
+msgstr ""
+
+#. データを引継ぎ最初からゲームを始めます
+msgctxt "1138"
+msgid "Transfer data and start game from beginning."
+msgstr ""
+
+#. ゲーム中のイベントやBGMを視聴します
+msgctxt "1142"
+msgid ""
+"View and listen to events and BGM from the \n"
+"game."
+msgstr ""
+
+#. もうひとり、絶望していた男の物語
+msgctxt "1146"
+msgid ""
+"The story of another man who was feeling \n"
+"despair..."
+msgstr ""
+
+#. ゲームを開始してよろしいですか？
+msgctxt "1150"
+msgid "Start game?"
+msgstr ""
+
+#. 直前のチェックポイントにお戻りになりますか？
+#. （現在のゲーム進行状態はセーブされません）
+msgctxt "1154"
+msgid ""
+"Return to previous checkpoint?\n"
+"(Current game progress will not be saved)"
+msgstr ""
+
+#. ゲームを終了してメインメニューにお戻りになりますか？
+#. （現在のゲーム進行状態はセーブされません）
+msgctxt "1158"
+msgid ""
+"End game and return to main menu?\n"
+"(Current game progress will not be saved)"
+msgstr ""
+
+#. 直前のチェックポイントに戻り
+#. もう一度プレイしなおすことができます。
+msgctxt "1162"
+msgid ""
+"Return to previous checkpoint\n"
+"and replay one more time."
+msgstr ""
+
+#. ゲームデータをロードして
+#. セーブした場所からゲームを再開します。
+msgctxt "1166"
+msgid ""
+"Load game data\n"
+"and restart from the game you saved."
+msgstr ""
+
+#. ゲーム中で閲覧した会話の
+#. バックログを見直すことができます。
+msgctxt "1170"
+msgid ""
+"Check the transcript\n"
+"of conversations you've seen."
+msgstr ""
+
+#. ゲーム中で閲覧したチュートリアルを
+#. 見直すことができます。
+msgctxt "1174"
+msgid ""
+"Check the tutorials\n"
+"you've seen."
+msgstr ""
+
+#. ゲームの各種設定を変更することができます。
+msgctxt "1178"
+msgid "Change game settings."
+msgstr ""
+
+#. ゲームを終了してメインメニューに戻ります。
+msgctxt "1182"
+msgid "End game and return to main menu."
+msgstr ""
+
+#. 強化したい項目を選んでください。
+msgctxt "1186"
+msgid "Please select the area you want to boost."
+msgstr ""
+
+#. “連続攻撃回数”
+msgctxt "1190"
+msgid "Number of Combo Attacks"
+msgstr ""
+
+#. “攻撃速度”
+msgctxt "1194"
+msgid "Attack Speed"
+msgstr ""
+
+#. “チャージ攻撃力”
+msgctxt "1198"
+msgid "Charge Attack Power"
+msgstr ""
+
+#. “チャージ速度”
+msgctxt "1202"
+msgid "Charge Speed"
+msgstr ""
+
+#. “フィーバーゲージ上限”
+msgctxt "1206"
+msgid "Lust Guage Capacity"
+msgstr ""
+
+#. “フィーバーゲージ上昇量”
+msgctxt "1210"
+msgid "Lust Gauge Growth Rate"
+msgstr ""
+
+#. “バッテリー消費量低下”
+msgctxt "1214"
+msgid "Battery Efficiency"
+msgstr ""
+
+#. □ボタンでの連続攻撃回数が増えます。
+msgctxt "1218"
+msgid "Increase number of combo attacks with the □ button."
+msgstr ""
+
+#. 攻撃の速度が上がり隙がなくなります。
+msgctxt "1222"
+msgid "Increase speed of attacks."
+msgstr ""
+
+#. チャージした時の攻撃が強くなります。
+msgctxt "1226"
+msgid "Charged attack becomes stronger."
+msgstr ""
+
+#. チャージするまでの時間が少なくなります。
+msgctxt "1230"
+msgid "Decrease charge time."
+msgstr ""
+
+#. フィーバーゲージが増えて多く溜められるようになります。
+msgctxt "1234"
+msgid "Lust Gauge increases so you can charge even more."
+msgstr ""
+
+#. フィーバーゲージが上がりやすくなります。
+msgctxt "1238"
+msgid "Filling up the Lust Gauge becomes easier."
+msgstr ""
+
+#. 長く変身していることができるようになります。
+msgctxt "1242"
+msgid "More quality time with Genocide Jack."
+msgstr ""
+
+#. Xボタンでの連続攻撃回数が増えます。
+msgctxt "1246"
+msgid "Increase number of combo attacks with the X button."
+msgstr ""
+
+#. Fボタンでの連続攻撃回数が増えます。
+msgctxt "1250"
+msgid "Increase number of combo attacks with the F button."
+msgstr ""
+
+#. #R1#c000#.を強化しますか？
+#. #R1#c000#.モノクマメダル：
+msgctxt "1254"
+msgid ""
+"#R1#c000#.Boost ○?\n"
+"#R1#c000#.Monocoins: "
+msgstr ""
+
+#. →
+msgctxt "1258"
+msgid "→"
+msgstr ""
+
+#. 五十音順：五十音順に並びます。
+msgctxt "1262"
+msgid "Alphabetical: Arrange in alphabetical order."
+msgstr ""
+
+#. 威力順：威力の高い順番に並びます。
+msgctxt "1266"
+msgid "Effect: Arrange in the order of highest effect."
+msgstr ""
+
+#. 弾数順：弾数の多い順番に並びます。
+msgctxt "1270"
+msgid "Capacity: Arrange in the order of highest capacity."
+msgstr ""
+
+#. 連射順：連射速度の速い順番に並びます。
+msgctxt "1274"
+msgid "Speed: Arrange in the order of highest speed."
+msgstr ""
+
+#. 入手順：入手した順番にならびます。
+msgctxt "1278"
+msgid "Obtained: Arrange in the order you obtained them."
+msgstr ""
+
+#. #R1#c000#.を購入しますか？
+#. #R1#c000#.モノクマメダル：
+msgctxt "1282"
+msgid ""
+"#R1#c000#.Purchase ○?\n"
+"#R1#c000#.Monocoins: "
+msgstr ""
+
+#. →
+msgctxt "1286"
+msgid "→"
+msgstr ""
+
+#. 枚
+msgctxt "1290"
+msgid "coins"
+msgstr ""
+
+#. タカアキックス
+msgctxt "1294"
+msgid "Takaakix"
+msgstr ""
+
+#. ゴンタケルス
+msgctxt "1298"
+msgid "Gontakerus"
+msgstr ""
+
+#. カノンドス
+msgctxt "1302"
+msgid "Kanondosu"
+msgstr ""
+
+#. ユータックス
+msgctxt "1306"
+msgid "Yutax"
+msgstr ""
+
+#. ヒロノザウルス
+msgctxt "1310"
+msgid "Hironosaurus"
+msgstr ""
+
+#. アヤカネゴン
+msgctxt "1314"
+msgid "Ayakanegon"
+msgstr ""
+
+#. タイチンチン
+msgctxt "1318"
+msgid "Taichinchin"
+msgstr ""
+
+#. ネコネコマル
+msgctxt "1322"
+msgid "Nekonekomaru"
+msgstr ""
+
+#. マダフジルス
+msgctxt "1326"
+msgid "Madafujirus"
+msgstr ""
+
+#. キモシツジックス
+msgctxt "1330"
+msgid "Gross Butlerix"
+msgstr ""
+
+#. ドンコマル
+msgctxt "1334"
+msgid "Slopokemaru"
+msgstr ""
+
+#. ギリヒトティン
+msgctxt "1338"
+msgid "Kirihitotein"
+msgstr ""
+
+#. ケンイチロウックス
+msgctxt "1342"
+msgid "Kenshirox"
+msgstr ""
+
+#. カメコックス
+msgctxt "1346"
+msgid "Kamekox"
+msgstr ""
+
+#. 殺すリスト十五人目
+msgctxt "1350"
+msgid "Hit List 15th Person"
+msgstr ""
+
+#. #R1#c000#.を購入しました。
+msgctxt "1354"
+msgid "#R1#c000#.Purchased ○."
+msgstr ""
+
+#. カクレキッズ　１章
+msgctxt "1358"
+msgid "Hidden Kids Chapter 1"
+msgstr ""
+
+#. カクレキッズ　２章
+msgctxt "1362"
+msgid "Hidden Kids Chapter 2"
+msgstr ""
+
+#. カクレキッズ　３章
+msgctxt "1366"
+msgid "Hidden Kids Chapter 3"
+msgstr ""
+
+#. カクレキッズ　４章
+msgctxt "1370"
+msgid "Hidden Kids Chapter 4"
+msgstr ""
+
+#. カクレキッズ　５章
+msgctxt "1374"
+msgid "Hidden Kids Chapter 5"
+msgstr ""
+
+#. くつしたソックスちゃん　【１】
+msgctxt "1378"
+msgid "Socki the Sock 【1】"
+msgstr ""
+
+#. くつしたソックスちゃん　【２】
+msgctxt "1382"
+msgid "Socki the Sock 【2】"
+msgstr ""
+
+#. くつしたソックスちゃん　【３】
+msgctxt "1386"
+msgid "Socki the Sock 【3】"
+msgstr ""
+
+#. くつしたソックスちゃん　【４】
+msgctxt "1390"
+msgid "Socki the Sock 【4】"
+msgstr ""
+
+#. くつしたソックスちゃん　【５】
+msgctxt "1394"
+msgid "Socki the Sock 【5】"
+msgstr ""
+
+#. くつしたソックスちゃん　【６】
+msgctxt "1398"
+msgid "Socki the Sock 【6】"
+msgstr ""
+
+#. くつしたソックスちゃん　【７】
+msgctxt "1402"
+msgid "Socki the Sock 【7】"
+msgstr ""
+
+#. くつしたソックスちゃん　【８】
+msgctxt "1406"
+msgid "Socki the Sock 【8】"
+msgstr ""
+
+#. くつしたソックスちゃん　【９】
+msgctxt "1410"
+msgid "Socki the Sock 【9】"
+msgstr ""
+
+#. くつしたソックスちゃん　【１０】
+msgctxt "1414"
+msgid "Socki the Sock 【10】"
+msgstr ""
+
+#. 靴したそっくす１１
+msgctxt "1418"
+msgid "Socki the Sock 11"
+msgstr ""
+
+#. 靴したそっくす１２
+msgctxt "1422"
+msgid "Socki the Sock 12"
+msgstr ""
+
+#. 靴したそっくす１３
+msgctxt "1426"
+msgid "Socki the Sock 13"
+msgstr ""
+
+#. 靴したそっくす１４
+msgctxt "1430"
+msgid "Socki the Sock 14"
+msgstr ""
+
+#. 靴したそっくす１５
+msgctxt "1434"
+msgid "Socki the Sock 15"
+msgstr ""
+
+#. 靴したそっくす１６
+msgctxt "1438"
+msgid "Socki the Sock 16"
+msgstr ""
+
+#. 靴したそっくす１７
+msgctxt "1442"
+msgid "Socki the Sock 17"
+msgstr ""
+
+#. 靴したそっくす１８
+msgctxt "1446"
+msgid "Socki the Sock 18"
+msgstr ""
+
+#. 靴したそっくす１９
+msgctxt "1450"
+msgid "Socki the Sock 19"
+msgstr ""
+
+#. 靴したそっくす２０
+msgctxt "1454"
+msgid "Socki the Sock 20"
+msgstr ""
+
+#. このデコダマを外すと所持している
+#. 弾数が減少します。よろしいですか？
+msgctxt "1458"
+msgid ""
+"If you remove this Bling Bullet,\n"
+"the number of bullets you have will decrease. Proceed?"
+msgstr ""
+
+#. このデコダマは既にコトダマに装備されております。
+#. 装備しなおしてもよろしいですか？
+msgctxt "1462"
+msgid ""
+"This Bling Bullet is already equipped onto a Truth Bullet.\n"
+"Re-equip?"
+msgstr ""
+
+#. デコダマを所持していません。
+msgctxt "1466"
+msgid "You don't have any Bling Bullets."
+msgstr ""
+
+#. ゲームを終了しますか？
+msgctxt "1470"
+msgid "Quit the game?"
+msgstr ""
+
+#. はい
+msgctxt "1474"
+msgid "Yes"
+msgstr ""
+
+#. いいえ
+msgctxt "1478"
+msgid "No"
+msgstr ""
+
+#. ああああああああ
+#. ああああああ
+msgctxt "1482"
+msgid ""
+"aaaaaaaa\n"
+"aaaaaa"
+msgstr ""
+
+#. あいうえお
+msgctxt "1486"
+msgid "a i u e o"
+msgstr ""
+
+#. かきくけこ
+msgctxt "1490"
+msgid "ka ki ku ke ko"
+msgstr ""
+
+#. さしすせそ
+msgctxt "1494"
+msgid "sa shi su se so"
+msgstr ""
+
+#. たちつてと
+msgctxt "1498"
+msgid "ta chi tsu te to"
+msgstr ""
+
+#. なにぬねの
+msgctxt "1502"
+msgid "na ni nu ne no"
+msgstr ""
+
+#. はまやらわ
+msgctxt "1506"
+msgid "ha ma ya ra wa"
+msgstr ""
+
+#. あかさたな
+msgctxt "1510"
+msgid "a ka sa ta na"
+msgstr ""
+
+#. プログラム用
+msgctxt "1514"
+msgid "Program"
+msgstr ""
+
+#. #z90#i-1#.私の世界
+msgctxt "1518"
+msgid "#i-2#.My World"
+msgstr ""
+
+#. #z90#i-1#.モノクマ登場
+msgctxt "1522"
+msgid "#i-2#.Enter Monokuma"
+msgstr ""
+
+#. #z90#i-1#.十神白夜の登場
+msgctxt "1526"
+msgid "#i-2#.Byakuya Togami Appears"
+msgstr ""
+
+#. #z90#i-1#.さらなるモノクマの襲撃
+msgctxt "1530"
+msgid "#i-2#.Monokuma Riot"
+msgstr ""
+
+#. #z90#i-1#.外の世界
+msgctxt "1534"
+msgid "#i-2#.Outside World"
+msgstr ""
+
+#. #z90#i-1#.ファミレスの混乱
+msgctxt "1538"
+msgid "#i-2#.Diner Confusion"
+msgstr ""
+
+#. #z90#i-1#.オープニング
+msgctxt "1542"
+msgid "#i-2#.Opening"
+msgstr ""
+
+#. #z90#i-1#.荒れ果てたファミレス
+msgctxt "1546"
+msgid "#i-2#.Desolate Diner"
+msgstr ""
+
+#. #z90#i-1#.逃げるこまる
+msgctxt "1550"
+msgid "#i-2#.Runaway Komaru"
+msgstr ""
+
+#. #z90#i-1#.未来機関救助ヘリ
+msgctxt "1554"
+msgid "#i-2#.Future Foundation Rescue Helicopter"
+msgstr ""
+
+#. #z90#i-1#.襲われる未来機関
+msgctxt "1558"
+msgid "#i-2#.Ambushed Future Foundation"
+msgstr ""
+
+#. #z90#i-1#.ヘリ墜落
+msgctxt "1562"
+msgid "#i-2#.Helicopter Crash"
+msgstr ""
+
+#. #z90#i-1#.召使い登場
+msgctxt "1566"
+msgid "#i-2#.Servant"
+msgstr ""
+
+#. #z90#i-1#.『希望の戦士』登場
+msgctxt "1570"
+msgid "#i-2#.The Warriors of Hope"
+msgstr ""
+
+#. #z90#i-1#.落下するこまる
+msgctxt "1574"
+msgid "#i-2#.Falling Komaru"
+msgstr ""
+
+#. #z90#i-1#.謎の助っ人
+msgctxt "1578"
+msgid "#i-2#.Mysterious Helper"
+msgstr ""
+
+#. #z90#i-1#.ジェノサイダー・翔
+msgctxt "1582"
+msgid "#i-2#.Genocide Jack"
+msgstr ""
+
+#. #z90#i-1#.ボンバーモノクマ
+msgctxt "1586"
+msgid "#i-2#.Bomber Monokuma"
+msgstr ""
+
+#. #z90#i-1#.ホテルからの脱出
+msgctxt "1590"
+msgid "#i-2#.Escape from the Hotel"
+msgstr ""
+
+#. #z90#i-1#.モノクマキッズの遊び
+msgctxt "1594"
+msgid "#i-2#.Monokuma Kids' Play"
+msgstr ""
+
+#. #z90#i-1#.橋の崩壊
+msgctxt "1598"
+msgid "#i-2#.Bridge Collapse"
+msgstr ""
+
+#. #z90#i-1#.ゼツボウ橋
+msgctxt "1602"
+msgid "#i-2#.Despair Bridge"
+msgstr ""
+
+#. #z90#i-1#.朝日奈悠太の結末
+msgctxt "1606"
+msgid "#i-2#.Yuta Asahina's End"
+msgstr ""
+
+#. #z90#i-1#.サイレンモノクマ
+msgctxt "1610"
+msgid "#i-2#.Siren Monokuma"
+msgstr ""
+
+#. #z90#i-1#.モノクマキッズを追え！
+msgctxt "1614"
+msgid "#i-2#.Chase the Monokuma Kid!"
+msgstr ""
+
+#. #z90#i-1#.ジャンクモノクマ
+msgctxt "1618"
+msgid "#i-2#.Junk Monokuma"
+msgstr ""
+
+#. #z90#i-1#.“勇者”大門大
+msgctxt "1622"
+msgid "#i-2#.Hero Masaru Daimon"
+msgstr ""
+
+#. #z90#i-1#.大門大の狂気
+msgctxt "1626"
+msgid "#i-2#.Masaru Daimon's Madness"
+msgstr ""
+
+#. #z90#i-1#.マークガイバー
+msgctxt "1630"
+msgid "#i-2#.Mark Guyver"
+msgstr ""
+
+#. #z90#i-1#.大の敗北
+msgctxt "1634"
+msgid "#i-2#.Masaru's Defeat"
+msgstr ""
+
+#. #z90#i-1#.二人を見つめる怪しいモノ影
+msgctxt "1638"
+msgid "#i-2#.The Suspicious Stalking Shadow"
+msgstr ""
+
+#. #z90#i-1#.大門のお葬式
+msgctxt "1642"
+msgid "#i-2#.Masaru's Funeral"
+msgstr ""
+
+#. #z90#i-1#.ガードモノクマ
+msgctxt "1646"
+msgid "#i-2#.Guard Monokuma"
+msgstr ""
+
+#. #z90#i-1#.崩落の危機
+msgctxt "1650"
+msgid "#i-2#.Collapse Crisis"
+msgstr ""
+
+#. #z90#i-1#.トンネル崩落
+msgctxt "1654"
+msgid "#i-2#.Tunnel Collapses"
+msgstr ""
+
+#. #z90#i-1#.トンネルからの脱出
+msgctxt "1658"
+msgid "#i-2#.Escape from the Tunnel"
+msgstr ""
+
+#. #z90#i-1#.煙蛇太郎の登場
+msgctxt "1662"
+msgid "#i-2#.Jataro Appears"
+msgstr ""
+
+#. #z90#i-1#.夢のジオラマ
+msgctxt "1666"
+msgid "#i-2#.Diorama of the Dream"
+msgstr ""
+
+#. #z90#i-1#.崩れ落ちるこまる
+msgctxt "1670"
+msgid "#i-2#.Komaru Collapses"
+msgstr ""
+
+#. #z90#i-1#.モノクマフィーバー
+msgctxt "1674"
+msgid "#i-2#.Monokuma Party"
+msgstr ""
+
+#. #z90#i-1#.モノクマに襲われる『誰か』
+msgctxt "1678"
+msgid "#i-2#.\"Someone\" Attacked by Monokumas"
+msgstr ""
+
+#. #z90#i-1#.暴行を受けていたシロクマ
+msgctxt "1682"
+msgid "#i-2#.Shirokuma Gets Assaulted"
+msgstr ""
+
+#. #z90#i-1#.秘密基地に到着
+msgctxt "1686"
+msgid "#i-2#.Arrival at the Secret Base"
+msgstr ""
+
+#. #z90#i-1#.塔和灰慈
+msgctxt "1690"
+msgid "#i-2#.Haiji Towa"
+msgstr ""
+
+#. #z90#i-1#.塔和タワー　蛇太郎の襲撃！
+msgctxt "1694"
+msgid "#i-2#.Towa Tower: Jataro's Ambush!"
+msgstr ""
+
+#. #z90#i-1#.ボールモノクマ
+msgctxt "1698"
+msgid "#i-2#.Ball Monokuma"
+msgstr ""
+
+#. #z90#i-1#.要救助民の男
+msgctxt "1702"
+msgid "#i-2#.Captive Man"
+msgstr ""
+
+#. #z90#i-1#.エレベーターハッキング
+msgctxt "1706"
+msgid "#i-2#.Elevator Hacking"
+msgstr ""
+
+#. #z90#i-1#.ビーストモノクマ
+msgctxt "1710"
+msgid "#i-2#.Beast Monokuma"
+msgstr ""
+
+#. #z90#i-1#.ドクトルボンゲロ
+msgctxt "1714"
+msgid "#i-2#.Doctor Von Gerolt"
+msgstr ""
+
+#. #z90#i-1#.蛇太郎の敗北
+msgctxt "1718"
+msgid "#i-2#.Jataro's Defeat"
+msgstr ""
+
+#. #z90#i-1#.未来機関との通信
+msgctxt "1722"
+msgid "#i-2#.Contacting Future Foundation"
+msgstr ""
+
+#. #z90#i-1#.閉じられた展望台
+msgctxt "1726"
+msgid "#i-2#.Locked Observatory"
+msgstr ""
+
+#. #z90#i-1#.逃げるモノクマキッズ
+msgctxt "1730"
+msgid "#i-2#.Runaway Monokuma Kid"
+msgstr ""
+
+#. #z90#i-1#.モノクマキッズの罠
+msgctxt "1734"
+msgid "#i-2#.Monokuma Kid's Trap"
+msgstr ""
+
+#. #z90#i-1#.クロクマ始動
+msgctxt "1738"
+msgid "#i-2#.Kurokuma Activated"
+msgstr ""
+
+#. #z90#i-1#.モノクマキッズの挑戦状
+msgctxt "1742"
+msgid "#i-2#.Monokuma Kid's Challenge"
+msgstr ""
+
+#. #z90#i-1#.秘密基地を襲うモノクマ
+msgctxt "1746"
+msgid "#i-2#.Monokumas Attacking Secret Base"
+msgstr ""
+
+#. #z90#i-1#.荒らされた秘密基地
+msgctxt "1750"
+msgid "#i-2#.Infested Secret Base"
+msgstr ""
+
+#. #z90#i-1#.捕らえられたこまると腐川
+msgctxt "1754"
+msgid "#i-2#.Komaru and Toko Captured"
+msgstr ""
+
+#. #z90#i-1#.ジェノサイダーの脱出
+msgctxt "1758"
+msgid "#i-2#.Genocide Jack's Escape"
+msgstr ""
+
+#. #z90#i-1#.アガるモノレール
+msgctxt "1762"
+msgid "#i-2#.Monorail UPPP"
+msgstr ""
+
+#. #z90#i-1#.言子ＶＳジェノサイダー
+msgctxt "1766"
+msgid "#i-2#.Kotoko VS Genocide Jack"
+msgstr ""
+
+#. #z90#i-1#.ハイランダー・ザ・グレート
+msgctxt "1770"
+msgid "#i-2#.Highlander the Great"
+msgstr ""
+
+#. #z90#i-1#.言子の敗北
+msgctxt "1774"
+msgid "#i-2#.Kotoko's Defeat"
+msgstr ""
+
+#. #z90#i-1#.新月と裏切り
+msgctxt "1778"
+msgid "#i-2#.Nagisa's Betrayal"
+msgstr ""
+
+#. #z90#i-1#.秘密の抜け道
+msgctxt "1782"
+msgid "#i-2#.Secret Passageway"
+msgstr ""
+
+#. #z90#i-1#.“友達”
+msgctxt "1786"
+msgid "#i-2#.Friends"
+msgstr ""
+
+#. #z90#i-1#.新月のマジギレ
+msgctxt "1790"
+msgid "#i-2#.Nagisa's Seriously Pissed"
+msgstr ""
+
+#. #z90#i-1#.デストロイモノクマ
+msgctxt "1794"
+msgid "#i-2#.Destroyer Monokuma"
+msgstr ""
+
+#. #z90#i-1#.落ちる地下鉄
+msgctxt "1798"
+msgid "#i-2#.Falling Subway"
+msgstr ""
+
+#. #z90#i-1#.秘密基地の再襲撃
+msgctxt "1802"
+msgid "#i-2#.Secret Base Attacked Once Again"
+msgstr ""
+
+#. #z90#i-1#.シロクマの本気
+msgctxt "1806"
+msgid "#i-2#.Shirokuma's Serious"
+msgstr ""
+
+#. #z90#i-1#.立ちあがるこまる
+msgctxt "1810"
+msgid "#i-2#.Komaru Standing Up"
+msgstr ""
+
+#. #z90#i-1#.警戒警報
+msgctxt "1814"
+msgid "#i-2#.Preliminary Alert"
+msgstr ""
+
+#. #z90#i-1#.ビッグバンモノクマ
+msgctxt "1818"
+msgid "#i-2#.Big Bang Monokuma"
+msgstr ""
+
+#. #z90#i-1#.ハンニバルＸ
+msgctxt "1822"
+msgid "#i-2#.Hannibal X"
+msgstr ""
+
+#. #z90#i-1#.新月渚の叫び
+msgctxt "1826"
+msgid "#i-2#.Nagisa Shingetsu's Plea"
+msgstr ""
+
+#. #z90#i-1#.渚の敗北
+msgctxt "1830"
+msgid "#i-2#.Nagisa's Defeat"
+msgstr ""
+
+#. #z90#i-1#.進撃のビッグバン
+msgctxt "1834"
+msgid "#i-2#.Attack on Monokuma"
+msgstr ""
+
+#. #z90#i-1#.別れの挨拶
+msgctxt "1838"
+msgid "#i-2#.Hello Goodbye"
+msgstr ""
+
+#. #z90#i-1#.灰慈の演説
+msgctxt "1842"
+msgid "#i-2#.Haiji's Speech"
+msgstr ""
+
+#. #z90#i-1#.オトナの逆襲
+msgctxt "1846"
+msgid "#i-2#.Adults Fight Back"
+msgstr ""
+
+#. #z90#i-1#.モナカ起床
+msgctxt "1850"
+msgid "#i-2#.Monaca Wakes Up"
+msgstr ""
+
+#. #z90#i-1#.ブラックサスペリアン
+msgctxt "1854"
+msgid "#i-2#.Black Suspirian"
+msgstr ""
+
+#. #z90#i-1#.モナカの敗北
+msgctxt "1858"
+msgid "#i-2#.Monaca's Defeat"
+msgstr ""
+
+#. #z90#i-1#.壊せ！壊せ！壊せ！
+msgctxt "1862"
+msgid "#i-2#.Destroy! Destroy! Destroy!"
+msgstr ""
+
+#. #z90#i-1#.殺せ！殺せ！殺せ！
+msgctxt "1866"
+msgid "#i-2#.Kill! Kill! Kill!"
+msgstr ""
+
+#. #z90#i-1#.拷問部屋の真相
+msgctxt "1870"
+msgid "#i-2#.The Truth of the Torture Room"
+msgstr ""
+
+#. #z90#i-1#.どっちも守るっ！
+msgctxt "1874"
+msgid "#i-2#.I'll Protect Both!"
+msgstr ""
+
+#. #z90#i-1#.対決ビッグバンモノクマ
+msgctxt "1878"
+msgid "#i-2#.VS Big Bang Monokuma"
+msgstr ""
+
+#. #z90#i-1#.絶望なんかしない！
+msgctxt "1882"
+msgid "#i-2#.I Won't Fall Into Despair!"
+msgstr ""
+
+#. #z90#i-1#.“希望”
+msgctxt "1886"
+msgid "#i-2#.Hope"
+msgstr ""
+
+#. #z90#i-1#.ビッグバンモノクマの破壊
+msgctxt "1890"
+msgid "#i-2#.Big Bang Monokuma's Destruction"
+msgstr ""
+
+#. #z90#i-1#.轟沈エクスカリバー号
+msgctxt "1894"
+msgid "#i-2#.Sinking Excalibur"
+msgstr ""
+
+#. #z90#i-1#.召使いとモナカ
+msgctxt "1898"
+msgid "#i-2#.Servant and Monaca"
+msgstr ""
+
+#. #z90#i-1#.十神の救出
+msgctxt "1902"
+msgid "#i-2#.Byakuya's Rescue"
+msgstr ""
+
+#. #z90#i-1#.エンドロール
+msgctxt "1906"
+msgid "#i-2#.End Roll"
+msgstr ""
+
+#. #z90#i-1#.歩きだす２人
+msgctxt "1910"
+msgid "#i-2#.The Two Who Start their Walk"
+msgstr ""
+
+#. #z90#i-1#.ダミー
+msgctxt "1914"
+msgid "#i-2#.Dummy"
+msgstr ""
+
+#. #z90#i-1#.“友達（改）”
+msgctxt "1918"
+msgid "#i-2#.Friends (Reprise)"
+msgstr ""
+
+#. プログラム用
+msgctxt "1922"
+msgid "Program Use"
+msgstr ""
+
+#. プログラム用
+msgctxt "1926"
+msgid "Program Use"
+msgstr ""
+
+#. #z90#i-1#.希望ヶ峰学園
+msgctxt "1930"
+msgid "#i-2#.Hope's Peak Academy"
+msgstr ""
+
+#. #z90#i-1#.不穏な事件
+msgctxt "1934"
+msgid "#i-2#.Disquieting Incident"
+msgstr ""
+
+#. #z90#i-1#.苗木家
+msgctxt "1938"
+msgid "#i-2#.Naegi Family"
+msgstr ""
+
+#. #z90#i-1#.人類史上最大最悪『１』
+msgctxt "1942"
+msgid "#i-2#.The Tragedy \"1\""
+msgstr ""
+
+#. #z90#i-1#.人類史上最大最悪『２』
+msgctxt "1946"
+msgid "#i-2#.The Tragedy \"2\""
+msgstr ""
+
+#. #z90#i-1#.人類史上最大最悪の絶望的事件
+msgctxt "1950"
+msgid "#i-2#.That Incident"
+msgstr ""
+
+#. #z90#i-1#.塔和シティー
+msgctxt "1954"
+msgid "#i-2#.Towa City"
+msgstr ""
+
+#. #z90#i-1#.“勇者”大門大の自己紹介
+msgctxt "1958"
+msgid "#i-2#.Intro of \"Hero\" Masaru Daimon"
+msgstr ""
+
+#. #z90#i-1#.“僧侶”煙蛇太郎の自己紹介
+msgctxt "1962"
+msgid "#i-2#.Intro of \"Priest\" Jataro Kemuri"
+msgstr ""
+
+#. #z90#i-1#.“戦士”空木言子の自己紹介
+msgctxt "1966"
+msgid "#i-2#.Intro of \"Fighter\" Kotoko Utsugi"
+msgstr ""
+
+#. #z90#i-1#.“賢者”新月渚の自己紹介
+msgctxt "1970"
+msgid "#i-2#.Intro of \"Sage\" Nagisa Shingetsu"
+msgstr ""
+
+#. #z90#i-1#.“魔法使い”モナカの自己紹介
+msgctxt "1974"
+msgid "#i-2#.Intro of \"Mage\" Monaca"
+msgstr ""
+
+#. #z90#i-1#.デモンズハンティング
+msgctxt "1978"
+msgid "#i-2#.Demon Hunting"
+msgstr ""
+
+#. #z90#i-1#.装着された腕輪
+msgctxt "1982"
+msgid "#i-2#.Attached Wristband"
+msgstr ""
+
+#. #z90#i-1#.腐川の妄想
+msgctxt "1986"
+msgid "#i-2#.Toko's Delusional Fantasy"
+msgstr ""
+
+#. #z90#i-1#.こまるを庇う十神
+msgctxt "1990"
+msgid "#i-2#.Byakuya Covers Komaru"
+msgstr ""
+
+#. #z90#i-1#.捕らわれる十神
+msgctxt "1994"
+msgid "#i-2#.Captured Byakuya"
+msgstr ""
+
+#. #z90#i-1#.ムチ打ちの十神
+msgctxt "1998"
+msgid "#i-2#.Whipped Byakuya"
+msgstr ""
+
+#. #z90#i-1#.１兆億点満点
+msgctxt "2002"
+msgid "#i-2#.1 Billion Trillion Points"
+msgstr ""
+
+#. #z90#i-1#.大門大の狂気
+msgctxt "2006"
+msgid "#i-2#.Masaru Daimon's Madness"
+msgstr ""
+
+#. #z90#i-1#.就寝中
+msgctxt "2010"
+msgid "#i-2#.Bedtime"
+msgstr ""
+
+#. #z90#i-1#.要救助民の写真
+msgctxt "2014"
+msgid "#i-2#.Captive's Photo"
+msgstr ""
+
+#. #z90#i-1#.コロシアイ学園生活『１』
+msgctxt "2018"
+msgid "#i-2#.Killing School Life \"1\""
+msgstr ""
+
+#. #z90#i-1#.コロシアイ学園生活『２』
+msgctxt "2022"
+msgid "#i-2#.Killing School Life \"2\""
+msgstr ""
+
+#. #z90#i-1#.コロシアイ学園生活『３』
+msgctxt "2026"
+msgid "#i-2#.Killing School Life \"3\""
+msgstr ""
+
+#. #z90#i-1#.コロシアイ学園生活『４』
+msgctxt "2030"
+msgid "#i-2#.Killing School Life \"4\""
+msgstr ""
+
+#. #z90#i-1#.コロシアイ学園生活『５』
+msgctxt "2034"
+msgid "#i-2#.Killing School Life \"5\""
+msgstr ""
+
+#. #z90#i-1#.コロシアイ学園生活『６』
+msgctxt "2038"
+msgid "#i-2#.Killing School Life \"6\""
+msgstr ""
+
+#. #z90#i-1#.江ノ島盾子
+msgctxt "2042"
+msgid "#i-2#.Junko Enoshima"
+msgstr ""
+
+#. #z90#i-1#.絶望の残党
+msgctxt "2046"
+msgid "#i-2#.Remnants of Despair"
+msgstr ""
+
+#. #z90#i-1#.言子のフラッシュバック
+msgctxt "2050"
+msgid "#i-2#.Kotoko's Flashback"
+msgstr ""
+
+#. #z90#i-1#.お菓子まみれの召使い
+msgctxt "2054"
+msgid "#i-2#.Sweets-covered Servant"
+msgstr ""
+
+#. #z90#i-1#.現れる“戦士”言子
+msgctxt "2058"
+msgid "#i-2#.Fighter Kotoko Appears"
+msgstr ""
+
+#. #z90#i-1#.入れ歯発射型ガン
+msgctxt "2062"
+msgid "#i-2#.Denture Launcher"
+msgstr ""
+
+#. #z90#i-1#.倒れるこまる
+msgctxt "2066"
+msgid "#i-2#.Komaru Collapses"
+msgstr ""
+
+#. #z90#i-1#.開発開始！
+msgctxt "2070"
+msgid "#i-2#.Start the Motivation!"
+msgstr ""
+
+#. #z90#i-1#.こまるピンチ
+msgctxt "2074"
+msgid "#i-2#.Komaru's Pinch"
+msgstr ""
+
+#. #z90#i-1#.モノレール潜入
+msgctxt "2078"
+msgid "#i-2#.Monorail's Intrusion"
+msgstr ""
+
+#. #z90#i-1#.モノレール激突！
+msgctxt "2082"
+msgid "#i-2#.Monorail Crashes!"
+msgstr ""
+
+#. #z90#i-1#.新月渚の登場
+msgctxt "2086"
+msgid "#i-2#.Nagisa Shingetsu Appears"
+msgstr ""
+
+#. #z90#i-1#.こまるの腕輪が外れる
+msgctxt "2090"
+msgid "#i-2#.Komaru's Wristband is Removed"
+msgstr ""
+
+#. #z90#i-1#.監視する召使い
+msgctxt "2094"
+msgid "#i-2#.Observing Servant"
+msgstr ""
+
+#. #z90#i-1#.幼い頃の“希望の戦士”
+msgctxt "2098"
+msgid "#i-2#.Young Warriors of Hope"
+msgstr ""
+
+#. #z90#i-1#.新月の場合
+msgctxt "2102"
+msgid "#i-2#.Nagisa's Case"
+msgstr ""
+
+#. #z90#i-1#.江ノ島盾子との出会い
+msgctxt "2106"
+msgid "#i-2#.Encounter with Junko Enoshima"
+msgstr ""
+
+#. #z90#i-1#.拉致される希望の戦士
+msgctxt "2110"
+msgid "#i-2#.Abducted Warriors of Hope"
+msgstr ""
+
+#. #z90#i-1#.レベルアップ
+msgctxt "2114"
+msgid "#i-2#.Level Up"
+msgstr ""
+
+#. #z90#i-1#.革命の始まり
+msgctxt "2118"
+msgid "#i-2#.Beginning of a Revolution"
+msgstr ""
+
+#. #z90#i-1#.ジャイアントキリング
+msgctxt "2122"
+msgid "#i-2#.Giant Killing"
+msgstr ""
+
+#. #z90#i-1#.腐川のとまどい
+msgctxt "2126"
+msgid "#i-2#.Toko's Hesitation"
+msgstr ""
+
+#. #z90#i-1#.モナカと新月のキス
+msgctxt "2130"
+msgid "#i-2#.Monaca and Nagisa's Kiss"
+msgstr ""
+
+#. #z90#i-1#.“期待”への口づけ
+msgctxt "2134"
+msgid "#i-2#.Kissing to \"Expectation\""
+msgstr ""
+
+#. #z90#i-1#.シロクマ大爆発
+msgctxt "2138"
+msgid "#i-2#.Shirokuma Explodes"
+msgstr ""
+
+#. #z90#i-1#.バイクでの疾走
+msgctxt "2142"
+msgid "#i-2#.Motorcyle Dash"
+msgstr ""
+
+#. #z90#i-1#.“奥の手”のありか
+msgctxt "2146"
+msgid "#i-2#.Trump Card's Whereabouts"
+msgstr ""
+
+#. #z90#i-1#.ビッグバンモノクマ
+msgctxt "2150"
+msgid "#i-2#.Big Bang Monokuma"
+msgstr ""
+
+#. #z90#i-1#.襲われた十九一
+msgctxt "2154"
+msgid "#i-2#.Attacked Tokuichi"
+msgstr ""
+
+#. #z90#i-1#.十九一の霊
+msgctxt "2158"
+msgid "#i-2#.Tokuichi's Ghost"
+msgstr ""
+
+#. #z90#i-1#.桜花爛漫無学文盲無料動画！
+msgctxt "2162"
+msgid "#i-2#.The Power of Christ Compels You!"
+msgstr ""
+
+#. #z90#i-1#.言子は見た
+msgctxt "2166"
+msgid "#i-2#.Kotoko Saw!"
+msgstr ""
+
+#. #z90#i-1#.江ノ島とモナカ
+msgctxt "2170"
+msgid "#i-2#.Junko and Monaca"
+msgstr ""
+
+#. #z90#i-1#.モノクマ軍
+msgctxt "2174"
+msgid "#i-2#.Monokuma Army"
+msgstr ""
+
+#. #z90#i-1#.モナカの策略
+msgctxt "2178"
+msgid "#i-2#.Monaca's Ruse"
+msgstr ""
+
+#. #z90#i-1#.モノクマキッズ爆破？！
+msgctxt "2182"
+msgid "#i-2#.Monokuma Kids Explode!?"
+msgstr ""
+
+#. #z90#i-1#.拷問部屋の中
+msgctxt "2186"
+msgid "#i-2#.Inside the Torture Room"
+msgstr ""
+
+#. #z90#i-1#.腐川のビンタ
+msgctxt "2190"
+msgid "#i-2#.Toko's Bitchslap"
+msgstr ""
+
+#. #z90#i-1#.残されたモナカ
+msgctxt "2194"
+msgid "#i-2#.Monaca Left Over"
+msgstr ""
+
+#. #z90#i-1#.“花火”
+msgctxt "2198"
+msgid "#i-2#.Fireworks"
+msgstr ""
+
+#. #z90#i-1#.通信機の起動
+msgctxt "2202"
+msgid "#i-2#.Activation of the Communicator"
+msgstr ""
+
+#. #z90#i-1#.報告する十神
+msgctxt "2206"
+msgid "#i-2#.Byakuya Reports"
+msgstr ""
+
+#. #z90#i-1#.こまるのメッセージ
+msgctxt "2210"
+msgid "#i-2#.Komaru's Message"
+msgstr ""
+
+#. #z90#i-1#.決意
+msgctxt "2214"
+msgid "#i-2#.Determination"
+msgstr ""
+
+#. #z90#i-1#.オトナ達のその後
+msgctxt "2218"
+msgid "#i-2#.Adults -Afterwards-"
+msgstr ""
+
+#. #z90#i-1#.コドモ達のその後
+msgctxt "2222"
+msgid "#i-2#.Children -Afterwards-"
+msgstr ""
+
+#. #z90#i-1#.モナカのその後
+msgctxt "2226"
+msgid "#i-2#.Monaca -Afterwards-"
+msgstr ""
+
+#. #z90#i-1#.ダミー
+msgctxt "2230"
+msgid "#i-2#.Dummy"
+msgstr ""
+
+#. #z90#i-1#.ダミー
+msgctxt "2234"
+msgid "#i-2#.Dummy"
+msgstr ""
+
+#. #z90#i-1#.ダミー
+msgctxt "2238"
+msgid "#i-2#.Dummy"
+msgstr ""
+
+#. #z90#i-1#.ダミー
+msgctxt "2242"
+msgid "#i-2#.Dummy"
+msgstr ""
+
+#. プログラム用
+msgctxt "2246"
+msgid "Program Use"
+msgstr ""
+
+#. #z90#i-1#.絶対？絶望？少女？
+msgctxt "2250"
+msgid "#i-2#.Ultra? Despair? Girls?"
+msgstr ""
+
+#. #z90#i-1#.progressive -漸進-
+msgctxt "2254"
+msgid "#i-2#.Progressive"
+msgstr ""
+
+#. #z90#i-1#.Wonderful dead001
+msgctxt "2258"
+msgid "#i-2#.Wonderful Dead 001"
+msgstr ""
+
+#. #z90#i-1#.Wonderful dead002
+msgctxt "2262"
+msgid "#i-2#.Wonderful Dead 002"
+msgstr ""
+
+#. #z90#i-1#.Wonderful dead003
+msgctxt "2266"
+msgid "#i-2#.Wonderful Dead 003"
+msgstr ""
+
+#. #z90#i-1#.Wonderful dead004
+msgctxt "2270"
+msgid "#i-2#.Wonderful Dead 004"
+msgstr ""
+
+#. #z90#i-1#.Wonderful dead005
+msgctxt "2274"
+msgid "#i-2#.Wonderful Dead 005"
+msgstr ""
+
+#. #z90#i-1#.イッツ・ア・モノクマワールド
+msgctxt "2278"
+msgid "#i-2#.It's a Monokuma World"
+msgstr ""
+
+#. #z90#i-1#.VERSUS
+msgctxt "2282"
+msgid "#i-2#.Versus"
+msgstr ""
+
+#. #z90#i-1#.翔’sフィーバータイム
+msgctxt "2286"
+msgid "#i-2#.Genocide's Fever Time"
+msgstr ""
+
+#. #z90#i-1#.コドモの国のアリス
+msgctxt "2290"
+msgid "#i-2#.Alice in Childrenland"
+msgstr ""
+
+#. #z90#i-1#.絶対絶望少女
+msgctxt "2294"
+msgid "#i-2#.Ultra Despair Girls"
+msgstr ""
+
+#. #z90#i-1#.なぞなぞらんど
+msgctxt "2298"
+msgid "#i-2#.Riddleland"
+msgstr ""
+
+#. #z90#i-1#.希望の戦士たち
+msgctxt "2302"
+msgid "#i-2#.Warriors of Hope"
+msgstr ""
+
+#. #z90#i-1#.DSO_議論 -HOPE VS DESPAIR-
+msgctxt "2306"
+msgid "#i-2#.DSO_Argument [HOPE VS DESPAIR]"
+msgstr ""
+
+#. #z90#i-1#.Welcome to TOWA tower
+msgctxt "2310"
+msgid "#i-2#.Welcome to Towa Tower"
+msgstr ""
+
+#. #z90#i-1#.塔和発地獄行き
+msgctxt "2314"
+msgid "#i-2#.Departing: Towa | Arrival: Hell "
+msgstr ""
+
+#. #z90#i-1#.禁じられたあそび場
+msgctxt "2318"
+msgid "#i-2#.Forbidden Playground"
+msgstr ""
+
+#. #z90#i-1#.DSO_BeautifulDead
+msgctxt "2322"
+msgid "#i-2#.DSO_Beautiful Dead"
+msgstr ""
+
+#. #z90#i-1#.DSO_絶望症候群
+msgctxt "2326"
+msgid "#i-2#.DSO_Despair Syndrome"
+msgstr ""
+
+#. #z90#i-1#.DSO_イキキル
+msgctxt "2330"
+msgid "#i-2#.DSO_To Survive"
+msgstr ""
+
+#. #z90#i-1#.DSO_磯の香りのデッドエンド
+msgctxt "2334"
+msgid "#i-2#.DSO_So Lingers the Dead End"
+msgstr ""
+
+#. #z90#i-1#.DSO_DISTRUST
+msgctxt "2338"
+msgid "#i-2#.DSO_Distrust"
+msgstr ""
+
+#. #z90#i-1#.DSO_ 疾走する青春のジャンクフード
+msgctxt "2342"
+msgid "#i-2#.DSO_100 Mile Junk Food Dash"
+msgstr ""
+
+#. #z90#i-1#.DSO_処刑に願いを
+msgctxt "2346"
+msgid "#i-2#.DSO_Death Wish"
+msgstr ""
+
+#. #z90#i-1#.DSO_オール・オール・アポロジーズ
+msgctxt "2350"
+msgid "#i-2#.DSO_All Star Apologies"
+msgstr ""
+
+#. #z90#i-1#.DSO_ようこそ絶望学園
+msgctxt "2354"
+msgid "#i-2#.DSO_Welcome to Despair"
+msgstr ""
+
+#. #z90#i-1#.DSO_ニュー・ワールド・オーダー
+msgctxt "2358"
+msgid "#i-2#.DSO_New World Order"
+msgstr ""
+
+#. #z90#i-1#.DSO_ゼツボウシンドローム
+msgctxt "2362"
+msgid "#i-2#.DSO_Despair Syndrome"
+msgstr ""
+
+#. #z90#i-1#.DSO_週刊少年ゼツボウマガジン
+msgctxt "2366"
+msgid "#i-2#.DSO_Boys' Life of Despair"
+msgstr ""
+
+#. #z90#i-1#.地獄の中心で愛を叫ぶマモノ
+msgctxt "2370"
+msgid "#i-2#.Crying for Love in Hell"
+msgstr ""
+
+#. #z90#i-1#.少女戦線異状あり
+msgctxt "2374"
+msgid "#i-2#.Cute Girl's Battlefield"
+msgstr ""
+
+#. #z90#i-1#.革命学区のおとぎばなし
+msgctxt "2378"
+msgid "#i-2#.Legend of the Revolution"
+msgstr ""
+
+#. #z90#i-1#.これが、わたし達の生きる道
+msgctxt "2382"
+msgid "#i-2#.The Way We Live"
+msgstr ""
+
+#. #z90#i-1#.絶対恐怖少女
+msgctxt "2386"
+msgid "#i-2#.Ultra Scared Girl"
+msgstr ""
+
+#. #z90#i-1#.絶対妄想少女
+msgctxt "2390"
+msgid "#i-2#.Ultra Fantasy Girl"
+msgstr ""
+
+#. #z90#i-1#.イッツ・ア・キッズワールド
+msgctxt "2394"
+msgid "#i-2#.It's a Kid's World"
+msgstr ""
+
+#. #z90#i-1#.魔物になんか、なるもんか
+msgctxt "2398"
+msgid "#i-2#.I'll Never Become a Demon"
+msgstr ""
+
+#. #z90#i-1#.The secret base～オトナたちがのこしたものは～
+msgctxt "2402"
+msgid "#i-2#.secret base ~What the Adults Gave Me~"
+msgstr ""
+
+#. #z90#i-1#.出撃！その名はロボ
+msgctxt "2406"
+msgid "#i-2#.DX Robot Assemble"
+msgstr ""
+
+#. #z90#i-1#.未来の前の日
+msgctxt "2410"
+msgid "#i-2#.The Day Before the Future"
+msgstr ""
+
+#. #z90#i-1#.ラストVERSUS
+msgctxt "2414"
+msgid "#i-2#.Final VERSUS"
+msgstr ""
+
+#. #z90#i-1#.わたし達は世界を変えることができない
+msgctxt "2418"
+msgid "#i-2#.We Can't Change the World"
+msgstr ""
+
+#. #z90#i-1#.モノクマと遊ぼう
+msgctxt "2422"
+msgid "#i-2#.Let's Play With Monokuma"
+msgstr ""
+
+#. #z90#i-1#.DSO_モノクマ先生の課外授業
+msgctxt "2426"
+msgid "#i-2#.DSO_Professor Monokuma's Extracurriculars"
+msgstr ""
+
+#. #z90#i-1#.DSO_DANGANRONPA
+msgctxt "2430"
+msgid "#i-2#.DSO_DANGANRONPA"
+msgstr ""
+
+#. #z90#i-1#.DSO_開廷アンダーグラウンド
+msgctxt "2434"
+msgid "#i-2#.DSO_Declaration of the Underground"
+msgstr ""
+
+#. はい
+msgctxt "2442"
+msgid "Okay"
+msgstr ""
+
+#. はい
+msgctxt "2446"
+msgid "Yes"
+msgstr ""
+
+#. いいえ
+msgctxt "2450"
+msgid "No"
+msgstr ""
+
+#. 購入しますか？
+msgctxt "2454"
+msgid "Purchase?"
+msgstr ""
+
+#. %s / %d%s
+msgctxt "2458"
+msgid "%s / %d%s"
+msgstr ""
+
+#.  / 
+msgctxt "2462"
+msgid " / "
+msgstr ""
+
+#. メダル
+msgctxt "2466"
+msgid "Monocoins"
+msgstr ""
+
+#. メダルが足りません
+msgctxt "2470"
+msgid "You don't have enough Monocoins."
+msgstr ""
+
+#. #z90#i-1#.ゲームレコード
+msgctxt "2474"
+msgid "#i-2#.Game Record"
+msgstr ""
+
+#. #z90#i-1#.ジェノサイダーモードリザルト
+msgctxt "2478"
+msgid "#i-2#.Genocide Mode (Easy) Result"
+msgstr ""
+
+#. #z90#i-1#.こまるモードリザルト
+msgctxt "2482"
+msgid "#i-2#.Komaru Mode (Normal) Result"
+msgstr ""
+
+#. #z90#i-1#.絶望モードリザルト
+msgctxt "2486"
+msgid "#i-2#.Despair Mode (Hard) Result"
+msgstr ""
+
+#. 見たいチュートリアルを選択してください。
+msgctxt "2490"
+msgid "Please select the tutorial you want to see."
+msgstr ""
+
+#. 閲覧可能なチュートリアルはありません。
+msgctxt "2494"
+msgid "There are no viewable tutorials."
+msgstr ""
+
+#. ハッキング銃
+msgctxt "2498"
+msgid "Hacking Gun"
+msgstr ""
+
+#. コトダマ『ウゴケ』
+msgctxt "2502"
+msgid "Truth Bullet \"Move\""
+msgstr ""
+
+#. コトダマ『コワレロ』
+msgctxt "2506"
+msgid "Truth Bullet \"Break\""
+msgstr ""
+
+#. ジェノサイダー　前編
+msgctxt "2510"
+msgid "Genocide Jack Pt. 1"
+msgstr ""
+
+#. ジェノサイダー　後編
+msgctxt "2514"
+msgid "Genocide Jack Pt. 2"
+msgstr ""
+
+#. アイテム
+msgctxt "2518"
+msgid "Items"
+msgstr ""
+
+#. ゲーム機　前編
+msgctxt "2522"
+msgid "Arcade Machine Pt. 1"
+msgstr ""
+
+#. ゲーム機　後編
+msgctxt "2526"
+msgid "Arcade Machine Pt. 2"
+msgstr ""
+
+#. スキル
+msgctxt "2530"
+msgid "Skills"
+msgstr ""
+
+#. モノモノマシーン
+msgctxt "2534"
+msgid "Mono-Mono Machine"
+msgstr ""
+
+#. ゲーム機部屋の封鎖と攻略
+msgctxt "2538"
+msgid "Arcade Machine Room Walkthrough"
+msgstr ""
+
+#. ショップ
+msgctxt "2542"
+msgid "Shop"
+msgstr ""
+
+#. コトダマ『オドレ』
+msgctxt "2546"
+msgid "Truth Bullet \"Dance\""
+msgstr ""
+
+#. ミチビキＵＦＯ
+msgctxt "2550"
+msgid "Guiding UFO"
+msgstr ""
+
+#. コトダマ『カンサツ』
+msgctxt "2554"
+msgid "Truth Bullet \"Detect\""
+msgstr ""
+
+#. カクレキッズ
+msgctxt "2558"
+msgid "Hidden Kids"
+msgstr ""
+
+#. コトダマ『フキトベ』
+msgctxt "2562"
+msgid "Truth Bullet \"Knockback\""
+msgstr ""
+
+#. ホログラムＴＶ
+msgctxt "2566"
+msgid "Hologram TV"
+msgstr ""
+
+#. ボールモノクマと『フキトベ』
+msgctxt "2570"
+msgid "Ball Monokuma and \"Knockback\""
+msgstr ""
+
+#. モノクマメイデン
+msgctxt "2574"
+msgid "Monokuma Maiden"
+msgstr ""
+
+#. コトダマ『シビレロ』
+msgctxt "2578"
+msgid "Truth Bullet \"Paralyze\""
+msgstr ""
+
+#. 言子のお部屋
+msgctxt "2582"
+msgid "Kotoko's Room"
+msgstr ""
+
+#. コトダマ『モエロ』
+msgctxt "2586"
+msgid "Truth Bullet \"Burn\""
+msgstr ""
+
+#. コトダマ『ツナガレ』
+msgctxt "2590"
+msgid "Truth Bullet \"Link\""
+msgstr ""
+
+#. ゼツボウタイム
+msgctxt "2594"
+msgid "Despair Time"
+msgstr ""
+
+#. ■■■　デバッグメニュー　■■■
+msgctxt "2598"
+msgid "■■■　Debug Menu　■■■"
+msgstr ""
+
+#. 閉じる
+msgctxt "2602"
+msgid "Close"
+msgstr ""
+
+#. 現在のリビジョン
+msgctxt "2606"
+msgid "Current Revision"
+msgstr ""
+
+#. フリーカメラ
+msgctxt "2610"
+msgid "Free Camera"
+msgstr ""
+
+#. マップチェンジ…
+msgctxt "2614"
+msgid "Map Change"
+msgstr ""
+
+#. プレビュー関係…
+msgctxt "2618"
+msgid "Preview Stuff"
+msgstr ""
+
+#. ポストエフェクト…
+msgctxt "2622"
+msgid "Post Effect"
+msgstr ""
+
+#. バトル系…
+msgctxt "2626"
+msgid "Battle Stuff"
+msgstr ""
+
+#. メモリカード…
+msgctxt "2630"
+msgid "Memory Card"
+msgstr ""
+
+#. スクリプト系…
+msgctxt "2634"
+msgid "Script Stuff"
+msgstr ""
+
+#. サウンド…
+msgctxt "2638"
+msgid "Sound"
+msgstr ""
+
+#. 環境設定…
+msgctxt "2642"
+msgid "Environment Setting"
+msgstr ""
+
+#. ゲームクリア設定
+msgctxt "2646"
+msgid "Complete Setting"
+msgstr ""
+
+#. ゲームクリア設定
+msgctxt "2650"
+msgid "Complete Setting"
+msgstr ""
+
+#. すべての章をクリア
+msgctxt "2654"
+msgid "Complete All Chapter"
+msgstr ""
+
+#. スキル全取得
+msgctxt "2658"
+msgid "Complete Skill"
+msgstr ""
+
+#. デコダマ全取得
+msgctxt "2662"
+msgid "Complete Dekodama"
+msgstr ""
+
+#. スクラップノート全取得
+msgctxt "2666"
+msgid "Complete Scrapnote"
+msgstr ""
+
+#. 本全取得
+msgctxt "2670"
+msgid "Complete Book"
+msgstr ""
+
+#. 人物図鑑全取得
+msgctxt "2674"
+msgid "Complete Picture"
+msgstr ""
+
+#. 隠れキッズ全取得
+msgctxt "2678"
+msgid "Complete Hidden Kids"
+msgstr ""
+
+#. 靴下全取得
+msgctxt "2682"
+msgid "Complete Socks"
+msgstr ""
+
+#. 殺すリスト全取得
+msgctxt "2686"
+msgid "Complete Kill List"
+msgstr ""
+
+#. チュートリアル全閲覧
+msgctxt "2690"
+msgid "Complete Tutorial"
+msgstr ""
+
+#. マップチェンジ
+msgctxt "2694"
+msgid "Map Change"
+msgstr ""
+
+#. タイトル画面
+msgctxt "2698"
+msgid "Title Screen"
+msgstr ""
+
+#. ショートカット
+msgctxt "2702"
+msgid "Shortcut"
+msgstr ""
+
+#. MGame:触手
+msgctxt "2706"
+msgid "Minigame: Tentacles"
+msgstr ""
+
+#. ノベル
+msgctxt "2710"
+msgid "Novel"
+msgstr ""
+
+#. プロローグから始める
+msgctxt "2714"
+msgid "Start from Prologue"
+msgstr ""
+
+#. １章から始める
+msgctxt "2718"
+msgid "Start from Chapter1"
+msgstr ""
+
+#. ２章から始める
+msgctxt "2722"
+msgid "Start from Chapter2"
+msgstr ""
+
+#. ３章から始める
+msgctxt "2726"
+msgid "Start from Chapter3"
+msgstr ""
+
+#. ４章から始める
+msgctxt "2730"
+msgid "Start from Chapter4"
+msgstr ""
+
+#. ５章から始める
+msgctxt "2734"
+msgid "Start from Chapter5"
+msgstr ""
+
+#. エピローグを見る
+msgctxt "2738"
+msgid "See the Epilogue"
+msgstr ""
+
+#. １章のボス戦
+msgctxt "2742"
+msgid "Battlewith the boss to Chapter1"
+msgstr ""
+
+#. ２章のボス戦
+msgctxt "2746"
+msgid "Battlewith the boss to Chapter2"
+msgstr ""
+
+#. ３章のボス戦
+msgctxt "2750"
+msgid "Battlewith the boss to Chapter3"
+msgstr ""
+
+#. ４章のボス戦
+msgctxt "2754"
+msgid "Battlewith the boss to Chapter4"
+msgstr ""
+
+#. ５章のボス戦
+msgctxt "2758"
+msgid "Battlewith the boss to Chapter5"
+msgstr ""
+
+#. プレビュー関係
+msgctxt "2762"
+msgid "Preview Stuff"
+msgstr ""
+
+#. キャラプレビュー
+msgctxt "2766"
+msgid "Character Preview"
+msgstr ""
+
+#. モデルプレビュー
+msgctxt "2770"
+msgid "Model Preview"
+msgstr ""
+
+#. エフェクトプレビュー
+msgctxt "2774"
+msgid "Effect Preview"
+msgstr ""
+
+#. スクリプトプレビュー
+msgctxt "2778"
+msgid "Script Preview"
+msgstr ""
+
+#. ＵＩプレビュー
+msgctxt "2782"
+msgid "UI Preview"
+msgstr ""
+
+#. イベントプレビュー
+msgctxt "2786"
+msgid "Event Preview"
+msgstr ""
+
+#. ＥＭプレビュー
+msgctxt "2790"
+msgid "EM Preview"
+msgstr ""
+
+#. ＥＶ８プレビュー
+msgctxt "2794"
+msgid "EV 8 Preview"
+msgstr ""
+
+#. ムービープレビュー
+msgctxt "2798"
+msgid "Move Preview"
+msgstr ""
+
+#. 立ち絵プレビュー…
+msgctxt "2802"
+msgid "Standing Picture Preview"
+msgstr ""
+
+#. フラッシュプレビュー
+msgctxt "2806"
+msgid "Flash Preview"
+msgstr ""
+
+#. テクスチャプレビュー
+msgctxt "2810"
+msgid "Texture Preview"
+msgstr ""
+
+#. 起動シーケンス
+msgctxt "2814"
+msgid "Boot Preview"
+msgstr ""
+
+#. バトル系
+msgctxt "2818"
+msgid "Battle Stuff"
+msgstr ""
+
+#. プレイヤー無敵
+msgctxt "2822"
+msgid "Player Invincible"
+msgstr ""
+
+#. プレイヤーHP減らない
+msgctxt "2826"
+msgid "Player HP doesn't go down"
+msgstr ""
+
+#. コトダマ・アイテム減らない
+msgctxt "2830"
+msgid "Truth Bullet - Don't run of items"
+msgstr ""
+
+#. プレイヤーHP
+msgctxt "2834"
+msgid "Player HP"
+msgstr ""
+
+#. プレイヤーBattery
+msgctxt "2838"
+msgid "Player Battery"
+msgstr ""
+
+#. こまる設定…
+msgctxt "2842"
+msgid "Komaru Setting"
+msgstr ""
+
+#. ジェノサイダー設定…
+msgctxt "2846"
+msgid "Genocide Setting"
+msgstr ""
+
+#. 敵思考状態表示
+msgctxt "2850"
+msgid "Display Enemy's Thought State"
+msgstr ""
+
+#. 敵補助線表示
+msgctxt "2854"
+msgid "Display Enemy Support Line"
+msgstr ""
+
+#. 敵視線表示
+msgctxt "2858"
+msgid "Display Enemy View"
+msgstr ""
+
+#. 敵スカウト無し
+msgctxt "2862"
+msgid "Enemy Scout None"
+msgstr ""
+
+#. 敵強制思考
+msgctxt "2866"
+msgid "Enemy Force Though Process"
+msgstr ""
+
+#. 敵思考設定…
+msgctxt "2870"
+msgid "Enemy Thought Process Setting"
+msgstr ""
+
+#. 敵ＳＥオフセット
+msgctxt "2874"
+msgid "Enemy Sound Effect Off Set"
+msgstr ""
+
+#. 敵 ＫＩＬＬ ＡＬＬ
+msgctxt "2878"
+msgid "Enemy KILL ALL"
+msgstr ""
+
+#. 難易度
+msgctxt "2882"
+msgid "Difficulty"
+msgstr ""
+
+#. モノクマメダル
+msgctxt "2886"
+msgid "Monocoins"
+msgstr ""
+
+#. リトライ回数
+msgctxt "2890"
+msgid "Number of Retries"
+msgstr ""
+
+#. 経験値
+msgctxt "2894"
+msgid "EXP"
+msgstr ""
+
+#. ジェノサイダーモード
+msgctxt "2898"
+msgid "Genocide Mode"
+msgstr ""
+
+#. こまるモード
+msgctxt "2902"
+msgid "Komaru Mode"
+msgstr ""
+
+#. ゼツボウモード
+msgctxt "2906"
+msgid "Despair Mode"
+msgstr ""
+
+#. こまる
+msgctxt "2910"
+msgid "Komaru"
+msgstr ""
+
+#. スキル設定…
+msgctxt "2914"
+msgid "Skill Setting"
+msgstr ""
+
+#. デコダマ設定…
+msgctxt "2918"
+msgid "Truth Bullet Setting"
+msgstr ""
+
+#. こまる強気
+msgctxt "2922"
+msgid "Komaru Strong Will"
+msgstr ""
+
+#. こまる武器なし
+msgctxt "2926"
+msgid "Komaru No Weapon"
+msgstr ""
+
+#. こまるバングルなし
+msgctxt "2930"
+msgid "Komaru No Bangle"
+msgstr ""
+
+#. こまる弾数無制限
+msgctxt "2934"
+msgid "Komaru Infinite Number of Bullets"
+msgstr ""
+
+#. こまるサイリウム装備
+msgctxt "2938"
+msgid "Komaru Light Stick Equip"
+msgstr ""
+
+#. コトダマ軌道表示
+msgctxt "2942"
+msgid "Display Truth Bullet Track"
+msgstr ""
+
+#. コトダマ壊れろ
+msgctxt "2946"
+msgid "Truth Bullet Break"
+msgstr ""
+
+#. コトダマ燃えろ
+msgctxt "2950"
+msgid "Truth Bullet Burn"
+msgstr ""
+
+#. コトダマ痺れろ
+msgctxt "2954"
+msgid "Truth Bullet Paralyze"
+msgstr ""
+
+#. コトダマ吹き飛べ
+msgctxt "2958"
+msgid "Truth Bullet Knockback"
+msgstr ""
+
+#. コトダマ踊れ
+msgctxt "2962"
+msgid "Truth Bullet Dance"
+msgstr ""
+
+#. コトダマ繋がれ
+msgctxt "2966"
+msgid "Truth Bullet Link"
+msgstr ""
+
+#. コトダマ動け
+msgctxt "2970"
+msgid "Truth Bullet Move"
+msgstr ""
+
+#. コトダマ観察
+msgctxt "2974"
+msgid "Truth Bullet Observe"
+msgstr ""
+
+#. 発射モーションスピード
+msgctxt "2978"
+msgid "Shoot Motion Speed"
+msgstr ""
+
+#. コトダマ壊れろスケール
+msgctxt "2982"
+msgid "Truth Bullet Break Scale"
+msgstr ""
+
+#. こまるロック範囲
+msgctxt "2986"
+msgid "Komaru Lock Range"
+msgstr ""
+
+#. Xボタン歩き
+msgctxt "2990"
+msgid "○ Button Walk"
+msgstr ""
+
+#. 緊急ガードサークルライン表示
+msgctxt "2994"
+msgid "Emergency Guard Circle Line Display"
+msgstr ""
+
+#. コトダマ「壊れろ」非表示
+msgctxt "2998"
+msgid "Truth Bullet Break Invisible"
+msgstr ""
+
+#. コトダマ「燃えろ」非表示
+msgctxt "3002"
+msgid "Truth Bullet Burn Invisible"
+msgstr ""
+
+#. コトダマ「痺れろ」非表示
+msgctxt "3006"
+msgid "Truth Bullet Paralyze Invisible"
+msgstr ""
+
+#. コトダマ「吹き飛べ」非表示
+msgctxt "3010"
+msgid "Truth Bullet Knockback Invisible"
+msgstr ""
+
+#. コトダマ「踊れ」非表示
+msgctxt "3014"
+msgid "Truth Bullet Dance Invisible"
+msgstr ""
+
+#. コトダマ「繋がれ」非表示
+msgctxt "3018"
+msgid "Truth Bullet Link Invisible"
+msgstr ""
+
+#. コトダマ「動け」非表示
+msgctxt "3022"
+msgid "Truth Bullet Move Invisible"
+msgstr ""
+
+#. コトダマ「観察」非表示
+msgctxt "3026"
+msgid "Truth Bullet Observe Invisible"
+msgstr ""
+
+#. ジェノサイダー
+msgctxt "3030"
+msgid "Genocide"
+msgstr ""
+
+#. レベル設定…
+msgctxt "3034"
+msgid "Level Setting"
+msgstr ""
+
+#. 単体チョッキンアクション
+msgctxt "3038"
+msgid "Single Slash Action"
+msgstr ""
+
+#. 範囲チョッキンアクション
+msgctxt "3042"
+msgid "Range Slash Action"
+msgstr ""
+
+#. チョッキンアクション無制限
+msgctxt "3046"
+msgid "Slash Action Unlimited"
+msgstr ""
+
+#. 追従しない
+msgctxt "3050"
+msgid "No Adulation"
+msgstr ""
+
+#. ジェノサイダーレベル
+msgctxt "3054"
+msgid "Genocide Level"
+msgstr ""
+
+#. 攻撃回数
+msgctxt "3058"
+msgid "Number of Attacks"
+msgstr ""
+
+#. 攻撃速度
+msgctxt "3062"
+msgid "Attack Speed"
+msgstr ""
+
+#. チャージ攻撃力
+msgctxt "3066"
+msgid "Charge Attack Power"
+msgstr ""
+
+#. チャージ速度
+msgctxt "3070"
+msgid "Charge Speed"
+msgstr ""
+
+#. フィーバーゲージ上限
+msgctxt "3074"
+msgid "Lust Gauge Limit"
+msgstr ""
+
+#. フィーバーゲージ上昇量
+msgctxt "3078"
+msgid "Amount of Lust Gauge Increase"
+msgstr ""
+
+#. 電池消費スピード
+msgctxt "3082"
+msgid "Battery Consumption Speed"
+msgstr ""
+
+#. 敵ＡＩ
+msgctxt "3086"
+msgid "Enemy AI"
+msgstr ""
+
+#. コマンド
+msgctxt "3090"
+msgid "Command"
+msgstr ""
+
+#. ぱらむ１
+msgctxt "3094"
+msgid "Param 1"
+msgstr ""
+
+#. ぱらむ２
+msgctxt "3098"
+msgid "Param 2"
+msgstr ""
+
+#. Ｐｕｓｈ！
+msgctxt "3102"
+msgid "PUSH!"
+msgstr ""
+
+#. Ｒｅｓｅｔ！
+msgctxt "3106"
+msgid "RESET!"
+msgstr ""
+
+#. スクリプト系
+msgctxt "3110"
+msgid "Script Stuff"
+msgstr ""
+
+#. フラグ
+msgctxt "3114"
+msgid "Flag"
+msgstr ""
+
+#. ワーク
+msgctxt "3118"
+msgid "Work"
+msgstr ""
+
+#. スクラップノート
+msgctxt "3122"
+msgid "Scrap Note"
+msgstr ""
+
+#. 本
+msgctxt "3126"
+msgid "Book"
+msgstr ""
+
+#. 絵本
+msgctxt "3130"
+msgid "Picture Book"
+msgstr ""
+
+#. バックログビューワー
+msgctxt "3134"
+msgid "Back Log Viewer"
+msgstr ""
+
+#. ファイルメニュー
+msgctxt "3138"
+msgid "File Menu"
+msgstr ""
+
+#. 矩形範囲を表示
+msgctxt "3142"
+msgid "Display Rectangle Range"
+msgstr ""
+
+#. ＳＣＤファイルを直接読み込む
+msgctxt "3146"
+msgid "Directly load SCD file"
+msgstr ""
+
+#. ＳＣＤ解析エラー時は停止
+msgctxt "3150"
+msgid "Halt when SCD Analyze errors"
+msgstr ""
+
+#. メモリーセーブをファイルに出力
+msgctxt "3154"
+msgid "File output memory save"
+msgstr ""
+
+#. メモリーセーブしない
+msgctxt "3158"
+msgid "Don't memory save"
+msgstr ""
+
+#. メモリーロード
+msgctxt "3162"
+msgid "Memory Load"
+msgstr ""
+
+#. メモリーロード(ファイルから)
+msgctxt "3166"
+msgid "Memory Load (from File)"
+msgstr ""
+
+#. メッセージ非表示
+msgctxt "3170"
+msgid "Don't Display Message"
+msgstr ""
+
+#. バストアップ非表示
+msgctxt "3174"
+msgid "Don't Display Bust Up"
+msgstr ""
+
+#. イベントスキップの確認をしない
+msgctxt "3178"
+msgid "Don't confirm event skip"
+msgstr ""
+
+#. リザルトを必ず「優」にする
+msgctxt "3182"
+msgid "Always make result \"A\""
+msgstr ""
+
+#. スキル設定
+msgctxt "3186"
+msgid "Skill Setting"
+msgstr ""
+
+#. LEVEL
+msgctxt "3190"
+msgid "LEVEL"
+msgstr ""
+
+#. OPEN
+msgctxt "3194"
+msgid "OPEN"
+msgstr ""
+
+#. NEW
+msgctxt "3198"
+msgid "NEW"
+msgstr ""
+
+#. SET
+msgctxt "3202"
+msgid "SET"
+msgstr ""
+
+#. デコダマ設定
+msgctxt "3206"
+msgid "Deco Bullet Setting"
+msgstr ""
+
+#. OPEN
+msgctxt "3210"
+msgid "OPEN"
+msgstr ""
+
+#. メモリカード系
+msgctxt "3214"
+msgid "Memory Card Stuff"
+msgstr ""
+
+#. ロード
+msgctxt "3218"
+msgid "Load"
+msgstr ""
+
+#. セーブ
+msgctxt "3222"
+msgid "Save"
+msgstr ""
+
+#. 削除
+msgctxt "3226"
+msgid "Delete"
+msgstr ""
+
+#. 環境設定
+msgctxt "3230"
+msgid "Environment Setting"
+msgstr ""
+
+#. PRINTF
+msgctxt "3234"
+msgid "PRINTF"
+msgstr ""
+
+#. 処理メーター
+msgctxt "3238"
+msgid "Processing Meter"
+msgstr ""
+
+#. メモリ残量
+msgctxt "3242"
+msgid "Memory Remaining Amount"
+msgstr ""
+
+#. 床表示
+msgctxt "3246"
+msgid "Display Bed"
+msgstr ""
+
+#. CLIP BOX
+msgctxt "3250"
+msgid "Clip Box"
+msgstr ""
+
+#. HIT BOX
+msgctxt "3254"
+msgid "Hit Box"
+msgstr ""
+
+#. FLASH OFF
+msgctxt "3258"
+msgid "Flash Off"
+msgstr ""
+
+#. ゲーム速度
+msgctxt "3262"
+msgid "Game Speed"
+msgstr ""
+
+#. メモリ確保情報表示
+msgctxt "3266"
+msgid "Display Secure Memory Information"
+msgstr ""
+
+#. 任意のフラッシュをオフにする
+msgctxt "3270"
+msgid "any FLASH off"
+msgstr ""
+
+#. 値変更
+msgctxt "3274"
+msgid "Change Price"
+msgstr ""
+
+#. 値
+msgctxt "3278"
+msgid "Price"
+msgstr ""
+
+#. ポストエフェクト
+msgctxt "3282"
+msgid "Post Effect"
+msgstr ""
+
+#. ブルーム…
+msgctxt "3286"
+msgid "Broom..."
+msgstr ""
+
+#. フォグ…
+msgctxt "3290"
+msgid "Fog..."
+msgstr ""
+
+#. 環境光／平行光源…
+msgctxt "3294"
+msgid "Ambient Light / Directional Light Source..."
+msgstr ""
+
+#. ブルーム
+msgctxt "3298"
+msgid "Broom"
+msgstr ""
+
+#. 強さ
+msgctxt "3302"
+msgid "Power"
+msgstr ""
+
+#. 色範囲
+msgctxt "3306"
+msgid "Color Range"
+msgstr ""
+
+#. フォグ
+msgctxt "3310"
+msgid "Power"
+msgstr ""
+
+#. 色
+msgctxt "3314"
+msgid "Color"
+msgstr ""
+
+#. 色(R)
+msgctxt "3318"
+msgid "Color (R )"
+msgstr ""
+
+#. 色(G)
+msgctxt "3322"
+msgid "Color (G)"
+msgstr ""
+
+#. 色(B)
+msgctxt "3326"
+msgid "Color (B)"
+msgstr ""
+
+#. 色(A)
+msgctxt "3330"
+msgid "Color (A)"
+msgstr ""
+
+#. NEAR
+msgctxt "3334"
+msgid "NEAR"
+msgstr ""
+
+#. FAR
+msgctxt "3338"
+msgid "FAR"
+msgstr ""
+
+#. 環境光／平行光源
+msgctxt "3342"
+msgid "Ambient Light / Directional Light Source..."
+msgstr ""
+
+#. マップ環境光
+msgctxt "3346"
+msgid "Map Ambient Light"
+msgstr ""
+
+#. マップ環境光(R)
+msgctxt "3350"
+msgid "Map Ambient Light (R)"
+msgstr ""
+
+#. マップ環境光(G)
+msgctxt "3354"
+msgid "Map Ambient Light (G)"
+msgstr ""
+
+#. マップ環境光(B)
+msgctxt "3358"
+msgid "Map Ambient Light (B)"
+msgstr ""
+
+#. マップ平行光源
+msgctxt "3362"
+msgid "Map Directional Light Source"
+msgstr ""
+
+#. マップ平行光源(R)
+msgctxt "3366"
+msgid "Map Directional Light Source (R)"
+msgstr ""
+
+#. マップ平行光源(G)
+msgctxt "3370"
+msgid "Map Directional Light Source (G)"
+msgstr ""
+
+#. マップ平行光源(B)
+msgctxt "3374"
+msgid "Map Directional Light Source (B)"
+msgstr ""
+
+#. キャラ環境光
+msgctxt "3378"
+msgid "Character Ambient Light"
+msgstr ""
+
+#. キャラ環境光(R)
+msgctxt "3382"
+msgid "Character Ambient Light (R)"
+msgstr ""
+
+#. キャラ環境光(G)
+msgctxt "3386"
+msgid "Character Ambient Light (G)"
+msgstr ""
+
+#. キャラ環境光(B)
+msgctxt "3390"
+msgid "Character Ambient Light (B)"
+msgstr ""
+
+#. キャラ平行光源
+msgctxt "3394"
+msgid "Character Directional Light Source"
+msgstr ""
+
+#. キャラ平行光源(R)
+msgctxt "3398"
+msgid "Character Directional Light Source (R)"
+msgstr ""
+
+#. キャラ平行光源(G)
+msgctxt "3402"
+msgid "Character Directional Light Source (G)"
+msgstr ""
+
+#. キャラ平行光源(B)
+msgctxt "3406"
+msgid "Character Directional Light Source (B)"
+msgstr ""
+
+#. 平行光源方向(X)
+msgctxt "3410"
+msgid "Directional Light Source Direction (X)"
+msgstr ""
+
+#. 平行光源方向(Y)
+msgctxt "3414"
+msgid "Directional Light Source Direction (Y)"
+msgstr ""
+
+#. 平行光源方向(Z)
+msgctxt "3418"
+msgid "Directional Light Source Direction (Z)"
+msgstr ""
+
+#. ビッグバン環境光
+msgctxt "3422"
+msgid "Big Bang Ambient Light"
+msgstr ""
+
+#. ビッグバン環境光(R)
+msgctxt "3426"
+msgid "Big Bang Ambient Light (R)"
+msgstr ""
+
+#. ビッグバン環境光(G)
+msgctxt "3430"
+msgid "Big Bang Ambient Light (G)"
+msgstr ""
+
+#. ビッグバン環境光(B)
+msgctxt "3434"
+msgid "Big Bang Ambient Light (B)"
+msgstr ""
+
+#. ビッグバン平行光源
+msgctxt "3438"
+msgid "Big Bang Directional Light Source"
+msgstr ""
+
+#. ビッグバン平行光源(R)
+msgctxt "3442"
+msgid "Big Bang Directional Light Source (R)"
+msgstr ""
+
+#. ビッグバン平行光源(G)
+msgctxt "3446"
+msgid "Big Bang Directional Light Source (G)"
+msgstr ""
+
+#. ビッグバン平行光源(B)
+msgctxt "3450"
+msgid "Big Bang Directional Light Source (B)"
+msgstr ""
+
+#. ビッグバン平行光源方向(X)
+msgctxt "3454"
+msgid "Big Bang Directional Light Source Direction (X)"
+msgstr ""
+
+#. ビッグバン平行光源方向(Y)
+msgctxt "3458"
+msgid "Big Bang Directional Light Source Direction (Y)"
+msgstr ""
+
+#. ビッグバン平行光源方向(Z)
+msgctxt "3462"
+msgid "Big Bang Directional Light Source Direction (Z)"
+msgstr ""
+
+#. サウンド
+msgctxt "3466"
+msgid "Sound"
+msgstr ""
+
+#. BGM無し
+msgctxt "3470"
+msgid "No BGM"
+msgstr ""
+
+#. SE無し
+msgctxt "3474"
+msgid "No SE"
+msgstr ""
+
+#. BGM
+msgctxt "3478"
+msgid "BGM"
+msgstr ""
+
+#. SE
+msgctxt "3482"
+msgid "SE"
+msgstr ""
+
+#. VOICE…
+msgctxt "3486"
+msgid "VOICE"
+msgstr ""
+
+#. 壊れろ
+msgctxt "3490"
+msgid "Break"
+msgstr ""
+
+#. 動け
+msgctxt "3494"
+msgid "Move"
+msgstr ""
+
+#. 踊れ
+msgctxt "3498"
+msgid "Dance"
+msgstr ""
+
+#. 壊れろヒット
+msgctxt "3502"
+msgid "Break Hit"
+msgstr ""
+
+#. 動けヒット
+msgctxt "3506"
+msgid "Move Hit"
+msgstr ""
+
+#. 踊れヒット
+msgctxt "3510"
+msgid "Dance Hit"
+msgstr ""
+
+#. スナップショット
+msgctxt "3514"
+msgid "Snap Shot"
+msgstr ""
+
+#. ボイス
+msgctxt "3518"
+msgid "Voice"
+msgstr ""
+
+#. キャラクター
+msgctxt "3522"
+msgid "Character"
+msgstr ""
+
+#. チャプター
+msgctxt "3526"
+msgid "Chapter"
+msgstr ""
+
+#. ボイス番号
+msgctxt "3530"
+msgid "Voice Number"
+msgstr ""
+
+#. プロローグ
+msgctxt "3534"
+msgid "Prologue"
+msgstr ""
+
+#. チャプター1
+msgctxt "3538"
+msgid "Chapter 1"
+msgstr ""
+
+#. チャプター2
+msgctxt "3542"
+msgid "Chapter 2"
+msgstr ""
+
+#. チャプター3
+msgctxt "3546"
+msgid "Chapter 3"
+msgstr ""
+
+#. チャプター4
+msgctxt "3550"
+msgid "Chapter 4"
+msgstr ""
+
+#. チャプター5
+msgctxt "3554"
+msgid "Chapter 5"
+msgstr ""
+
+#. エピローグ
+msgctxt "3558"
+msgid "Epilogue"
+msgstr ""
+
+#. 汎用
+msgctxt "3562"
+msgid "General"
+msgstr ""
+
+#. □□□□□□　立ち絵プレビュー　□□□□□□
+msgctxt "3566"
+msgid "□□□□□□　Standing Picture Preview　□□□□□□"
+msgstr ""
+
+#. キャラクター：
+msgctxt "3570"
+msgid "Character:"
+msgstr ""
+
+#. 表情番号：
+msgctxt "3574"
+msgid "Expression Number:"
+msgstr ""
+
+#. 表示位置：
+msgctxt "3578"
+msgid "Display Position:"
+msgstr ""
+
+#. 読み込み
+msgctxt "3582"
+msgid "Loading"
+msgstr ""
+
+#. 表示
+msgctxt "3586"
+msgid "Display"
+msgstr ""
+
+#. メッセージ
+msgctxt "3590"
+msgid "Message"
+msgstr ""
+
+#. 閉じる
+msgctxt "3594"
+msgid "Close"
+msgstr ""
+
+#. プレイ時間（時）
+msgctxt "3598"
+msgid "Play Time (Hrs)"
+msgstr ""
+
+#. プレイ時間（分）
+msgctxt "3602"
+msgid "Play Time (Min)"
+msgstr ""
+
+#. トータルモノクマメダル
+msgctxt "3606"
+msgid "Total Monocoins"
+msgstr ""
+
+#. ムービー音量(%)
+msgctxt "3610"
+msgid "Movie Volume"
+msgstr ""

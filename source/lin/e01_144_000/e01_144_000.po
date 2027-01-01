@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. な、何あれ…？
+#. どうして…子供同士で…？
+msgctxt "0001 | KOMARU NAEGI"
+msgid ""
+"Wh-What the...? Why?\n"
+"They're all kids, why are they...?"
+msgstr ""
+
+#. 仲間割れ…って雰囲気でもなさそうね。
+#. という事は…
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"It doesn't look like just infighting\n"
+"either, which means..."
+msgstr ""
+
+#. まさか…負けた<CLT 03>“おしおき”<CLT>とか？
+#. だとしたら…趣味も始末も悪過ぎるわよ…
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"N-No, it can't... This must be some kind of\n"
+"<CLT 03>Punishment<CLT> for losing the game... How cruel..."
+msgstr ""
+
+#. …え？　何？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Huh? What?"
+msgstr ""
+
+#. な、なんでもないわよ…！
+#. それより…今の内に逃げるわよ！
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"N-Nothing, forget it! Now's our chance to\n"
+"get out of here!"
+msgstr ""
+
+#. う、うん…そうだね！
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Y-Yeah, you're right. Let's go!"
+msgstr ""

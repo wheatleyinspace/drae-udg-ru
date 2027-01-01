@@ -1,0 +1,46 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. この鍵じゃないか…
+#. うーん…もう１度考え直さないとダメだね。
+msgctxt "0001 | KOMARU NAEGI"
+msgid ""
+"Not this key, huh? Hm... Better think this\n"
+"over one more time..."
+msgstr ""
+
+#. だから…周りを『観察』してみなさいよ。
+#. どこかにヒントがあるかもしれないでしょ。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"Try using Detect a bit more. There must be\n"
+"a hint around here somewhere."
+msgstr ""
+
+#. まずは…周りを『観察』してみた方が
+#. いいかもしれないわね…
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"It's probably a good idea to use Detect\n"
+"around here..."
+msgstr ""
+
+#. これで扉を開けられるね！
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Now, we can open the door!"
+msgstr ""
+
+#. さっさと…外に出るわよ。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Let's hurry and get outside."
+msgstr ""

@@ -1,0 +1,279 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. へぇ…これも腐川さんの本なんだ。
+#. なんであらすじが書いてないの？
+msgctxt "0001 | KOMARU NAEGI"
+msgid ""
+"So this is also your book, huh? Why\n"
+"is there no synopsis written here?"
+msgstr ""
+
+#. あんたは知らないでしょうけど、
+#. 純文学じゃ珍しい事じゃないわよ。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"I'm sure *you* wouldn't know this, but\n"
+"that's not rare among pure novels."
+msgstr ""
+
+#. あたしくらい名前が売れてたら、
+#. あらすじ程度で売り上げが左右されたりしないし。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"With a name as prestigious as mine, you don't\n"
+"need a summary to move units."
+msgstr ""
+
+#. でも、友達の書いた本だと思うと、
+#. あらすじくらいは知りたくなっちゃうな。
+msgctxt "0004 | KOMARU NAEGI"
+msgid ""
+"But because this is written by a friend, I\n"
+"at least want to know the synopsis."
+msgstr ""
+
+#. じゃあ、と…友達のあたしが、
+#. 特別に教えてやってもいいわよ？
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "O-Okay, as a friend...I'll tell you."
+msgstr ""
+
+#. さ、作者本人からあらすじが聞けるんだから、
+#. 耳の穴をかっぽじって、心して聞きなさいよ。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid ""
+"S-Since you're listening to the author herself,\n"
+"you better clean your ears and listen carefully."
+msgstr ""
+
+#. うーん…でも、やっぱりいいや。遠慮しとくね。
+msgctxt "0007 | KOMARU NAEGI"
+msgid ""
+"Wait! Oh, well, actually...never mind. It's\n"
+"fine, continue."
+msgstr ""
+
+#. ひ、人の親切を踏みにじるんじゃないわよっ！
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "Wh-What's the problem!?"
+msgstr ""
+
+#. あんた適当なタイミングで友達だとか言って、
+#. あたしを一喜一憂させて遊んでんじゃないでしょうね！
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"Calling me a friend like that, then snatching my\n"
+"moment away from me! You sadist!"
+msgstr ""
+
+#. そ、そうじゃなくて！　せっかくの腐川さんの本だから
+#. 何も知らない状態で読みたいなぁって！
+msgctxt "0010 | KOMARU NAEGI"
+msgid ""
+"I-It's not like that! I just think that, maybe\n"
+"because it is your book, I should go into it cold!"
+msgstr ""
+
+#. そういう事なら…わからなくはないけど…
+#. なんにしろ、ややこしい事を言うんじゃないわよ。
+msgctxt "0011 | TOUKO FUKAWA"
+msgid ""
+"If that's the case...I guess I understand. But\n"
+"you should be more clear when you speak!"
+msgstr ""
+
+#. 次回作のアイデアが飛んじゃったらどうすんのよ。
+msgctxt "0012 | TOUKO FUKAWA"
+msgid ""
+"You startled me so much, you nearly made me forget\n"
+"the idea for my next book!"
+msgstr ""
+
+#. え、もう次回作のアイデアがあるの？
+msgctxt "0013 | KOMARU NAEGI"
+msgid ""
+"Oh? You already have an idea\n"
+"for your next work?"
+msgstr ""
+
+#. あたしを誰だと思ってるのよ。
+#. 常々２００個以上のストックがあるのは当たり前だわ。
+msgctxt "0014 | TOUKO FUKAWA"
+msgid ""
+"Who do you think I am? I always have\n"
+"more than 200 ideas in stock!"
+msgstr ""
+
+#. どのアイデアを選ぶかって言うのは、
+#. まだ決まってないけど。
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "I just haven't decided which idea to use."
+msgstr ""
+
+#. だったら、自分の事…
+#. この街で起こった事を書いたら面白いんじゃない？
+msgctxt "0016 | KOMARU NAEGI"
+msgid ""
+"Well, maybe it would be fun to write about your\n"
+"own experience, like in this town."
+msgstr ""
+
+#. 自分の事を書け…ね。
+#. まったく同じアドバイスを受けた事があるわ。
+msgctxt "0017 | TOUKO FUKAWA"
+msgid ""
+"Write about my own experience, huh? I've\n"
+"heard that advice before."
+msgstr ""
+
+#. でも、あたしは決めてるのよ。
+#. この街の事は書かないって。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid ""
+"But I've already decided not to write\n"
+"about this town."
+msgstr ""
+
+#. いや、書いても発表はしないって言った方が正確ね。
+msgctxt "0019 | TOUKO FUKAWA"
+msgid ""
+"Or, maybe I should say that even if I do end up\n"
+"writing something, I would never publish it."
+msgstr ""
+
+#. わたしは読みたいけどなぁ、
+#. 腐川さんが書いたこの街の小説。
+msgctxt "0020 | KOMARU NAEGI"
+msgid ""
+"I'd want to read it, though... A novel about\n"
+"this city, written by you."
+msgstr ""
+
+#. っていうか、わたしの事が書いてある小説。
+msgctxt "0021 | KOMARU NAEGI"
+msgid "Like, a novel written about me..."
+msgstr ""
+
+#. この街の事っていうか…
+#. あんたとの事は…あたしだけの…
+msgctxt "0022 | TOUKO FUKAWA"
+msgid ""
+"About this town...and about what\n"
+"happened to you..."
+msgstr ""
+
+#. あたしだけの…思い出にしておきたいのよ…
+msgctxt "0023 | TOUKO FUKAWA"
+msgid ""
+"I'd rather keep it a memory... A memory\n"
+"just for myself."
+msgstr ""
+
+#. それは違うよ！
+msgctxt "0024 | KOMARU NAEGI"
+msgid "No, that's wrong!"
+msgstr ""
+
+#. …は？
+msgctxt "0025 | TOUKO FUKAWA"
+msgid "...Wait, what?"
+msgstr ""
+
+#. だって、これは腐川さんだけの思い出じゃなくて…
+#. わたしと腐川さんの、２人の思い出だもん。
+msgctxt "0026 | KOMARU NAEGI"
+msgid ""
+"What I mean is, it's not just your memory.\n"
+"It's both our memories, together."
+msgstr ""
+
+#. ………………
+msgctxt "0027 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. でしょ？
+msgctxt "0028 | KOMARU NAEGI"
+msgid "Right?"
+msgstr ""
+
+#. …あ、あんたって…バカで普通だけど…
+msgctxt "0029 | TOUKO FUKAWA"
+msgid "...You're an average...idiot...but..."
+msgstr ""
+
+#. ………………
+msgctxt "0030 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. …髪型は変よね。
+msgctxt "0031 | TOUKO FUKAWA"
+msgid "...Your hairstyle is weird."
+msgstr ""
+
+#. へ、変じゃないよ！
+#. アンテナがチャーミングでいい感じだよ！
+msgctxt "0032 | KOMARU NAEGI"
+msgid ""
+"I-It's not weird! My antenna is\n"
+"charming and really pretty!"
+msgstr ""
+
+#. もうっ、せっかく優しい事を
+#. 言ってくれるかと思ったのに！
+msgctxt "0033 | KOMARU NAEGI"
+msgid ""
+"Jeez, I thought you were actually gonna\n"
+"say something nice to me!"
+msgstr ""
+
+#. あ、あたしからそんな言葉を引き出そうなんて、
+#. ９９９年早いわよ。
+msgctxt "0034 | TOUKO FUKAWA"
+msgid "Not in a thousand years!"
+msgstr ""
+
+#. でも、その…嬉しかったわ。
+msgctxt "0035 | TOUKO FUKAWA"
+msgid "But... You made me happy."
+msgstr ""
+
+#. うん？　何か言った？
+msgctxt "0036 | KOMARU NAEGI"
+msgid "Hm? Did you say something?"
+msgstr ""
+
+#. …聞いてない！？
+msgctxt "0037 | TOUKO FUKAWA"
+msgid "...You didn't hear me!?"
+msgstr ""
+
+#. バ、バカで普通で髪型も変な上に、
+#. ブラコンだって言ったのよ！
+msgctxt "0038 | TOUKO FUKAWA"
+msgid ""
+"I-I said that you're an average idiot, with a\n"
+"weird hairstyle and a brother complex!"
+msgstr ""
+
+#. わたしには<CLT 03>『嬉しかった』<CLT>って聞こえたけどなぁ。
+msgctxt "0039 | KOMARU NAEGI"
+msgid "Really? I heard you say <CLT 03>\"You made me happy\"<CLT>..."
+msgstr ""
+
+#. なっ…き、聞こえてんじゃないのよぉっ！
+msgctxt "0040 | TOUKO FUKAWA"
+msgid "What!? So you *did* hear me!"
+msgstr ""

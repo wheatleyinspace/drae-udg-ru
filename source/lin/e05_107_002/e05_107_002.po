@@ -1,0 +1,210 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. こ、殺せって…なんでっ！？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "K-Kill!? But why...?"
+msgstr ""
+
+#. どうしてっ！？
+#. どうしてこんな事になってるの！？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Why is this happening!?"
+msgstr ""
+
+#. …お姉ちゃんが、いつまで経っても、
+#. そのコントローラーを壊さないせいじゃん。
+msgctxt "0003 | MONACA"
+msgid ""
+"It's because they've been waiting for you\n"
+"to destroy that controller for sooo long..."
+msgstr ""
+
+#. …えっ？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "...What?"
+msgstr ""
+
+#. きっと、あの人達はコドモの頭が爆発しようが、
+#. もう気にもしないだろうね。
+msgctxt "0005 | MONACA"
+msgid ""
+"Those people out there don't care whether or not\n"
+"the heads of the children are gonna explode..."
+msgstr ""
+
+#. むしろ…歓声を上げて喜ぶんじゃないかな？
+msgctxt "0006 | MONACA"
+msgid ""
+"Rather... They sound pretty excited about\n"
+"it, don't you think?"
+msgstr ""
+
+#. あの人達は正真正銘…
+#. 本物の魔物になったみたいだからねー。
+msgctxt "0007 | MONACA"
+msgid ""
+"That's the sound of people who have completely\n"
+"transformed into Demons."
+msgstr ""
+
+#. でも…これってぜーんぶ、
+#. お姉ちゃんのせいなんだよ？
+msgctxt "0008 | MONACA"
+msgid "And this is aaall your fault, Big Sis."
+msgstr ""
+
+#. わ、わたしの…？
+msgctxt "0009 | KOMARU NAEGI"
+msgid "M-Me...?"
+msgstr ""
+
+#. お姉ちゃんがオトナの希望を煽ったりするから、
+#. あの人達はあんな魔物になっちゃったんだよ？
+msgctxt "0010 | MONACA"
+msgid ""
+"It's because you stirred up the adults. It's your\n"
+"hope that turned them into Demons, y'know?"
+msgstr ""
+
+#. だから…ぜーんぶ、ぜーんぶ、ぜーーーーんっぶ！
+#. 苗木こまるさんのせいなんだよ。
+msgctxt "0011 | MONACA"
+msgid ""
+"So that makes it all, aaall, aaaaaall your fault,\n"
+"Miss Komaru Naegi!"
+msgstr ""
+
+#. な、何言ってるのよ！
+#. こまるのせいじゃない…あんたのせいよっ！
+msgctxt "0012 | TOUKO FUKAWA"
+msgid ""
+"Wh-What are you talking about!? It's not\n"
+"Komaru's fault, it's yours!"
+msgstr ""
+
+#. ま、待て…！
+#. やっぱり…そいつの言ってる事はおかしいぞ！
+msgctxt "0013 | HAIJI TOUWA"
+msgid "W-Wait, listen to what she's saying!"
+msgstr ""
+
+#. だってよ…今の話が本当なら、
+#. そいつはすぐにでもコントローラーを壊したいはずだ。
+msgctxt "0014 | HAIJI TOUWA"
+msgid ""
+"If what she said is true, then she should have\n"
+"wanted to destroy the controller right away!"
+msgstr ""
+
+#. それなら、とっとと自分で壊せば良かったじゃねーか。
+#. そうすりゃあ…念願の戦争なんだろ？
+msgctxt "0015 | HAIJI TOUWA"
+msgid ""
+"She could have just destroyed the damn thing\n"
+"herself! Then she would have her war!"
+msgstr ""
+
+#. ううん、それじゃあダメだよ。
+#. そんなの<CLT 03>“２代目江ノ島盾子”<CLT>に相応しくないもん。
+msgctxt "0016 | MONACA"
+msgid ""
+"No, that wouldn't do! That would not be worthy\n"
+"of <CLT 03>The Successor<CLT>, now would it?"
+msgstr ""
+
+#. た、立った…？
+msgctxt "0017 | KOTOKO UTSUGI"
+msgid "Sh-She can stand!?"
+msgstr ""
+
+#. 立った！　モナカが立った！？
+msgctxt "0018 | HAIJI TOUWA"
+msgid "She stood! Monaca...stood up!?"
+msgstr ""
+
+#. そ、そんな事言ってる場合じゃないわよっ！
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "Th-That's not important right now!"
+msgstr ""
+
+#. ううっ…街どころか世界って、
+#. 本当に…どうしてこんな事になってんのよぉ…！
+msgctxt "0020 | TOUKO FUKAWA"
+msgid ""
+"Not just the city, but the whole world...\n"
+"How could this happen...?"
+msgstr ""
+
+#. それで…結局こまるさんはどうするの？
+#. どうやって、これを終わらせるの？
+msgctxt "0021 | MONACA"
+msgid ""
+"So anyways, what are you gonna do? Hm?\n"
+"How are you gonna end this?"
+msgstr ""
+
+#. コドモの命を奪って、
+#. オトナから祝福される？
+msgctxt "0022 | MONACA"
+msgid ""
+"Are you gonna kill the children and\n"
+"play the savior?"
+msgstr ""
+
+#. それとも、コドモの命は助けてあげる？
+#. それだと…コドモのオトナへの虐殺は続いちゃうけどね。
+msgctxt "0023 | MONACA"
+msgid ""
+"Or...are you gonna spare the children's lives,\n"
+"and let them keep slaughtering the adults?"
+msgstr ""
+
+#. どちらを殺して、どちらを生かすか…
+#. これはそういう選択肢なんだよ。
+msgctxt "0024 | MONACA"
+msgid "Who lives, who dies? That is your choice."
+msgstr ""
+
+#. 両方を助ける事なんてできないよ。
+#. どちらかは、確実に死ぬんだよ。
+msgctxt "0025 | MONACA"
+msgid ""
+"There's no way to save both. One\n"
+"side has to die."
+msgstr ""
+
+#. …あなたが選んで殺すんだよ。
+msgctxt "0026 | MONACA"
+msgid "...And you're going to kill them."
+msgstr ""
+
+#. う…うううぅ…！
+msgctxt "0027 | KOMARU NAEGI"
+msgid "Ugh... Ugh..."
+msgstr ""
+
+#. じゃあ、そろそろ最後の選択肢にしよっか。
+msgctxt "0028 | MONACA"
+msgid ""
+"Now it's about time you made your\n"
+"final choice."
+msgstr ""
+
+#. <CLT 03>“苗木こまる”<CLT>として選べる最後の選択肢だよ。
+#. ちゃーんと、正しい方を選んでね。
+msgctxt "0029 | MONACA"
+msgid ""
+"The final choice you can make as\n"
+"<CLT 03>Komaru Naegi<CLT>. Choose wisely."
+msgstr ""

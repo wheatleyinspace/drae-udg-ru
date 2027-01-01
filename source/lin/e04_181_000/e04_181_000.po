@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 写真に書かれた<CLT 03>『６９』<CLT>が、
+#. 星で囲まれているのはなんでだろうな？
+msgctxt "0001 | HAIJI TOUWA"
+msgid ""
+"Now think... Why is there a star around\n"
+"the <CLT 03>69<CLT> on the photograph?"
+msgstr ""
+
+#. 単純に数字だと思わねぇ方が、
+#. いいのかも知れねぇぞ。
+msgctxt "0002 | HAIJI TOUWA"
+msgid ""
+"Maybe you should think of it as something\n"
+"other than just a number..."
+msgstr ""
+
+#. …数字じゃない？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Not a number...?"
+msgstr ""

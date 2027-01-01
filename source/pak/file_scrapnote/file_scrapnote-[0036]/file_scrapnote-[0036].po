@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 工場職員の手記
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Memoirs of a Factory Employee"
+msgstr ""
+
+#. あの企画書を見た瞬間、時間が止まった。
+#. 一瞬にして理解した。
+#. わたしは所詮、井の中の蛙に過ぎなかったのだ。
+#. しかし、それでも…
+#. この仕事に携われると思うと、興奮で震えが止まらない。
+#. この仕事の為だけに、わたしはわたしの人生を注ぎたい。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"The moment I saw that business proposal, time\n"
+"just stopped. I understood immediately. In the\n"
+"end, I was just a frog in a well. But even so,\n"
+"just thinking about being involved in this kind\n"
+"of work makes me shudder with excitement. I want\n"
+"to pour my life into this job."
+msgstr ""
+
+#. あれが世に出れば、
+#. 我々人類の生活はより豊かなものへと変わるだろう。
+#. 私達が現実を次のステップへと運ぶのだ。
+#. 緊急時には体内がシェルター化するという事で、
+#. 安全性を懸念する声も出てくるだろうが、
+#. そんなのは大した問題じゃない。
+#. つまらない奴らに貸す耳はない。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"If this gets out to the public, the life of every\n"
+"human on the planet would be more well off. And\n"
+"we will work tirelessly to make this work. I'm\n"
+"sure some will complain, bringing up safety\n"
+"concerns with the fact that the inner body is\n"
+"extraordinarily resilient, but it won't be a\n"
+"problem. I don't lend an ear to boring naysayers."
+msgstr ""

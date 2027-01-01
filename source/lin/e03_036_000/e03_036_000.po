@@ -1,0 +1,71 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ううっ…ううううっ…！
+msgctxt "0001 | KOTOKO UTSUGI"
+msgid "Ugh..."
+msgstr ""
+
+#. あらーん？　タマ切れー？
+msgctxt "0002 | GENOCIDER SHOU"
+msgid "Oh my! Shooting blanks, are we?"
+msgstr ""
+
+#. つって、最初からタマなんてねーか！
+#. ゲラゲラゲラゲラ！！
+msgctxt "0003 | GENOCIDER SHOU"
+msgid ""
+"Then again, you were never \"loaded\" in the\n"
+"first place! Kyehahaha!"
+msgstr ""
+
+#. な、なんてお下品なの…！
+msgctxt "0004 | KOTOKO UTSUGI"
+msgid "H-How vulgar!"
+msgstr ""
+
+#. おい、そんな顔をするのはまだはえーぞ。
+#. これからもっとお下品な目に…
+msgctxt "0005 | GENOCIDER SHOU"
+msgid ""
+"Hey, don't make that face! Or else you'll end\n"
+"up in a far more \"vulgar\" situation..."
+msgstr ""
+
+#. …おろろ？
+msgctxt "0006 | GENOCIDER SHOU"
+msgid "...Ororo?"
+msgstr ""
+
+#. ………………
+msgctxt "0007 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. う…ううっ…
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Ugh..."
+msgstr ""
+
+#. ダーメ、じっとしてろって…
+msgctxt "0009 | GENOCIDER SHOU"
+msgid "Whoa there, you better stay put!"
+msgstr ""
+
+#. 手元が狂って、アンタの首がチョッキンポロリに
+#. なっちゃうじゃん。
+msgctxt "0010 | GENOCIDER SHOU"
+msgid ""
+"If you don't, my hand might slip and\n"
+"then I go snip snip snip!"
+msgstr ""

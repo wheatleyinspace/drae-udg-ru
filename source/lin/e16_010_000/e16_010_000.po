@@ -1,0 +1,78 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. どうしたんだろう、この子達…
+#. すごく怯えてるように見えるけど。
+msgctxt "0001 | KOMARU NAEGI"
+msgid ""
+"What happened to these children? They\n"
+"look completely terrified."
+msgstr ""
+
+#. 大人が反撃に打って出るってわかって、
+#. 怯えてるだけでしょ。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"Probably just scared once they saw adults\n"
+"were fighting back."
+msgstr ""
+
+#. それこそ、子供の頃にいたじゃない。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"Remember those idiots back when you were a kid?\n"
+"The ones who would mess with a chained-up dog?"
+msgstr ""
+
+#. 鎖に繋がれた犬にちょっかいをかけ続けて、
+#. いつか反撃を喰らってそれ以来犬嫌いになるヤツ。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"Inevitably they'd get bitten, and then they\n"
+"end up with a fear of dogs."
+msgstr ""
+
+#. でも、それにしたって怯え過ぎじゃない？
+#. 本当に…オトナの反撃に怯えてるだけなのかな？
+msgctxt "0005 | KOMARU NAEGI"
+msgid ""
+"But don't they look just horrified? They're\n"
+"completely frozen in fear..."
+msgstr ""
+
+#. こいつらはあたし達の想像よりもガキで、
+#. こんな事態は想定していなかったか…あるいは…
+msgctxt "0006 | TOUKO FUKAWA"
+msgid ""
+"Maybe they're more childlike than we imagined.\n"
+"They never thought it would come to this. Or..."
+msgstr ""
+
+#. あるいは？　何かわかったの？
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Or...? Do you know something?"
+msgstr ""
+
+#. いや、はっきりと明言できる事は何もないわ。
+#. ただ嫌な予感がするってだけよ。
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "No, nothing definitive. Just a feeling."
+msgstr ""
+
+#. どっちにしろ…ガキの本拠地につけば、
+#. 嫌でもわかる事になるはずだわ。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"Regardless, once we get to the kids' HQ, we'll\n"
+"have all the answers, even if we don't want them."
+msgstr ""

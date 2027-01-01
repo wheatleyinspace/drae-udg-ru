@@ -1,0 +1,941 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 【仲島花音】
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "【Kanon Nakashima】"
+msgstr ""
+
+#. レオンお兄ちゃんが希望ヶ峰高校へ入学して、初めての
+#. お正月。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"The first New Year's day since Big Brother Leon\n"
+"went off to Hope's Peak Academy."
+msgstr ""
+
+#. 私は七輪の上のお餅のように膨れていた。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "I was puffing out my cheeks like a chipmunk."
+msgstr ""
+
+#. 否、ふて腐れていた。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "Sulking hard."
+msgstr ""
+
+#. こたつに肩から下を潜らせて、芋虫のようになって一人
+#. ごちる。
+msgctxt "0005 | EMPTY SPEAKER"
+msgid ""
+"Burrowed under my heated table from the shoulders\n"
+"down, I bitch to myself."
+msgstr ""
+
+#. 「ちょべりばだぁ…」
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "\"Wack...\""
+msgstr ""
+
+#. お兄ちゃんとの賭けを開始してから半年が経過するが、
+#. ちっとも、全然まったくもって、１６０なんて投げられ
+#. る気がしない。
+msgctxt "0007 | EMPTY SPEAKER"
+msgid ""
+"It's been half a year since I made my bet with\n"
+"Leon, and I don't think I'll ever throw 100..."
+msgstr ""
+
+#. 未だストライクゾーンにさえ入らない。
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "I can't even get it in the strike zone."
+msgstr ""
+
+#. どうやら私は、陰で「糸通し」なんてあだ名をつけられ
+#. ているらしい。
+msgctxt "0009 | EMPTY SPEAKER"
+msgid ""
+"I hear people calling me \"Needle's Eye\"\n"
+"behind my back."
+msgstr ""
+
+#. いつまでも入らなくて、見ていてイライラするから糸通
+#. し。
+msgctxt "0010 | EMPTY SPEAKER"
+msgid ""
+"Just watching me try to pitch frustrates them. No\n"
+"matter what, it won't go in. Hence, Needle's Eye."
+msgstr ""
+
+#. イケてるあだ名でいとおかし――
+msgctxt "0011 | EMPTY SPEAKER"
+msgid ""
+"I dunno, maybe it's not such a bad nickname...\n"
+"It kinda sounds elegant..."
+msgstr ""
+
+#. ってふざけんな！
+msgctxt "0012 | EMPTY SPEAKER"
+msgid "Argh, who am I kidding?"
+msgstr ""
+
+#. 「あああああもおおおおおおっ！」
+msgctxt "0013 | EMPTY SPEAKER"
+msgid "\"Jeez!\""
+msgstr ""
+
+#. あの賭けを始めてから、お兄ちゃんとは１度たりとも会
+#. っていない。
+msgctxt "0014 | EMPTY SPEAKER"
+msgid "Ever since the bet began, I haven't seen Leon once."
+msgstr ""
+
+#. 私とお兄ちゃんの家は車で１５分ほどで、そこそこ近所
+#. だけど、会おうと思わないと会える距離じゃなくて――
+msgctxt "0015 | EMPTY SPEAKER"
+msgid ""
+"His house is nearby, but it's still about 15\n"
+"minutes away. I'd need a good reason to go see him."
+msgstr ""
+
+#. 私は意地になっちゃって、学校でお兄ちゃんを見かけて
+#. もぷいっと視線をそらして――
+msgctxt "0016 | EMPTY SPEAKER"
+msgid ""
+"I was so stubborn, even if I saw Leon at school,\n"
+"I would avert my eyes."
+msgstr ""
+
+#. そんな詮のない日々を送っていたら、お兄ちゃんは希望
+#. ヶ峰学園に入学してしまって、それからは寮生活で――
+msgctxt "0017 | EMPTY SPEAKER"
+msgid ""
+"And while I spent my days frustrated and stubborn,\n"
+"Leon went away to school, living in a dorm..."
+msgstr ""
+
+#. …時すでに遅し。
+msgctxt "0018 | EMPTY SPEAKER"
+msgid "...The ship has sailed."
+msgstr ""
+
+#. いくら会おうと思っても、会えないほどの距離が開いて
+#. しまったのでした。
+msgctxt "0019 | EMPTY SPEAKER"
+msgid ""
+"No matter how much I wanted to see him,\n"
+"the distance was just too great."
+msgstr ""
+
+#. それならそれで、電話でもメールでもすればよかったけ
+#. ど…
+msgctxt "0020 | EMPTY SPEAKER"
+msgid ""
+"Maybe I should have sent an E-Mail or called\n"
+"his cell phone..."
+msgstr ""
+
+#. それもなんかね…
+msgctxt "0021 | EMPTY SPEAKER"
+msgid "But that would be too..."
+msgstr ""
+
+#. ハメられたとは言え、１度賭けに乗ってしまった手前、
+#. 女の意地が私の恋心を邪魔するのですよ…
+msgctxt "0022 | EMPTY SPEAKER"
+msgid ""
+"Even if he did trick me, I accepted the bet. And\n"
+"my refusal to end the bet interfered with my love..."
+msgstr ""
+
+#. オホホホホ…
+msgctxt "0023 | EMPTY SPEAKER"
+msgid "Ohohoho..."
+msgstr ""
+
+#. 「うあー…」
+msgctxt "0024 | EMPTY SPEAKER"
+msgid "\"Ah...\""
+msgstr ""
+
+#. 会いたい。
+msgctxt "0025 | EMPTY SPEAKER"
+msgid "I want to see him."
+msgstr ""
+
+#. 辛い。
+msgctxt "0026 | EMPTY SPEAKER"
+msgid "It hurts."
+msgstr ""
+
+#. 辛い辛い辛い辛い。
+msgctxt "0027 | EMPTY SPEAKER"
+msgid "It hurts. It hurts. It hurts. It hurts."
+msgstr ""
+
+#. 会いたい会いたい会いたい会いたい。
+msgctxt "0028 | EMPTY SPEAKER"
+msgid ""
+"I want to see him. I want to see him. I want to\n"
+"see him. I want to see him."
+msgstr ""
+
+#. こたつの中で身もだえていると、お雑煮の準備をしてい
+#. たお母さんが台所から声をかけてくる。
+msgctxt "0029 | EMPTY SPEAKER"
+msgid ""
+"As I writhe around under the table, I hear my\n"
+"mom calling me from the kitchen."
+msgstr ""
+
+#. 「今からレオンお兄ちゃん来るってよ」
+msgctxt "0030 | EMPTY SPEAKER"
+msgid "\"So apparently Leon is going to come over...\""
+msgstr ""
+
+#. 「…は？」
+msgctxt "0031 | EMPTY SPEAKER"
+msgid "\"...Huh?\""
+msgstr ""
+
+#. 「お正月はこっちに帰って来てて、ついでにお年玉を貰
+#. いにウチに来るんだって」
+msgctxt "0032 | EMPTY SPEAKER"
+msgid ""
+"\"He's back home for New Year's. He wants to come\n"
+"over so he can get his New Year's gift...\""
+msgstr ""
+
+#. 「…マジ？」
+msgctxt "0033 | EMPTY SPEAKER"
+msgid "\"...For real!?\""
+msgstr ""
+
+#. 「親にマジとか言うのはやめなさいって」
+msgctxt "0034 | EMPTY SPEAKER"
+msgid "\"I told you not to speak to your mother like that.\""
+msgstr ""
+
+#. 「え、つか、いや、今はそういうんじゃなくって――
+msgctxt "0035 | EMPTY SPEAKER"
+msgid "\"Huh!? Oh no, sorry, I mean..."
+msgstr ""
+
+#. マジですか？」
+msgctxt "0036 | EMPTY SPEAKER"
+msgid "Like, are you serious!?\""
+msgstr ""
+
+#. 「マジですよ」
+msgctxt "0037 | EMPTY SPEAKER"
+msgid "\"I am so for real.\""
+msgstr ""
+
+#. マジでか！！！！
+msgctxt "0038 | EMPTY SPEAKER"
+msgid "For real for real!?"
+msgstr ""
+
+#. 私は早送り映像みたいにこたつから飛び起きて、２階の
+#. 自室に上がって光の早さで化粧を整える。
+msgctxt "0039 | EMPTY SPEAKER"
+msgid ""
+"I jump up like I'm in fast-forward, went up to my\n"
+"room, and put on my make-up at light speed."
+msgstr ""
+
+#. 部屋着でいる訳にはいかないとお気に入りのワンピース
+#. に着替えようかと思うけど、どう見ても夏服だし、なん
+#. だこいつ気合い入ってるな…と引かれたら嫌なので、買っ
+#. たばかりのジーンズとシャツに留める。
+msgctxt "0040 | EMPTY SPEAKER"
+msgid ""
+"I can't let him see me in my jammies, but I don't\n"
+"want to look too desperate... I'll put on jeans."
+msgstr ""
+
+#. うおおおおおおおおおお！
+msgctxt "0041 | EMPTY SPEAKER"
+msgid "Woo hooooo!"
+msgstr ""
+
+#. レオン兄ちゃああああああああん！
+msgctxt "0042 | EMPTY SPEAKER"
+msgid "Big Brother Leooon!"
+msgstr ""
+
+#. お兄ちゃんお兄ちゃんお兄ちゃん！
+msgctxt "0043 | EMPTY SPEAKER"
+msgid "Big Brother, Big Brother, Big Brother!"
+msgstr ""
+
+#. お兄ちゃんに会えるのだ！
+msgctxt "0044 | EMPTY SPEAKER"
+msgid "I can see Big Brother!"
+msgstr ""
+
+#. ワールドイズマイン！
+msgctxt "0045 | EMPTY SPEAKER"
+msgid "World Is Miiiiiine!"
+msgstr ""
+
+#. 世界は私を中心に回っている！
+msgctxt "0046 | EMPTY SPEAKER"
+msgid "Leon is my world, and the world is all miiine!"
+msgstr ""
+
+#. 「…って」
+msgctxt "0047 | EMPTY SPEAKER"
+msgid "\"...Like...\""
+msgstr ""
+
+#. …ちょっと待て。
+msgctxt "0048 | EMPTY SPEAKER"
+msgid "No, wait, hold on a sec."
+msgstr ""
+
+#. …冷静になれ私。
+msgctxt "0049 | EMPTY SPEAKER"
+msgid "Calm down, girl."
+msgstr ""
+
+#. 私とお兄ちゃんの賭けは、まだ終わっていないのだ。
+msgctxt "0050 | EMPTY SPEAKER"
+msgid ""
+"The bet I made with Big Brother Leon isn't\n"
+"finished yet..."
+msgstr ""
+
+#. ――投げれなかったらっつーか…投げれるようになるま
+#. で、俺に話しかけんの禁止な。
+msgctxt "0051 | EMPTY SPEAKER"
+msgid ""
+"\"And I forbid you to even talk to me until you\n"
+"can do it.\""
+msgstr ""
+
+#. せっかく半年ぶりに会えるのに、私はお兄ちゃんと一言
+#. も言葉を交わせない？
+msgctxt "0052 | EMPTY SPEAKER"
+msgid ""
+"Even though it's been half a year, I can't\n"
+"even speak to Leon because of this bet!?"
+msgstr ""
+
+#. お兄ちゃんにもそんな気はない？
+msgctxt "0053 | EMPTY SPEAKER"
+msgid "Does Leon still feel the same way...?"
+msgstr ""
+
+#. マジでお年玉を貰いに来るだけ？
+msgctxt "0054 | EMPTY SPEAKER"
+msgid ""
+"Is he seriously coming over just to get\n"
+"his New Year's money?"
+msgstr ""
+
+#. お年玉ってお兄ちゃん、高校生にもなって何言ってんの？
+msgctxt "0055 | EMPTY SPEAKER"
+msgid ""
+"Seriously, Leon? You're a high schooler now,\n"
+"for Christ's sake."
+msgstr ""
+
+#. ――じゃなくて！
+msgctxt "0056 | EMPTY SPEAKER"
+msgid "...But, more importantly!"
+msgstr ""
+
+#. 同じ家の中にいるのに、言葉を交わせないなんて…
+msgctxt "0057 | EMPTY SPEAKER"
+msgid ""
+"We're finally under the same roof after all this\n"
+"time, but we can't exchange a single word...?"
+msgstr ""
+
+#. そんなの遠くにいて話せないよりも、よっぽど辛いじゃ
+#. んか。
+msgctxt "0058 | EMPTY SPEAKER"
+msgid ""
+"That's more painful than not talking to him\n"
+"because he's so far away..."
+msgstr ""
+
+#. 「…ちょべりばだ」
+msgctxt "0059 | EMPTY SPEAKER"
+msgid "\"...Wack...\""
+msgstr ""
+
+#. ガクンと肩を落としてダルンと背中を丸めていると、イ
+#. ンターフォンの音が響く。
+msgctxt "0060 | EMPTY SPEAKER"
+msgid ""
+"I drop my shoulders in disappointment. The\n"
+"doorbell rings."
+msgstr ""
+
+#. お兄ちゃんだ！
+msgctxt "0061 | EMPTY SPEAKER"
+msgid "It's Big Brother Leon!"
+msgstr ""
+
+#. ドタドタと階段を駆け下りる。
+msgctxt "0062 | EMPTY SPEAKER"
+msgid "I catapult myself down the stairs."
+msgstr ""
+
+#. 階段の手すりの陰から三和土を覗く。
+msgctxt "0063 | EMPTY SPEAKER"
+msgid ""
+"I peek toward the doorway from the\n"
+"shadows of the stair rail."
+msgstr ""
+
+#. お兄ちゃんがいる！
+msgctxt "0064 | EMPTY SPEAKER"
+msgid "There he is!"
+msgstr ""
+
+#. し！
+msgctxt "0065 | EMPTY SPEAKER"
+msgid "O!"
+msgstr ""
+
+#. か！！！
+msgctxt "0066 | EMPTY SPEAKER"
+msgid "M!"
+msgstr ""
+
+#. も！！！！！
+msgctxt "0067 | EMPTY SPEAKER"
+msgid "G!"
+msgstr ""
+
+#. イケメンになってる！！！！！！！！！！！！！！！！
+msgctxt "0068 | EMPTY SPEAKER"
+msgid "He became a total hottie!!!"
+msgstr ""
+
+#. 今までのクリクリ坊主も可愛かったけど、今のパンキッ
+#. シュな髪型も超クール！　男に磨きが掛かっている！
+msgctxt "0069 | EMPTY SPEAKER"
+msgid ""
+"He was drop-dead gorgeous with a shaved head, but\n"
+"now he's got this sexy, punk look..."
+msgstr ""
+
+#. 「…はわわっ！」
+msgctxt "0070 | EMPTY SPEAKER"
+msgid "\"Hubba hubba...\""
+msgstr ""
+
+#. 眼福すぎて、ついつい声が漏れてしまう。
+msgctxt "0071 | EMPTY SPEAKER"
+msgid ""
+"I couldn't help it! After seeing something\n"
+"beautiful like that, I said it involuntarily..."
+msgstr ""
+
+#. 「おっ、花音じゃん、久しぶりだな」
+msgctxt "0072 | EMPTY SPEAKER"
+msgid "\"Oh, hey, you. Long time no see.\""
+msgstr ""
+
+#. 「…は？」
+msgctxt "0073 | EMPTY SPEAKER"
+msgid "\"...Huh?\""
+msgstr ""
+
+#. …なんで普通に話しかけてきてんの？
+msgctxt "0074 | EMPTY SPEAKER"
+msgid ""
+"...Why...is he talking to me like\n"
+"nothing happened?"
+msgstr ""
+
+#. 「つかお前ダッセェな。１６０くらいでどんだけ時間掛
+#. かってんだっつーの！」
+msgctxt "0075 | EMPTY SPEAKER"
+msgid ""
+"\"Man, you're lame. How long is it gonna take you\n"
+"to throw that 100, huh?\""
+msgstr ""
+
+#. …え…何？
+msgctxt "0076 | EMPTY SPEAKER"
+msgid "...Huh? What?"
+msgstr ""
+
+#. もしかしてお兄ちゃん、１６０キロの豪速球って、誰で
+#. も投げられるものだと思ってる？
+msgctxt "0077 | EMPTY SPEAKER"
+msgid ""
+"Does Leon seriously think that I can throw\n"
+"the ball that fast?"
+msgstr ""
+
+#. 自分に簡単にできることは、他人にも簡単にできるはず
+#. だ的な？
+msgctxt "0078 | EMPTY SPEAKER"
+msgid ""
+"Like he just assumed that whatever he could do,\n"
+"others should be able to do, too?"
+msgstr ""
+
+#. ってことは、別にお兄ちゃんは私のことをハメた訳じゃ
+#. なかった？
+msgctxt "0079 | EMPTY SPEAKER"
+msgid "So...Big Brother Leon...didn't...trick me?"
+msgstr ""
+
+#. きちんとフェアな賭けをしてるつもりだった？
+msgctxt "0080 | EMPTY SPEAKER"
+msgid "He actually thought he was making a fair bet...?"
+msgstr ""
+
+#. 「…好き」
+msgctxt "0081 | EMPTY SPEAKER"
+msgid "\"...Love you.\""
+msgstr ""
+
+#. 「あ？」
+msgctxt "0082 | EMPTY SPEAKER"
+msgid "\"Huh?\""
+msgstr ""
+
+#. 「私はお兄ちゃんが好き。今もっと好きになっちゃった」
+msgctxt "0083 | EMPTY SPEAKER"
+msgid ""
+"\"I love you, Leon. I'm in love with you even\n"
+"more than before.\""
+msgstr ""
+
+#. 「意味わかんねぇよ。いいから中入ろうぜ。外ヤバい寒
+#. くてよ」
+msgctxt "0084 | EMPTY SPEAKER"
+msgid ""
+"\"...Can I at least come inside? It's freezing\n"
+"out here, one more minute and I'm a popsicle.\""
+msgstr ""
+
+#. 「あぁ、うん…」
+msgctxt "0085 | EMPTY SPEAKER"
+msgid "\"Oh, yeah...\""
+msgstr ""
+
+#. ヤバいのは私の方だっつーの！
+msgctxt "0086 | EMPTY SPEAKER"
+msgid "I'm the one freezing here!"
+msgstr ""
+
+#. 好きすぎてヤバい死にそうだっつーの！
+msgctxt "0087 | EMPTY SPEAKER"
+msgid "I love him so much, I'm choking up!"
+msgstr ""
+
+#. そんな風にテンションをぶち上げながら、お兄ちゃんと
+#. 一緒に居間へと戻り、一緒にこたつに入って、一緒にお
+#. 笑い番組を見る。
+msgctxt "0088 | EMPTY SPEAKER"
+msgid ""
+"With my excitement building, Leon and I go to the\n"
+"living room and watch a comedy show together."
+msgstr ""
+
+#. 「こいつあんま面白くねぇな」とか、
+msgctxt "0089 | EMPTY SPEAKER"
+msgid ""
+"Just chatting, y'know? Saying stuff like, \"This\n"
+"guy's not really that funny...\""
+msgstr ""
+
+#. 「あはは、面白いねー」とか、
+msgctxt "0090 | EMPTY SPEAKER"
+msgid "Or like, \"Haha, now that's funny!\""
+msgstr ""
+
+#. 「こいつヤバい久しぶりに見たな」とか、
+msgctxt "0091 | EMPTY SPEAKER"
+msgid ""
+"Or like, \"Shiiit, it's been a while since I've\n"
+"seen him on TV!\""
+msgstr ""
+
+#. 「あはははははは！」とか、
+msgctxt "0092 | EMPTY SPEAKER"
+msgid "Or just like, \"Hahahahaha!\""
+msgstr ""
+
+#. とか！　とか！　とか！　とか！
+msgctxt "0093 | EMPTY SPEAKER"
+msgid "Like, like, like, like!"
+msgstr ""
+
+#. お兄ちゃんとこんな時間を過ごせる日が来るなんて！
+msgctxt "0094 | EMPTY SPEAKER"
+msgid ""
+"I can't believe Leon and I are actually spending\n"
+"time together like this!"
+msgstr ""
+
+#. えへへ…超幸せ…
+msgctxt "0095 | EMPTY SPEAKER"
+msgid "Ehehe... I'm so happy..."
+msgstr ""
+
+#. 番組がＣＭに入ったタイミングで、お兄ちゃんが言う。
+msgctxt "0096 | EMPTY SPEAKER"
+msgid ""
+"When the show went into a commercial,\n"
+"Leon asked me something."
+msgstr ""
+
+#. 「何？　マジでお前練習してねぇの？」
+msgctxt "0097 | EMPTY SPEAKER"
+msgid "\"So what, are you just not practicing or something?\""
+msgstr ""
+
+#. 「してなくないし！　見てよほら！　これ！」
+msgctxt "0098 | EMPTY SPEAKER"
+msgid "\"I totally am! Here, just look at this!\""
+msgstr ""
+
+#. 私の対面に座るお兄ちゃんに、手の平をかざす。
+msgctxt "0099 | EMPTY SPEAKER"
+msgid "I lift my hand up to show Leon my palm."
+msgstr ""
+
+#. 「マージかよ…」と、お兄ちゃんが声を漏らす。
+msgctxt "0100 | EMPTY SPEAKER"
+msgid "\"You can't be serious...\""
+msgstr ""
+
+#. お兄ちゃんが驚いているのは、私の手の平にできた水ぶ
+#. くれのようなマメだ。
+msgctxt "0101 | EMPTY SPEAKER"
+msgid ""
+"Leon is surprised to see all the calluses\n"
+"I built up on the palm of my hand."
+msgstr ""
+
+#. 右手の指の付け根にそれぞれ１つずつ。
+msgctxt "0102 | EMPTY SPEAKER"
+msgid "One on each joint of the fingers."
+msgstr ""
+
+#. 自分で言うのはなんだけど、痛々しいったらありゃしな
+#. い。
+msgctxt "0103 | EMPTY SPEAKER"
+msgid ""
+"It might sound weird coming from me, but it\n"
+"does look pretty painful."
+msgstr ""
+
+#. 「ふぇーん、もうこんなお手々じゃお嫁にいけないよー」
+msgctxt "0104 | EMPTY SPEAKER"
+msgid ""
+"\"Aw, there's no wayyy I can be a bride\n"
+"with hands like thiiis...\""
+msgstr ""
+
+#. ８割以上ふざけてのジョークだったが、しかしお兄ちゃ
+#. んは沈黙を流した。
+msgctxt "0105 | EMPTY SPEAKER"
+msgid "I was mostly joking, but Leon remained silent."
+msgstr ""
+
+#. 「…………」
+msgctxt "0106 | EMPTY SPEAKER"
+msgid "\"...\""
+msgstr "\"...\""
+
+#. 表情から察するに、申し訳なさのようなものを感じてい
+#. るようだった。
+msgctxt "0107 | EMPTY SPEAKER"
+msgid "From his expression, he looks...sorry."
+msgstr ""
+
+#. 「…ちょっと！　やだなぁ！　冗談だし！」
+msgctxt "0108 | EMPTY SPEAKER"
+msgid "\"Hey, I was just playing!\""
+msgstr ""
+
+#. 「…お前、練習してるってマジなのな」
+msgctxt "0109 | EMPTY SPEAKER"
+msgid "\"...So you really were serious about practicing...\""
+msgstr ""
+
+#. 「だからマジだよ！　私は本気で勝ちたいんだもん！」
+msgctxt "0110 | EMPTY SPEAKER"
+msgid "\"Yeah, like I told ya! I seriously wanna win!\""
+msgstr ""
+
+#. 「なんでそんなに練習して投げれねぇかなぁ、１６０く
+#. らい」
+msgctxt "0111 | EMPTY SPEAKER"
+msgid ""
+"\"You practiced this hard, but you still can't\n"
+"throw 100 mph? 100 is like, nothing.\""
+msgstr ""
+
+#. 「…………」
+msgctxt "0112 | EMPTY SPEAKER"
+msgid "\"...\""
+msgstr "\"...\""
+
+#. …やっぱり、お兄ちゃんは私以上に野球というスポーツ
+#. をぶっ舐めているのだ。
+msgctxt "0113 | EMPTY SPEAKER"
+msgid ""
+"Just like I thought, baseball just comes naturally\n"
+"to Leon. He doesn't know how hard it really is..."
+msgstr ""
+
+#. だから、こんな無理難題を賭けとして選んだのだ。
+msgctxt "0114 | EMPTY SPEAKER"
+msgid "That's why he made such an unreasonable bet."
+msgstr ""
+
+#. 「…私も最近知ったんだけどさ、女ピッチャーの世界記
+#. 録って、１４０いってないんだよ？」
+msgctxt "0115 | EMPTY SPEAKER"
+msgid ""
+"\"...I heard recently that the world record for a\n"
+"female pitcher is 87 mph...\""
+msgstr ""
+
+#. 「…マジ？」
+msgctxt "0116 | EMPTY SPEAKER"
+msgid "\"...For real!?\""
+msgstr ""
+
+#. 「マジもマジで大マジだよ！」
+msgctxt "0117 | EMPTY SPEAKER"
+msgid "\"Seriously.\""
+msgstr ""
+
+#. 「じゃあ投げれるようになったら、お前が世界最速だな」
+msgctxt "0118 | EMPTY SPEAKER"
+msgid ""
+"\"If you can throw like that, you'll be the\n"
+"fastest in the world...\""
+msgstr ""
+
+#. お兄ちゃんがニカッと笑う。
+msgctxt "0119 | EMPTY SPEAKER"
+msgid "Leon smiles wide."
+msgstr ""
+
+#. やっぱりお兄ちゃんの笑顔は可愛いなぁ…
+msgctxt "0120 | EMPTY SPEAKER"
+msgid "Just like I thought, Leon's smile is so adorable..."
+msgstr ""
+
+#. じゃなくて！
+msgctxt "0121 | EMPTY SPEAKER"
+msgid "Wait, what did he say!?"
+msgstr ""
+
+#. 「無理なんだって！　１６０なんて！」
+msgctxt "0122 | EMPTY SPEAKER"
+msgid ""
+"\"'Throw like that'!? I told you, 100 mph\n"
+"is impossible for me!\""
+msgstr ""
+
+#. 「は？　なんで俺に投げれるもんが、お前に投げれねぇ
+#. んだよ」
+msgctxt "0123 | EMPTY SPEAKER"
+msgid "\"Huh? Why can't you throw it? I can.\""
+msgstr ""
+
+#. 「だってお兄ちゃんは天才じゃん！　もっと賭けの条件、
+#. 簡単にしてよ！」
+msgctxt "0124 | EMPTY SPEAKER"
+msgid ""
+"\"Because you're a genius superstar! Make the\n"
+"bet easier for me, at least!\""
+msgstr ""
+
+#. お兄ちゃんは１６０くらい、誰でも投げれると勘違いし
+#. ていたのだ。
+msgctxt "0125 | EMPTY SPEAKER"
+msgid ""
+"Leon seriously didn't know that 100 mph is\n"
+"really, really fast."
+msgstr ""
+
+#. それなら、１６０以外の『誰でも超えられるハードル』
+#. を、新しく設定するべきではないだろうか。
+msgctxt "0126 | EMPTY SPEAKER"
+msgid ""
+"If that's the case, he should totally just\n"
+"make the bet a bit easier..."
+msgstr ""
+
+#. いや――
+msgctxt "0127 | EMPTY SPEAKER"
+msgid "Hey, wait..."
+msgstr ""
+
+#. 「むしろさ、誰にでも投げれると思ってたんだったら、
+#. もうそれ賭けとして成立してないっていうか――
+msgctxt "0128 | EMPTY SPEAKER"
+msgid ""
+"\"If you thought that anybody could throw that pitch,\n"
+"then that would make the bet...really easy..."
+msgstr ""
+
+#. 賭けとか関係なしに、私のことを女の子として見てよ！」
+msgctxt "0129 | EMPTY SPEAKER"
+msgid "Bet or no bet, I want you to see me as a woman!\""
+msgstr ""
+
+#. 「お前、さっきから勘違いしてるっぽいけどよ。
+msgctxt "0130 | EMPTY SPEAKER"
+msgid "\"Okay, I think there's a misunderstanding here..."
+msgstr ""
+
+#. 別にオレ、誰でも１６０が投げれるとは思ってねぇぞ？
+msgctxt "0131 | EMPTY SPEAKER"
+msgid "It's not like I think just anybody can throw 100."
+msgstr ""
+
+#. 俺と同じ血が流れてんだったら、ギリいけっかなぁ、く
+#. らいにしか思ってねぇわ。オレもそこまでアホじゃねぇ
+#. って」
+msgctxt "0132 | EMPTY SPEAKER"
+msgid ""
+"You have the same blood as me in you. I figured\n"
+"that you might be able to do it.\""
+msgstr ""
+
+#. 「でも、お兄ちゃん、まだ投げれねぇのかよって…」
+msgctxt "0133 | EMPTY SPEAKER"
+msgid ""
+"\"But earlier you sounded disappointed. You\n"
+"said throwing 100 was like, nothing...\""
+msgstr ""
+
+#. 「なんとなく、お前なら投げちまうんじゃねぇかって気
+#. がしてたんだよなー」
+msgctxt "0134 | EMPTY SPEAKER"
+msgid "\"I feel like you can do it, Kanon.\""
+msgstr ""
+
+#. …なんだか雲行きが怪しくなってきたぞ。
+msgctxt "0135 | EMPTY SPEAKER"
+msgid ""
+"Well, it looks like things aren't turning\n"
+"out too well."
+msgstr ""
+
+#. 「…結局、お兄ちゃんは私に１６０を投げて欲しいの？
+#. 欲しくないの？」
+msgctxt "0136 | EMPTY SPEAKER"
+msgid "\"...So do you want me to throw it or not?\""
+msgstr ""
+
+#. 「別に、どっちでもねぇよ。なるようになんじゃねー
+#. の？」
+msgctxt "0137 | EMPTY SPEAKER"
+msgid ""
+"\"Hm, well...neither, I guess. Whatever happens,\n"
+"happens.\""
+msgstr ""
+
+#. 「…ちょべりばだ」
+msgctxt "0138 | EMPTY SPEAKER"
+msgid "\"...Wack...\""
+msgstr ""
+
+#. 「なはは、だからそれ古いっつーの！」
+msgctxt "0139 | EMPTY SPEAKER"
+msgid ""
+"\"Hahaha, didn't I tell you that word was\n"
+"too old school for you?\""
+msgstr ""
+
+#. 「…………」
+msgctxt "0140 | EMPTY SPEAKER"
+msgid "\"...\""
+msgstr "\"...\""
+
+#. もしかしたら、お兄ちゃんは私のことを好きなんじゃん？
+msgctxt "0141 | EMPTY SPEAKER"
+msgid "Does...Big Brother Leon actually like me?"
+msgstr ""
+
+#. そんな勝手な想像で、テンションをぶち上げていた数分
+#. 前の自分が恥ずかしい。
+msgctxt "0142 | EMPTY SPEAKER"
+msgid ""
+"I'm already embarrassed of how I acted a few minutes\n"
+"ago, getting all excited like that..."
+msgstr ""
+
+#. 「でもそうだな」と、お兄ちゃんが言う。
+msgctxt "0143 | EMPTY SPEAKER"
+msgid "\"But you're right,\" says Leon."
+msgstr ""
+
+#. 「賭けの条件を下げたりはしねぇけど、あとでちょっく
+#. ら教えてやるよ。１６０のコツみてぇなヤツ。
+msgctxt "0144 | EMPTY SPEAKER"
+msgid ""
+"\"I won't lower the difficulty of the bet, but I\n"
+"will give you some help. I'll train you."
+msgstr ""
+
+#. やっべ、オレの優しさマジで天井知らずだな。あはは、
+#. そりゃお前が好きになんのもしょーがねーか」
+msgctxt "0145 | EMPTY SPEAKER"
+msgid ""
+"Damn, I am just too nice for my own good sometimes.\n"
+"No wonder you like me!\""
+msgstr ""
+
+#. 「うん…」
+msgctxt "0146 | EMPTY SPEAKER"
+msgid "\"Yeah...\""
+msgstr ""
+
+#. 結局、お兄ちゃんはどういうつもりなのだろう。
+msgctxt "0147 | EMPTY SPEAKER"
+msgid ""
+"So after all this...what does Leon\n"
+"really want?"
+msgstr ""
+
+#. 『なるようになんじゃねーの？』とか言ってマジで適当。
+msgctxt "0148 | EMPTY SPEAKER"
+msgid ""
+"Saying stuff like, \"Whatever happens, happens\"?\n"
+"What the hell is that all about?"
+msgstr ""
+
+#. なるようになった結果、私が１６０を投げられなくても、
+#. 構わないのだろうか。
+msgctxt "0149 | EMPTY SPEAKER"
+msgid ""
+"If that's the case, will he not mind if\n"
+"it turns out I really can't throw the 100 mph pitch?"
+msgstr ""
+
+#. なるようになった結果、私が１６０を投げたら、喜んで
+#. くれるのだろうか。
+msgctxt "0150 | EMPTY SPEAKER"
+msgid ""
+"If that's the case...will I really be happy if I\n"
+"actually can throw that pitch...?"
+msgstr ""

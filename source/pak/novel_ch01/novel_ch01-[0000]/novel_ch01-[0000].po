@@ -1,0 +1,778 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ――１章――
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Chapter 1"
+msgstr ""
+
+#. 【葉隠康比呂】
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "【Yasuhiro Hagakure】"
+msgstr ""
+
+#. 『コドモ革命』始動数刻前――
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"Several hours before the \"Children's\n"
+"Revolution\" begins--"
+msgstr ""
+
+#. 未来機関とか言って全然だべ。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "Some \"Future Foundation.\""
+msgstr ""
+
+#. リアルな話、なんでこのご時世にヘリで移動なんだって。
+msgctxt "0005 | EMPTY SPEAKER"
+msgid ""
+"Let's be real. Why are we flying around\n"
+"in a helicopter right now?"
+msgstr ""
+
+#. 未来機関なんてカッコいい名前なら、セスナでもワープ
+#. ホールでも用意しろってんだ。
+msgctxt "0006 | EMPTY SPEAKER"
+msgid ""
+"With a cool name like Future Foundation, we\n"
+"aughta have Cessnas or warp holes or somethin'."
+msgstr ""
+
+#. 「――おうぇっ！」
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "\"Bleugh!\""
+msgstr ""
+
+#. 俺がえづくと同僚は「我慢しろ」だの「もうすぐで塔和
+#. シティだ」だの、ヘリの中を地獄にしないために思い思
+#. いの反応をしてみせるが、俺は全く酔っちゃいねぇ。
+msgctxt "0008 | EMPTY SPEAKER"
+msgid ""
+"I'm about to puke, and my comrade is telling me\n"
+"to \"hold it in,\" but I'm not airsick."
+msgstr ""
+
+#. これは演技だ。
+msgctxt "0009 | EMPTY SPEAKER"
+msgid "It's just an act."
+msgstr ""
+
+#. 酔ったフリをしているだけだ。
+msgctxt "0010 | EMPTY SPEAKER"
+msgid "I'm just pretending to be sick."
+msgstr ""
+
+#. 同僚を騙すだなんて罪悪感で胸が痛まないでもねぇけど、
+#. これはしょうがねぇことなんだ。
+msgctxt "0011 | EMPTY SPEAKER"
+msgid ""
+"It's not like I'm an asshole or somethin'. I\n"
+"don't want to put on this act, but I gotta."
+msgstr ""
+
+#. なにせ俺には、８００万を超える借金がある。
+msgctxt "0012 | EMPTY SPEAKER"
+msgid ""
+"After all, I have a debt of over 8 million\n"
+"looming over my head."
+msgstr ""
+
+#. 俺はそいつを返済するために、塔和シティへと向かうヘ
+#. リの中、酔った演技をしているのだ。
+msgctxt "0013 | EMPTY SPEAKER"
+msgid ""
+"To pay that back, I gotta keep up this little\n"
+"act on our way to Towa City."
+msgstr ""
+
+#. “抜けるような青空”の下――
+msgctxt "0014 | EMPTY SPEAKER"
+msgid "Under the \"fair blue sky\"--"
+msgstr ""
+
+#. ビルの屋上に作られたヘリポートに、俺達未来機関２０
+#. 名を乗せたヘリが到着する。
+msgctxt "0015 | EMPTY SPEAKER"
+msgid ""
+"The helicopter and 20 of us Future Foundation\n"
+"guys arrive at the heliport on the rooftop."
+msgstr ""
+
+#. 「ちょ、ちょっと出してくるべぅぇえっ！」
+msgctxt "0016 | EMPTY SPEAKER"
+msgid "\"I-I gotta get off!\""
+msgstr ""
+
+#. 同僚をかき分けて、一目散にヘリを降りる。
+msgctxt "0017 | EMPTY SPEAKER"
+msgid ""
+"I push my way through my comrades and leap\n"
+"out of the chopper at full speed."
+msgstr ""
+
+#. そのまま非常階段を下って屋外へと出て、ようやっと一
+#. 息をつく。
+msgctxt "0018 | EMPTY SPEAKER"
+msgid ""
+"I run down the emergency staircase, get\n"
+"outside, and finally take a little breather."
+msgstr ""
+
+#. 「…ひとまず作戦成功だべ」
+msgctxt "0019 | EMPTY SPEAKER"
+msgid "\"Mission accomplished...for now.\""
+msgstr ""
+
+#. あとは適当に金目の物を見つくろって、懐の中に収める
+#. だけだ。
+msgctxt "0020 | EMPTY SPEAKER"
+msgid ""
+"All I gotta do now is scout this town for some\n"
+"valuables, and slip 'em into my pockets."
+msgstr ""
+
+#. 塔和シティの機械は金になる。
+msgctxt "0021 | EMPTY SPEAKER"
+msgid "You can earn big bucks fencing Towa City tech."
+msgstr ""
+
+#. 世界最新鋭の技術がどうとかで、その界隈のオタクにとっ
+#. っては、喉から手が出るほどの１品なのだとか…
+msgctxt "0022 | EMPTY SPEAKER"
+msgid ""
+"They're like the cutting-edge technology now\n"
+"or whatever, so all the nerds want it bad."
+msgstr ""
+
+#. だから俺は塔和シティの機械機器を適当にパク――
+msgctxt "0023 | EMPTY SPEAKER"
+msgid "So that's why I came up with this plan to st--"
+msgstr ""
+
+#. …拝借して、それを一時的に質に入れて金を作るつもり
+#. でいる。
+msgctxt "0024 | EMPTY SPEAKER"
+msgid ""
+"...\"borrow\" some Towa Group machinery, hand it\n"
+"off to a pawn shop, and make myself some cash."
+msgstr ""
+
+#. わざわざヘリに酔った演技をして、ひとりビルの外へと
+#. 出たのはそのためだ。
+msgctxt "0025 | EMPTY SPEAKER"
+msgid ""
+"That's what the act was for, back at the\n"
+"helicopter. So I could run off alone."
+msgstr ""
+
+#. さすがの俺とは言えど、未来機関のヘリが停泊している
+#. ビルから盗むのは気が引けちまう。
+msgctxt "0026 | EMPTY SPEAKER"
+msgid ""
+"But even I'd feel guilty swiping something from\n"
+"this building, where the chopper landed."
+msgstr ""
+
+#. 「では、さっそく…」
+msgctxt "0027 | EMPTY SPEAKER"
+msgid "\"Now, let's see...\""
+msgstr ""
+
+#. 金目のものは…と辺りを見渡す。
+msgctxt "0028 | EMPTY SPEAKER"
+msgid "I gotta find some valuables. I scope it out."
+msgstr ""
+
+#. しかし、俺が立っているのはオフィス街のど真ん中。
+msgctxt "0029 | EMPTY SPEAKER"
+msgid ""
+"But the place I'm standing is smack-dab in the\n"
+"middle of the business district."
+msgstr ""
+
+#. 近代的な様相のビルがバンバンそびえ立っているだけで、
+#. それっぽい何かは目に入らない。
+msgctxt "0030 | EMPTY SPEAKER"
+msgid ""
+"The only thing I can see are modern-looking\n"
+"buildings towering over me. Nothin' to steal."
+msgstr ""
+
+#. 「能ある鷹は爪を隠す、的な感じだべ」
+msgctxt "0031 | EMPTY SPEAKER"
+msgid ""
+"\"A wise man keeps some of his talents in\n"
+"reserve...as they say.\""
+msgstr ""
+
+#. なんだか言葉の使い方を間違えた気がしないでもねぇけ
+#. ど、まあ誰に聞かれてもいねぇべ。
+msgctxt "0032 | EMPTY SPEAKER"
+msgid ""
+"I feel like I said that wrong, but whatever,\n"
+"it's not like anyone's listening."
+msgstr ""
+
+#. 今日が休日だというのと、ここがオフィス街だというの
+#. が相まって、俺の周囲に人気はない。
+msgctxt "0033 | EMPTY SPEAKER"
+msgid ""
+"This is the weekend in the business district,\n"
+"so there's no sign of anyone around."
+msgstr ""
+
+#. 金目のもの目当てに、オフィス街を適当に進む。
+msgctxt "0034 | EMPTY SPEAKER"
+msgid ""
+"Just winging it now, I stroll through the\n"
+"business district to try to find some goods."
+msgstr ""
+
+#. 「…むむっ！」
+msgctxt "0035 | EMPTY SPEAKER"
+msgid "\"...Rrrt!\""
+msgstr ""
+
+#. 背の高いビルに挟まれた路地に入ると、気になるものを
+#. 見つける。
+msgctxt "0036 | EMPTY SPEAKER"
+msgid ""
+"As I slip into the alley, I suddenly find\n"
+"something that catches my eye!"
+msgstr ""
+
+#. 公衆電話のような形をした――なんだこりゃ？
+msgctxt "0037 | EMPTY SPEAKER"
+msgid ""
+"It's shaped like a payphone... What the\n"
+"hell is this?"
+msgstr ""
+
+#. ガラス張りの直方体。
+msgctxt "0038 | EMPTY SPEAKER"
+msgid "A glass...rectangular...thing."
+msgstr ""
+
+#. 中には何も入っていねぇ。
+msgctxt "0039 | EMPTY SPEAKER"
+msgid "Nothing's inside."
+msgstr ""
+
+#. 現代アート？　そういうオブジェ？
+msgctxt "0040 | EMPTY SPEAKER"
+msgid "Modern art or somethin'?"
+msgstr ""
+
+#. いや、そりゃねぇべ。
+msgctxt "0041 | EMPTY SPEAKER"
+msgid "Nah, can't be."
+msgstr ""
+
+#. 何かのパンフレットで読んだことがある。
+msgctxt "0042 | EMPTY SPEAKER"
+msgid "I heard about this in some kinda pamphlet."
+msgstr ""
+
+#. 塔和シティの街角に置かれたあらゆるものは、なんらか
+#. の機械機器だと考えて８割方間違いない。
+msgctxt "0043 | EMPTY SPEAKER"
+msgid ""
+"Something like 80 percent of stuff on street\n"
+"corners in Towa City are mechanical components."
+msgstr ""
+
+#. きっとこいつも謎のハイテク機器で、こいつを質に入れ
+#. れば結構な金になるはずだ。
+msgctxt "0044 | EMPTY SPEAKER"
+msgid ""
+"This has gotta be some kind of high-tech\n"
+"machinery. Probably worth big bucks."
+msgstr ""
+
+#. 「初めの獲物はお前に決めたべッ！」
+msgctxt "0045 | EMPTY SPEAKER"
+msgid "\"I choose you, my first catch!\""
+msgstr ""
+
+#. こいつをパク――拝借して、借金の頭金にするべ！
+msgctxt "0046 | EMPTY SPEAKER"
+msgid ""
+"I'll just jack, er, borrow this and use it\n"
+"as a down payment on my debt!"
+msgstr ""
+
+#. …とは言ったものの、公衆電話サイズ。
+msgctxt "0047 | EMPTY SPEAKER"
+msgid ""
+"...Well, actually... This thing is the size\n"
+"of a payphone."
+msgstr ""
+
+#. どうにもこいつはでかすぎっぞ…
+msgctxt "0048 | EMPTY SPEAKER"
+msgid "I don't think it'll fit in my pocket..."
+msgstr ""
+
+#. しかし、簡単に諦める訳にはいかねぇ！
+msgctxt "0049 | EMPTY SPEAKER"
+msgid "But I can't just give up!"
+msgstr ""
+
+#. 「ぬぉぉぉおおおおおおっ！」
+msgctxt "0050 | EMPTY SPEAKER"
+msgid "\"Hrrrrrrrrrrrrrt!\""
+msgstr ""
+
+#. 火事場にタンスを背負うような姿勢で、謎機械を持ち上
+#. げようと試みる。
+msgctxt "0051 | EMPTY SPEAKER"
+msgid ""
+"I try to pick up the machine like I'm trying\n"
+"to give it a piggy-back ride."
+msgstr ""
+
+#. パトカーのサイレンのような、真っ赤な警報音が鳴り響
+#. く。
+msgctxt "0052 | EMPTY SPEAKER"
+msgid ""
+"A warning sound rings out, like the siren\n"
+"of a police car."
+msgstr ""
+
+#. やたら耳に刺さる音程で、何らかの危険を俺に教えてく
+#. れている。
+msgctxt "0053 | EMPTY SPEAKER"
+msgid ""
+"The noise stabs my ears harshly, as if trying\n"
+"to alert me of danger."
+msgstr ""
+
+#. 「いや――」
+msgctxt "0054 | EMPTY SPEAKER"
+msgid "\"Oh, wait...\""
+msgstr ""
+
+#. これは警報音じゃなくて、盗難防止のブザー音だ！
+msgctxt "0055 | EMPTY SPEAKER"
+msgid ""
+"This isn't a danger alarm, this is a theft\n"
+"prevention buzzer!"
+msgstr ""
+
+#. 俺は泥棒と勘違いされてんだべ！
+msgctxt "0056 | EMPTY SPEAKER"
+msgid "They think I'm a burglar!"
+msgstr ""
+
+#. 「そ、そうじゃねぇって！　俺は一時的に借りて、一時
+#. 的に金に換えようとしただけで、別に泥棒とかそういう
+#. のとは…！」
+msgctxt "0057 | EMPTY SPEAKER"
+msgid ""
+"\"N-No, it's not like that! I just wanted to\n"
+"borrow it for a bit for some money, man!\""
+msgstr ""
+
+#. 誰に向けるでもなく弁明していると気づく。
+msgctxt "0058 | EMPTY SPEAKER"
+msgid ""
+"That's the moment I realize I'm explaining\n"
+"myself to nobody."
+msgstr ""
+
+#. 道路を挟んで向こう側、前方２０メートルほど先から――
+msgctxt "0059 | EMPTY SPEAKER"
+msgid ""
+"But on the other side of the street, about\n"
+"65 feet ahead..."
+msgstr ""
+
+#. モノクマだ――
+msgctxt "0060 | EMPTY SPEAKER"
+msgid "I see Monokuma."
+msgstr ""
+
+#. 左目を真っ赤に光らせたモノクマが、こちらへ向けて駆
+#. けている。
+msgctxt "0061 | EMPTY SPEAKER"
+msgid ""
+"Monokuma's red eye lights up and he\n"
+"sprints at me!"
+msgstr ""
+
+#. 「はああぁっ！？」
+msgctxt "0062 | EMPTY SPEAKER"
+msgid "\"Huh!?\""
+msgstr ""
+
+#. 何だそりゃ！？
+msgctxt "0063 | EMPTY SPEAKER"
+msgid "What the fuuu--!?"
+msgstr ""
+
+#. 俺を泥棒と勘違いして、制裁を加えようとしている？
+msgctxt "0064 | EMPTY SPEAKER"
+msgid ""
+"Does he think I'm a thief or somethin'!? Is\n"
+"he here to lock me up!?"
+msgstr ""
+
+#. それともまさかの、コロシアイ学園生活２学期開始？
+msgctxt "0065 | EMPTY SPEAKER"
+msgid ""
+"Or maybe, he's trying to start up the 2nd\n"
+"round of the school killing incident!"
+msgstr ""
+
+#. どちらもありえねぇぇぇぇぇっ！
+msgctxt "0066 | EMPTY SPEAKER"
+msgid "No way! Both are bullshit!"
+msgstr ""
+
+#. っていうか――！
+msgctxt "0067 | EMPTY SPEAKER"
+msgid "I mean..."
+msgstr ""
+
+#. 「そうだべ…！」
+msgctxt "0068 | EMPTY SPEAKER"
+msgid "\"Right?\""
+msgstr ""
+
+#. そもそも、モノクマがこちらへ駆けて来てるっていうの
+#. が間違いなんだ！
+msgctxt "0069 | EMPTY SPEAKER"
+msgid ""
+"Monokuma can't really be running at\n"
+"me right now in the first place!"
+msgstr ""
+
+#. これは夢とか幻覚とか、とにかくそういうマヤカシだ！
+msgctxt "0070 | EMPTY SPEAKER"
+msgid ""
+"This has gotta be some kinda trick, like\n"
+"an illusion or something."
+msgstr ""
+
+#. なーんだ、そっか、マヤカシならしょうがねぇべ。
+msgctxt "0071 | EMPTY SPEAKER"
+msgid ""
+"Ah, I get it. If it's a trick, nothin'\n"
+"I can do about it I guess."
+msgstr ""
+
+#. きつく目をつむってから再度確認する。
+msgctxt "0072 | EMPTY SPEAKER"
+msgid ""
+"I close my eyes, clear my head, and open them\n"
+"one more time to confirm my suspicions."
+msgstr ""
+
+#. 「はああぁぁぁぁぁぁぁぁああっ！？」
+msgctxt "0073 | EMPTY SPEAKER"
+msgid "\"Huh!?\""
+msgstr ""
+
+#. 俺の視界に映る景色は何も変わらねぇ！
+msgctxt "0074 | EMPTY SPEAKER"
+msgid "The view didn't change one bit!"
+msgstr ""
+
+#. 左目を真っ赤に光らせたモノクマが、俺に向けて駆けて
+#. いる。
+msgctxt "0075 | EMPTY SPEAKER"
+msgid ""
+"Monokuma and his red, blinking eye\n"
+"are still charging at me!"
+msgstr ""
+
+#. モノクマはすでに道路を渡って路地に入って、俺との距
+#. 離を１０メートルほどにまで詰めている。
+msgctxt "0076 | EMPTY SPEAKER"
+msgid ""
+"Monokuma crossed the road, came into the\n"
+"alley, and is just a few feet from my face."
+msgstr ""
+
+#. 「な、なんでモノクマなんだよぉっ！」
+msgctxt "0077 | EMPTY SPEAKER"
+msgid "\"Wh-Why does it have to be Monokuma!?\""
+msgstr ""
+
+#. 両手から鋭い爪を伸ばして――
+msgctxt "0078 | EMPTY SPEAKER"
+msgid "Sliding his sharp claws out from his hands..."
+msgstr ""
+
+#. え？　あれって俺を殺そうとしているように見えるよう
+#. な――
+msgctxt "0079 | EMPTY SPEAKER"
+msgid ""
+"Huh? That kinda makes it look like...he's\n"
+"trying to kill me..."
+msgstr ""
+
+#. 「あ、ありえねぇ！　ありえねぇぇぇぇぇっ！」
+msgctxt "0080 | EMPTY SPEAKER"
+msgid "\"I-It's not possible! Impossible!\""
+msgstr ""
+
+#. どうにかこの場から逃げなくちゃ――
+msgctxt "0081 | EMPTY SPEAKER"
+msgid "I gotta get out of this possibility, man!"
+msgstr ""
+
+#. しかし、最悪な記憶が脳裏をかすめて身体が硬直する。
+msgctxt "0082 | EMPTY SPEAKER"
+msgid ""
+"But my worst memory crosses my mind, and my\n"
+"body freezes up."
+msgstr ""
+
+#. 全身から脂汗が滲み出る。
+msgctxt "0083 | EMPTY SPEAKER"
+msgid "Cold sweat drips from my entire body."
+msgstr ""
+
+#. 頭部から血が抜けていくのがわかる。
+msgctxt "0084 | EMPTY SPEAKER"
+msgid "I can feel the blood leave my face."
+msgstr ""
+
+#. モノクマが近づいてくる。
+msgctxt "0085 | EMPTY SPEAKER"
+msgid "Monokuma is coming closer."
+msgstr ""
+
+#. しかし身体は動かねぇ。
+msgctxt "0086 | EMPTY SPEAKER"
+msgid "But my body won't move."
+msgstr ""
+
+#. 「ま、待てって！　話せばゼッテーわかり合えるべ！」
+msgctxt "0087 | EMPTY SPEAKER"
+msgid ""
+"\"H-Hey, wait! I'm sure we can...talk\n"
+"this out!\""
+msgstr ""
+
+#. 「…………」
+msgctxt "0088 | EMPTY SPEAKER"
+msgid "\"...\""
+msgstr "\"...\""
+
+#. モノクマはなんの言葉も返してこねぇ。
+msgctxt "0089 | EMPTY SPEAKER"
+msgid "Monokuma doesn't say anything back."
+msgstr ""
+
+#. ただただ全力疾走で、俺との距離を詰める。
+msgctxt "0090 | EMPTY SPEAKER"
+msgid "He's still coming at me, and fast."
+msgstr ""
+
+#. 逃げなくては死んじまう。
+msgctxt "0091 | EMPTY SPEAKER"
+msgid "If I don't run, I'm gonna die."
+msgstr ""
+
+#. いや…もう…間にあう距離じゃねぇ…
+msgctxt "0092 | EMPTY SPEAKER"
+msgid ""
+"No, even if I run, he's already closed\n"
+"so much distance..."
+msgstr ""
+
+#. 俺の眼前で、どこまでも鋭利なモノクマの爪が、悪魔み
+#. たいに光る。
+msgctxt "0093 | EMPTY SPEAKER"
+msgid ""
+"Now, right before my eyes, Monokuma's claws\n"
+"shine like the devil, sharp till the end."
+msgstr ""
+
+#. ――終わった……
+msgctxt "0094 | EMPTY SPEAKER"
+msgid "...I'm a dead man."
+msgstr ""
+
+#. 絶望すると同時に短く息を吐く。
+msgctxt "0095 | EMPTY SPEAKER"
+msgid "And as I feel despair set in, I let out a gasp."
+msgstr ""
+
+#. ビリリと空気が震える。
+msgctxt "0096 | EMPTY SPEAKER"
+msgid "The atmosphere vibrates."
+msgstr ""
+
+#. 俺の頬の肉が細かく揺れる。
+msgctxt "0097 | EMPTY SPEAKER"
+msgid "I feel my jaw tremble, and every bit of stubble."
+msgstr ""
+
+#. 自分の頭蓋が破裂しているかのような爆音が轟く。
+msgctxt "0098 | EMPTY SPEAKER"
+msgid ""
+"As if my skull has ruptured, the sound of\n"
+"an explosion thunders out."
+msgstr ""
+
+#. いつの間にか閉じていたまぶたを開く。
+msgctxt "0099 | EMPTY SPEAKER"
+msgid "Hesitantly...I open my eyes."
+msgstr ""
+
+#. 「…は？」
+msgctxt "0100 | EMPTY SPEAKER"
+msgid "\"...Huh?\""
+msgstr ""
+
+#. 腰を抜かした俺の眼前に、モノクマの残骸が散らばって
+#. いる。
+msgctxt "0101 | EMPTY SPEAKER"
+msgid ""
+"The wreckage of a Monokuma is scattered\n"
+"around my feet."
+msgstr ""
+
+#. 身体の内側で爆発を起こしたような、見るも無惨なむく
+#. ろになっている。
+msgctxt "0102 | EMPTY SPEAKER"
+msgid ""
+"Like it exploded from the inside out. Truly\n"
+"a pitiful sight to behold."
+msgstr ""
+
+#. …えーっと、自爆した？
+msgctxt "0103 | EMPTY SPEAKER"
+msgid "...Uh, why did it self-destruct?"
+msgstr ""
+
+#. いや、でも、なんで…
+msgctxt "0104 | EMPTY SPEAKER"
+msgid "No, but, really, why?"
+msgstr ""
+
+#. 「バッカ何やってんの！　こんなとこにいたら危ない
+#. じゃん！」
+msgctxt "0105 | EMPTY SPEAKER"
+msgid ""
+"\"Idiot, what are you doing!? It's\n"
+"not safe here!\""
+msgstr ""
+
+#. 背後から声が聞こえて振り返る。
+msgctxt "0106 | EMPTY SPEAKER"
+msgid ""
+"I hear a voice from behind me and quickly\n"
+"turn around."
+msgstr ""
+
+#. ブレザータイプの制服に身を包んだ、女子高生が立って
+#. いる。
+msgctxt "0107 | EMPTY SPEAKER"
+msgid ""
+"A high school girl in a uniform and a blazer\n"
+"is standing in front of me."
+msgstr ""
+
+#. 栗色のボブヘアに、ぱっちりおめめでとってもキュート！
+msgctxt "0108 | EMPTY SPEAKER"
+msgid ""
+"Chestnut hair, in a bob. Big, round eyes.\n"
+"Super cute!"
+msgstr ""
+
+#. けど、ちょっとギャルっぽい容姿なのは減点だべ。
+msgctxt "0109 | EMPTY SPEAKER"
+msgid ""
+"But minus points for having the fashionista,\n"
+"thick make-up look."
+msgstr ""
+
+#. ――じゃなくて！
+msgctxt "0110 | EMPTY SPEAKER"
+msgid "Wait a minute, what's that!?"
+msgstr ""
+
+#. ＪＫの右手には、未来機関製のハッキング銃が握られて
+#. いる。
+msgctxt "0111 | EMPTY SPEAKER"
+msgid ""
+"In this girl's hand is a Hacking Gun\n"
+"made by Future Foundation."
+msgstr ""
+
+#. 「…えーっと」
+msgctxt "0112 | EMPTY SPEAKER"
+msgid "\"Um...\""
+msgstr ""
+
+#. このＪＫも未来機関？
+msgctxt "0113 | EMPTY SPEAKER"
+msgid ""
+"Is this high schooler also from\n"
+"Future Foundation?"
+msgstr ""
+
+#. いや、こんな奴は見たことねぇべ。
+msgctxt "0114 | EMPTY SPEAKER"
+msgid "Nah, couldn't be, I've never seen her before."
+msgstr ""
+
+#. でも、じゃあなんでハッキング銃を？
+msgctxt "0115 | EMPTY SPEAKER"
+msgid "Then how did she get that gun...?"
+msgstr ""
+
+#. 俺の混乱などどこ吹く風で、ＪＫがスカートをはためか
+#. せながら俺の手を取る。
+msgctxt "0116 | EMPTY SPEAKER"
+msgid ""
+"Paying my confused expression no mind, she\n"
+"grabs my hand and pulls, skirt fluttering."
+msgstr ""
+
+#. 紺色のソックスから覗く白い肌が眩しい――
+msgctxt "0117 | EMPTY SPEAKER"
+msgid ""
+"The white skin that peeks out just above\n"
+"the navy blue socks..."
+msgstr ""
+
+#. って、だからそうじゃなくてだな！
+msgctxt "0118 | EMPTY SPEAKER"
+msgid ""
+"Whoa, wait a minute, there are more pressing\n"
+"matters at hand here!"
+msgstr ""
+
+#. 「お、お前は一体なんなんだ！？」
+msgctxt "0119 | EMPTY SPEAKER"
+msgid "\"Wh-Who the hell are you?!\""
+msgstr ""
+
+#. 「自己紹介は後で！　どう考えてもここ危ないし！」
+msgctxt "0120 | EMPTY SPEAKER"
+msgid ""
+"\"Leave the intros for later! This place is\n"
+"dangerous!\""
+msgstr ""
+
+#. 訳もわからず、ＪＫに手を引かれて走り出す。
+msgctxt "0121 | EMPTY SPEAKER"
+msgid ""
+"And without another word, I start running\n"
+"with this girl leading the way."
+msgstr ""

@@ -1,0 +1,293 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. あ、あの…こんにちは。
+msgctxt "0001 | KOMARU NAEGI"
+msgid "U-Um... Hello."
+msgstr ""
+
+#. …はいよ。
+msgctxt "0002 | ???"
+msgid "...Yeah."
+msgstr ""
+
+#. ………………
+msgctxt "0003 | ???"
+msgid "..."
+msgstr "..."
+
+#. 無愛想な女…感じ悪いわね…
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "What a rude woman... Not so friendly, is she?"
+msgstr ""
+
+#. …悪かったね。
+msgctxt "0005 | ???"
+msgid "...Well, sorry 'bout that."
+msgstr ""
+
+#. えっ？　聞こえたのっ！？
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "Huh? You heard that!?"
+msgstr ""
+
+#. こっちは地獄耳でね…
+#. お陰で、聞きたくない話まで入ってきて面倒なんだよ。
+msgctxt "0007 | ???"
+msgid ""
+"I have sharp ears. I can even hear things I\n"
+"don't want to hear. It's a pain."
+msgstr ""
+
+#. あんたらも、ここの世話になるつもりなら、
+#. できる限り、耳を塞いでおいた方がいいかもしれないね。
+msgctxt "0008 | ???"
+msgid ""
+"If you two plan on staying here, it might be\n"
+"better if you cover your ears as much as possible."
+msgstr ""
+
+#. …げんなりするから。
+msgctxt "0009 | ???"
+msgid "...Because eventually, you'll get sick of it."
+msgstr ""
+
+#. げんなり…ですか？
+msgctxt "0010 | KOMARU NAEGI"
+msgid "Sick of it...?"
+msgstr ""
+
+#. あんまりソリが合わなくってさ…ここの連中とは。
+msgctxt "0011 | ???"
+msgid "I can't really get along with the people here..."
+msgstr ""
+
+#. ご不満なら…出て行けばいいじゃないの。
+msgctxt "0012 | TOUKO FUKAWA"
+msgid ""
+"If you're so unsatisfied with this place, why\n"
+"don't you just leave?"
+msgstr ""
+
+#. ま、その通りなんだけどね。
+#. ここにいても状況が好転する訳じゃないし。
+msgctxt "0013 | ???"
+msgid ""
+"Well, that's a good point. Staying here isn't\n"
+"going to improve the situation any."
+msgstr ""
+
+#. けど、アタシが１人でやれる事なんて限られてる…
+#. それなら、まだここにいた方がマシってね。
+msgctxt "0014 | ???"
+msgid ""
+"But what I can accomplish by myself is limited.\n"
+"Since that's the case, I'm better off being here."
+msgstr ""
+
+#. あ、その腕輪っ！？
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Ah, that wristband!"
+msgstr ""
+
+#. あんたの腕輪もそうなんだろ？
+#. 仲間に会ったのは初めてだよ。
+msgctxt "0016 | ???"
+msgid ""
+"Your wristband's the same too, right? This\n"
+"is my first time meeting an ally."
+msgstr ""
+
+#. あんたも…あのガキ共のゲームの
+#. ターゲットにされたの？
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "Are you a target in those brats' game too?"
+msgstr ""
+
+#. まったく傑作だよ…アタシとした事が、
+#. あんなガキンチョのオモチャにされちまうなんてね。
+msgctxt "0018 | ???"
+msgid ""
+"Yeah, how about that...? Of all people, I can't\n"
+"believe I was turned into a toy for those kids."
+msgstr ""
+
+#. あの…この腕輪を付けられた人って、
+#. 他にもいるんですか？
+msgctxt "0019 | KOMARU NAEGI"
+msgid ""
+"Um... Are there others like us who have\n"
+"wristbands on them?"
+msgstr ""
+
+#. あぁ…確かな人数はわからないけど、
+#. 少なくはないんじゃないかな。
+msgctxt "0020 | ???"
+msgid ""
+"Well, I'm not sure about the precise number,\n"
+"but there are plenty."
+msgstr ""
+
+#. きっと、他の連中は
+#. 今もこの街のどこかで怯えているはずだよ。
+msgctxt "0021 | ???"
+msgid ""
+"The others are somewhere in this town, probably\n"
+"shuddering in fear."
+msgstr ""
+
+#. できれば救い出して…ここに連れて来てやりたいね。
+msgctxt "0022 | ???"
+msgid ""
+"If possible, I want to save them...and bring\n"
+"them here."
+msgstr ""
+
+#. 救い出すって…あんたが？
+msgctxt "0023 | TOUKO FUKAWA"
+msgid "Save? You?"
+msgstr ""
+
+#. まさか…アタシにそんな力ないさ。
+#. ここにいる大人連中を使うんだよ。
+msgctxt "0024 | ???"
+msgid ""
+"No, of course not me personally. But some\n"
+"of the adults here..."
+msgstr ""
+
+#. ここでは、シロクマ以外の外出は禁止されてるけど、
+#. バレないようにこっそり使いに出せばいいんだ。
+msgctxt "0025 | ???"
+msgid ""
+"Listen, everyone other than Shirokuma isn't\n"
+"allowed outside, but they can sneak out."
+msgstr ""
+
+#. 実際、たまにそうやって、
+#. 外からタバコなんかを持ってきて貰ってるんだよ。
+msgctxt "0026 | ???"
+msgid ""
+"Actually, sometimes I have adults bring\n"
+"back cigarettes from the outside."
+msgstr ""
+
+#. よく…言う事聞いてくれるわね…
+msgctxt "0027 | TOUKO FUKAWA"
+msgid "I can't believe they actually listen to you..."
+msgstr ""
+
+#. 女の武器ってヤツを使うんだよ。
+#. こういう状況だと、特に有効だからね。
+msgctxt "0028 | ???"
+msgid ""
+"It's not hard. I use a woman's special charm.\n"
+"It's especially effective in situations like this."
+msgstr ""
+
+#. ま、大人になりたてのあんたらには、
+#. まだ使いこなせないだろうけどさ。
+msgctxt "0029 | ???"
+msgid ""
+"Of course, you girls aren't full adults yet, so\n"
+"you won't be able to really use your charm..."
+msgstr ""
+
+#. は、はい…
+msgctxt "0030 | KOMARU NAEGI"
+msgid "Y-Yeah..."
+msgstr ""
+
+#. そういう訳だから…腕輪の連中を見かけたり、
+#. 居場所の手掛かりを見つけたら、アタシに教えてよ。
+msgctxt "0031 | ???"
+msgid ""
+"But anyway, that's the gist of it. If you ever see\n"
+"someone with a wristband or clues, let me know."
+msgstr ""
+
+#. ここの連中を使って、
+#. ガキ共に殺される前に助けてやらないとね。
+msgctxt "0032 | ???"
+msgid ""
+"We have to save them before they get killed\n"
+"off by the brats."
+msgstr ""
+
+#. …はい、わかりました。
+msgctxt "0033 | KOMARU NAEGI"
+msgid "...Yeah, understood."
+msgstr ""
+
+#. あ、そうそう…大事な事言い忘れてたね。
+msgctxt "0034 | ???"
+msgid "Oh, that's right, I almost forgot."
+msgstr ""
+
+#. アタシは<CLT 03>“葉隠浩子”<CLT>だよ。
+#. バツイチで今は独身…年齢は内緒って事でよろしく。
+msgctxt "0035 | HIROKO HAGAKURE"
+msgid ""
+"The name's <CLT 03>Hiroko Hagakure<CLT>. I'm once-divorced\n"
+"and currently single. My age is a secret."
+msgstr ""
+
+#. 苗木こまるです、よろしくお願いします。
+msgctxt "0036 | KOMARU NAEGI"
+msgid "My name is Komaru Naegi. Pleased to meet you."
+msgstr ""
+
+#. は、葉隠とは…意外ね。
+#. しかも姉というよりは…母親よね？
+msgctxt "0037 | TOUKO FUKAWA"
+msgid ""
+"H-Hagakure... What a surprise. Doesn't\n"
+"seem like the older sister, maybe the mother...?"
+msgstr ""
+
+#. そっちのブツクサ言ってるの…あんたの名前は？
+msgctxt "0038 | HIROKO HAGAKURE"
+msgid "The one muttering over there... What's your name?"
+msgstr ""
+
+#. ふ、腐川冬子よ…
+msgctxt "0039 | TOUKO FUKAWA"
+msgid "I-It's Toko Fukawa..."
+msgstr ""
+
+#. オッケー、インプットしたよ。
+#. <CLT 03>“こまるっち”<CLT>と<CLT 03>“腐川っち”<CLT>だね。
+msgctxt "0040 | HIROKO HAGAKURE"
+msgid "Okay, noted. You're <CLT 03>Koko<CLT> and <CLT 03>Fufu<CLT>."
+msgstr ""
+
+#. な、なんで…あたしだけ名字なの？
+msgctxt "0041 | TOUKO FUKAWA"
+msgid "Wh-Why did you use my last name?"
+msgstr ""
+
+#. どうだっていいじゃない。
+#. 細かい事気にしてると肌に悪いよ。
+msgctxt "0042 | HIROKO HAGAKURE"
+msgid ""
+"Who cares? Worrying over little details is bad\n"
+"for the skin, hun."
+msgstr ""
+
+#. 適当なタイプね…
+#. やっぱり…そっくりだったわ。
+msgctxt "0043 | TOUKO FUKAWA"
+msgid ""
+"Jeez, half-assing it... You two are *definitely*\n"
+"related."
+msgstr ""

@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. な、何これ…？　おまる…？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Wh-What is this? A training potty...?"
+msgstr ""
+
+#. あんたの仲間じゃない…
+#. せっかくだから、またがってみれば？
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"Well, hehe, if it isn't your little buddy! Maybe\n"
+"you should try riding on it!"
+msgstr ""
+
+#. だから…仲間じゃないって。
+#. わたしは<CLT 03>“こまる”<CLT>だもん。
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Hey, who are you calling a <CLT 03>baby<CLT>!?"
+msgstr ""
+
+#. と言いつつ…またがるのね。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "You're offended, but you're still gonna ride it?"
+msgstr ""
+
+#. ………………
+msgctxt "0005 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. あ、意外と落ち着くかも…
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Ah, this is surprisingly relaxing..."
+msgstr ""
+
+#. ホ、ホントにっ！？
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "S-Seriously!?"
+msgstr ""

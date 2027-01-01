@@ -1,0 +1,78 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. レオンお兄ちゃん
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Big Brother Leon"
+msgstr ""
+
+#. レオンお兄ちゃんレオンお兄ちゃんレオンお兄ちゃんレ
+#. オンお兄ちゃんレオンお兄ちゃんレオンお兄ちゃんレオ
+#. ンお兄ちゃんレオンお兄ちゃんレオンお兄ちゃんレオン
+#. お兄ちゃんレオンお兄ちゃんレオンお兄ちゃんレオンお
+#. 兄ちゃんレオンお兄ちゃんレオンお兄ちゃんレオンお兄
+#. ちゃんレオンお兄ちゃんレオンお兄ちゃんレオンお兄ち
+#. ゃんレオンお兄ちゃんレオンお兄ちゃんレオンお兄ちゃ
+#. んレオンお兄ちゃんレオンお兄ちゃんレオンお兄ちゃん
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"Big Brother Leon Big Brother Leon Big Brother Leon \n"
+"Big Brother Leon Big Brother Leon Big Brother Leon \n"
+"Big Brother Leon Big Brother Leon Big Brother Leon \n"
+"Big Brother Leon Big Brother Leon Big Brother Leon \n"
+"Big Brother Leon Big Brother Leon Big Brother Leon \n"
+"Big Brother Leon Big Brother Leon Big Brother Leon \n"
+"Big Brother Leon Big Brother Leon Big Brother Leon \n"
+"Big Brother Leon Big Brother Leon Big Brother Leon"
+msgstr ""
+
+#. レオンお兄ちゃんレオンお兄ちゃんレオンお兄ちゃんレ
+#. オンお兄ちゃんレオンお兄ちゃんレオンお兄ちゃんレオ
+#. ンお兄ちゃんレオンお兄ちゃんレオンお兄ちゃんレオン
+#. お兄ちゃんレオンお兄ちゃんレオンお兄ちゃんレオンお
+#. 兄ちゃんレオンお兄ちゃんレオンお兄ちゃんレオンお兄
+#. ちゃんレオンお兄ちゃんレオンお兄ちゃんレオンお兄ち
+#. ゃんレオンお兄ちゃんレオンお兄ちゃんレオンお兄ちゃ
+#. んレオンお兄ちゃんレオンお兄ちゃんレオンお兄ちゃん
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"Big Brother Leon Big Brother Leon Big Brother Leon \n"
+"Big Brother Leon Big Brother Leon Big Brother Leon \n"
+"Big Brother Leon Big Brother Leon Big Brother Leon \n"
+"Big Brother Leon Big Brother Leon Big Brother Leon \n"
+"Big Brother Leon Big Brother Leon Big Brother Leon \n"
+"Big Brother Leon Big Brother Leon Big Brother Leon \n"
+"Big Brother Leon Big Brother Leon Big Brother Leon \n"
+"Big Brother Leon Big Brother Leon Big Brother Leon"
+msgstr ""
+
+#. ンお兄ちゃんレオンお兄ちゃんレオンお兄ちゃんレオン
+#. お兄ちゃんレオンお兄ちゃんレオンお兄ちゃんレオンお
+#. 兄ちゃんレオンお兄ちゃんレオンお兄ちゃんレオンお兄
+#. ちゃんレオンお兄ちゃんレオンお兄ちゃんレオンお兄ち
+#. ゃんレオンお兄ちゃんレオンお兄ちゃんレオンお兄ちゃ
+#. んレオンお兄ちゃんレオンお兄ちゃんレオンお兄ちゃん
+#. レオンお兄ちゃんレオンお兄ちゃんレオンお兄ちゃんレ
+#. オンお兄ちゃんレオンお兄ちゃんレオンお兄ちゃんレオ
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"Big Brother Leon Big Brother Leon Big Brother Leon \n"
+"Big Brother Leon Big Brother Leon Big Brother Leon \n"
+"Big Brother Leon Big Brother Leon Big Brother Leon \n"
+"Big Brother Leon Big Brother Leon Big Brother Leon \n"
+"Big Brother Leon Big Brother Leon Big Brother Leon \n"
+"Big Brother Leon Big Brother Leon Big Brother Leon \n"
+"Big Brother Leon Big Brother Leon Big Brother Leon \n"
+"Big Brother Leon Big Brother Leon Big Brother Leon \n"
+"Big Brother Leon Big Brother Leon Big Brother Leon"
+msgstr ""

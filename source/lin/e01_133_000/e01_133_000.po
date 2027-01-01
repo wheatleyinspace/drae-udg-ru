@@ -1,0 +1,397 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. やいやーい！　もう逃がさねーぞ、魔物どもーっ！
+msgctxt "0001 | MASARU DAIMON"
+msgid "Hey! I won't let you escape, Demons!"
+msgstr ""
+
+#. な、なんなの…？
+#. あの…やたら頭の悪そうなガキは…
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"Wh-What the hell? What's with this dorky\n"
+"little brat?"
+msgstr ""
+
+#. あ、あの子だよ…
+#. わたしに腕輪を付けた子供達の１人で…
+msgctxt "0003 | KOMARU NAEGI"
+msgid ""
+"I-It's him! He's one of the kids who put\n"
+"the wristband on me..."
+msgstr ""
+
+#. <CLT 03>“１人”<CLT>なんてザコ扱いすんなー！
+#. オレっちは<CLT 03>“希望の戦士”<CLT>のリーダーなんだゾ！
+msgctxt "0004 | MASARU DAIMON"
+msgid ""
+"<CLT 03>One of them<CLT>!? Don't treat me like some chump,\n"
+"I'm the leader of the <CLT 03>Warriors of Hope<CLT>!"
+msgstr ""
+
+#. オレっちは威張ってばっかで隠れてるだけの、
+#. オトナ共のリーダーぶった連中とはちげーんだ。
+msgctxt "0005 | MASARU DAIMON"
+msgid ""
+"I'm not like those adults who call themselves\n"
+"leaders but hide like cowards!"
+msgstr ""
+
+#. 誰よりも勇敢に最前線に立って、
+#. 後に続く仲間と手下を引っ張る最高のリーダー…
+msgctxt "0006 | MASARU DAIMON"
+msgid ""
+"The best leaders are the ones that stand\n"
+"bravely on the front lines!"
+msgstr ""
+
+#. それが<CLT 03>“勇者”<CLT>大門大さまなんだーい！！
+msgctxt "0007 | MASARU DAIMON"
+msgid "That's a true <CLT 03>Hero<CLT>, Lord Masaru Daimon!"
+msgstr ""
+
+#. えへ…えへへへへへへ…
+#. だよな…オレっちって頼もしくてカッケーよな。
+msgctxt "0008 | MASARU DAIMON"
+msgid ""
+"Ehe... Ehehehehe! That was cool, right? I\n"
+"looked totally cool right then, right?"
+msgstr ""
+
+#. すっかり酔ってるわね…
+#. ああいう風に、周りが見えてないガキは…厄介よ。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"What a narcissistic little ingrate... Brats like\n"
+"him always get what's coming to them."
+msgstr ""
+
+#. やい、いきなりリーダーが出てきてビビったか！？
+#. ビビってんだろー！？
+msgctxt "0010 | MASARU DAIMON"
+msgid ""
+"Hey, didja freak out when the leader of the whole\n"
+"group just popped up like that!? Scary, right!?"
+msgstr ""
+
+#. 情けねーなぁ！
+#. やっぱ、チンチン付いてないヤツは弱虫だ！
+msgctxt "0011 | MASARU DAIMON"
+msgid ""
+"Pathetic! Just like I always say, stupid little\n"
+"girls with no wieners are total cowards!"
+msgstr ""
+
+#. チ、チンチン！？
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "W-Wieners!?"
+msgstr ""
+
+#. あいつ…チンチンって言ったわよ…
+#. チンチンって…大きな声でチンチンって…！
+msgctxt "0013 | TOUKO FUKAWA"
+msgid ""
+"That kid... He said wiener... Wiener!? H-He\n"
+"j-just blurted out \"wieners\" like that!"
+msgstr ""
+
+#. ううっ…な、なんてハレンチなの…！
+#. 大きな…チンチンって…！
+msgctxt "0014 | TOUKO FUKAWA"
+msgid ""
+"Ugh, h-how indecent! Reprehensible! Big...\n"
+"Stupid... Wiener!"
+msgstr ""
+
+#. 腐川さんも…ちょっと言い過ぎかも。
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Um, Toko... You don't have to keep repeating it."
+msgstr ""
+
+#. よっしゃー！　じゃあ覚悟しろよ、魔物どもー！
+msgctxt "0016 | MASARU DAIMON"
+msgid "Alriiight! Brace yourselves, Demons!"
+msgstr ""
+
+#. 今更、犬みたいに、
+#. 腹を出して服従のポーズをしてもダメだかんなーッ！
+msgctxt "0017 | MASARU DAIMON"
+msgid ""
+"Even if you show your tummy like a dog and\n"
+"beg for mercy, you're gonna get it now!"
+msgstr ""
+
+#. 覚悟って…なんの？
+msgctxt "0018 | KOMARU NAEGI"
+msgid "Brace...for what?"
+msgstr ""
+
+#. 決まってんだろ！　ここは<CLT 03>『コロシアム』<CLT>だゾ！
+#. お前ら<CLT 03>“魔物”<CLT>を<CLT 03>『コロス』<CLT>んだよッ！
+msgctxt "0019 | MASARU DAIMON"
+msgid ""
+"Isn't that obvious!? This is a <CLT 03>Killesseum<CLT>! I'm\n"
+"gonna <CLT 03>kill<CLT> you <CLT 03>Demons<CLT>!"
+msgstr ""
+
+#. こ、殺すっ！？
+msgctxt "0020 | KOMARU NAEGI"
+msgid "K-Kill!?"
+msgstr ""
+
+#. あんたって…圧倒的に知能指数が足りてないのね。
+#. コロシアムと<CLT 03>『殺す』<CLT>は、何も関係ないわよ…
+msgctxt "0021 | TOUKO FUKAWA"
+msgid ""
+"Excuse you, you dolt... You can't even say it\n"
+"right, there's no such thing as a <CLT 03>Killesseum<CLT>."
+msgstr ""
+
+#. …へ？
+msgctxt "0022 | MASARU DAIMON"
+msgid "...Wha?"
+msgstr ""
+
+#. 古代ローマの円形闘技場<CLT 03>“コロッセウム”<CLT>の英語読みが
+#. <CLT 03>“コロシアム”<CLT>ってだけよ…
+msgctxt "0023 | TOUKO FUKAWA"
+msgid ""
+"It's pronounced <CLT 03>colosseum<CLT>, which is an\n"
+"amphitheatre made in ancient Rome..."
+msgstr ""
+
+#. それも知らずにカッコ付けちゃって…
+#. フン、やっぱりガキね。
+msgctxt "0024 | TOUKO FUKAWA"
+msgid ""
+"Acting all cool like that and not even knowing\n"
+"how to pronounce it... You really are a kid!"
+msgstr ""
+
+#. し、知ってらい…今のは小粋な勇者ジョークだい！
+#. お前ら…<CLT 03>“魔物”<CLT>のクセに生意気だゾ！！
+msgctxt "0025 | MASARU DAIMON"
+msgid ""
+"I-I knew that! It was just a... A special Hero\n"
+"joke! You are one mouthy <CLT 03>Demon<CLT>!"
+msgstr ""
+
+#. 大体、その<CLT 03>“魔物”<CLT>って…なんなのよ？
+#. まさか…あたし達の事？
+msgctxt "0026 | TOUKO FUKAWA"
+msgid ""
+"What is this <CLT 03>Demon<CLT> thing in the first place?\n"
+"That better not be about us."
+msgstr ""
+
+#. わたし達って言うか…大人の事なんじゃないかな？
+msgctxt "0027 | KOMARU NAEGI"
+msgid ""
+"It's not just us... Isn't he talking about\n"
+"adults in general?"
+msgstr ""
+
+#. …はぁ？
+msgctxt "0028 | TOUKO FUKAWA"
+msgid "...Huh?"
+msgstr ""
+
+#. あぁ、そうだ…お前らオトナは<CLT 03>“魔物”<CLT>だ…
+#. オレっち達コドモの敵なんだ…
+msgctxt "0029 | MASARU DAIMON"
+msgid ""
+"Yeah, that's right... You adults are <CLT 03>Demons<CLT>...\n"
+"You are our enemies... Enemies of kids..."
+msgstr ""
+
+#. だから…オレっちは<CLT 03>“希望の戦士”<CLT>のみんなと一緒に、
+#. 邪悪で小賢しい魔物共を一匹残らず狩りまくって…
+msgctxt "0030 | MASARU DAIMON"
+msgid ""
+"That's why me and the <CLT 03>Warriors of Hope<CLT> are\n"
+"gonna hunt down every last one of you!"
+msgstr ""
+
+#. そんで、この街に<CLT 03>『コドモだけの平和な楽園』<CLT>を
+#. 作るんだーい！
+msgctxt "0031 | MASARU DAIMON"
+msgid ""
+"And then make a <CLT 03>peaceful paradise just for \n"
+"children<CLT> in this town!"
+msgstr ""
+
+#. な、何…あれ…？
+msgctxt "0032 | KOMARU NAEGI"
+msgid "Wh-What...is that...?"
+msgstr ""
+
+#. なんだよ、もー！　見てわかんねーのかよー！
+#. こいつらはオレっちが狩った魔物だーい！
+msgctxt "0033 | MASARU DAIMON"
+msgid ""
+"What, you can't tell just by looking!? These guys\n"
+"are the Demons I've hunted down!"
+msgstr ""
+
+#. えっへっへー！　どうだ、すっげーだろ！
+#. １兆億点満点だろーーーーっ！！
+msgctxt "0034 | MASARU DAIMON"
+msgid ""
+"Ehehe! How 'bout it!? Isn't it awesome!?\n"
+"It's worth one trillion brazillion points!"
+msgstr ""
+
+#. おまる…ダメよ…！
+#. み、見ちゃ…ダメよ…！
+msgctxt "0035 | TOUKO FUKAWA"
+msgid ""
+"Omaru...you can't look!\n"
+"Whatever you do, don't look at it..."
+msgstr ""
+
+#. う…ううぐぅっ……
+msgctxt "0036 | KOMARU NAEGI"
+msgid "Ugh... Oh my god..."
+msgstr ""
+
+#. 見ちゃダメって…い、言ってるでしょ！
+msgctxt "0037 | TOUKO FUKAWA"
+msgid "I-I told you not to look!"
+msgstr ""
+
+#. こいつらは…ちょっと産んで育てたってだけで、
+#. この客席にいるみんなを支配していた魔物だ…
+msgctxt "0038 | MASARU DAIMON"
+msgid ""
+"Just because they gave birth to us and raised us,\n"
+"they thought they could control us all!"
+msgstr ""
+
+#. 勇者であるオレっちがそれを狩って、
+#. みんなを自由にしてやったんだーい！
+msgctxt "0039 | MASARU DAIMON"
+msgid ""
+"As Hero, I hunted them down and let everyone\n"
+"go free!"
+msgstr ""
+
+#. えへへ…そんなに褒めなくってもいいってぇ…
+#. リーダーとして当たり前の事しただけなんだからさぁ…
+msgctxt "0040 | MASARU DAIMON"
+msgid ""
+"Ehehe... Now now, don't praise me *too* much...\n"
+"I just did what any good leader would do..."
+msgstr ""
+
+#. な、なんで…こんな事ができるの…？
+msgctxt "0041 | KOMARU NAEGI"
+msgid "H-How could you do this...?"
+msgstr ""
+
+#. あなた達だって…いつか大人になるのに…
+#. それなのに、こんな事…
+msgctxt "0042 | KOMARU NAEGI"
+msgid ""
+"You guys... You all realize that one day you will\n"
+"all be adults too, right?"
+msgstr ""
+
+#. オトナになんかならねーよッ！！
+msgctxt "0043 | MASARU DAIMON"
+msgid "I won't become an adult!"
+msgstr ""
+
+#. オレっちは<CLT 03>“希望の戦士”<CLT>のみんなと約束したんだ…
+#. モナカちゃんと約束したんだ…
+msgctxt "0044 | MASARU DAIMON"
+msgid ""
+"I made a promise with the <CLT 03>Warriors of Hope<CLT>! \n"
+"I made a promise with Monaca..."
+msgstr ""
+
+#. 汚くて醜くて臭い魔物になるくらいなら、
+#. コドモのまま死ぬんだって！
+msgctxt "0045 | MASARU DAIMON"
+msgid ""
+"If I'm gonna turn into a dirty, mean, ugly,\n"
+"smelly Demon, I'd rather die as a kid!"
+msgstr ""
+
+#. ほら…聞こえるだろ？
+#. みんな…オレっちに感謝してくれてるんだ…
+msgctxt "0046 | MASARU DAIMON"
+msgid ""
+"You see...? You can hear it, right? Everyone\n"
+"loves me... They appreciate me..."
+msgstr ""
+
+#. オレっちは…みんなの<CLT 03>“勇者”<CLT>だからな…
+msgctxt "0047 | MASARU DAIMON"
+msgid "Because I'm their <CLT 03>Hero<CLT>..."
+msgstr ""
+
+#. オレっちが…一匹残らず魔物を狩りつくせば…
+#. もう…誰も怯えないんで済むんだ…
+msgctxt "0048 | MASARU DAIMON"
+msgid ""
+"If I...hunt down every single Demon... Then\n"
+"nobody has to be afraid anymore!"
+msgstr ""
+
+#. あいつらの理不尽な暴力なんかに…
+#. お、怯えないで済むんだぁ！！
+msgctxt "0049 | MASARU DAIMON"
+msgid ""
+"Th-They won't have to be afraid of the violence,\n"
+"and the pain!"
+msgstr ""
+
+#. お、怯え……ないで……
+msgctxt "0050 | MASARU DAIMON"
+msgid "W-Won't have to... Afraid..."
+msgstr ""
+
+#. うぅぅぅううぅぅ…
+msgctxt "0051 | MASARU DAIMON"
+msgid "*sob*..."
+msgstr ""
+
+#. お、怯え…ない…ゾ…
+#. 怖くなんか…ないんだゾ…
+msgctxt "0052 | MASARU DAIMON"
+msgid ""
+"I-I won't...be...afraid...\n"
+"I'm not...scared...at all..."
+msgstr ""
+
+#. 痛いのも暗いのも怖いのも酒臭いのも痛いのも…
+#. もう…怖くなんてないんだ…
+msgctxt "0053 | MASARU DAIMON"
+msgid ""
+"I don't hafta be scared of the... The dark and\n"
+"the pain and the alcohol smell... Not anymore..."
+msgstr ""
+
+#. いくら殴られて…殴られて殴られて殴られて殴られても
+#. もう…怯えたりなんか…
+msgctxt "0054 | MASARU DAIMON"
+msgid ""
+"Not anymore, not anymore! No matter how much you\n"
+"beat me, I won't be afraid anymore! You hear me!?"
+msgstr ""
+
+#. お、怯え…たり…なんか……
+msgctxt "0055 | MASARU DAIMON"
+msgid "Not going...be afr...aid..."
+msgstr ""

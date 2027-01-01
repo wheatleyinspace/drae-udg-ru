@@ -1,0 +1,64 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. …どう？　みんないい人だから、
+#. 心配いらなそうでしょ？
+msgctxt "0001 | SHIROKUMA"
+msgid ""
+"...So? Everyone here is so nice, there's\n"
+"nothing to worry about, right?"
+msgstr ""
+
+#. あの辛気臭い連中が<CLT 03>“いい人”<CLT>なら…
+#. 世界には悪い人なんて存在しないでしょうね。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"If these irritating cowards are <CLT 03>nice people<CLT>,\n"
+"this world must not be made up of bad people."
+msgstr ""
+
+#. きっと<CLT 03>『良い子のみんなは～』<CLT>なんてテロップも
+#. 用なしになるわね…
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"And that \"<CLT 03>stranger danger<CLT>\" warning\n"
+"would no longer be needed..."
+msgstr ""
+
+#. わぁ、とっても素敵な世界だね！
+#. ボクの理想そのものだよ！
+msgctxt "0004 | SHIROKUMA"
+msgid ""
+"Wow, such an amazing world! That's the\n"
+"epitome of my ideal!"
+msgstr ""
+
+#. …嫌味で言ってんのよ。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "...I was being sarcastic."
+msgstr ""
+
+#. じゃあ、そろそろ本題に入ろうか。
+msgctxt "0006 | SHIROKUMA"
+msgid ""
+"Well then, it's about time we went back to\n"
+"the important stuff."
+msgstr ""
+
+#. ここが会議室になってるから、話は中でしよう。
+#. どうぞ、入って入って。
+msgctxt "0007 | SHIROKUMA"
+msgid ""
+"This place is used as a conference room, so\n"
+"let's talk inside. Here, come in!"
+msgstr ""

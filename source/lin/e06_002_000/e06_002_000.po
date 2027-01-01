@@ -1,0 +1,252 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. だからね…わたしがこの街に残る事にしたのは、
+#. 誰かに強制されたりした訳じゃなくて…
+msgctxt "0001 | KOMARU NAEGI"
+msgid ""
+"So the reason I've decided to stay isn't\n"
+"because someone forced me to..."
+msgstr ""
+
+#. ちゃんと、自分で決めた事なんだよ。
+msgctxt "0002 | KOMARU NAEGI"
+msgid "It's a choice I made myself."
+msgstr ""
+
+#. まぁ、わたしなんかが残ったところで、
+#. 何かが変わる訳じゃないのはわかってるし…
+msgctxt "0003 | KOMARU NAEGI"
+msgid ""
+"But I know that I can't just expect things to\n"
+"change right away, just because I'm staying..."
+msgstr ""
+
+#. お兄ちゃんみたいに、
+#. 誰かの希望になれないのもわかってる…
+msgctxt "0004 | KOMARU NAEGI"
+msgid "I know that I can't become real hope, like you..."
+msgstr ""
+
+#. だからね…わたしは待つ事にするよ。
+msgctxt "0005 | KOMARU NAEGI"
+msgid "So...I'm going to wait."
+msgstr ""
+
+#. お兄ちゃん達が<CLT 03>“絶望の残党”<CLT>をやっつけて、
+#. 安心してこの街に迎えに来てくれる日をさ。
+msgctxt "0006 | KOMARU NAEGI"
+msgid ""
+"I'm going to wait for the day you guys defeat the\n"
+"<CLT 03>Remnants of Despair<CLT> and come home safe."
+msgstr ""
+
+#. あ、だけど…焦らなくて大丈夫だからね。
+msgctxt "0007 | KOMARU NAEGI"
+msgid ""
+"Ah, but...you don't have to rush or\n"
+"anything, okay?"
+msgstr ""
+
+#. わたしは、お兄ちゃんが来てくれる時まで、
+#. ちゃんと待ってられるからさ。
+msgctxt "0008 | KOMARU NAEGI"
+msgid "I'll wait until the day you come to pick me up."
+msgstr ""
+
+#. わたしには十神さんから預かった銃があるし、
+#. それに…腐川さんって心強い友達がいるしね。
+msgctxt "0009 | KOMARU NAEGI"
+msgid ""
+"I have the gun Mister Byakuya gave me...and I\n"
+"have my reliable friend, Toko."
+msgstr ""
+
+#. あ、それとね…
+#. お父さんとお母さんの事なんだけど…
+msgctxt "0010 | KOMARU NAEGI"
+msgid "And... About Mom and Dad..."
+msgstr ""
+
+#. …結局、わからなかったんだ。
+msgctxt "0011 | KOMARU NAEGI"
+msgid "...I didn't find anything."
+msgstr ""
+
+#. 後でわたしが行った時には、
+#. 拷問部屋の奥にはもう何もなくてさ…
+msgctxt "0012 | KOMARU NAEGI"
+msgid ""
+"I went to the torture room later, but it\n"
+"was empty."
+msgstr ""
+
+#. 多分、わたしがあの子に見せられたのは、
+#. 前もって録画しておいた映像だったんだね。
+msgctxt "0013 | KOMARU NAEGI"
+msgid ""
+"The film that girl forced me to watch must have\n"
+"been recorded earlier, or fake..."
+msgstr ""
+
+#. でも…わからないって事はさ、
+#. どこかで元気でやってる可能性もあるって事だよね。
+msgctxt "0014 | KOMARU NAEGI"
+msgid ""
+"That means there's a chance they're\n"
+"alive and well somewhere, right?"
+msgstr ""
+
+#. だったら…わたしはそれを信じる事にするよ。
+msgctxt "0015 | KOMARU NAEGI"
+msgid ""
+"Maybe even somewhere in this city. That's\n"
+"what I choose to believe."
+msgstr ""
+
+#. …じゃあ、長くなっちゃったし、
+#. そろそろ終わりにしておくね。
+msgctxt "0016 | KOMARU NAEGI"
+msgid ""
+"...Okay, sorry, this video is getting pretty\n"
+"long... I guess I should wrap it up."
+msgstr ""
+
+#. 今度会う時は…お兄ちゃんがビックリするくらいに
+#. 成長してるかもよ。
+msgctxt "0017 | KOMARU NAEGI"
+msgid ""
+"The next time you see me...I might be so\n"
+"grown up you don't even recognize me."
+msgstr ""
+
+#. わたしが、お兄ちゃんを見てビックリしたのと、
+#. 同じくらいにね。
+msgctxt "0018 | KOMARU NAEGI"
+msgid "Just like how surprised I was when I saw you."
+msgstr ""
+
+#. …じゃあね、お兄ちゃん。
+msgctxt "0019 | KOMARU NAEGI"
+msgid "...See ya later, Makoto."
+msgstr ""
+
+#. そういう事らしいぞ…
+msgctxt "0020 | BYAKUYA TOGAMI"
+msgid "So that's the situation."
+msgstr ""
+
+#. あの怯えているだけだったお前の妹が…
+#. まさか、こんな事を言い出すとはな。
+msgctxt "0021 | BYAKUYA TOGAMI"
+msgid ""
+"I thought all your sister was good for was\n"
+"cowering in fear... But there you have it."
+msgstr ""
+
+#. 本当だよ…
+msgctxt "0022 | MAKOTO NAEGI"
+msgid "Seriously..."
+msgstr ""
+
+#. もう…とっくにビックリしてるよ…
+msgctxt "0023 | MAKOTO NAEGI"
+msgid "Well...she's surprised me before..."
+msgstr ""
+
+#. おい、苗木…わかっているだろうな？
+msgctxt "0024 | BYAKUYA TOGAMI"
+msgid "Hey Makoto... You know what we have to do, right?"
+msgstr ""
+
+#. 俺達はこのバカげた争いをさっさと終わらせ、
+#. あいつらを迎えに行かねばならない…
+msgctxt "0025 | BYAKUYA TOGAMI"
+msgid ""
+"We have to stop this idiotic \"war\" and\n"
+"return here to retrieve them."
+msgstr ""
+
+#. あいつらの期待を裏切る訳にはいかないからな。
+msgctxt "0026 | BYAKUYA TOGAMI"
+msgid "We wouldn't want to betray their expectations."
+msgstr ""
+
+#. …うん、そうだね。
+msgctxt "0027 | MAKOTO NAEGI"
+msgid "...Yeah, you're right."
+msgstr ""
+
+#. …十神クン、ボクは決めたよ。
+msgctxt "0028 | MAKOTO NAEGI"
+msgid "I've made up my mind, Byakuya."
+msgstr ""
+
+#. もし次にこんな状況になったら…
+#. たとえ、それがどんなに危険な罠だろうと…
+msgctxt "0029 | MAKOTO NAEGI"
+msgid ""
+"If a situation like this ever happens again... No\n"
+"matter how dangerous the trap..."
+msgstr ""
+
+#. ボクはそこに飛び込んでいくよ。
+#. 自分の手で…ちゃんと終わらせる為にね。
+msgctxt "0030 | MAKOTO NAEGI"
+msgid ""
+"I'm jumping right in. So I can end it properly.\n"
+"With my own two hands."
+msgstr ""
+
+#. ………………
+msgctxt "0031 | BYAKUYA TOGAMI"
+msgid "..."
+msgstr "..."
+
+#. 今の言葉を聞いて…
+#. あの学園で、お前が言っていた事を思い出したぞ。
+msgctxt "0032 | BYAKUYA TOGAMI"
+msgid ""
+"Hearing you say that reminds me of what you\n"
+"said back at the academy."
+msgstr ""
+
+#. …え？
+msgctxt "0033 | MAKOTO NAEGI"
+msgid "Huh?"
+msgstr ""
+
+#. 希望は伝染する…か…
+msgctxt "0034 | BYAKUYA TOGAMI"
+msgid "Hope keeps going, huh..."
+msgstr ""
+
+#. いいだろう…
+#. 俺もしばらくはお前に協力してやるよ。
+msgctxt "0035 | BYAKUYA TOGAMI"
+msgid ""
+"Fine. I'll partner with you. For just\n"
+"a little while."
+msgstr ""
+
+#. せめて…お前の妹と腐川への借りを返すまではな。
+msgctxt "0036 | BYAKUYA TOGAMI"
+msgid ""
+"At least...until I've repaid the debt\n"
+"I owe to Toko and your sister."
+msgstr ""
+
+#. …うん。
+msgctxt "0037 | MAKOTO NAEGI"
+msgid "...Yeah."
+msgstr ""

@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. きみとぼくの妹のシックスセ（略）
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "If You Are Not Careful With My Little Sister's..."
+msgstr ""
+
+#. 『きみとぼくの妹のシックスセンスの使い方によっては
+#. 　世界が終わってしまうかもしれないので
+#. 　ぼくたちは妹の扱いに慎重にならなくてはいけない』
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"\"If You Are Not Careful With\n"
+"My Little Sister's\n"
+"Sixth Sense The World \n"
+"May End\n"
+"So We Must Be Very\n"
+"Cautious In How\n"
+"We Treat Her\""
+msgstr ""
+
+#. 僕の生きる意味で、僕の人生の道しるべで、
+#. 僕にとって世界そのものである妹――津路わたる子。
+#. わたる子の為なら、僕は命を投げ売ったって構わない！
+#. …そう僕が錯覚していたのは、昨日までの話だ。
+#. 朝目覚めると、僕と一緒に寝ていたはずのわたる子は、
+#. おかしなポーズで世界中のスプーンを曲げていて…
+#. 　
+#. ――スプーンで世界を掬っちゃう？
+#. ――爆笑必至のラブコメＳＦ、第１巻！
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"Wataruko Tsumichi - the meaning of my life,\n"
+"the guidepost of my life, the world itself\n"
+"in my eyes. If it's for the sake of Wataruko, I\n"
+"don't even mind sacrificing my own life!\n"
+"...That's what I believed until yesterday.\n"
+"When I woke up that morning, Wataruko was roaming\n"
+"through the house, bending all the spoons...\n"
+"But can she bend the very fate of the world!?\n"
+"The world's best sci-fi love comedy, 1st volume!"
+msgstr ""

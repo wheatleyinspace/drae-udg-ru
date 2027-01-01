@@ -1,0 +1,105 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ん？　塔和タワー周辺にいるらしいけど…
+#. あんた達は会わなかったの？
+msgctxt "0001 | HIROKO HAGAKURE"
+msgid ""
+"Hm, apparently he's around Towa Tower...\n"
+"Did you guys run into him?"
+msgstr ""
+
+#. 会いました…でも…
+#. 塔和タワーを登る前に…
+msgctxt "0002 | KOMARU NAEGI"
+msgid ""
+"We did, but...\n"
+"Before we went up the tower..."
+msgstr ""
+
+#. …嫌な話っぽいね。
+msgctxt "0003 | HIROKO HAGAKURE"
+msgid "...This doesn't sound good..."
+msgstr ""
+
+#. 残念ながら…その通りよ。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Yeah, it wasn't."
+msgstr ""
+
+#. こいつはモノクマに襲われて…殺されたわ。
+#. あたし達の目の前でね。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"He was attacked by a Monokuma...and killed.\n"
+"Right in front of us."
+msgstr ""
+
+#. 冗談じゃないべッ！
+#. あいつらには、そんな事をする権利はないはずだべ！
+msgctxt "0006 | HIROKO HAGAKURE"
+msgid ""
+"God DAMMIT! Those little shits have\n"
+"no right!"
+msgstr ""
+
+#. いや、あいつらにじゃない！
+#. 人を殺す権利なんて誰も持ってないべ！
+msgctxt "0007 | HIROKO HAGAKURE"
+msgid ""
+"No, not just the kids... No one has\n"
+"any God damn right to kill anyone!"
+msgstr ""
+
+#. じぃっくりとお灸を据える必要があるべっ！
+msgctxt "0008 | HIROKO HAGAKURE"
+msgid ""
+"I gotta rake those brats over the\n"
+"friggin' coals!"
+msgstr ""
+
+#. おじさん…不二咲太市って名前だったんだね。
+msgctxt "0009 | KOMARU NAEGI"
+msgid "His name was Taichi Fujisaki..."
+msgstr ""
+
+#. …そうみたいね。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "Yeah..."
+msgstr ""
+
+#. 家族思いのいいお父さんだったよね…
+msgctxt "0011 | KOMARU NAEGI"
+msgid "He was a good man... A devoted father."
+msgstr ""
+
+#. …そうだったわね。
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "...He sure was."
+msgstr ""
+
+#. せめて娘さんは、元気でいるといいんだけど…
+msgctxt "0013 | KOMARU NAEGI"
+msgid "I hope his daughter is okay at least..."
+msgstr ""
+
+#. ………………
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. …娘…そうね。
+#. 珍しく、あんたの言う通りだわ…
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "...Yeah, I think she's doing just fine."
+msgstr ""

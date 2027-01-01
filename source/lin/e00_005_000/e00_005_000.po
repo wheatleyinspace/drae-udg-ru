@@ -1,0 +1,158 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. あ、あの…
+msgctxt "0001 | KOMARU NAEGI"
+msgid "U-Um..."
+msgstr ""
+
+#. 勘違いして喚くなよ。
+#. 俺はお前を閉じ込めた連中とは違うぞ。
+msgctxt "0002 | BYAKUYA TOGAMI"
+msgid ""
+"Don't get the wrong idea and start crying. I'm\n"
+"not the one who imprisoned you here."
+msgstr ""
+
+#. …お前を助けに来てやったんだ。
+msgctxt "0003 | BYAKUYA TOGAMI"
+msgid "Actually...I'm here to rescue you."
+msgstr ""
+
+#. …えっ？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Huh!?"
+msgstr ""
+
+#. 未来機関に情報が入ったんだ。
+#. このマンションに<CLT 03>“要救助民”<CLT>が監禁されているとな。
+msgctxt "0005 | BYAKUYA TOGAMI"
+msgid ""
+"Future Foundation received intel that a <CLT 03>Captive<CLT>\n"
+"was imprisoned somewhere inside this building."
+msgstr ""
+
+#. 未来…機関…？
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Future...Foundation?"
+msgstr ""
+
+#. その情報は確かだったようだが…
+msgctxt "0007 | BYAKUYA TOGAMI"
+msgid "It would appear that intel was correct. However..."
+msgstr ""
+
+#. これは一体どういう事だ？
+#. このモノクマはなんなんだ？
+msgctxt "0008 | BYAKUYA TOGAMI"
+msgid ""
+"What is the meaning of this? What are all\n"
+"these vermin Monokumas doing here?"
+msgstr ""
+
+#. …モノクマ？
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Monokuma?"
+msgstr ""
+
+#. それに…いくらなんでもタイミングが良過ぎる。
+msgctxt "0010 | BYAKUYA TOGAMI"
+msgid ""
+"No matter how you look at it, the timing\n"
+"is just too perfect..."
+msgstr ""
+
+#. 俺達がこの街にやって来たのを見計らったように、
+#. こんな暴動が起きるとは…
+msgctxt "0011 | BYAKUYA TOGAMI"
+msgid ""
+"Just as we show up, a riot breaks out...\n"
+"No, they must have known we were coming."
+msgstr ""
+
+#. …暴動っ！？
+msgctxt "0012 | KOMARU NAEGI"
+msgid "A riot!?"
+msgstr ""
+
+#. いや、ひょっとすると、
+#. あの情報自体が俺達を誘い出す為の罠だとも…
+msgctxt "0013 | BYAKUYA TOGAMI"
+msgid ""
+"Perhaps the intel itself was a trap to\n"
+"lure us here..."
+msgstr ""
+
+#. あ、あのっ！
+msgctxt "0014 | KOMARU NAEGI"
+msgid "U-Um!"
+msgstr ""
+
+#. ぼ、暴動って…なんですか？
+#. 外で…何が起きてるんですか？
+msgctxt "0015 | KOMARU NAEGI"
+msgid ""
+"Wh-What do you mean, \"riot\"?\n"
+"What's going on outside?"
+msgstr ""
+
+#. それに、さっきの白黒のクマも…
+#. 何もかもなんなんですかっ！？
+msgctxt "0016 | KOMARU NAEGI"
+msgid ""
+"And that black and white bear thing back\n"
+"there, what was that!? What's going on!?"
+msgstr ""
+
+#. モノクマを知らないとはな…まったく呑気なもんだ。
+msgctxt "0017 | BYAKUYA TOGAMI"
+msgid ""
+"So you don't even know Monokuma? That kind\n"
+"of ignorance must be nice."
+msgstr ""
+
+#. そんなところは…
+#. 最初に会った頃のあいつとそっくりだな。
+msgctxt "0018 | BYAKUYA TOGAMI"
+msgid ""
+"...He was just like that the first\n"
+"time I met him."
+msgstr ""
+
+#. あいつ…？
+msgctxt "0019 | KOMARU NAEGI"
+msgid "Him?"
+msgstr ""
+
+#. お前は本当に何も知らないようだな。
+#. だったら、教えてやるが…
+msgctxt "0020 | BYAKUYA TOGAMI"
+msgid ""
+"You really don't know anything, do you?\n"
+"I guess I'll tell you..."
+msgstr ""
+
+#. …今は、そんな無駄話をしている場合ではないぞ。
+msgctxt "0021 | BYAKUYA TOGAMI"
+msgid "But it will have to wait. Now's no time for talk!"
+msgstr ""
+
+#. …えっ？
+msgctxt "0022 | KOMARU NAEGI"
+msgid "Huh!?"
+msgstr ""
+
+#. わああああああああああああああああああっ！
+msgctxt "0023 | FUTURE FONDATION"
+msgid "Waaah!"
+msgstr ""

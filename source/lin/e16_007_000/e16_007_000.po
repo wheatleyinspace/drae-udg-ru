@@ -1,0 +1,86 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. おい、知ってるか？
+msgctxt "0001 | ADULT"
+msgid "Hey, did you hear about this?"
+msgstr ""
+
+#. この街を襲ってるガキ共のテロは、
+#. 実は未来機関の仕業らしいぜ。
+msgctxt "0002 | ADULT"
+msgid ""
+"Future Foundation is behind this whole thing.\n"
+"The kids, the Monokumas, everything."
+msgstr ""
+
+#. <CLT 03>“あの事件”<CLT>がそこそこ収束して、
+#. 顔が立たなくなってきたからな。
+msgctxt "0003 | ADULT"
+msgid ""
+"<CLT 03>The incident<CLT> has been calming down, and\n"
+"Future Foundation is losing influence."
+msgstr ""
+
+#. クソマッチポンプで、
+#. いつかの栄光をもう１度って腹だろう。
+msgctxt "0004 | ADULT"
+msgid ""
+"They're probably trying to regain power by causing\n"
+"a problem and taking credit for the solution."
+msgstr ""
+
+#. なっ、バカな事言うんじゃないわよ！
+#. そんな訳ないじゃないの！
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"What!? That's the stupidest thing I've ever\n"
+"heard! Of course they aren't!"
+msgstr ""
+
+#. どうだかな…<CLT 03>“人類史上最大最悪の絶望的事件”<CLT>も、
+#. 未来機関の自作自演だったって話もあるくらいだし…
+msgctxt "0006 | ADULT"
+msgid ""
+"What, you know that for sure? I've also heard the\n"
+"whole <CLT 03>Tragedy<CLT> was their doing."
+msgstr ""
+
+#. ま、なんにしたって、
+#. あんなヤツら、信じるに値しねぇよ。
+msgctxt "0007 | ADULT"
+msgid "Either way, those guys are *not* to be trusted."
+msgstr ""
+
+#. ふざけるんじゃないわよっ！
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "You've gotta be kidding me!"
+msgstr ""
+
+#. い、いつか未来機関が助けに来ても、
+#. あんたは絶対に…手を借りるんじゃないわよ！
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"I-If Future Foundation shows up to rescue the\n"
+"adults, I better not see you asking for help!"
+msgstr ""
+
+#. フン、そんな未来はやって来ないだろうけどな。
+msgctxt "0010 | ADULT"
+msgid "Hmph. It'll never happen."
+msgstr ""
+
+#. ………………
+msgctxt "0011 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."

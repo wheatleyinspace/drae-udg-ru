@@ -1,0 +1,220 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ア、アリ…ガ……トウ……
+msgctxt "0001 | SHIROKUMA"
+msgid "Th-Thank...you..."
+msgstr ""
+
+#. あ、あれ…？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Huh?"
+msgstr ""
+
+#. い、今…何がっ！？
+#. 教えてください…白夜様！
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"Wh-What just...?\n"
+"Please tell me, Master Byakuya!"
+msgstr ""
+
+#. やっと気が付いたか…
+#. お前ら、あの爆発でずっと気を失ってたんだぞ。
+msgctxt "0004 | ADULT U"
+msgid ""
+"So you're awake. You guys lost consciousness\n"
+"after the explosion."
+msgstr ""
+
+#. あのっ…シロクマは！？
+#. あの子はどうなったんですか！？
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Um...where's Shirokuma!? What happened to him?"
+msgstr ""
+
+#. シロクマのお陰で穴は塞がった。
+#. 俺達が助かったのは…あいつの犠牲があったからだ。
+msgctxt "0006 | ADULT S"
+msgid ""
+"Thanks to Shirokuma, the hole was blocked.\n"
+"His sacrifice...saved us all."
+msgstr ""
+
+#. 犠牲って…じゃあ！
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Sacrifice...? Then that means..."
+msgstr ""
+
+#. あたしは…白夜様が吐いたニ酸化炭素だけでいいです…
+#. そ、それだけで…生きていけますから…
+msgctxt "0008 | TOUKO FUKAWA"
+msgid ""
+"All I need is the CO2 that Master exhaled...\n"
+"I-I can live...on just that..."
+msgstr ""
+
+#. …もうっ、そろそろ正気に戻ってよ！
+msgctxt "0009 | KOMARU NAEGI"
+msgid "...Jeez, wake up already!"
+msgstr ""
+
+#. …ハッ！
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "Ah!"
+msgstr ""
+
+#. えっと…確かにＡＩキャラの特攻はお約束だからって、
+#. 本当にその通りにならなくても良かったのに…
+msgctxt "0011 | TOUKO FUKAWA"
+msgid ""
+"I know AIs typically sacrifice themselves in\n"
+"situations like this, but I didn't think..."
+msgstr ""
+
+#. 脱獄しといて自分から戻ってくるなんて、
+#. なかなか勇気あるじゃねーか。
+msgctxt "0012 | HAIJI TOUWA"
+msgid ""
+"To break out of jail and come back here...\n"
+"You have some courage."
+msgstr ""
+
+#. あ、現れたわね…！
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "Y-You!"
+msgstr ""
+
+#. けど…今のピンチを救ったのはあたし達よ！
+#. ちゃんと…認めたらどうなの！
+msgctxt "0014 | TOUKO FUKAWA"
+msgid ""
+"But we're the ones who saved you! You\n"
+"should be thanking us!"
+msgstr ""
+
+#. ほとんどシロクマのお陰だろーが…
+#. 少なくとも、敵のスパイじゃねーって事は認めてやるよ。
+msgctxt "0015 | HAIJI TOUWA"
+msgid ""
+"Most of the thanks goes to Shirokuma... Though I\n"
+"am willing to acknowledge that you're not spies."
+msgstr ""
+
+#. そ、それだけ…？　過小評価にも程があるわよ…！
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "Th-That's it? That's all you'll acknowledge?"
+msgstr ""
+
+#. つーか、今はそんな口論している場合じゃねーぞ。
+msgctxt "0017 | HAIJI TOUWA"
+msgid "Now's not the time for this kind of argument!"
+msgstr ""
+
+#. シロクマのお陰でとりあえずの危機は乗り越えたが…
+#. まだ一件落着とはほど遠いんだ。
+msgctxt "0018 | HAIJI TOUWA"
+msgid ""
+"Thanks to Shirokuma, we're out of danger for\n"
+"now... But the problem's far from solved."
+msgstr ""
+
+#. 今って…どういう状況なんですか？
+msgctxt "0019 | KOMARU NAEGI"
+msgid "What's going on?"
+msgstr ""
+
+#. ガキらの開けた穴は塞がったが…
+#. 今度は正面の入口に、モノクマ共が押し寄せてやがる。
+msgctxt "0020 | HAIJI TOUWA"
+msgid ""
+"The hole those brats opened is closed now, but\n"
+"we have Monokumas at the front entrance."
+msgstr ""
+
+#. 今はなんとか守り切れてるが…
+#. このままだと、確実にヤベーだろうな。
+msgctxt "0021 | HAIJI TOUWA"
+msgid ""
+"We can hold them off for a little while, but if\n"
+"this keeps up..."
+msgstr ""
+
+#. 時間の問題…って事ですか？
+msgctxt "0022 | KOMARU NAEGI"
+msgid "So we're running out of time..."
+msgstr ""
+
+#. クソッ…あいつら意地でもこの基地を潰す気かよ…！
+msgctxt "0023 | HAIJI TOUWA"
+msgid ""
+"Dammit, do they really intend to destroy\n"
+"this base at any cost?"
+msgstr ""
+
+#. で、どうするの？　そんな危機的状況でも、
+#. まだチャンスがどうとか言って動かないつもり…？
+msgctxt "0024 | TOUKO FUKAWA"
+msgid ""
+"So what are you gonna do? You gonna \"wait for\n"
+"an opportunity\" as usual?"
+msgstr ""
+
+#. は、灰慈さん…さすがにもうこのままじゃ…
+msgctxt "0025 | ADULT S"
+msgid "H-Haiji...If we don't do something now, we..."
+msgstr ""
+
+#. …んなモン、わかってんだよ。
+#. わかってるけどよ…
+msgctxt "0026 | HAIJI TOUWA"
+msgid "...I know. I know."
+msgstr ""
+
+#. いくら怖くても…
+#. 戦わなきゃいけない時はあるんですよ…
+msgctxt "0027 | KOMARU NAEGI"
+msgid ""
+"...No matter how scared you are, there\n"
+"are times when you have to fight."
+msgstr ""
+
+#. …ん？
+msgctxt "0028 | HAIJI TOUWA"
+msgid "Hm?"
+msgstr ""
+
+#. 死を恐れずに…
+#. 立ち上がらなくちゃいけない時があるんです。
+msgctxt "0029 | KOMARU NAEGI"
+msgid ""
+"There are times when you need to stand up...and\n"
+"not be afraid of death."
+msgstr ""
+
+#. 大事な物を失ってからじゃ遅いんですっ！
+msgctxt "0030 | KOMARU NAEGI"
+msgid ""
+"We have to do something before we lose\n"
+"something important!"
+msgstr ""
+
+#. …腐川さん、手貸して！
+msgctxt "0031 | KOMARU NAEGI"
+msgid "Toko, lend me your hand!"
+msgstr ""
+
+#. …え？　あ、はい。
+msgctxt "0032 | TOUKO FUKAWA"
+msgid "...Huh? Ah, okay..."
+msgstr ""

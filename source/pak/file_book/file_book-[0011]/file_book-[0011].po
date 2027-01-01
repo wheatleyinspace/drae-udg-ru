@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 御曹司と結ばれる為の１５の法則
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "15 Ways to Make That Rich..."
+msgstr ""
+
+#. 『御曹司と結ばれる為の１５の法則』
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"\"15 Ways to Make That Rich Son\n"
+"of a Noble Family Fall in Love with You!\""
+msgstr ""
+
+#. 御曹司と結ばれる未来を夢見る女性は星の数、
+#. しかしその夢に破れる女性もまた、星の数ほどいます。
+#. ならば、夢を掴む１握りの女性とそうではない女性は、
+#. 一体何が違うのでしょう。
+#. それは“ある１５の法則”を、
+#. 自然と身に付けているかどうか、
+#. たったこれだけの事に掛かっていました。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"There are myriad women who dream of marrying a\n"
+"rich son of a noble. But there are also myriad\n"
+"women who are cruelly torn from that dream.\n"
+"So then what's the difference between the women\n"
+"who live their dream and the women who wake up\n"
+"crying? Simple! Whether or not they've read\n"
+"this book!"
+msgstr ""
+
+#. そんな法則を知らなくても、
+#. 自分だけは大丈夫だなんて思っていませんか？
+#. 後悔してからでは遅いのです。
+#. 御曹司は待ってくれません。
+#. 　
+#. さあ、本書で“１５の法則”を身につけて、
+#. あなたも未来の御曹司夫人。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"\"Even if I don't know these things, I'm sure\n"
+"it will be fine.\" Are you saying this to yourself\n"
+"right now? Don't regret it! The son of a noble\n"
+"family won't wait for you!\n"
+"\n"
+"Learn the \"15 ways\" with this book so that you too\n"
+"can become the future wife of a noble son!"
+msgstr ""

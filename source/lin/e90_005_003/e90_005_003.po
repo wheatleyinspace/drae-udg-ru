@@ -1,0 +1,50 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. <CLT 06>チュートリアルのお時間です。
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>Another tutorial!"
+msgstr ""
+
+#. <CLT><CLT 06>すでにお気づきかと思いますが、
+#. コトダマは<CLT><CLT 03>所持している弾数分<CLT><CLT 06>しか<CLT><CLT 03>発射できません<CLT><CLT 06>。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"<CLT><CLT 06>You probably already know, but you can only<CLT>\n"
+"<CLT 03>shoot<CLT> <CLT 06>Truth Bullets if you have enough ammo.<CLT>"
+msgstr ""
+
+#. <CLT 03>「ウゴケ」<CLT><CLT 06>は特別に無限ですが、
+#. そのほかのコトダマはすべて弾が必要です。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 03>\"Move\"<CLT><CLT 06>, however, is unlimited.<CLT>"
+msgstr ""
+
+#. <CLT 06>弾は目の前にある<CLT><CLT 03>プレゼントボックス<CLT><CLT 06>を拾うと
+#. 補給することができます。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you pick up the<CLT> <CLT 03>present<CLT>\n"
+"<CLT 06>in front of you, you can refill your ammo.<CLT>"
+msgstr ""
+
+#. <CLT 06>プレゼントボックスには、<CLT><CLT 03>体力を回復<CLT><CLT 06>するものや、<CLT>
+#. <CLT 03>スタンガンの電池<CLT><CLT 06>が入っているものもあります。<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "<CLT 06>In present boxes, there are things such as<CLT> <CLT 03>hearts<CLT> <CLT 06>or<CLT> <CLT 03>battery for the stun gun<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>見つけたら必ず拾うようにしましょう。
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "<CLT 06>If you find them, make sure you pick them up!"
+msgstr ""

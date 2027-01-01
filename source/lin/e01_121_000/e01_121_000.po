@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. クスクス…
+msgctxt "0001 | MONOKUMA KID"
+msgid "Tee hee..."
+msgstr ""
+
+#. だ、だから…こっちはあんたの遊びに付き合う気は
+#. これっぽっちもないって言ってるじゃない…！
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"L-Like I said, you brat! We're not here to\n"
+"p-play around with you!"
+msgstr ""
+
+#. 子供のクセに、わたし達に頭脳戦を挑もうなんて…
+#. ナメられたもんだね。
+msgctxt "0003 | KOMARU NAEGI"
+msgid ""
+"A child challenging us to a battle of wits...\n"
+"He really doesn't think much of us, does he?"
+msgstr ""
+
+#. …は？
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "...Huh?"
+msgstr ""
+
+#. 腐川さん、負けてらんないよ！
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Toko, we can't lose against him!"
+msgstr ""
+
+#. あんた…完全にガキのペースじゃない…
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "Y-You're just gonna go along with what he wants!?"
+msgstr ""

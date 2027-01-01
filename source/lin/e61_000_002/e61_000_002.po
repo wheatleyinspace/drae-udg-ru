@@ -1,0 +1,119 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ここにも…モノクマっているのかな？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Will there be Monokumas here, too...?"
+msgstr ""
+
+#. そ、そんなに心配なら…引き返してもいいのよ。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"I-If you're w-worried, we could always\n"
+"turn around..."
+msgstr ""
+
+#. また変なのが出てきた！
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Something popped out again!"
+msgstr ""
+
+#. こんなモノクマ…誰が作ったのよぉ！
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Who the hell made all these things!?"
+msgstr ""
+
+#. 囲まれたら終わりよ…距離を取って戦いなさいっ！
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"We're done for if they surround us! Keep\n"
+"your distance and fight!"
+msgstr ""
+
+#. でも…おじさんも守らないとっ！
+msgctxt "0006 | KOMARU NAEGI"
+msgid "But we have to protect him, too!"
+msgstr ""
+
+#. あたしに任せて…あんたは引っ込んでなさいっ！
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Leave it to me!"
+msgstr ""
+
+#. モノクマと戦えるなんて君達は凄いね…感心するよ。
+msgctxt "0008 | ???"
+msgid ""
+"You guys are so amazing, fighting against the\n"
+"Monokumas like that... I'm impressed."
+msgstr ""
+
+#. あんたも…もっと頑張りなさいよ。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "Wanna speed it up a little there?"
+msgstr ""
+
+#. うわぁあああっ！
+msgctxt "0010 | ???"
+msgid "Uwaaah!"
+msgstr ""
+
+#. はぁはぁ…こ、このままじゃ…
+msgctxt "0011 | ???"
+msgid "Haaa... Ahhh..."
+msgstr ""
+
+#. ゴ、ゴメン…もうダメかもしれないよ…
+msgctxt "0012 | ???"
+msgid "So sorry... I don't think I can..."
+msgstr ""
+
+#. まだですかっ！？
+msgctxt "0013 | KOMARU NAEGI"
+msgid "Are you done yet!?"
+msgstr ""
+
+#. ま、待ってよ！　もう少しだから！
+msgctxt "0014 | ???"
+msgid "W-Wait! Just a bit more!"
+msgstr ""
+
+#. もう…やめてぇっ！！
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Please, stooop!"
+msgstr ""
+
+#. わぁあああああああっ！
+msgctxt "0016 | KOMARU NAEGI"
+msgid "Waaah!"
+msgstr ""
+
+#. ………………
+msgctxt "0017 | SYSTEM/CHOICE"
+msgid "..."
+msgstr "..."
+
+#. ま、待ってくれ！
+#. 今逃げたら…このパソコンが壊されちゃうよ！
+msgctxt "0018 | ???"
+msgid ""
+"W-Wait! If you run now, this laptop is\n"
+"going to be destroyed!"
+msgstr ""
+
+#. ま、待ってくれ！
+#. 今逃げたら…このパソコンが壊されちゃうよ！
+msgctxt "0019 | ???"
+msgid ""
+"W-Wait! If you run now, this laptop is\n"
+"going to be destroyed!"
+msgstr ""

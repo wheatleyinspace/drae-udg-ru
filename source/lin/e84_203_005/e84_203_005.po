@@ -1,0 +1,129 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. こまる、見せてやるわよ！
+#. あたしとあんたの…
+msgctxt "0001 | TOUKO FUKAWA"
+msgid ""
+"Komaru, let's show them!\n"
+"You and I..."
+msgstr ""
+
+#. モストデンジャラスシスターズの力をねっ！
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "The power of the Ultra Dangerous Sisters!"
+msgstr ""
+
+#. え…？　何それ…？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Huh...? What's that...?"
+msgstr ""
+
+#. あんたが考えろって言うから考えたんじゃない…
+#. 不服なの？
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"Well, you told me to think about it, so I did!\n"
+"What, not satisfied? Not good enough for you?"
+msgstr ""
+
+#. えっと…後で一緒に考えよっか。
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Um...how about we try to top that?"
+msgstr ""
+
+#. そうね…若者のセンスはもう…
+#. おばちゃん、よくわからないわ…
+msgctxt "0006 | TOUKO FUKAWA"
+msgid ""
+"You're right... Is this old lady just out of\n"
+"touch? ...No, it's the children who are wrong."
+msgstr ""
+
+#. こまる、あいつの目の色…
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Komaru, the color of its eyes..."
+msgstr ""
+
+#. …うん、意味ありそうだね。
+msgctxt "0008 | KOMARU NAEGI"
+msgid ""
+"...Yeah, it looks like there's some\n"
+"meaning behind it."
+msgstr ""
+
+#. こまる、あたしに任せてッ！
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "Komaru, leave it to me!"
+msgstr ""
+
+#. 逃げても追ってくるわよ！
+#. 吹き飛ばして弾き返すのよっ！
+msgctxt "0010 | TOUKO FUKAWA"
+msgid ""
+"They're tracking you, no use running!\n"
+"You have to repel them!"
+msgstr ""
+
+#. わたしは…負けないよ…
+msgctxt "0011 | KOMARU NAEGI"
+msgid "I...won't lose..."
+msgstr ""
+
+#. もう諦めない！　捨てたりしない！
+#. 屈したりしない！　絶望なんかしない！！
+msgctxt "0012 | KOMARU NAEGI"
+msgid ""
+"I won't give up anymore! I won't abandon anyone!\n"
+"I won't give in! I won't fall into despair!"
+msgstr ""
+
+#. 絶望するのが最初から決まってたなんて…
+#. 絶対絶望するなんて…
+msgctxt "0013 | KOMARU NAEGI"
+msgid "This town is doomed? I'll fall into despair?"
+msgstr ""
+
+#. それは違うよッ！
+msgctxt "0014 | KOMARU NAEGI"
+msgid "No, that's wrong!"
+msgstr ""
+
+#. こまる…よく言ったわ！
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Damn, Komaru! You go girl!"
+msgstr ""
+
+#. こまるもあたしも…１人じゃない。
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "Komaru and I... We're not alone!"
+msgstr ""
+
+#. お互いに助け合える友達がいれば、
+#. 絶望なんか怖くないのよ…
+msgctxt "0017 | TOUKO FUKAWA"
+msgid ""
+"As long as there are friends who help each other,\n"
+"despair is nothing to be afraid of!"
+msgstr ""
+
+#. あたしは…やっと見つけたわよ。
+#. あたしにとっての“希望”をね。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "I've finally found it... Hope."
+msgstr ""
+
+#. …うん、わたしもだよ！
+msgctxt "0019 | KOMARU NAEGI"
+msgid "Yeah, me too!"
+msgstr ""

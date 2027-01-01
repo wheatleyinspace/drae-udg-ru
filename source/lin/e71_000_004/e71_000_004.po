@@ -1,0 +1,162 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. …こっちだぞ。
+msgctxt "0001 | NAGISA SHINGETSU"
+msgid "...This way."
+msgstr ""
+
+#. あの子…走ってる姿は普通の子供なのにね…
+msgctxt "0002 | KOMARU NAEGI"
+msgid ""
+"That kid... He looks so normal, running\n"
+"like that..."
+msgstr ""
+
+#. 逆に普通じゃない子供の走り方ってどんなよ？
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "...How does a non-normal kid run?"
+msgstr ""
+
+#. あのモノクマ…飛んでるよっ！？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "That Monokuma...is flying!?"
+msgstr ""
+
+#. もはや、クマってコンセプトすら忘れられてないっ！？
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"Okay, we're getting pretty far from the whole\n"
+"\"bear\" concept here!"
+msgstr ""
+
+#. どうなってんの！？
+#. どうして、あいつがモノクマに襲われてんのよっ！
+msgctxt "0006 | TOUKO FUKAWA"
+msgid ""
+"What's going on!? Why's he getting ambushed\n"
+"by the Monokumas?"
+msgstr ""
+
+#. わたしだってわかんないよっ！
+msgctxt "0007 | KOMARU NAEGI"
+msgid "I don't know either!"
+msgstr ""
+
+#. や、やめろぉっ！
+msgctxt "0008 | NAGISA SHINGETSU"
+msgid "S-Stop it!"
+msgstr ""
+
+#. う…うぅ…！
+msgctxt "0009 | NAGISA SHINGETSU"
+msgid "Ugh... Ugh!"
+msgstr ""
+
+#. もう…やめてよぉ…！
+msgctxt "0010 | NAGISA SHINGETSU"
+msgid "Just...stop it already!"
+msgstr ""
+
+#. 僕は“希望の戦士”だ！　お前らの主人だぞ！
+msgctxt "0011 | NAGISA SHINGETSU"
+msgid "I'm a Warrior of Hope! I'm your master!"
+msgstr ""
+
+#. うわああああああっ！！
+msgctxt "0012 | NAGISA SHINGETSU"
+msgid "Uwah!"
+msgstr ""
+
+#. う…うぅ…！
+msgctxt "0013 | NAGISA SHINGETSU"
+msgid "Ugh... Ugh!"
+msgstr ""
+
+#. もう…やめてよぉ…！
+msgctxt "0014 | NAGISA SHINGETSU"
+msgid "Just...stop it already!"
+msgstr ""
+
+#. …『秘密の抜け道』はこっちだ。
+msgctxt "0015 | NAGISA SHINGETSU"
+msgid "...The secret passageway is this way."
+msgstr ""
+
+#. なんとなーく…このアルファベットの問題って、
+#. 地図にヒントが隠れてる気がするんだよね…
+msgctxt "0016 | KOMARU NAEGI"
+msgid ""
+"I have a feeling there's a hint for this\n"
+"alphabet problem hidden in the map..."
+msgstr ""
+
+#. ふーん…興味ないわね。
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "I see... Not interested."
+msgstr ""
+
+#. …行くぞ。
+msgctxt "0018 | NAGISA SHINGETSU"
+msgid "...Let's go."
+msgstr ""
+
+#. どこもかしこも死体だらけね…うんざりよ。
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "Bodies everywhere... I'm getting sick of this."
+msgstr ""
+
+#. わああっ！　間違えた！
+msgctxt "0020 | KOMARU NAEGI"
+msgid "Waaah! I messed up!"
+msgstr ""
+
+#. わあぁっ！　また間違えちゃった！
+msgctxt "0021 | KOMARU NAEGI"
+msgid "Waaah! I messed up again!"
+msgstr ""
+
+#. もう、諦めなさいって！
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "Just give it up already!"
+msgstr ""
+
+#. わああっ！　間違えた！
+msgctxt "0023 | KOMARU NAEGI"
+msgid "Waaah! I messed up!"
+msgstr ""
+
+#. あ、あんた何やってんのよぉ！！
+msgctxt "0024 | TOUKO FUKAWA"
+msgid "Wh-What the heck are you doing!?"
+msgstr ""
+
+#. わああっ！　間違えた！
+msgctxt "0025 | KOMARU NAEGI"
+msgid "Waaah! I messed up!"
+msgstr ""
+
+#. わああっ！　間違えた！
+msgctxt "0026 | KOMARU NAEGI"
+msgid "Waaah! I messed up!"
+msgstr ""
+
+#. ダメだ…やっぱり放って置けないよっ！
+msgctxt "0027 | KOMARU NAEGI"
+msgid "No... I can't just leave him!"
+msgstr ""
+
+#. ダメだ…やっぱり放って置けないよっ！
+msgctxt "0028 | KOMARU NAEGI"
+msgid "No... I can't just leave him!"
+msgstr ""

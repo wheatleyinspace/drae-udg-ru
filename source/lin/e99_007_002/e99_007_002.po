@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. テストマップ病院屋上
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "テストマップ病院屋上"
+msgstr ""
+
+#. テストマップ大橋往路
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "テストマップ大橋往路"
+msgstr ""
+
+#. ３章展望台壊れる壁の前
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "３章展望台壊れる壁の前"
+msgstr ""
+
+#. １章手術室不良品モノクマ戦
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "１章手術室不良品モノクマ戦"
+msgstr ""
+
+#. １章ホテルダンスホール
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "１章ホテルダンスホール"
+msgstr ""
+
+#. １章病院ロビー
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "１章病院ロビー"
+msgstr ""
+
+#. 言子監視部屋パズル
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "言子監視部屋パズル"
+msgstr ""
+
+#. 蛇太郎監視部屋パズル
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "蛇太郎監視部屋パズル"
+msgstr ""
+
+#. 大門監視部屋パズル
+msgctxt "0009 | EMPTY SPEAKER"
+msgid "大門監視部屋パズル"
+msgstr ""
+
+#. 新月監視部屋
+msgctxt "0010 | EMPTY SPEAKER"
+msgid "新月監視部屋"
+msgstr ""
+
+#. ４章秘密基地演説後
+msgctxt "0011 | EMPTY SPEAKER"
+msgid "４章秘密基地演説後"
+msgstr ""
+
+#. ４章ＶＳシロクマ戦
+msgctxt "0012 | EMPTY SPEAKER"
+msgid "４章ＶＳシロクマ戦"
+msgstr ""

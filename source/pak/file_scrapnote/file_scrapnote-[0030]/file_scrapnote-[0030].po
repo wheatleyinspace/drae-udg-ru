@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 塔和グループの行った慈善活動一覧
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "List of Charity Work Performed by Towa Group"
+msgstr ""
+
+#. “真の超高校級の絶望”が死亡してから、
+#. 本日付で丁度３カ月が経過した。
+#. 未だ“人類史上最大最悪の絶望的事件”が
+#. 完全に収束したとは言えないが、遠くない未来、
+#. 世界は以前の穏やかな姿を取り戻すであろう。
+#. 世界の前途を祝し“人類史上最大最悪の絶望的事件”に
+#. 対して、塔和グループが行った慈善活動の一部を記す。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"Exactly 3 months to the day has passed since the\n"
+"true \"Ultimate Despair\" died. Though it isn't\n"
+"completely certain, it can be assumed that the\n"
+"world will return to its former, calmer state.\n"
+"To commemorate the peaceful future, let us\n"
+"celebrate some of Towa Group's charity work."
+msgstr ""
+
+#. ・世界中に散布された毒ガスに有効な空気清浄機の開発
+#. ・並びに世界中への普及
+#. ・“絶望”に対抗する為の武器の配布・販売
+#. ・食糧難が懸念される地域への配給物資の支給
+#. ・毒ガスを遮断する高機能マスクの支給
+#. ・戦争紛争地域へのシェルターの設置・無償開放
+#. ・各地・各海域での除毒作業
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"1) Development of the air purifier effective\n"
+"against the toxic air in the atmosphere\n"
+"2) Distributed their inventions throughout\n"
+"the world\n"
+"3) Manufactured and delivered weapons to combat\n"
+"the \"despair\"\n"
+"4) Supplied high-performance gas masks\n"
+"5) Built shelters in war-torn areas\n"
+"6) Detoxified portions of the land and sea"
+msgstr ""

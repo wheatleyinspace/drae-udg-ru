@@ -1,0 +1,263 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. <CLT 06>『犠牲者一覧』<CLT>
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>\"List of Victims\"<CLT>"
+msgstr ""
+
+#. <CLT 06>石井さゆり、沼高美里、恩田正氏、西沢広行、橋勝久、<CLT>
+#. <CLT 06>酒井御助、塚田美和子、鹿手袋季衣、原田弘、甲斐豊…<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "<CLT 06>Names of the dead are listed here.<CLT>"
+msgstr ""
+
+#. <CLT 06>『行方不明者一覧』<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 06>\"List of Missing\"<CLT>"
+msgstr ""
+
+#. <CLT 06>石沢法氏、河内巡利、前川夢音、寺尾恵子、野麻良平、<CLT>
+#. <CLT 06>歌関詩男、谷正義三、菅達麻紀、案岸玉見、基井言分…<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "<CLT 06>Names of the missing are listed here.<CLT>"
+msgstr ""
+
+#. 犠牲者と行方不明者が項目別に分かれてて…
+#. どっちも凄い数だよ…
+msgctxt "0005 | KOMARU NAEGI"
+msgid ""
+"The victims and the missing are divided into\n"
+"two lists... They're both pretty long..."
+msgstr ""
+
+#. さ、殺人ってレベルじゃないわね…
+#. こんなの…戦争よ。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid ""
+"I-It's not even murder at this point... This\n"
+"is war."
+msgstr ""
+
+#. コドモ達は<CLT 03>“革命”<CLT>って呼んでるみたいだけどね。
+msgctxt "0007 | SHIROKUMA"
+msgid "The kids call it <CLT 03>\"revolution.\"<CLT>"
+msgstr ""
+
+#. そんなの…言い方を変えただけじゃん！
+msgctxt "0008 | KOMARU NAEGI"
+msgid "That's just semantics!"
+msgstr ""
+
+#. うん、その通りだよ。
+#. 結局は虐殺に変わりないんだけど…
+msgctxt "0009 | SHIROKUMA"
+msgid ""
+"Exactly. Call it whatever name you please,\n"
+"in the end, there's still a mountain of bodies."
+msgstr ""
+
+#. それを<CLT 03>“革命”<CLT>と正当化する事で、
+#. 彼らはここまで残酷になれるんだろうね。
+msgctxt "0010 | SHIROKUMA"
+msgid ""
+"But by calling it a <CLT 03>revolution<CLT>, they justify\n"
+"it in their minds, and become even more brutal."
+msgstr ""
+
+#. その口ぶりからして…
+#. あんた、あのガキ達の事を知ってるみたいね？
+msgctxt "0011 | TOUKO FUKAWA"
+msgid ""
+"By how you're talking, you seem to know\n"
+"these brats pretty well."
+msgstr ""
+
+#. それって…モノクマキッズを率いている
+#. <CLT 03>“希望の戦士”<CLT>の事だよね？
+msgctxt "0012 | SHIROKUMA"
+msgid ""
+"You're talking about the <CLT 03>Warriors of Hope<CLT>\n"
+"who lead the \"Monokuma Kids,\" right?"
+msgstr ""
+
+#. ボクの知ってるところだと…
+#. 彼らは<CLT 03>希望ヶ峰学園付属小学校<CLT>の生徒だったらしいよ。
+msgctxt "0013 | SHIROKUMA"
+msgid ""
+"From what I know, they were apparently students of\n"
+"an <CLT 03>elementary school affiliated with Hope's Peak<CLT>."
+msgstr ""
+
+#. 希望ヶ峰学園って…！
+#. なんで…ここでその名前が出てくるのよっ！？
+msgctxt "0014 | TOUKO FUKAWA"
+msgid ""
+"Hope's Peak Academy!? Why would that name\n"
+"come up now?"
+msgstr ""
+
+#. その名前って…前にも何かあったの？
+msgctxt "0015 | KOMARU NAEGI"
+msgid "What about it? Did something happen before?"
+msgstr ""
+
+#. あったどころじゃないけど…その話はいいわ。
+#. だいぶ長くなるし…
+msgctxt "0016 | TOUKO FUKAWA"
+msgid ""
+"Not just \"something\"... But forget about it\n"
+"for now. It's a very long story."
+msgstr ""
+
+#. それにしても…付属小学校とはね。
+#. 希望ヶ峰学園もなかなか手広い事やってたわね…
+msgctxt "0017 | TOUKO FUKAWA"
+msgid ""
+"But more on the subject, I never expected the\n"
+"academy to also have an elementary..."
+msgstr ""
+
+#. と言っても、純粋な付属学校とは違うんだ。
+#. 希望ヶ峰学園はスカウトでしか入れないからね。
+msgctxt "0018 | SHIROKUMA"
+msgid ""
+"They're not technically affiliated. Attending\n"
+"Hope's Peak Academy still requires being scouted."
+msgstr ""
+
+#. それでも、希望ヶ峰学園への進学者を多数輩出する、
+#. 名門小学校だった事には変わりないらしいよ。
+msgctxt "0019 | SHIROKUMA"
+msgid ""
+"But the elementary was still prestigious. Many\n"
+"Hope's Peak Academy students came from there."
+msgstr ""
+
+#. <CLT 03>“コドモの才能”<CLT>の育成と研究を行う特権的教育機関で
+#. いわゆる<CLT 03>“神童”<CLT>だけが通える小学校だったみたい。
+msgctxt "0020 | SHIROKUMA"
+msgid ""
+"The elementary studied the <CLT 03>talents of children<CLT>.\n"
+"Only <CLT 03>child prodigies<CLT> could attend."
+msgstr ""
+
+#. あんな頭のおかしいガキの…どこが神童よ。
+msgctxt "0021 | TOUKO FUKAWA"
+msgid ""
+"And how exactly are they prodigies? They're\n"
+"just a bunch of mental brats."
+msgstr ""
+
+#. 偉大な頭脳に偉大な魂が宿るとは限らないって事だよ。
+#. 特に、コドモは不安定だからね。
+msgctxt "0022 | SHIROKUMA"
+msgid ""
+"I guess that just shows that having a great mind\n"
+"does not always make a great person. Or child."
+msgstr ""
+
+#. 幼い子の才能の突出は時に歪んだ形で表れる…
+#. 彼らはその悪い典型かもしれない。
+msgctxt "0023 | SHIROKUMA"
+msgid ""
+"A child's talent can easily be corrupted into\n"
+"something evil. Those five are the worst example."
+msgstr ""
+
+#. 現に<CLT 03>“希望の戦士”<CLT>は、希望ヶ峰学園付属小学校でも、
+#. 問題児が集まるクラスにいたらしいしね。
+msgctxt "0024 | SHIROKUMA"
+msgid ""
+"Actually, the <CLT 03>Warriors of Hope<CLT> were all in the\n"
+"classroom with the \"trouble\" children."
+msgstr ""
+
+#. 問題児って…やっぱり落ちこぼれじゃない。
+msgctxt "0025 | TOUKO FUKAWA"
+msgid ""
+"Troublemakers, huh? Just as I thought, they\n"
+"were all deviants from the start."
+msgstr ""
+
+#. むしろ…教師ですらコントロールできなかった程の
+#. 才能の持ち主って言えるんじゃないかな？
+msgctxt "0026 | SHIROKUMA"
+msgid ""
+"It might be more accurate to say that they\n"
+"owned talent not even the teachers could control."
+msgstr ""
+
+#. その上、恐ろしいのは彼らがまだコドモだって事だよ。
+#. コドモだから、罪悪感なくオトナを殺せてしまうんだ。
+msgctxt "0027 | SHIROKUMA"
+msgid ""
+"And what makes it more horrifying is that they're\n"
+"still kids. They kill without guilt or mercy."
+msgstr ""
+
+#. ほら、キミ達にも覚えがあるでしょ？
+#. 子供の頃にしてしまった残酷な行為のさ…
+msgctxt "0028 | SHIROKUMA"
+msgid ""
+"You remember what you were like when you were\n"
+"children? How many cruel things you did?"
+msgstr ""
+
+#. 純粋だからこその狂気。
+#. 無垢だからこその暴走。
+msgctxt "0029 | SHIROKUMA"
+msgid ""
+"Insane because they're too pure. Uncontrollable\n"
+"because they're too innocent."
+msgstr ""
+
+#. そんな残酷性を持ちつつ、
+#. 特定分野においてはオトナ以上の才能を持つコドモ達…
+msgctxt "0030 | SHIROKUMA"
+msgid ""
+"Children with more potential than adults, with\n"
+"such cruel natures..."
+msgstr ""
+
+#. その暴走がどれだけ恐ろしいか、
+#. 今の塔和シティーの惨状がそれを物語ってるよね。
+msgctxt "0031 | SHIROKUMA"
+msgid ""
+"How horrifying it would be if they were truly\n"
+"out of control. Towa City is an example of that."
+msgstr ""
+
+#. ………………
+msgctxt "0032 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. あんた…あたし達を脅かして、
+#. そんなに楽しいの？
+msgctxt "0033 | TOUKO FUKAWA"
+msgid "Y-You... You think it's fun to threaten us?"
+msgstr ""
+
+#. そ、そうじゃなくって…
+#. ボクは彼らに気を付けてって言いたいだけなんだ！
+msgctxt "0034 | SHIROKUMA"
+msgid ""
+"I-It's not like that! I'm just trying to tell\n"
+"you to be careful!"
+msgstr ""
+
+#. 余計なお世話よ…まったく。
+msgctxt "0035 | TOUKO FUKAWA"
+msgid "Hmph. That's none of your business."
+msgstr ""

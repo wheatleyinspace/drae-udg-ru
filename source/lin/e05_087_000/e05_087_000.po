@@ -1,0 +1,226 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. オイオイオーイ！
+#. テメーら、遅せーっつーの！
+msgctxt "0001 | KUROKUMA"
+msgid ""
+"Hey hey hey! So you finally decide to show\n"
+"up, huh?"
+msgstr ""
+
+#. そんなペースじゃ１日が経つのに１年ぐらい掛かるぞ！
+#. 少年漫画の時間経過じゃねーんだからよ！
+msgctxt "0002 | KUROKUMA"
+msgid ""
+"So slow! This isn't a manga, it shouldn't take\n"
+"a whole year for a day to pass!"
+msgstr ""
+
+#. 黒い…モノクマ？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "A black...Monokuma?"
+msgstr ""
+
+#. 何あいつ…見るからに下品ね。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "What is he...? He looks...vulgar."
+msgstr ""
+
+#. 黙れメガネ！　そして腐れ！
+msgctxt "0005 | KUROKUMA"
+msgid "Hey, fuck off, Four Eyes!"
+msgstr ""
+
+#. メガネを記号にしてるって事は根暗キャラだな！
+#. じゃあ、オレ様の魅力がわかんねーのも当然か！
+msgctxt "0006 | KUROKUMA"
+msgid ""
+"I wouldn't expect some pasty four-eyed emo\n"
+"chick to understand my charm. I get no respect."
+msgstr ""
+
+#. 言っとくぜ…オレ様のライブにミュージシャンが来たら
+#. マジで引退まで追い込ますよ？
+msgctxt "0007 | KUROKUMA"
+msgid ""
+"Yo, I'm so baller, if a professional musician ever\n"
+"came to my concert, they'd retire the next day!"
+msgstr ""
+
+#. うん、死にたくなるほど自信喪失させる。
+#. それだけ圧倒的なモン聴かせるつもりだから。
+msgctxt "0008 | KUROKUMA"
+msgid ""
+"I'd make 'em choke on the Haterade! And you're\n"
+"gonna be chokin' too when I'm done with ya!"
+msgstr ""
+
+#. な、なんなのこいつ…
+#. イカレた名言を…勝手にべらべらと…！
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"Wh-What is this thing!? Blabbering on with\n"
+"its nonsense..."
+msgstr ""
+
+#. もしかして…シロクマみたいにＡＩがあるのかな？
+msgctxt "0010 | KOMARU NAEGI"
+msgid "Could it...? Does it have an AI, like Shirokuma?"
+msgstr ""
+
+#. オウッ、シロクマだって！？
+#. あのヘナチョコ兄弟は元気だったかぁ！？
+msgctxt "0011 | KUROKUMA"
+msgid ""
+"Didja say Shirokuma? So ya know him, huh?\n"
+"How's Li'l Bro doin'!?"
+msgstr ""
+
+#. 兄弟…？
+msgctxt "0012 | KOMARU NAEGI"
+msgid "Brothers...?"
+msgstr ""
+
+#. …みてーなモンだ！
+#. クマそうなヤツらは大体友達だからな！
+msgctxt "0013 | KUROKUMA"
+msgid ""
+"Well, he's *like* a brother! We bearfolk\n"
+"stick together, y'know!?"
+msgstr ""
+
+#. ま、いいや！　そんな事よりおかしいと思わねーか！？
+#. 思うだろ！？　明らかにおかしいよな！？
+msgctxt "0014 | KUROKUMA"
+msgid ""
+"But that ain't important! Don't you think\n"
+"it's strange? Huh? Weiiird!?"
+msgstr ""
+
+#. どうして、モナカちゃんがいねーのかって話だよな？
+msgctxt "0015 | KUROKUMA"
+msgid "I'm talkin' about why Monaca ain't here!"
+msgstr ""
+
+#. 実はな…モナカちゃんはおねんねの時間なんだ。
+msgctxt "0016 | KUROKUMA"
+msgid ""
+"To tell ya the truth... It's nap time\n"
+"for little Monaca..."
+msgstr ""
+
+#. …おねんね！？
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "...Nap time?"
+msgstr ""
+
+#. モナカちゃんはまだ子供だからな！
+#. はしゃぎ過ぎて疲れちまったんだよ！
+msgctxt "0018 | KUROKUMA"
+msgid ""
+"Well yeah, she's still a kid, after all! She\n"
+"wore herself out bein' all hyped up!"
+msgstr ""
+
+#. な、何あれ…？
+msgctxt "0019 | KOMARU NAEGI"
+msgid "Wh-What is this...?"
+msgstr ""
+
+#. モナカちゃんの安眠を妨害する勇気があるなら、
+#. その扉を開けてみな…って話だ。
+msgctxt "0020 | KUROKUMA"
+msgid ""
+"If you're brave enough chicks to disturb her\n"
+"nap, you could always try opening the door..."
+msgstr ""
+
+#. …どの扉よ？
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "...Which door?"
+msgstr ""
+
+#. さぁな！　オレ様にもわかんねーよ！
+msgctxt "0022 | KUROKUMA"
+msgid "Hell if I know!"
+msgstr ""
+
+#. こいつは、お喋りなオレ様に起こされないようにって、
+#. モナカちゃんが考えたトラップだ！
+msgctxt "0023 | KUROKUMA"
+msgid ""
+"Monaca made this little trap to keep out\n"
+"bigmouths like me, see?"
+msgstr ""
+
+#. 間違った扉を開ければ<CLT 03>『死』<CLT>だってよ！
+#. お陰で、オレ様も怖くて開けられねーんだ！
+msgctxt "0024 | KUROKUMA"
+msgid ""
+"If you open the wrong door, blammo! Instant\n"
+"<CLT 03>death<CLT>! Hm, hello nasty!"
+msgstr ""
+
+#. けど、放っておいたら３年くらい寝たままだぜ！
+#. モナカちゃんならそれくらい平気でやるぜ！
+msgctxt "0025 | KUROKUMA"
+msgid ""
+"Buuut, if you leave her be, she'll sleep for\n"
+"like, three years!"
+msgstr ""
+
+#. さぁ、どーすんだよ！　早く決めろよ！
+#. あぁ、もう！　イライラすんなぁ！
+msgctxt "0026 | KUROKUMA"
+msgid ""
+"Now whatcha whatcha gonna do!? Hurry! Choose!\n"
+"Dammit you're makin' me impatient!"
+msgstr ""
+
+#. こまる…あんたはそのモナカってガキを
+#. 見た事あるのよね…？
+msgctxt "0027 | TOUKO FUKAWA"
+msgid ""
+"Komaru... You've seen that Monaca kid\n"
+"before, right?"
+msgstr ""
+
+#. …どうなの？
+#. そいつが入りそうな扉がわかる？
+msgctxt "0028 | TOUKO FUKAWA"
+msgid ""
+"So what do you think? Any idea which\n"
+"door she would choose?"
+msgstr ""
+
+#. うーん…入りそうって言うか、
+#. 入れそうな扉なら…
+msgctxt "0029 | KOMARU NAEGI"
+msgid ""
+"Hm, rather than \"choose,\" it's more like...\n"
+"Which would she even be able to access...?"
+msgstr ""
+
+#. けど…あんまり単純に考えない方がいいわよ。
+#. トラップって事はそう簡単な答えじゃないだろうし。
+msgctxt "0030 | TOUKO FUKAWA"
+msgid ""
+"But it can't be *that* simple. He said it's a\n"
+"trap, so it can't be easy."
+msgstr ""
+
+#. う、うん…そうだよね。
+msgctxt "0031 | KOMARU NAEGI"
+msgid "Y-Yeah, you're right..."
+msgstr ""

@@ -1,0 +1,113 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. さ、さすがに…数が多過ぎるわね。
+#. ここから出ていくのは危険よ…
+msgctxt "0001 | TOUKO FUKAWA"
+msgid ""
+"Th-There's too many of them. It's too dangerous\n"
+"to go that way."
+msgstr ""
+
+#. じゃあ…どうすればいいのかな？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Then, what should we do?"
+msgstr ""
+
+#. ポンポン聞いてこないでよ…
+#. あたしは…音声案内機じゃないんだから。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Don't ask me, I'm not your personal GPS."
+msgstr ""
+
+#. ご、ごめん。
+#. 腐川さんが頼りになるから、つい…
+msgctxt "0004 | KOMARU NAEGI"
+msgid ""
+"S-Sorry, you're just so reliable, I\n"
+"thought I'd ask."
+msgstr ""
+
+#. ………………
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. 頼りに…なる？
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "Reliable...?"
+msgstr ""
+
+#. ま、まぁ…あんたより考える脳ミソを持っているのは
+#. 確かでしょうね…
+msgctxt "0007 | TOUKO FUKAWA"
+msgid ""
+"W-Well, it is true that my brain is far\n"
+"superior to yours..."
+msgstr ""
+
+#. そ、そうね…今はいったん地下に戻って、
+#. 別の出口を探すのがいいかもしれないわね…
+msgctxt "0008 | TOUKO FUKAWA"
+msgid ""
+"Now let's see... It might be better to head\n"
+"back underground for now, to find another exit."
+msgstr ""
+
+#. …地下を進むの？　でも腐川さんは大丈夫？
+msgctxt "0009 | KOMARU NAEGI"
+msgid ""
+"Back through the underground? Are you\n"
+"sure you're okay with that?"
+msgstr ""
+
+#. な、何がよ…？
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "Wh-What do you mean...?"
+msgstr ""
+
+#. だって…腐川さんって暗いのは苦手でしょ？
+#. 地下は暗い所だらけだと思うけど…
+msgctxt "0011 | KOMARU NAEGI"
+msgid ""
+"I mean... You're afraid of the dark,\n"
+"aren't you? The underground is pretty dark..."
+msgstr ""
+
+#. ………………
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. …はっ！
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "...Shit."
+msgstr ""
+
+#. もしかして…わたしにお手本を見せてるの？
+#. 怖くても前に進まなくちゃダメだって教える為に？
+msgctxt "0014 | KOMARU NAEGI"
+msgid ""
+"Oh, are you trying to be an example? To show me\n"
+"how to go forward, even if you're scared?"
+msgstr ""
+
+#. そっか！　さすが腐川さんだね！
+msgctxt "0015 | KOMARU NAEGI"
+msgid "I see! As expected of a true mentor!"
+msgstr ""
+
+#. うぐ…うぎぎぎ…
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "Ughhh..."
+msgstr ""

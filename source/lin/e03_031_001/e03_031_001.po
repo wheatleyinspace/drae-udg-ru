@@ -1,0 +1,110 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ………………
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "..."
+msgstr "..."
+
+#. ………………………………
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "..."
+msgstr "..."
+
+#. ………………
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. さ、最悪だわ…スタンガンを奪われた上に…
+#. こんな埃っぽい場所に閉じ込められて…
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"D-Dammit! They take away my stun gun, then\n"
+"they stuff me into this dusty room..."
+msgstr ""
+
+#. 何もかも、あのモブビッチのせいよぉっ！
+#. 釣った魚が喉に飛び込んで窒息死すればいいのよ…！
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"It's all her fault! I hope she\n"
+"chokes on a fish she caught herself!"
+msgstr ""
+
+#. ………………
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. まぁ、本当に死んだら困るけど…
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Well, I guess I don't want her to actually die..."
+msgstr ""
+
+#. …って、あんなバカより白夜様よぉ！
+msgctxt "0008 | TOUKO FUKAWA"
+msgid ""
+"...Argh, I gotta focus on Master Byakuya now,\n"
+"not that stupid idiot!"
+msgstr ""
+
+#. こんな所に閉じ込められてる場合じゃなくて、
+#. あたしは早く白夜様を助け…
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"I can't just stay trapped in a place like this!\n"
+"I gotta hurry and save Mas--"
+msgstr ""
+
+#. た、助け…な……なはっ、はっ、はっ。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "I-I gotta...sa...save...ah...ah!"
+msgstr ""
+
+#. ………………
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. あ、あっぶねーッ！
+#. もう少しでクシャミ出るところだったー！
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "Th-That was close! I was about to sneeze there!"
+msgstr ""
+
+#. うぅ…こんな埃っぽい所はもう嫌よぉ…
+#. さっさと…おまると一緒に…
+msgctxt "0013 | TOUKO FUKAWA"
+msgid ""
+"Ugh, I can't take this dust anymore! I gotta\n"
+"find Omaru and..."
+msgstr ""
+
+#. ………………
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. だから…なんでいちいち、おまるの顔が頭に浮かぶのよ…
+#. うっとうしいにも…程があるわよ…
+msgctxt "0015 | TOUKO FUKAWA"
+msgid ""
+"Gah, seriously, why am I thinking about *her* at\n"
+"a time like this!? So irritating..."
+msgstr ""
+
+#. ………………
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."

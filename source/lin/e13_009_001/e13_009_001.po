@@ -1,0 +1,145 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. そ、そそそ、そんな事って…！
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Th-Th-Th-That's impossible!"
+msgstr ""
+
+#. ど、どうしたのよ！　餅でも喉に詰まったの！？
+#. 掃除機！　掃除機が必要なの！？
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"Wh-What happened!? Are you choking!?\n"
+"Vacuum! Get the vacuum!"
+msgstr ""
+
+#. だってこれ！　この人！
+#. <CLT 03>『たら☆すぱ』<CLT>の作者って…！
+msgctxt "0003 | KOMARU NAEGI"
+msgid ""
+"No, this woman! It says she's the author\n"
+"of <CLT 03>\"Tara ☆ Spa\"<CLT>!"
+msgstr ""
+
+#. たらすぱ？　何よそれ。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Tarasupa? What's that?"
+msgstr ""
+
+#. マンガ家って書いてるんだから、
+#. きっとマンガのタイトルでしょ？
+msgctxt "0005 | HIROKO HAGAKURE"
+msgid ""
+"It says she's a manga artist, so it must\n"
+"be the title of a manga, right?"
+msgstr ""
+
+#. マンガもマンガ！　超名作マンガですよ！
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Not just any manga! A manga masterpiece!"
+msgstr ""
+
+#. その食事描写たるや圧巻で、
+#. よだれ発生装置なんて呼ばれてるんです！
+msgctxt "0007 | KOMARU NAEGI"
+msgid ""
+"The drawings of food are so well done, it's\n"
+"said that reading it will make you start to drool!"
+msgstr ""
+
+#. そう言えば、
+#. 息子が読んでいた気がしなくもないね…
+msgctxt "0008 | HIROKO HAGAKURE"
+msgid ""
+"Yeah, I feel like I saw my son\n"
+"reading it..."
+msgstr ""
+
+#. <CLT 03>“せかんどふらい先生”<CLT>が女性だったなんて…
+#. こりゃあ、どえらいスクープだぜ…！
+msgctxt "0009 | KOMARU NAEGI"
+msgid ""
+"So <CLT 03>Teacher Second Fry<CLT> was just a penname for\n"
+"this woman... What a shocking scoop!"
+msgstr ""
+
+#. キャラが変わってんじゃない…
+#. どんだけ動揺してんのよ…
+msgctxt "0010 | TOUKO FUKAWA"
+msgid ""
+"Jeez, where did *this* enthusiasm\n"
+"come from?"
+msgstr ""
+
+#. だって！　これはそれほどのニュースだもん！
+#. 宇宙戦争で世紀末が新時代だよ！
+msgctxt "0011 | KOMARU NAEGI"
+msgid ""
+"This is big news! Huge news! The end of the\n"
+"century is the next generation of space wars!"
+msgstr ""
+
+#. 全然わかんないわよ…！
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "...What!?"
+msgstr ""
+
+#. でも、それだけ人気者なら、
+#. アタシも１度会ってみたくなったよ。
+msgctxt "0013 | HIROKO HAGAKURE"
+msgid ""
+"Well if she's that famous, I kinda wanna\n"
+"meet her."
+msgstr ""
+
+#. 機会があったら、サインを貰っといてあげるね。
+msgctxt "0014 | HIROKO HAGAKURE"
+msgid ""
+"If there's an opportunity, I'll be sure\n"
+"to get an autograph."
+msgstr ""
+
+#. あ、ありがとうございますっ！
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Th-Thank you very much!"
+msgstr ""
+
+#. あ、でも、わたしへの宛名は要りません！
+#. せっかくの価値が下がっちゃいますから！
+msgctxt "0016 | KOMARU NAEGI"
+msgid ""
+"Oh, but make sure it isn't addressed to me!\n"
+"That will make the value go way down!"
+msgstr ""
+
+#. それ、オークションに横流しするヤツが
+#. 言うセリフよね…
+msgctxt "0017 | TOUKO FUKAWA"
+msgid ""
+"That's exactly what you would say if you\n"
+"were gonna sell the thing!"
+msgstr ""
+
+#. わ、わたしはそんな事しないよ！
+#. わたしのマンガ家先生へのリスペクトを舐めないでっ！
+msgctxt "0018 | KOMARU NAEGI"
+msgid ""
+"Th-There's no way I'd sell it! Don't downplay\n"
+"my respect of manga artists!"
+msgstr ""
+
+#. そ、そんなにムキになる事ないじゃない…
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "Y-You don't have to take it so seriously..."
+msgstr ""

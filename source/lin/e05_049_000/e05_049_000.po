@@ -1,0 +1,128 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ………………
+msgctxt "0001 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. 出すね…紙袋から…
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Okay, I'm taking it out of the bag..."
+msgstr ""
+
+#. た、頼んだわよ…
+#. とっとと…終わらせちゃって…
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"Y-Yeah, you do it... Hurry up and do it\n"
+"already..."
+msgstr ""
+
+#. ううっ…ずるいよ腐川さん。
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Don't rush me..."
+msgstr ""
+
+#. うぅぅぅうううううぅぅぅぅううぅぅぅぅうううっ…
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Uuuuuuugh..."
+msgstr ""
+
+#. ………………
+msgctxt "0006 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. もう…その気味の悪い物は用なしでしょ？
+#. だったら…放っちゃいなさいよ。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid ""
+"That... We don't need it anymore, right?\n"
+"Just... Just throw it."
+msgstr ""
+
+#. ダ、ダメだよ！　バチが当たるって！
+msgctxt "0008 | KOMARU NAEGI"
+msgid "N-No, I can't! I'll get divine punishment!"
+msgstr ""
+
+#. あんたねぇ…バチが当たるとか霊感が強いとか、
+#. オカルト話も大概にしなさいよ…
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"Divine punishment, sensing ghosts... That's\n"
+"enough of your occult stories!"
+msgstr ""
+
+#. 罪も罰もバチも生きた人間が作ったものなんだから、
+#. 死人にバチを降らす権限なんてないわよ。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid ""
+"Divine punishment is a fiction the\n"
+"living created. The dead have no power."
+msgstr ""
+
+#. それは…そうかもしれないけど…
+msgctxt "0011 | KOMARU NAEGI"
+msgid "That...might be true, but..."
+msgstr ""
+
+#. …う……ちゃ…
+msgctxt "0012 | ???"
+msgid "...Miss..."
+msgstr ""
+
+#. …えっ？
+msgctxt "0013 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. 腐川さん…？　何か言った？
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Toko? Did you say something?"
+msgstr ""
+
+#. は？　なんにも言ってないわよ？
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Huh? I didn't say anything."
+msgstr ""
+
+#. お、おかしいなぁ…
+#. なんか…声みたいのが聞こえた気がしたけどなぁ…
+msgctxt "0016 | KOMARU NAEGI"
+msgid ""
+"Th-That's strange, for some reason... I thought\n"
+"I heard a voice..."
+msgstr ""
+
+#. 言ってる傍からオカルト話？
+#. あんた、本気でいい加減にしなさいって…
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "I was *just* telling you to stop with that stuff!"
+msgstr ""
+
+#. お…じょ…う……ちゃん…
+msgctxt "0018 | ???"
+msgid "Miss... Miss..."
+msgstr ""
+
+#. ほ、ほらっ！　また聞こえ…
+msgctxt "0019 | KOMARU NAEGI"
+msgid "See! I hear it aga--"
+msgstr ""
+
+#. きゃああああああああああああああっ！
+msgctxt "0020 | KOMARU NAEGI"
+msgid "Kyaaaaaaah!"
+msgstr ""

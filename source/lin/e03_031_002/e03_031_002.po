@@ -1,0 +1,156 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ………………
+msgctxt "0001 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. はぁ…
+msgctxt "0002 | KOMARU NAEGI"
+msgid "*sigh*..."
+msgstr ""
+
+#. ………………
+msgctxt "0003 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. お前らは未来機関に連絡を取った事で、
+#. ガキ共に目を付けられたんだろうな…
+msgctxt "0004 | HAIJI TOUWA"
+msgid ""
+"When you contacted Future Foundation, the kids\n"
+"must have honed in on you."
+msgstr ""
+
+#. そして、後をつけられてるのに気が付かねーで、
+#. 敵を連れてここに戻って来た…
+msgctxt "0005 | HAIJI TOUWA"
+msgid ""
+"They tailed you, and you brought them right\n"
+"back here!"
+msgstr ""
+
+#. 全部お前らのせいだッ！
+#. お前らが、ここのみんなを傷付けたんだッ！！
+msgctxt "0006 | HAIJI TOUWA"
+msgid "It's all your fault! You did this to all of us!"
+msgstr ""
+
+#. <CLT 04>全部…わたしのせい…<CLT>
+#. <CLT 04>わたしのせいで…みんなが傷付いた…<CLT>
+msgctxt "0007 | KOMARU NAEGI"
+msgid ""
+"<CLT 04>It's all...my fault.<CLT>\n"
+"<CLT 04>Everyone got hurt because of me...<CLT>"
+msgstr ""
+
+#. <CLT 04>でも…本当にそうかもしれない…<CLT>
+#. <CLT 04>だって…わたしがここに戻るなんて言わなければ…<CLT>
+msgctxt "0008 | KOMARU NAEGI"
+msgid ""
+"<CLT 04>...He's right...<CLT>\n"
+"<CLT 04>If I didn't insist on coming back here...<CLT>"
+msgstr ""
+
+#. ………………
+msgctxt "0009 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. ………………
+msgctxt "0010 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. <CLT 04>それに、わたしがもっとしっかりしてれば、<CLT>
+#. <CLT 04>もっとたくさんの人を守れたかもしれないのに…<CLT>
+msgctxt "0011 | KOMARU NAEGI"
+msgid ""
+"<CLT 04>And if I had just tried harder, if I were<CLT>\n"
+"<CLT 04>a better person, I could have protected them...<CLT>"
+msgstr ""
+
+#. <CLT 04>わたしはできなかった…<CLT>
+msgctxt "0012 | KOMARU NAEGI"
+msgid "<CLT 04>I couldn't do it...<CLT>"
+msgstr ""
+
+#. <CLT 04>わたしが…弱いから…<CLT>
+msgctxt "0013 | KOMARU NAEGI"
+msgid "<CLT 04>Because I'm weak...<CLT>"
+msgstr ""
+
+#. う…ううぅ……
+msgctxt "0014 | KOMARU NAEGI"
+msgid "*sob*..."
+msgstr ""
+
+#. <CLT 04>腐川さんの言う通りだ。<CLT>
+#. <CLT 04>わたしは…弱虫だ。<CLT>
+msgctxt "0015 | KOMARU NAEGI"
+msgid "<CLT 04>It's just like Toko said, I'm so weak...<CLT>"
+msgstr ""
+
+#. <CLT 03>『何もできない』<CLT><CLT 04>って言い訳ばっかりで、<CLT>
+#. <CLT 04>誰かに助けて貰う事ばっかり考えて…<CLT>
+msgctxt "0016 | KOMARU NAEGI"
+msgid ""
+"<CLT 04>I kept saying<CLT> <CLT 03>\"I can't do anything,\"<CLT>\n"
+"<CLT 04>always relying on others...<CLT>"
+msgstr ""
+
+#. <CLT 03>『誰かを助ける』<CLT><CLT 04>事なんて考えもしなかった。<CLT>
+#. <CLT 04>そのせいで、こんな事になって…<CLT>
+msgctxt "0017 | KOMARU NAEGI"
+msgid ""
+"<CLT 04>I never even thought about<CLT> <CLT 03>\"saving others,\"<CLT>\n"
+"<CLT 04>and now this happens...<CLT>"
+msgstr ""
+
+#. うぅ…うぅぅ……
+msgctxt "0018 | KOMARU NAEGI"
+msgid "*sob*...*sob*..."
+msgstr ""
+
+#. そろそろりー♪　そろりー♪　ろりー♪
+msgctxt "0019 | ???"
+msgid "Sneak sneak♪ Sneakity♪ Sneak♪!"
+msgstr ""
+
+#. たりらりらーんの、こにゃにゃちわ～！
+msgctxt "0020 | KOTOKO UTSUGI"
+msgid "Tra la la! Why, hellooo there!"
+msgstr ""
+
+#. 私は<CLT 03>“希望の戦士”<CLT>で<CLT 03>“戦士”<CLT>を務めております、
+#. 空木言子と申します。
+msgctxt "0021 | KOTOKO UTSUGI"
+msgid ""
+"My name is Kotoko Utsugi. I'm the <CLT 03>Fighter<CLT>\n"
+"in the <CLT 03>Warriors of Hope<CLT>."
+msgstr ""
+
+#. 元<CLT 03>“超小学生級の学芸会の時間”<CLT>って設定ですが、
+#. まぁ、それは割とどうでも良くてですね…
+msgctxt "0022 | KOTOKO UTSUGI"
+msgid ""
+"Formerly known as <CLT 03>Li'l Ultimate Drama<CLT>! Well,\n"
+"not like it matters at all..."
+msgstr ""
+
+#. 開け～、ゴマ～～～！！
+msgctxt "0023 | KOTOKO UTSUGI"
+msgid "Ooopen sesaaame!"
+msgstr ""

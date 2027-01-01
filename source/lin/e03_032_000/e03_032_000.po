@@ -1,0 +1,154 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. はぁ…はぁ…はぁ…
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Haa... Haa... Haaa..."
+msgstr ""
+
+#. あらま、しぶといんですねぇ。
+#. でも、まだまだ時間はありますから…
+msgctxt "0002 | KOTOKO UTSUGI"
+msgid ""
+"My my, you're persistent! But we're just\n"
+"getting started..."
+msgstr ""
+
+#. ゆっくりじっくり<CLT 03>“開発”<CLT>してあげますよ。
+msgctxt "0003 | KOTOKO UTSUGI"
+msgid ""
+"You're going to be slowly but surely\n"
+"<CLT 03>\"motivated\"<CLT>!"
+msgstr ""
+
+#. も、もう……やめてよっ…！
+msgctxt "0004 | KOMARU NAEGI"
+msgid "P-Please... Enough already!"
+msgstr ""
+
+#. いやーん、お姉さんったら色っぽーい！
+msgctxt "0005 | KOTOKO UTSUGI"
+msgid "Ooo, you're sooo sexy!"
+msgstr ""
+
+#. 女は熟れかけが一番いいなんて言いますけど、
+#. なかなかどうしてでーす！
+msgctxt "0006 | KOTOKO UTSUGI"
+msgid ""
+"I've heard women are the best just before they're\n"
+"ripe, but this is beyond my expectations!"
+msgstr ""
+
+#. でも、腐ったら魔物になっちゃいますからね。
+#. これは見極めが難しいですよ。
+msgctxt "0007 | KOTOKO UTSUGI"
+msgid ""
+"But when they rot, they become Demons... I have\n"
+"to figure out the perfect timing..."
+msgstr ""
+
+#. やめてよ……
+#. どうして…こんな事するのっ…？
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Stop it... Why are you doing this?"
+msgstr ""
+
+#. そんなの、私だって聞きましたよ。
+#. 何回も何回も聞きましたよ。
+msgctxt "0009 | KOTOKO UTSUGI"
+msgid ""
+"That's what I always asked.\n"
+"I asked them many, many times."
+msgstr ""
+
+#. 答えは…<CLT 03>『カワイイから！』<CLT>ですって。
+msgctxt "0010 | KOTOKO UTSUGI"
+msgid "The answer was always <CLT 03>\"because I'm cute\"<CLT>!"
+msgstr ""
+
+#. 私は悪くないですよ。
+#. 私は自分がされた事を仕返ししているだけですから。
+msgctxt "0011 | KOTOKO UTSUGI"
+msgid ""
+"I'm not a bad girl. This is just payback\n"
+"for what happened to me."
+msgstr ""
+
+#. もし私が悪いと言うなら、
+#. オトナだって悪いという事になりますよね？
+msgctxt "0012 | KOTOKO UTSUGI"
+msgid ""
+"If you think this is wrong, then what the\n"
+"adults did to me is wrong too, right?"
+msgstr ""
+
+#. 悪いなら…何をされても仕方ないですよね。
+msgctxt "0013 | KOTOKO UTSUGI"
+msgid ""
+"And if that's the way it is, there's\n"
+"nothing you can do about it..."
+msgstr ""
+
+#. …あんっ！
+msgctxt "0014 | KOMARU NAEGI"
+msgid "...Ahhh!"
+msgstr ""
+
+#. うふふ…これだけイヤらしい身体をしてたら、
+#. 当分は食いっぱぐれませんねー！
+msgctxt "0015 | KOTOKO UTSUGI"
+msgid ""
+"Ufufu, put that lewd body of yours to work\n"
+"and you'll never go hungry!"
+msgstr ""
+
+#. ちなみに…これは<CLT 03>“逆”<CLT>児童ポルノなので、
+#. 色々となんにも問題ありませーん！
+msgctxt "0016 | KOTOKO UTSUGI"
+msgid ""
+"By the way! This is the <CLT 03>opposite<CLT> of child porn,\n"
+"so it's A-OK to put in a video game! No problem!"
+msgstr ""
+
+#. 問題ない児童ポルノなんか…あっ！
+msgctxt "0017 | KOMARU NAEGI"
+msgid ""
+"*What* isn't a proble-- \n"
+"Ah!"
+msgstr ""
+
+#. コドモがこんな事したらダメですか？
+#. でも、オトナがコドモにするのもダメですよね？
+msgctxt "0018 | KOTOKO UTSUGI"
+msgid ""
+"Is it wrong for a kid to be doing this? But it's\n"
+"wrong for adults to be doing this, too, right?"
+msgstr ""
+
+#. どっちもどっちです。
+#. 右の頬を殴られたら左の頬を殴れ…ですよ。
+msgctxt "0019 | KOTOKO UTSUGI"
+msgid ""
+"Both are no good! If you're slapped on the right\n"
+"cheek, slap them on the left as they say."
+msgstr ""
+
+#. やっ…やぁあぁあぁあぁっ…！！
+msgctxt "0020 | KOMARU NAEGI"
+msgid "No, nooo!"
+msgstr ""
+
+#. ゲラゲラゲラゲラ！！
+msgctxt "0021 | GENOCIDER SHOU"
+msgid "Kyeeehahaha!"
+msgstr ""

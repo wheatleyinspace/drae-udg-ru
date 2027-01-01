@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 自転車のギアの部分って、
+#. じぃっと見てると、なんだか不安になるよね。
+msgctxt "0001 | JATARO KEMURI"
+msgid ""
+"You know how when you stare into moving\n"
+"bicycle spokes, you get all scared?"
+msgstr ""
+
+#. 走ってる最中に手を入れたら痛いだろうなあって、
+#. 想像しただけでゾワゾワしちゃうんだ。
+msgctxt "0002 | JATARO KEMURI"
+msgid ""
+"Like, for some reason, you imagine how\n"
+"painful it would be to put your hand in..."
+msgstr ""
+
+#. あ、ボクちんは煙蛇太郎だよ。
+#. 鳥の皮って、どうやって食べてもおいしくないよね。
+msgctxt "0003 | JATARO KEMURI"
+msgid ""
+"Oh, um, my name is Jataro Kemuri. And bird\n"
+"skin isn't yummy no matter how you cook it."
+msgstr ""
+
+#. 得意科目は図工で、
+#. <CLT 03>“超小学生級の図工の時間”<CLT>なんて呼ばれてたんだ。
+msgctxt "0004 | JATARO KEMURI"
+msgid ""
+"I was really good at arts and crafts, so\n"
+"they called me <CLT 03>Li'l Ultimate Art<CLT>."
+msgstr ""
+
+#. 図工にまつわる事ならなんでもござれ、
+#. 釘抜きも二ス塗りも、パーフェクトだよ。
+msgctxt "0005 | JATARO KEMURI"
+msgid ""
+"If it's arts and crafts, leave it to me. I\n"
+"can remove nails, and varnish, and things..."
+msgstr ""
+
+#. <CLT 03>“希望の戦士”<CLT>では<CLT 03>“僧侶”<CLT>を担当してて…
+#. あっ、虫が宇宙から来たって本当かなあ。
+msgctxt "0006 | JATARO KEMURI"
+msgid ""
+"I do the <CLT 03>Priest<CLT> thing for the <CLT 03>Warriors of<CLT>\n"
+"<CLT 03>Hope<CLT>... Oh, and also, I wonder if aliens exist."
+msgstr ""

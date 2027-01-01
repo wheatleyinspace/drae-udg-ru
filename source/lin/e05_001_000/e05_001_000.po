@@ -1,0 +1,612 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 初めに…オレはお前らに謝らなくちゃなんねー。
+msgctxt "0001 | HAIJI TOUWA"
+msgid "First off... I gotta apologize to you guys."
+msgstr ""
+
+#. オレがいつまでたっても秘密基地から動けなかったのは
+#. チャンスを窺ってたからじゃねー…
+msgctxt "0002 | HAIJI TOUWA"
+msgid ""
+"The reason I was always down in that base wasn't\n"
+"because I was waiting for an opportunity..."
+msgstr ""
+
+#. そうやって言い訳してたけど…
+#. 本当は、あのガキ共にビビってたんだ。
+msgctxt "0003 | HAIJI TOUWA"
+msgid ""
+"That was just an excuse. Really, I was just\n"
+"scared shitless by those kids."
+msgstr ""
+
+#. まったく…リーダー失格だよな。
+msgctxt "0004 | HAIJI TOUWA"
+msgid "Heh... Makes me a pretty bad leader."
+msgstr ""
+
+#. けど、そんなオレの目を覚まさせてくれたヤツがいた。
+#. そこの…コドモともオトナとも言えねー２人の女だ。
+msgctxt "0005 | HAIJI TOUWA"
+msgid ""
+"But then someone snapped me out of it. Those two\n"
+"girls over there, neither kids nor adults..."
+msgstr ""
+
+#. ど、どうも…
+msgctxt "0006 | KOMARU NAEGI"
+msgid "H-Hi..."
+msgstr ""
+
+#. そいつらのお陰で…オレはやっと目が覚めたんだ。
+msgctxt "0007 | HAIJI TOUWA"
+msgid "Thanks to them, I've finally woken up."
+msgstr ""
+
+#. いくら怖くても…未来を切り開く為に、
+#. 希望を持って戦わなきゃいけねー時があるってな。
+msgctxt "0008 | HAIJI TOUWA"
+msgid ""
+"No matter how scared you are, if you want a\n"
+"hopeful future, sometimes you gotta fight for one."
+msgstr ""
+
+#. だから、もうっ！
+#. 隠れて怯えて失い続ける事はやめだ！！
+msgctxt "0009 | HAIJI TOUWA"
+msgid ""
+"So never again! Never are we gonna hide and\n"
+"cower and lose what we care about!"
+msgstr ""
+
+#. 今こそ立ち上がる時だ！
+#. オレ達の手で、オレ達の街を取り戻すんだ！
+msgctxt "0010 | HAIJI TOUWA"
+msgid ""
+"Now it's time to stand up! With our hands,\n"
+"we're gonna take back this city!"
+msgstr ""
+
+#. 今のオレ達ならできる！
+#. このビッグバンモノクマがあればできるんだ！
+msgctxt "0011 | HAIJI TOUWA"
+msgid ""
+"We have the power now! With Big Bang Monokuma,\n"
+"we can do this!"
+msgstr ""
+
+#. いいか、あの狂ったガキ共に、
+#. この街の本当の支配者が誰かを教えてやれ！
+msgctxt "0012 | HAIJI TOUWA"
+msgid ""
+"So listen up! Teach those deranged kids who\n"
+"really runs this town!"
+msgstr ""
+
+#. ここは！　塔和シティーは！　オレ達の街だッ！
+msgctxt "0013 | HAIJI TOUWA"
+msgid "Towa City! Our home! Our town!"
+msgstr ""
+
+#. ウオオオオオオオオオオオオオオオオオオオオオオ！！
+msgctxt "0014 | ADULTS"
+msgid "*cheering*"
+msgstr ""
+
+#. な、なんか…大変な事になってきたわね…
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Th-This is... Things are turning for the worse."
+msgstr ""
+
+#. いくらなんでも…
+#. もうちょっと冷静になった方がいいよね？
+msgctxt "0016 | KOMARU NAEGI"
+msgid ""
+"Isn't it better if the adults are...a\n"
+"little more calm?"
+msgstr ""
+
+#. だけど…あんな風に興奮してる連中に
+#. 今更何を言ったところで…
+msgctxt "0017 | TOUKO FUKAWA"
+msgid ""
+"Probably, but we can't just tell this group to\n"
+"keep level heads. They'd turn on us."
+msgstr ""
+
+#. よぉ…ちょっといい？
+#. シロクマっちがどうしても話したいんだとさ。
+msgctxt "0018 | HIROKO HAGAKURE"
+msgid ""
+"Yo... Got a sec? Shiroro wants\n"
+"to talk to you guys, right away."
+msgstr ""
+
+#. シロクマ！　ちょうど良かったよ！
+#. わたし達もキミに相談があるんだよ！
+msgctxt "0019 | KOMARU NAEGI"
+msgid ""
+"Shirokuma! Good timing! There's something\n"
+"we have to talk about, too."
+msgstr ""
+
+#. …キミ達も心配なんだね。
+#. このままオトナとコドモが衝突したら大変だって。
+msgctxt "0020 | SHIROKUMA"
+msgid ""
+"So you guys are worried too, right? It'd be bad if\n"
+"the adults attack the kids, riled up like this..."
+msgstr ""
+
+#. シロクマも…そう思うの？
+msgctxt "0021 | KOMARU NAEGI"
+msgid "You think so too?"
+msgstr ""
+
+#. 灰慈クン達はモノクマだけじゃなくて、
+#. コドモ達にも強い憎しみを抱いているみたいだし…
+msgctxt "0022 | SHIROKUMA"
+msgid ""
+"Haiji seems like he's holding a grudge... Not just\n"
+"against the Monokumas, but the children, too."
+msgstr ""
+
+#. もし、このまま衝突したら、
+#. オトナとコドモで殺し合いになっちゃうかもしれない。
+msgctxt "0023 | SHIROKUMA"
+msgid ""
+"If they end up fighting like this... Both the\n"
+"kids and adults will end up killing each other."
+msgstr ""
+
+#. こ、殺し合い！？
+msgctxt "0024 | KOMARU NAEGI"
+msgid "K-Killing?"
+msgstr ""
+
+#. なんでこんな事になってんのよ…？
+#. 大人達の奮起は…あんたが望んだ事でしょ？
+msgctxt "0025 | TOUKO FUKAWA"
+msgid ""
+"Why did it end up like this...? I mean, didn't you\n"
+"want the adults to fight back, too?"
+msgstr ""
+
+#. ボクも、灰慈クンがあんな強大な力を隠してたなんて、
+#. 知らなかったんだよ。
+msgctxt "0026 | SHIROKUMA"
+msgid ""
+"Well, just like you, I didn't know that Haiji\n"
+"had that kind of weapon."
+msgstr ""
+
+#. ボクが彼らを奮起させようとしたのは、
+#. <CLT 03>『守る力』<CLT>を手に入れて欲しかったからなんだ。
+msgctxt "0027 | SHIROKUMA"
+msgid ""
+"The reason I tried to motivate them was to give\n"
+"them the <CLT 03>power to protect themselves<CLT>."
+msgstr ""
+
+#. けど…あのビッグバンモノクマは、
+#. <CLT 03>『守る力』<CLT>どころか<CLT 03>『倒す力』<CLT>を持っている。
+msgctxt "0028 | SHIROKUMA"
+msgid ""
+"But Big Bang Monokuma isn't about protection. It\n"
+"has the <CLT 03>power to destroy<CLT>."
+msgstr ""
+
+#. このまま<CLT 03>『倒す力』<CLT>同士がぶつかり合ったら、
+#. きっと、とんでもない被害が生まれてしまうよ…
+msgctxt "0029 | SHIROKUMA"
+msgid ""
+"If the adults and kids fight one another with the\n"
+"<CLT 03>power to destroy<CLT>, the damage would be terrible."
+msgstr ""
+
+#. ねぇ…なんとかして、
+#. みんなを落ち着かせられないかな！？
+msgctxt "0030 | KOMARU NAEGI"
+msgid ""
+"Hey... Is there anything we can do to maybe\n"
+"calm them down a little?"
+msgstr ""
+
+#. あの様子を見る限りだと…難しそうだね。
+msgctxt "0031 | HIROKO HAGAKURE"
+msgid "The way they are now, I doubt it."
+msgstr ""
+
+#. もう恐れる必要はねー！
+msgctxt "0032 | HAIJI TOUWA"
+msgid "We don't have to be afraid anymore!"
+msgstr ""
+
+#. 命を落とす事になろうが、命を奪う事になろうが、
+#. オレはもうあんなガキ共を恐れちゃいねーぞ！
+msgctxt "0033 | HAIJI TOUWA"
+msgid ""
+"We might lose our lives, we might take lives, but\n"
+"either way, we will *not* be afraid anymore!"
+msgstr ""
+
+#. 今日を！　オレ達の勝戦記念日に！
+#. ガキ共の敗戦記念日にしてやるんだッ！！
+msgctxt "0034 | HAIJI TOUWA"
+msgid ""
+"Today, we make the memorial of our victory! We\n"
+"make the memorial of the kids' defeat!"
+msgstr ""
+
+#. さっきまで怯えてた連中とは思えないわね…
+#. まるで戦争前じゃない…
+msgctxt "0035 | TOUKO FUKAWA"
+msgid ""
+"It's hard to believe these are the same adults\n"
+"that were so scared earlier... They want blood."
+msgstr ""
+
+#. あのバカでかいモノクマを見た途端、
+#. どいつもこいつも、急に目の色が変わったわね。
+msgctxt "0036 | HIROKO HAGAKURE"
+msgid ""
+"The moment they saw that stupid huge Monokuma,\n"
+"their eyes lit up."
+msgstr ""
+
+#. 確かに、あれはあいつらにとっての
+#. 希望かもしれないけど…
+msgctxt "0037 | HIROKO HAGAKURE"
+msgid "Yeah, maybe it is their last hope..."
+msgstr ""
+
+#. 少し<CLT 03>『大き過ぎた希望』<CLT>だったみたいね…
+msgctxt "0038 | HIROKO HAGAKURE"
+msgid "But maybe it's <CLT 03>far too big of a hope<CLT>."
+msgstr ""
+
+#. 今のあいつらには<CLT 03>『子供相手だから手加減しろ』<CLT>なんて
+#. 通じないでしょうね…
+msgctxt "0039 | HIROKO HAGAKURE"
+msgid ""
+"There's no way they'd listen to us if we told them\n"
+"to <CLT 03>go easy because they're just kids<CLT>..."
+msgstr ""
+
+#. シロクマ、なんかいい方法ない！？
+msgctxt "0040 | KOMARU NAEGI"
+msgid "Shirokuma, do you have any ideas?"
+msgstr ""
+
+#. １つだけ…あるよ。
+msgctxt "0041 | SHIROKUMA"
+msgid "There is one..."
+msgstr ""
+
+#. あるなら…さっさと言いなさいよ！
+msgctxt "0042 | TOUKO FUKAWA"
+msgid "Well then, hurry up and say it!"
+msgstr ""
+
+#. 街で暴れているモノクマ達は、
+#. ボクと違って自分で考えて行動している訳じゃない…
+msgctxt "0043 | SHIROKUMA"
+msgid ""
+"The Monokumas running amok in town aren't moving\n"
+"on their own, like me."
+msgstr ""
+
+#. だから、彼らに命令を出す為の装置が
+#. 必ずどこかに存在しているはずなんだ。
+msgctxt "0044 | SHIROKUMA"
+msgid ""
+"There must be a device somewhere giving\n"
+"them orders."
+msgstr ""
+
+#. どこかって…
+msgctxt "0045 | KOMARU NAEGI"
+msgid "Somewhere?"
+msgstr ""
+
+#. おそらく…コドモ達の本拠地がある、
+#. <CLT 03>“塔和ヒルズ”<CLT>だろうね。
+msgctxt "0046 | SHIROKUMA"
+msgid ""
+"I would guess that the controller is at\n"
+"<CLT 03>Towa Hills<CLT>, the kid's HQ."
+msgstr ""
+
+#. じゃあ、戦闘が本格化する前に塔和ヒルズに乗り込んで
+#. その装置を破壊してしまえば…
+msgctxt "0047 | HIROKO HAGAKURE"
+msgid ""
+"If we get to Towa Hills before the battle\n"
+"gets out of hand, and destroy that device..."
+msgstr ""
+
+#. うん、街中で暴れているモノクマ達は一斉に停止して、
+#. コドモ達の戦力は奪われるはずだよ。
+msgctxt "0048 | SHIROKUMA"
+msgid ""
+"Yep, the Monokumas will stop functioning all\n"
+"at once, and the kids will no longer have an army."
+msgstr ""
+
+#. そうすれば…
+#. きっと、オトナとコドモの争いは止められる。
+msgctxt "0049 | SHIROKUMA"
+msgid ""
+"If you guys do that, I'm sure you can prevent\n"
+"the fight between adults and children."
+msgstr ""
+
+#. まぁ、さすがに無防備な子供に手を出すほど、
+#. 頭のおかしな連中じゃない…
+msgctxt "0050 | HIROKO HAGAKURE"
+msgid ""
+"Yeah, it's not like they're a group of fanatics\n"
+"who would attack defenseless children..."
+msgstr ""
+
+#. …って、信じたいところだね。
+msgctxt "0051 | HIROKO HAGAKURE"
+msgid "...I hope."
+msgstr ""
+
+#. けど…そんな危険な事を誰がやるのよ？
+msgctxt "0052 | TOUKO FUKAWA"
+msgid ""
+"But who's going to do it? It sounds\n"
+"really dangerous..."
+msgstr ""
+
+#. そ、それは…
+msgctxt "0053 | SHIROKUMA"
+msgid "Ah... About that..."
+msgstr ""
+
+#. まさか…あたし達にやれなんて言わないでしょうね。
+msgctxt "0054 | TOUKO FUKAWA"
+msgid "...You better not tell us to do it."
+msgstr ""
+
+#. 大量のモノクマが警備する敵地に乗り込んで、
+#. どこにあるかわからない装置を探せなんて…
+msgctxt "0055 | TOUKO FUKAWA"
+msgid ""
+"Sneaking into heavily-guarded enemy territory to\n"
+"look for a device that's who knows where..."
+msgstr ""
+
+#. そんなの…自殺行為じゃない。
+msgctxt "0056 | TOUKO FUKAWA"
+msgid "That's just begging to get killed."
+msgstr ""
+
+#. けど、ビッグバンモノクマの侵攻が始まれば、
+#. 敵のモノクマはそっちに掛かりきりになるはずだし…
+msgctxt "0057 | SHIROKUMA"
+msgid ""
+"But when the Big Bang Monokuma starts attacking,\n"
+"the Monokumas will be busy dealing with that..."
+msgstr ""
+
+#. その隙を突けば、
+#. 塔和ヒルズに乗り込むのは不可能じゃないよ。
+msgctxt "0058 | SHIROKUMA"
+msgid ""
+"If you use that as a distraction, it won't be\n"
+"impossible to break into Towa Hills."
+msgstr ""
+
+#. か、可能かどうかの問題じゃないわよ！
+#. なんで…あたし達にそんな危険な真似させるのよ！
+msgctxt "0059 | TOUKO FUKAWA"
+msgid ""
+"Wh-Whether it's possible or not isn't the problem!\n"
+"Why do we have to be the ones to risk our lives?"
+msgstr ""
+
+#. でも…十神さんを助ける為にも、
+#. 塔和ヒルズには行かないといけないんだよね…？
+msgctxt "0060 | KOMARU NAEGI"
+msgid ""
+"But...in order to save Byakuya, we have to\n"
+"go to Towa Hills anyway, right...?"
+msgstr ""
+
+#. だからって…モノクマを操ってる装置なんて
+#. 手厚く守られてるに決まってるじゃない…
+msgctxt "0061 | TOUKO FUKAWA"
+msgid ""
+"Y-Yeah, but a device used to control Monokumas\n"
+"is obviously going to be well guarded..."
+msgstr ""
+
+#. いくらなんでも…そこまでは無理よ。
+msgctxt "0062 | TOUKO FUKAWA"
+msgid ""
+"No matter what the plan is, it's \n"
+"just not possible."
+msgstr ""
+
+#. 無茶なお願いなのはわかってる…
+#. でも、もう２人しか頼る人がいないんだ！
+msgctxt "0063 | SHIROKUMA"
+msgid ""
+"I know I'm asking you for a lot... But you two\n"
+"are the only ones I can rely on anymore!"
+msgstr ""
+
+#. お願いだよ！
+#. この街を救えるのはキミ達しかいないんだ！
+msgctxt "0064 | SHIROKUMA"
+msgid ""
+"I beg you, you guys are the only ones\n"
+"who can save this town!"
+msgstr ""
+
+#. この街を救うって…何よ。
+#. あたし達は別に…そんなの目指してないわよ。
+msgctxt "0065 | TOUKO FUKAWA"
+msgid ""
+"Save this town? What do you mean? That's\n"
+"not what we're in this for."
+msgstr ""
+
+#. あたし達は…英雄でもなんでもないのよ？
+#. それが…どうしてこんな事になってんのよ。
+msgctxt "0066 | TOUKO FUKAWA"
+msgid ""
+"We're...not heroes or anything, y'know? Why\n"
+"put us in that situation?"
+msgstr ""
+
+#. 待って…腐川さん。
+msgctxt "0067 | KOMARU NAEGI"
+msgid "Wait, Toko."
+msgstr ""
+
+#. …わかった、やってみるよ。
+msgctxt "0068 | KOMARU NAEGI"
+msgid "...I'll try."
+msgstr ""
+
+#. ちょ、ちょっと！　何言ってんの！？
+msgctxt "0069 | TOUKO FUKAWA"
+msgid "H-Hey, what are you saying!?"
+msgstr ""
+
+#. もちろん、危険なのはわかってるけど…
+#. だからって放っておけないよ。
+msgctxt "0070 | KOMARU NAEGI"
+msgid ""
+"I know it's dangerous, but even then... I\n"
+"can't just leave it like this."
+msgstr ""
+
+#. そんなの…後できっと後悔するもん。
+msgctxt "0071 | KOMARU NAEGI"
+msgid "I know I'd regret it later on."
+msgstr ""
+
+#. ………………
+msgctxt "0072 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. もしかして…あんた自分の兄さんみたいになりたいの？
+#. あいつに憧れてるの？
+msgctxt "0073 | TOUKO FUKAWA"
+msgid ""
+"Maybe...you want to be like your brother?\n"
+"You admire him?"
+msgstr ""
+
+#. そ、そんなんじゃないよ！
+msgctxt "0074 | KOMARU NAEGI"
+msgid "I-It's not like that!"
+msgstr ""
+
+#. フン…やっぱりそういう事ね。
+#. だと思ったわよ…このブラコン。
+msgctxt "0075 | TOUKO FUKAWA"
+msgid ""
+"Hmph, so it's *definitely* like that. I knew\n"
+"it... You have a brother complex."
+msgstr ""
+
+#. ホントに違うって！
+msgctxt "0076 | KOMARU NAEGI"
+msgid "No seriously, it's not!"
+msgstr ""
+
+#. こまるちゃんは…成長したね。
+#. ボクはそんなキミの姿を見られて嬉しいよ。
+msgctxt "0077 | SHIROKUMA"
+msgid ""
+"Komaru... You've grown. I'm so glad\n"
+"to see you like this."
+msgstr ""
+
+#. それが…不安なんじゃない。
+msgctxt "0078 | TOUKO FUKAWA"
+msgid "That's what's been bothering me..."
+msgstr ""
+
+#. …え？
+msgctxt "0079 | KOMARU NAEGI"
+msgid "Huh?"
+msgstr ""
+
+#. 今のあんた見てると…妙に不安になるのよ。
+#. なんでかは…わからないけど…
+msgctxt "0080 | TOUKO FUKAWA"
+msgid ""
+"Watching this new you... For some reason,\n"
+"it concerns me. I don't know..."
+msgstr ""
+
+#. 心配しなくても…大丈夫だよ。
+#. わたしには、腐川さんって心強い友達もいるんだし。
+msgctxt "0081 | KOMARU NAEGI"
+msgid ""
+"Don't worry, I'll be just fine. After all, I\n"
+"have a reliable friend named Toko!"
+msgstr ""
+
+#. そ、それは…まぁ、そうだけど…
+msgctxt "0082 | TOUKO FUKAWA"
+msgid "Th-That's... Well, it's true, but..."
+msgstr ""
+
+#. それで…結局２人はどうするんだい？
+msgctxt "0083 | HIROKO HAGAKURE"
+msgid ""
+"So? It's the final hour, what are you\n"
+"guys gonna do?"
+msgstr ""
+
+#. わかったわよ…行けばいいんでしょ？
+#. 仕方ないわね…
+msgctxt "0084 | TOUKO FUKAWA"
+msgid ""
+"Fine... You want me to go, right? Happy?\n"
+"Jeez, like I even have a choice..."
+msgstr ""
+
+#. ただし…目的はあくまで白夜様の救出よ。
+#. 他の連中は…ただのおまけだからね。
+msgctxt "0085 | TOUKO FUKAWA"
+msgid ""
+"However, the objective is rescuing Master!\n"
+"Everything else is secondary!"
+msgstr ""
+
+#. うん、わかってる。
+msgctxt "0086 | KOMARU NAEGI"
+msgid "Yeah, okay."
+msgstr ""
+
+#. ありがとう、２人とも！　本当にありがとうね！
+msgctxt "0087 | SHIROKUMA"
+msgid "Thanks, you two! Thank you so much!"
+msgstr ""
+
+#. …そろそろ、始まるみたいだよ。
+msgctxt "0088 | HIROKO HAGAKURE"
+msgid "...Hm, looks like it's about to begin."
+msgstr ""

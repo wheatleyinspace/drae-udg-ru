@@ -1,0 +1,52 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 僕の名前は新月渚だ…<CLT 03>“希望の戦士”<CLT>では、
+#. 副リーダーと<CLT 03>“賢者”<CLT>を担当している。
+msgctxt "0001 | NAGISA SHINGETSU"
+msgid ""
+"My name is Nagisa Shingetsu. In the <CLT 03>Warriors of<CLT>\n"
+"<CLT 03>Hope<CLT>, I act as the vice leader and <CLT 03>Sage<CLT>."
+msgstr ""
+
+#. 小学校に通っていた頃は、
+#. <CLT 03>“超小学生級の社会の時間”<CLT>なんて呼ばれていたけど…
+msgctxt "0002 | NAGISA SHINGETSU"
+msgid ""
+"When I attended elementary school, I was known\n"
+"as <CLT 03>Li'l Ultimate Social Studies<CLT>."
+msgstr ""
+
+#. 何も、社会だけが得意って訳じゃない。
+#. 得意科目は体育以外全般だ。
+msgctxt "0003 | NAGISA SHINGETSU"
+msgid ""
+"Of course, Social Studies is but one area of my\n"
+"expertise. I excel at all scholarly pursuits."
+msgstr ""
+
+#. 将来的に、社会のエリートを期待されてたって意味での、
+#. <CLT 03>“超小学生級の社会の時間”<CLT>だったんだ。
+msgctxt "0004 | NAGISA SHINGETSU"
+msgid ""
+"I was labeled <CLT 03>Li'l Ultimate Social Studies<CLT>\n"
+"because I was raised to be among society's elite."
+msgstr ""
+
+#. ま、モナカちゃんを除いた<CLT 03>“希望の戦士”<CLT>の、
+#. お守役だと言っても間違いじゃないな。
+msgctxt "0005 | NAGISA SHINGETSU"
+msgid ""
+"And... I suppose I am a babysitter of sorts for\n"
+"the <CLT 03>Warriors of Hope<CLT>... Monaca excluded."
+msgstr ""

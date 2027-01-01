@@ -1,0 +1,64 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ど、どうしたの…？
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "Wh-What happened?"
+msgstr ""
+
+#. あのさ…まだ腐川さんに言ってなかったよね？
+#. 子供も大人も助けるって…どうするつもりなのか。
+msgctxt "0002 | KOMARU NAEGI"
+msgid ""
+"I... I know I can save both the adults\n"
+"and the children..."
+msgstr ""
+
+#. そ、そんなの…いったんこの街から出た後で、
+#. 苗木達に相談して決めれば…
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"Well, we can chat about it after we get out of\n"
+"this damn town once and for all!"
+msgstr ""
+
+#. ………………
+msgctxt "0004 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. あのね…腐川さん。
+#. わたし…
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Toko... I..."
+msgstr ""
+
+#. この街に残るよ。
+msgctxt "0006 | KOMARU NAEGI"
+msgid "I'm staying in this town."
+msgstr ""
+
+#. ………………
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. ………………
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. …はぁ？
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "...Huh!?"
+msgstr ""

@@ -1,0 +1,129 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. …連絡を待ってたよ。
+msgctxt "0001 | MAKOTO NAEGI"
+msgid "...I was waiting to hear from you."
+msgstr ""
+
+#. とりあえず…安心したよ。
+#. 無事だったんだね。
+msgctxt "0002 | MAKOTO NAEGI"
+msgid "I'm so relieved... I'm glad you're safe, Byakuya."
+msgstr ""
+
+#. …まぁな。
+msgctxt "0003 | BYAKUYA TOGAMI"
+msgid "...Well, safe enough I suppose."
+msgstr ""
+
+#. もう塔和シティーの外に出たの？
+#. 通信が繋がるって事はそうなんだよね？
+msgctxt "0004 | MAKOTO NAEGI"
+msgid ""
+"Are you outside Towa City? You must be if\n"
+"this connection is secure, right?"
+msgstr ""
+
+#. あぁ、神社にあった抜け穴を使ってな…
+msgctxt "0005 | BYAKUYA TOGAMI"
+msgid ""
+"Yeah. I used the secret passageway\n"
+"under the shrine."
+msgstr ""
+
+#. 生き残った<CLT 03>“要救助民”<CLT>も一緒だぞ。
+#. 俺達がよく知る男の身内が協力してくれたお陰でな。
+msgctxt "0006 | BYAKUYA TOGAMI"
+msgid ""
+"The <CLT 03>Captives<CLT> are safe, thanks to the relative\n"
+"of that idiot we know so well."
+msgstr ""
+
+#. 後で会わせるが…なかなか優秀な人材だぞ。
+#. その男よりよっぽど使える。
+msgctxt "0007 | BYAKUYA TOGAMI"
+msgid ""
+"I'll introduce you to her later. She's much\n"
+"more talented and useful than he is."
+msgstr ""
+
+#. とりあえず、そっちの正確な位置を教えて貰える？
+#. すぐに救助を手配するからさ。
+msgctxt "0008 | MAKOTO NAEGI"
+msgid "What's your position? I'll send rescue right away."
+msgstr ""
+
+#. その前に…お前に言っておく事がある。
+msgctxt "0009 | BYAKUYA TOGAMI"
+msgid ""
+"Before you do... There's something you\n"
+"need to know."
+msgstr ""
+
+#. …え？
+msgctxt "0010 | MAKOTO NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. 苗木こまると腐川冬子は…ここにはいない。
+msgctxt "0011 | BYAKUYA TOGAMI"
+msgid "Komaru Naegi and Toko Fukawa...are not with me."
+msgstr ""
+
+#. いないって…えっ？　どうして？
+msgctxt "0012 | MAKOTO NAEGI"
+msgid "Not with you? Why?"
+msgstr ""
+
+#. 説明は…本人からして貰え。
+msgctxt "0013 | BYAKUYA TOGAMI"
+msgid "I'll let her explain."
+msgstr ""
+
+#. …本人？
+msgctxt "0014 | MAKOTO NAEGI"
+msgid "Her...?"
+msgstr ""
+
+#. お前へのメッセージを預かってきた。
+#. 通信機越しで見辛いだろうが…ガマンしろ。
+msgctxt "0015 | BYAKUYA TOGAMI"
+msgid ""
+"She asked that I send you this message. It might\n"
+"be garbled a bit, but it'll do."
+msgstr ""
+
+#. えーっと…お兄ちゃん見てる？
+msgctxt "0016 | KOMARU NAEGI"
+msgid "Um... Can you see me, Makoto?"
+msgstr ""
+
+#. わたしがいなくて驚いたでしょ？
+#. なんか、最後まで心配掛けてごめんね。
+msgctxt "0017 | KOMARU NAEGI"
+msgid ""
+"You're surprised that I'm not leaving, right?\n"
+"Sorry for making you worry..."
+msgstr ""
+
+#. あのね…言いたい事は色々あるんだけど…
+msgctxt "0018 | KOMARU NAEGI"
+msgid "There's...a lot I want to say..."
+msgstr ""
+
+#. まずは、どうしてわたしがそこにいないのか
+#. 説明しておくね。
+msgctxt "0019 | KOMARU NAEGI"
+msgid "But first, let me explain why I'm not there."
+msgstr ""

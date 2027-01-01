@@ -1,0 +1,824 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ひ、酷い…こんなの酷いよ…
+msgctxt "0001 | KOMARU NAEGI"
+msgid "S-So cruel... This is too cruel..."
+msgstr ""
+
+#. あたしは…見ないわよ…
+#. 見なくても…大体わかるし…
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"I won't look... But even if I don't see it...\n"
+"I can pretty much figure out what happened..."
+msgstr ""
+
+#. キミは…これを見てもなんとも思わないの？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "You really don't feel anything seeing this?"
+msgstr ""
+
+#. こいつらは…魔物だ……僕らの…敵なんだ…
+msgctxt "0004 | NAGISA SHINGETSU"
+msgid "These people...are Demons. Our enemies..."
+msgstr ""
+
+#. …答えになってないわよ。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "...That's not what she asked."
+msgstr ""
+
+#. さっき言ってたよね？
+#. <CLT 03>『大人が怖い』<CLT>って…だからなの？
+msgctxt "0006 | KOMARU NAEGI"
+msgid ""
+"You said it before, right? It's because you're\n"
+"<CLT 03>afraid of adults<CLT>?"
+msgstr ""
+
+#. …………………
+msgctxt "0007 | NAGISA SHINGETSU"
+msgid "..."
+msgstr "..."
+
+#. あぁ、そうだ。
+#. 僕らはオトナが怖くて怖くて仕方がない…
+msgctxt "0008 | NAGISA SHINGETSU"
+msgid ""
+"Yeah, that's right. We can't help but\n"
+"be terrified around adults..."
+msgstr ""
+
+#. オトナさえいなければ、僕らは平和で穏やかに暮らせる…
+#. ずっと、そう思って生きてきた。
+msgctxt "0009 | NAGISA SHINGETSU"
+msgid ""
+"If the adults just didn't exist, we could\n"
+"live peacefully... That's what I believe."
+msgstr ""
+
+#. どうして…そんなに？
+msgctxt "0010 | KOMARU NAEGI"
+msgid "Why are you so afraid of adults?"
+msgstr ""
+
+#. …………………
+msgctxt "0011 | NAGISA SHINGETSU"
+msgid "..."
+msgstr "..."
+
+#. もともと、僕ら<CLT 03>“希望の戦士”<CLT>達は、
+#. 希望ヶ峰学園付属小学校のクラスメイトだったんだ。
+msgctxt "0012 | NAGISA SHINGETSU"
+msgid ""
+"We <CLT 03>Warriors of Hope<CLT> were classmates in the\n"
+"Hope's Peak elementary program."
+msgstr ""
+
+#. そこで、僕らがいたのは…
+#. いわゆる<CLT 03>“問題児”<CLT>が集まるクラスだった。
+msgctxt "0013 | NAGISA SHINGETSU"
+msgid ""
+"We were in the classroom where they put\n"
+"all the <CLT 03>troublemakers<CLT>."
+msgstr ""
+
+#. けど…問題児なんて言葉は間違ってる。
+msgctxt "0014 | NAGISA SHINGETSU"
+msgid "But I resented being called a \"troublemaker.\""
+msgstr ""
+
+#. そんなの…まるで、僕らが自分から
+#. 問題を生み出したみたいじゃないか。
+msgctxt "0015 | NAGISA SHINGETSU"
+msgid ""
+"It makes it sound as if we ourselves were\n"
+"the cause of the trouble."
+msgstr ""
+
+#. そうじゃない…僕らの問題はオトナが作ったものだ。
+#. 僕らの…親が作ったものなんだ。
+msgctxt "0016 | NAGISA SHINGETSU"
+msgid ""
+"But that's not right. Our troubles were created\n"
+"by adults. By our parents."
+msgstr ""
+
+#. 子は親を選べないなんて言うけど、
+#. 僕らはみんな、ハズレくじを引いたんだよ。
+msgctxt "0017 | NAGISA SHINGETSU"
+msgid ""
+"They say kids can't pick their parents... Well,\n"
+"we were the unluckiest ones of all."
+msgstr ""
+
+#. 僕の親も、誇張なく本当に…
+#. 魔物みたいに最悪だった。
+msgctxt "0018 | NAGISA SHINGETSU"
+msgid ""
+"My parents were, without exaggeration,\n"
+"the worst... Like Demons."
+msgstr ""
+
+#. 僕の親は、僕を育てる事を
+#. ゲームのレベル上げくらいにしか考えていなかった…
+msgctxt "0019 | NAGISA SHINGETSU"
+msgid ""
+"My parents raised me like they were leveling\n"
+"me up in some game..."
+msgstr ""
+
+#. 僕が人間だって事すら、
+#. 完全に忘却していたんだろうな。
+msgctxt "0020 | NAGISA SHINGETSU"
+msgid ""
+"They didn't treat me like a person. They\n"
+"probably even forgot I was their child."
+msgstr ""
+
+#. 朝から晩まで、勉強勉強勉強勉強…
+#. 眠気が来たら、滋養強壮剤…
+msgctxt "0021 | NAGISA SHINGETSU"
+msgid ""
+"From morning till night, study, study, study...\n"
+"When I got sleepy, analeptics."
+msgstr ""
+
+#. ぶっ倒れても、点滴を打てばＨＰ全回復…
+#. ３日や４日の無茶な徹夜は当たり前。
+msgctxt "0022 | NAGISA SHINGETSU"
+msgid ""
+"Even if I faint, \"HP\" is fully restored with a\n"
+"handy I.V. in my arm... three to four days straight."
+msgstr ""
+
+#. 少しでも反抗心を見せたら、
+#. アイテムを使って心を去勢。
+msgctxt "0023 | NAGISA SHINGETSU"
+msgid ""
+"And if I showed even the slightest resistance,\n"
+"they'd use \"items\" to neuter my spirit."
+msgstr ""
+
+#. そうやって、コツコツ経験値を積ませていけば、
+#. 期待通りにレベルアップすると思ってたんだろうな。
+msgctxt "0024 | NAGISA SHINGETSU"
+msgid ""
+"And by doing so, as long as they steadily racked\n"
+"up \"XP,\" I'd level up to their expectations."
+msgstr ""
+
+#. それが家だけならまだしも…
+#. 僕は学校でも同じような<CLT 03>“期待”<CLT>を受けていたんだ。
+msgctxt "0025 | NAGISA SHINGETSU"
+msgid ""
+"And it wasn't just at home. I received the same\n"
+"<CLT 03>expectations<CLT> at school as well."
+msgstr ""
+
+#. 僕の父は、希望ヶ峰学園付属小学校の教師だったんだ。
+#. 才能の研究者だったんだよ。
+msgctxt "0026 | NAGISA SHINGETSU"
+msgid ""
+"My father was a teacher at our school. He was\n"
+"a researcher of children's talent."
+msgstr ""
+
+#. あいつは、息子の僕を使って、
+#. <CLT 03>『子供の才能の成長』<CLT>を研究していたんだ。
+msgctxt "0027 | NAGISA SHINGETSU"
+msgid ""
+"He used his own son to research the\n"
+"<CLT 03>growth of a child's talent<CLT>."
+msgstr ""
+
+#. たとえば、壊れるギリギリの所まで子供を追いつめると
+#. どんな成長曲線が見られるのか…ってね。
+msgctxt "0028 | NAGISA SHINGETSU"
+msgid ""
+"He wanted to see what the growth curve would be\n"
+"like if he pushed a child to the breaking point."
+msgstr ""
+
+#. …笑っちゃうだろ？
+#. 僕はそんな面白い実験の被験者だったんだぜ。
+msgctxt "0029 | NAGISA SHINGETSU"
+msgid ""
+"...Isn't that funny? I was the subject\n"
+"of such an amusing experiment."
+msgstr ""
+
+#. わ、笑えないよ…全然。
+msgctxt "0030 | KOMARU NAEGI"
+msgid "I-It's not funny at all..."
+msgstr ""
+
+#. それでも…僕なんてみんなに比べたら軽い方さ。
+msgctxt "0031 | NAGISA SHINGETSU"
+msgid ""
+"But even with all that, I was still better\n"
+"off than the others."
+msgstr ""
+
+#. モナカちゃんの足を見たろ？
+#. あれ…実の家族にやられたんだってさ。
+msgctxt "0032 | NAGISA SHINGETSU"
+msgid ""
+"You saw Monaca's legs, right? That...was done\n"
+"to her by her family."
+msgstr ""
+
+#. 父親や年の離れた兄が、モナカちゃんの才能に嫉妬して、
+#. それであんな仕打ちをしたらしい…
+msgctxt "0033 | NAGISA SHINGETSU"
+msgid ""
+"Her father and older brother were jealous of her\n"
+"talent, and that's how she ended up like that..."
+msgstr ""
+
+#. そ、そんな…！
+msgctxt "0034 | KOMARU NAEGI"
+msgid "Th-That's horrible!"
+msgstr ""
+
+#. 僕らは才能があって優秀なばっかりに、
+#. ずっとそんな地獄のような仕打ちを受けてきたんだ。
+msgctxt "0035 | NAGISA SHINGETSU"
+msgid ""
+"Because we had talent, because we were superior,\n"
+"we were treated like we were in Hell."
+msgstr ""
+
+#. それでも、僕らは親を憎んだりしなかった。
+#. 別に親が好きだったからじゃない…
+msgctxt "0036 | NAGISA SHINGETSU"
+msgid ""
+"But during it all, we didn't hold a grudge against\n"
+"our parents. We accepted how we were treated."
+msgstr ""
+
+#. 親を憎んでいいなんて、知らなかったんだよ。
+msgctxt "0037 | NAGISA SHINGETSU"
+msgid ""
+"Because we weren't aware that it was okay to\n"
+"hate our parents."
+msgstr ""
+
+#. そんな<CLT 03>“常識”<CLT>のせいで…
+#. 僕らは互いの不幸自慢をするだけで、精一杯だったんだ。
+msgctxt "0038 | NAGISA SHINGETSU"
+msgid ""
+"We trusted the <CLT 03>\"common knowledge\"<CLT> that kids must\n"
+"love their parents, so we didn't fight it."
+msgstr ""
+
+#. そんな僕らの行き着く先は…当然の結末だったよ。
+msgctxt "0039 | NAGISA SHINGETSU"
+msgid ""
+"Instead, we bonded over our struggle. And those\n"
+"discussions led us to the same conclusion."
+msgstr ""
+
+#. 僕らを苦しめる恐ろしい世界からの…逃避だ。
+msgctxt "0040 | NAGISA SHINGETSU"
+msgid ""
+"We had to escape from the horrifying world\n"
+"that made us suffer."
+msgstr ""
+
+#. 怖い親から、怖い大人から、怖い世界から、
+#. 僕らは逃げようと必死だった…
+msgctxt "0041 | NAGISA SHINGETSU"
+msgid ""
+"We were desperate to run away from our scary\n"
+"parents, scary adults, the whole scary world..."
+msgstr ""
+
+#. そんな僕らにとって、
+#. <CLT 03>“あの行為”<CLT>は、とっておきの手段だったんだ。
+msgctxt "0042 | NAGISA SHINGETSU"
+msgid "And we thought there was only <CLT 03>one way<CLT> out."
+msgstr ""
+
+#. でも…そんな時だった。
+msgctxt "0043 | NAGISA SHINGETSU"
+msgid "But...that's when it happened."
+msgstr ""
+
+#. <CLT 03>『逃げる』<CLT>んじゃなくて…
+#. <CLT 03>『立ち向かう』<CLT>勇気を、僕らに教えてくれた人がいた。
+msgctxt "0044 | NAGISA SHINGETSU"
+msgid ""
+"There was someone who taught us to have courage,\n"
+"to <CLT 03>fight back<CLT> instead of <CLT 03>running away<CLT>..."
+msgstr ""
+
+#. それが<CLT 03>“ジュンコお姉ちゃん”<CLT>だ。
+msgctxt "0045 | NAGISA SHINGETSU"
+msgid "That was <CLT 03>Big Sis Junko<CLT>."
+msgstr ""
+
+#. <CLT 03>“ジュンコお姉ちゃん”<CLT>は僕らに言った。
+msgctxt "0046 | NAGISA SHINGETSU"
+msgid "<CLT 03>Big Sis Junko<CLT> told us how."
+msgstr ""
+
+#. いらないならさぁ…それちょうだいよ。
+msgctxt "0047 | JUNKO ENOSHIMA"
+msgid "If you don't want it...give it to me."
+msgstr ""
+
+#. ジュンコお姉ちゃんは、
+#. 僕らが捨てようとした物を欲しがった。
+msgctxt "0048 | NAGISA SHINGETSU"
+msgid ""
+"She wanted the thing we were\n"
+"going to dispose of..."
+msgstr ""
+
+#. …僕らの命だよ。
+msgctxt "0049 | NAGISA SHINGETSU"
+msgid "...Our lives."
+msgstr ""
+
+#. そして<CLT 03>“ジュンコお姉ちゃん”<CLT>は、
+#. 僕らをさらってくれたんだ。
+msgctxt "0050 | NAGISA SHINGETSU"
+msgid "And so, <CLT 03>Big Sis Junko<CLT> abducted us."
+msgstr ""
+
+#. 僕らの失踪は大したニュースにはならなかったよ。
+#. <CLT 03>“あの事件”<CLT>が、大きくなり始めた頃だったからね。
+msgctxt "0051 | NAGISA SHINGETSU"
+msgid ""
+"Our disappearance didn't make much news. This was\n"
+"around the time <CLT 03>the incident<CLT> was growing."
+msgstr ""
+
+#. それからは…最高に楽しい日々だった。
+msgctxt "0052 | NAGISA SHINGETSU"
+msgid ""
+"Ever since then...the days have been\n"
+"so much fun."
+msgstr ""
+
+#. <CLT 03>“ジュンコお姉ちゃん”<CLT>は所有物である僕らに、
+#. たっぷりの愛情を注いで可愛がってくれた。
+msgctxt "0053 | NAGISA SHINGETSU"
+msgid ""
+"<CLT 03>Big Sis Junko<CLT> showered her possessions\n"
+"with love and affection."
+msgstr ""
+
+#. しかも、愛情だけじゃない…
+#. 僕らに夢まで与えてくれたんだ。
+msgctxt "0054 | NAGISA SHINGETSU"
+msgid "She gave us not only love, but a dream as well."
+msgstr ""
+
+#. コドモ達が、平和で穏やかに暮らせる
+#. <CLT 03>『コドモの楽園』<CLT>を作る事さ…
+msgctxt "0055 | NAGISA SHINGETSU"
+msgid ""
+"The dream of creating a <CLT 03>\"children's paradise,\"<CLT>\n"
+"where the children can live peacefully."
+msgstr ""
+
+#. その為に必要な価値観も、
+#. 僕らは<CLT 03>“ジュンコお姉ちゃん”<CLT>から教わったんだ。
+msgctxt "0056 | NAGISA SHINGETSU"
+msgid ""
+"We also learned from <CLT 03>Big Sis Junko<CLT> the beliefs\n"
+"required to build that dream."
+msgstr ""
+
+#. それが<CLT 03>『オトナは魔物』<CLT>って価値観さ。
+msgctxt "0057 | NAGISA SHINGETSU"
+msgid "The belief that <CLT 03>adults are Demons<CLT>."
+msgstr ""
+
+#. あれは目から鱗だった…
+#. お陰で、僕らはようやく気付いたんだ。
+msgctxt "0058 | NAGISA SHINGETSU"
+msgid ""
+"It was as if we saw the light... Thanks to her,\n"
+"we finally realized..."
+msgstr ""
+
+#. 今までの常識は、オトナに都合がいいように作られた
+#. 嘘っぱちでしかなかったんだって。
+msgctxt "0059 | NAGISA SHINGETSU"
+msgid ""
+"The common knowledge we had known up until then\n"
+"were lies adults created for their own benefit."
+msgstr ""
+
+#. コドモはオトナには逆らっちゃいけない…
+#. みんな仲良く、平和に殺しや暴力は良くない…
+msgctxt "0060 | NAGISA SHINGETSU"
+msgid ""
+"Children cannot defy their parents, everyone must\n"
+"get along, violence can never bring peace..."
+msgstr ""
+
+#. そんな嘘っぱちで作られた世界を壊す為にも、
+#. 僕らはオトナと戦う決意を固めたんだ。
+msgctxt "0061 | NAGISA SHINGETSU"
+msgid ""
+"To destroy the world based on such lies, we\n"
+"decided to fight against the adults."
+msgstr ""
+
+#. 最初にやっつけたのは、
+#. まったく知らないどこかのオトナだったっけ…
+msgctxt "0062 | NAGISA SHINGETSU"
+msgid ""
+"As far as I remember, the first adult we defeated\n"
+"was a random person we didn't even know."
+msgstr ""
+
+#. その気になれば、コドモでもオトナを殺せるって知って、
+#. 僕らは俄然、やる気になったよ。
+msgctxt "0063 | NAGISA SHINGETSU"
+msgid ""
+"We learned that kids can kill adults if they\n"
+"wanted to, and we were encouraged."
+msgstr ""
+
+#. そこから、僕らは魔物を殺す事で、
+#. どんどんレベルアップしていった。
+msgctxt "0064 | NAGISA SHINGETSU"
+msgid ""
+"From there, we leveled ourselves up\n"
+"by killing Demons."
+msgstr ""
+
+#. <CLT 03>“ジュンコお姉ちゃん”<CLT>も、とても喜んでくれたよ。
+#. <CLT 03>『コドモがオトナを殺す』<CLT>構図だけで絶望的だって。
+msgctxt "0065 | NAGISA SHINGETSU"
+msgid ""
+"<CLT 03>Big Sis Junko<CLT> was so pleased... Just the idea\n"
+"of a <CLT 03>child killing an adult<CLT> is despair-inducing."
+msgstr ""
+
+#. そんなの…メチャクチャ過ぎるよ…
+msgctxt "0066 | KOMARU NAEGI"
+msgid "That's...just insane..."
+msgstr ""
+
+#. お、思った通りね…
+#. あんたら…あいつに利用されただけじゃない…
+msgctxt "0067 | TOUKO FUKAWA"
+msgid ""
+"J-Just as I expected, you guys were just\n"
+"tools to her... She was using you..."
+msgstr ""
+
+#. あんたらを取り込んだ方法だって…
+#. 完全にカルト宗教の手口よ。
+msgctxt "0068 | TOUKO FUKAWA"
+msgid ""
+"The way she took you in... It's no different\n"
+"than a cult."
+msgstr ""
+
+#. 弱った人間を肯定して懐かせて、
+#. 相手の目的を自分の目的とすりかえる…
+msgctxt "0069 | TOUKO FUKAWA"
+msgid ""
+"You bring in the weak people and attach them\n"
+"to your own dream..."
+msgstr ""
+
+#. あんたらの<CLT 03>“革命”<CLT>ってヤツも…
+#. あいつにとっては絶望の一片にしか過ぎないはずよ。
+msgctxt "0070 | TOUKO FUKAWA"
+msgid ""
+"The <CLT 03>revolution<CLT> you're talking about... It's\n"
+"all just another piece of despair to her."
+msgstr ""
+
+#. あんたらは…江ノ島盾子にまんまと利用されたのよ。
+msgctxt "0071 | TOUKO FUKAWA"
+msgid ""
+"You guys...were completely deceived by\n"
+"Junko Enoshima."
+msgstr ""
+
+#. それの何が悪い？　言っただろ？
+#. 僕らはお姉ちゃんの所有物だって。
+msgctxt "0072 | NAGISA SHINGETSU"
+msgid ""
+"And what's wrong with that? Did I not tell you\n"
+"that we are her possessions?"
+msgstr ""
+
+#. 最悪なオトナに利用されるより、
+#. 最高なお姉ちゃんに利用される方がずっとマシさ。
+msgctxt "0073 | NAGISA SHINGETSU"
+msgid ""
+"We would rather her take advantage of us than\n"
+"horrible adults."
+msgstr ""
+
+#. すっかり…手遅れみたいね。
+msgctxt "0074 | TOUKO FUKAWA"
+msgid "Sounds like it's too late."
+msgstr ""
+
+#. なんとでも言えばいいさ…<CLT 03>“ジュンコお姉ちゃん”<CLT>が
+#. 僕らに希望を与えてくれたのは事実なんだ。
+msgctxt "0075 | NAGISA SHINGETSU"
+msgid ""
+"Say what you like. <CLT 03>Big Sis Junko<CLT>...gave us\n"
+"hope. That's the truth."
+msgstr ""
+
+#. その希望があったからこそ、
+#. 僕らは<CLT 03>“魔物のボス”<CLT>を倒す事ができたんだしな。
+msgctxt "0076 | NAGISA SHINGETSU"
+msgid ""
+"And because of that hope, we were able to\n"
+"defeat the <CLT 03>Demon Boss<CLT>."
+msgstr ""
+
+#. 魔物の…ボス…？
+msgctxt "0077 | KOMARU NAEGI"
+msgid "Demon... Boss?"
+msgstr ""
+
+#. …僕らの親だ。
+msgctxt "0078 | NAGISA SHINGETSU"
+msgid "...Our parents."
+msgstr ""
+
+#. 親をっ！？
+msgctxt "0079 | KOMARU NAEGI"
+msgid "You killed your parents!?"
+msgstr ""
+
+#. あれは人生で一度きりの特別な戦いだったな…
+#. あの戦いのお陰で、僕らはさらにレベルアップしたんだ。
+msgctxt "0080 | NAGISA SHINGETSU"
+msgid ""
+"That was a special battle that can only be\n"
+"fought once... That made us level up even further."
+msgstr ""
+
+#. そこから<CLT 03>『コドモの楽園計画』<CLT>が本格化して、
+#. 他のコドモ達をどんどんオトナ達から解放して…
+msgctxt "0081 | NAGISA SHINGETSU"
+msgid ""
+"From there, <CLT 03>\"Operation Children's Paradise\"<CLT>\n"
+"began, and we started freeing other children..."
+msgstr ""
+
+#. そうやって<CLT 03>“希望の戦士”<CLT>の躍進が始まるはず…
+#. だったのに…
+msgctxt "0082 | NAGISA SHINGETSU"
+msgid ""
+"By doing so, the advance of the <CLT 03>Warriors of Hope<CLT>\n"
+"seemed unstoppable. But..."
+msgstr ""
+
+#. その矢先に…<CLT 03>“ジュンコお姉ちゃん”<CLT>は死んだんだ。
+#. どっかのバカに…殺されちゃったんだ…
+msgctxt "0083 | NAGISA SHINGETSU"
+msgid ""
+"Just when things were going so well,\n"
+"<CLT 03>Big Sis Junko<CLT> died. Killed by some idiot."
+msgstr ""
+
+#. ………………
+msgctxt "0084 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. お姉ちゃんが死んで、所有者を失った僕らは、
+#. 途端にどうすればいいかわからなくなった…
+msgctxt "0085 | NAGISA SHINGETSU"
+msgid ""
+"When she died and we lost our guide, we didn't\n"
+"know what to do..."
+msgstr ""
+
+#. でも…モナカちゃんだけは違ったんだ。
+msgctxt "0086 | NAGISA SHINGETSU"
+msgid "But... Monaca didn't despair."
+msgstr ""
+
+#. <CLT 03>“ジュンコお姉ちゃん”<CLT>が与えてくれた希望を
+#. モナカ達で叶えればいいんだよ。
+msgctxt "0087 | MONACA"
+msgid ""
+"All we gotta do is fulfill the hopeful dream\n"
+"<CLT 03>Big Sis Junko<CLT> gave us..."
+msgstr ""
+
+#. 諦めちゃダメだよ。希望を捨てちゃダメだよ。
+msgctxt "0088 | MONACA"
+msgid "We shouldn't give up. We can't abandon hope."
+msgstr ""
+
+#. あの時のモナカちゃんは、
+#. 僕の目には<CLT 03>“ジュンコお姉ちゃん”<CLT>のように見えたよ。
+msgctxt "0089 | NAGISA SHINGETSU"
+msgid ""
+"At that moment...Monaca looked just like\n"
+"<CLT 03>Big Sis Junko<CLT> in our eyes."
+msgstr ""
+
+#. その瞬間…色んなどうでもいい事が一瞬で消えて、
+#. 新しい自分が立ち上がるような感覚に目覚めたんだ。
+msgctxt "0090 | NAGISA SHINGETSU"
+msgid ""
+"Things that didn't matter vanished... And we\n"
+"felt ourselves rising up again."
+msgstr ""
+
+#. 思えば、あの瞬間が…
+#. 僕らにとって本当の<CLT 03>“革命”<CLT>の始まりだったんだ。
+msgctxt "0091 | NAGISA SHINGETSU"
+msgid ""
+"Come to think of it, that moment... That was the\n"
+"real beginning of the <CLT 03>revolution<CLT>."
+msgstr ""
+
+#. …僕は今度こそ誓ったんだ。
+msgctxt "0092 | NAGISA SHINGETSU"
+msgid "And this time around, I swore an oath."
+msgstr ""
+
+#. 残された僕らが夢を叶えて、
+#. お姉ちゃんの素晴らしさを証明するんだって。
+msgctxt "0093 | NAGISA SHINGETSU"
+msgid ""
+"We, the survivors, will fulfill the dream,\n"
+"and prove how amazing <CLT 03>Big Sis Junko<CLT> is."
+msgstr ""
+
+#. 教育とか、家族愛とか、嘘っぱちの言葉を過去にして、
+#. この街にコドモだけの楽園を作るんだって。
+msgctxt "0094 | NAGISA SHINGETSU"
+msgid ""
+"We would leave lies like education and love for\n"
+"family in the past, and create paradise."
+msgstr ""
+
+#. それが、僕らの<CLT 03>“希望”<CLT>なんだって！
+msgctxt "0095 | NAGISA SHINGETSU"
+msgid "That is our <CLT 03>hope<CLT>!"
+msgstr ""
+
+#. キミ達は本当に…悪い事をしている自覚もないんだね。
+msgctxt "0096 | KOMARU NAEGI"
+msgid ""
+"You guys... You really don't understand that\n"
+"you're doing something very wrong."
+msgstr ""
+
+#. 悪か正義かなんて…オトナが勝手に決めた価値観だろ。
+msgctxt "0097 | NAGISA SHINGETSU"
+msgid ""
+"Justice and evil, these are beliefs that\n"
+"*adults* have defined, are they not?"
+msgstr ""
+
+#. そもそも、完全な悪なんて存在しないじゃないか。
+#. どんな悪でも必ず何かを救っているんだ。
+msgctxt "0098 | NAGISA SHINGETSU"
+msgid ""
+"First off, pure evil simply does not exist.\n"
+"In all evil there is something good."
+msgstr ""
+
+#. 逆に、どんな正義も必ず何かを傷付けてる…
+#. 完全な正義もまた存在しないって事さ。
+msgctxt "0099 | NAGISA SHINGETSU"
+msgid ""
+"And in the same way, \"justice\" always hurts\n"
+"someone. There is no pure justice, either."
+msgstr ""
+
+#. フン…くだらないガキの哲学話なんて、
+#. どうだっていいわよ…
+msgctxt "0100 | TOUKO FUKAWA"
+msgid ""
+"Hmph, are we really gonna stand around\n"
+"waxing philosophical with some little brat!?"
+msgstr ""
+
+#. それより…あんたらは
+#. どうして<CLT 03>“塔和シティー”<CLT>を狙ったの？
+msgctxt "0101 | TOUKO FUKAWA"
+msgid "I wanna know why you guys chose <CLT 03>Towa City<CLT>."
+msgstr ""
+
+#. それに…あのモノクマはどこから用意したのよ？
+msgctxt "0102 | TOUKO FUKAWA"
+msgid ""
+"And not only that, how did you guys\n"
+"get that army of Monokumas?"
+msgstr ""
+
+#. 革命の舞台に塔和シティーを選んだのも、
+#. モノクマを用意したのも…モナカちゃんだ。
+msgctxt "0103 | NAGISA SHINGETSU"
+msgid ""
+"The one who chose this city and prepared our\n"
+"Monokumas was Monaca."
+msgstr ""
+
+#. 凄いだろ…モナカちゃんが<CLT 03>“魔法”<CLT>で、
+#. モノクマを作ったんだぞ。
+msgctxt "0104 | NAGISA SHINGETSU"
+msgid ""
+"Isn't she amazing? She created them with\n"
+"her special <CLT 03>magic<CLT>."
+msgstr ""
+
+#. …魔法？
+msgctxt "0105 | KOMARU NAEGI"
+msgid "...Magic?"
+msgstr ""
+
+#. 真に受けてんじゃないわよ…ガキの妄言よ。
+msgctxt "0106 | TOUKO FUKAWA"
+msgid ""
+"Don't take any of this seriously, it's\n"
+"just some kid talking."
+msgstr ""
+
+#. 要は…そのモナカちゃんってのが黒幕で、
+#. 白夜様を助けるには、そいつをなんとかすればいいのね？
+msgctxt "0107 | TOUKO FUKAWA"
+msgid ""
+"Basically, Monaca's the mastermind, and to save\n"
+"Master, I gotta deal with her."
+msgstr ""
+
+#. モナカちゃんは僕らのお姫様なんだ。
+#. 絶対にそんな事はさせないぞ…！
+msgctxt "0108 | NAGISA SHINGETSU"
+msgid "Monaca is our princess! I will never allow that!"
+msgstr ""
+
+#. …あ、あのさっ！
+msgctxt "0109 | KOMARU NAEGI"
+msgid "...H-Hey!"
+msgstr ""
+
+#. さっき…正義も悪も関係ないって言ってたけど、
+#. もし本当にそうだとしても…
+msgctxt "0110 | KOMARU NAEGI"
+msgid ""
+"Earlier, you said that there is no such thing\n"
+"as pure justice or evil..."
+msgstr ""
+
+#. 誰かを傷付けなきゃいけない希望なんて…
+#. わたしはやっぱり間違ってると思う。
+msgctxt "0111 | KOMARU NAEGI"
+msgid ""
+"But even if that's true, a dream that requires\n"
+"you to hurt someone... I think it's wrong."
+msgstr ""
+
+#. フン…この期に及んでそんなキレイ事か…
+msgctxt "0112 | NAGISA SHINGETSU"
+msgid ""
+"Hmph, after all this time, still\n"
+"saying something so naive..."
+msgstr ""
+
+#. お前とは話が合いそうにないな。
+#. やっぱり、出ていって貰って正解だ。
+msgctxt "0113 | NAGISA SHINGETSU"
+msgid ""
+"It seems as though we really don't have much in\n"
+"common. I was right to ask you to leave."
+msgstr ""
+
+#. ………………
+msgctxt "0114 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. もう行くぞ…
+#. <CLT 03>『秘密の抜け道』<CLT>はすぐそこなんだ。
+msgctxt "0115 | NAGISA SHINGETSU"
+msgid ""
+"So let's go already. The <CLT 03>secret passageway<CLT>\n"
+"is right up ahead."
+msgstr ""

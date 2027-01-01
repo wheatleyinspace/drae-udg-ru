@@ -1,0 +1,182 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ご、ごめんね…
+#. やっぱり…僕は頼りにならなかったね…
+msgctxt "0001 | ???"
+msgid ""
+"I-I'm sorry, it's just as I thought... I\n"
+"really am unreliable..."
+msgstr ""
+
+#. 一緒に…頑張ろうって…
+#. い、言った…ばっかりなのに…
+msgctxt "0002 | ???"
+msgid ""
+"I... I didn't mean to make you guys\n"
+"go it alone..."
+msgstr ""
+
+#. で、でも…君達は大丈夫だよ…
+#. 心配ない……きっと…助かる…
+msgctxt "0003 | ???"
+msgid ""
+"B-But you guys will be fine! No need to\n"
+"worry, you'll be saved for sure!"
+msgstr ""
+
+#. あぁ…せめて最期に…
+#. 君達の役に立てて…良かった…よ…
+msgctxt "0004 | ???"
+msgid ""
+"I'm glad I could...at least be a little\n"
+"help to you guys..."
+msgstr ""
+
+#. 僕には…子供がいるんだけどさ…
+#. ちょうど…君達と同じくらいの年なんだ…
+msgctxt "0005 | ???"
+msgid ""
+"I have a child, y'know... You guys are all around\n"
+"the same age..."
+msgstr ""
+
+#. けど…離れ離れになっちゃって…
+#. ぼ、僕は…ずっと何もしてやれなくって…
+msgctxt "0006 | ???"
+msgid ""
+"But we got separated, and... A-And all this\n"
+"time, I couldn't do anything..."
+msgstr ""
+
+#. もう１度…あの子に会えなかったのが……
+#. こ、心残り…だ…け……ど……
+msgctxt "0007 | ???"
+msgid ""
+"I... I wasn't able to see... Just one last\n"
+"time... That's my only regret..."
+msgstr ""
+
+#. …………………………………………………………………
+#. …………………………………………………………………
+msgctxt "0008 | ???"
+msgid "..."
+msgstr "..."
+
+#. もう…ここにいても仕方ないわよ。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "There's no point in staying here anymore."
+msgstr ""
+
+#. うん…
+msgctxt "0010 | KOMARU NAEGI"
+msgid "Yeah..."
+msgstr ""
+
+#. 手帳…かな？
+msgctxt "0011 | KOMARU NAEGI"
+msgid "Is this a handbook...?"
+msgstr ""
+
+#. 写真が入ってる…
+#. この子が…おじさんの子供かな…
+msgctxt "0012 | KOMARU NAEGI"
+msgid ""
+"There's a picture inside. Ah, so this is\n"
+"his child, huh..."
+msgstr ""
+
+#. …カワイイ女の子だね。
+msgctxt "0013 | KOMARU NAEGI"
+msgid "...What a cute girl..."
+msgstr ""
+
+#. 家族と離れ離れって…わたしと一緒だね。
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Separated from his family, same as me..."
+msgstr ""
+
+#. きっと、家族が心配だったんだろうな…
+#. 最後までずっと心配で…
+msgctxt "0015 | KOMARU NAEGI"
+msgid ""
+"He was probably worried about his family...\n"
+"Worried until the very end."
+msgstr ""
+
+#. ………………
+msgctxt "0016 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. せめて…この子は元気でいるといいな。
+msgctxt "0017 | KOMARU NAEGI"
+msgid "I hope his child is doing well at least..."
+msgstr ""
+
+#. ………………
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. ねぇ、おまる…
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "Hey, Omaru..."
+msgstr ""
+
+#. …うん、わかってるよ。
+msgctxt "0020 | KOMARU NAEGI"
+msgid "Yeah. I know."
+msgstr ""
+
+#. わたしは…離れ離れのまま終わりたくない。
+#. また…家族に会いたいもん。
+msgctxt "0021 | KOMARU NAEGI"
+msgid ""
+"I don't want to die, separated from my family.\n"
+"I need to see them again."
+msgstr ""
+
+#. だから…立ち止まったりしないよ。
+msgctxt "0022 | KOMARU NAEGI"
+msgid "So I'm not just going to sit here."
+msgstr ""
+
+#. せっかく…おじさんが
+#. 道を切り開いてくれたんだもんね。
+msgctxt "0023 | KOMARU NAEGI"
+msgid "This man sacrificed himself for us..."
+msgstr ""
+
+#. ………………
+msgctxt "0024 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. …行こう、腐川さん。
+msgctxt "0025 | KOMARU NAEGI"
+msgid "...Let's go, Toko."
+msgstr ""
+
+#. 未来機関さえ来てくれれば、
+#. わたし達も他のみんなも…きっと助かるはずだよ。
+msgctxt "0026 | KOMARU NAEGI"
+msgid ""
+"As long as Future Foundation comes, we and\n"
+"everyone else...are going to be saved."
+msgstr ""
+
+#. ………………
+msgctxt "0027 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."

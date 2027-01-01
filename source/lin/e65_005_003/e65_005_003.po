@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 見つからないように慎重にね…
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Be careful, so we don't get caught..."
+msgstr ""
+
+#. ウジャウジャしてるわね…
+#. 隠れてるガキを捜した方が安全よ。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"They're all over the place... It's safer\n"
+"just to look for the hidden brat."
+msgstr ""
+
+#. あぁ、もうっ！　本当にバカね！
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Argh, jeez! You are an *idiot*!"
+msgstr ""
+
+#. これ、ジェノサイダーさんの出番じゃない！？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Isn't this more Genocide Jack's thing!?"
+msgstr ""
+
+#. わぁっ、見つかちゃったよ！
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Wah, we got caught!"
+msgstr ""
+
+#. 何やってんのよ！　バカおまる！
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "What are you doing!? Idiot Omaru!"
+msgstr ""
+
+#. モノクマがオーバーヒートしてるわよ。
+#. 容赦なくぶち壊しちゃいなさい。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid ""
+"The Monokumas overheated. Break them\n"
+"all, no mercy!"
+msgstr ""

@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ダメだ…鍵が掛かってるよ。
+msgctxt "0001 | KOMARU NAEGI"
+msgid "It's no good. It's locked."
+msgstr ""
+
+#. 大丈夫！　ここはボクに任せてよ！
+msgctxt "0002 | SHIROKUMA"
+msgid "No problem! Leave it to me!"
+msgstr ""
+
+#. 任せるって…何を？
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Leave it to you...? What are you gonna do?"
+msgstr ""
+
+#. うわっ、入った！
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Wha--? It went inside!"
+msgstr ""
+
+#. そして、出て来たっ！
+msgctxt "0005 | KOMARU NAEGI"
+msgid "And it came out!"
+msgstr ""
+
+#. ほら、鍵が開いたよ！
+msgctxt "0006 | SHIROKUMA"
+msgid "Tadaaa! It's unlocked now!"
+msgstr ""
+
+#. 凄い！　都合がいい体なんだね！
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Amazing! That's a pretty convenient body!"
+msgstr ""
+
+#. 都合がいい体って…表現がおかしいわよ。
+msgctxt "0008 | TOUKO FUKAWA"
+msgid ""
+"A \"convenient body\"? That's...a pretty strange\n"
+"way to put it."
+msgstr ""

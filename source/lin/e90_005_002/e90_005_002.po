@@ -1,0 +1,59 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. <CLT 06>チュートリアルのお時間です。
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>It's time for a tutorial."
+msgstr ""
+
+#. <CLT><CLT 06>ダメージを受けて<CLT><CLT 03>ハートがなくなる<CLT><CLT 06>と、<CLT>
+#. <CLT 03>「緊急回避」<CLT><CLT 06>イベントが発生します。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"<CLT><CLT 06>When you take damage and your<CLT> <CLT 03>hearts run out<CLT><CLT 06>,<CLT>\n"
+"<CLT 06>the event<CLT> <CLT 03>Despair Time<CLT> <CLT 06>occurs.<CLT>"
+msgstr ""
+
+#. <CLT 06>この時<CLT><CLT 03>△ボタン<CLT><CLT 06>を押すと、<CLT><CLT 03>腐川がスタンガンで
+#. モノクマを攻撃し、助けてくれます<CLT><CLT 06>。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Now, if you press the<CLT> <CLT 03>△ button<CLT><CLT 06>,<CLT><CLT 03>Toko will<CLT> \n"
+"save you by attacking the Monokuma<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>この時<CLT><CLT 03>Ｙボタン<CLT><CLT 06>を押すと、<CLT><CLT 03>腐川がスタンガンで
+#. モノクマを攻撃し、助けてくれます<CLT><CLT 06>。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Now, if you press the<CLT> <CLT 03>Y button<CLT><CLT 06>,<CLT><CLT 03>Toko will<CLT> \n"
+"save you by attacking the Monokuma<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>この時<CLT><CLT 03>Ｃキー<CLT><CLT 06>を押すと、<CLT><CLT 03>腐川がスタンガンで
+#. モノクマを攻撃し、助けてくれます<CLT><CLT 06>。<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Now, if you press the<CLT> <CLT 03>C Key<CLT><CLT 06>,<CLT> <CLT 03>Toko will<CLT> \n"
+"save you by attacking the Monokuma<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>ただし、<CLT><CLT 03>スタンガンの電池を１つ消費<CLT><CLT 06>します。<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "<CLT 06>However,<CLT> <CLT 03>the stun gun consumes 1 battery<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>ダメージを受けすぎないように注意しましょう!
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "<CLT 06>Be careful not to take too much damage!"
+msgstr ""

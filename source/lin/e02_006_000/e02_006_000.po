@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. そ、そんな…！
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Th-That's!"
+msgstr ""
+
+#. あはっ…あはは…
+#. ここまで上手くいかないと…逆に笑えてくるわね。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"Aha... Ahahahaha... Having luck this bad?\n"
+"It's almost comical..."
+msgstr ""
+
+#. 笑えないよ！　１ミクロンも笑えないよ！
+msgctxt "0003 | KOMARU NAEGI"
+msgid "No it isn't! It's not even one micron funny!"
+msgstr ""
+
+#. …って、いたっ！
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Ow!"
+msgstr ""
+
+#. な、何っ！？　何がいたのっ！？
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Wh-What!? What was that?"
+msgstr ""
+
+#. そうじゃなくて…なんか頭に当たった。
+#. 上から落ちてきたみたいで…
+msgctxt "0006 | KOMARU NAEGI"
+msgid ""
+"Something...hit my head. It felt like something\n"
+"fell on me from above."
+msgstr ""
+
+#. …上から？
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "...From above?"
+msgstr ""

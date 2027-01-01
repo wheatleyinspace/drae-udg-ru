@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 武器としては使えなさそうだけど…役には立ちそうね。
+msgctxt "0001 | TOUKO FUKAWA"
+msgid ""
+"Doesn't look like it'd do any damage...\n"
+"But it might be of some use."
+msgstr ""
+
+#. 武器としては使えなさそうだけど…役には立ちそうね。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"Doesn't look like it'd do any damage...\n"
+"But it might be of some use."
+msgstr ""
+
+#. 今のヤツ…倒しちゃマズかったんじゃないの？
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Wasn't it a bad idea to do that?"
+msgstr ""
+
+#. やったぁ！　これで先に進めるよ！
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Yay! Now we can move on!"
+msgstr ""
+
+#. バカとモノクマも使いようね…
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"Everything comes in handy if you use it right.\n"
+"Even a Monokuma..."
+msgstr ""
+
+#. これ以上は進めないみたいだね。
+#. いったん引き返そうか。
+msgctxt "0006 | KOMARU NAEGI"
+msgid ""
+"Looks like we can't go any further. Let's\n"
+"head back."
+msgstr ""

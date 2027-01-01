@@ -1,0 +1,47 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 塔和ヒルズ改築計画
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Towa Hills Reconstruction Plan"
+msgstr ""
+
+#. 塔和シティ及びに塔和グループの代表を務める
+#. 塔和十九一は今月未明、
+#. 塔和タワーに続く我が街のシンボル・塔和ヒルズを
+#. 大幅に改築する計画を発表した。
+#. 今回の改築は、塔和ヒルズの事業規模の拡大を
+#. 目的としたものだ。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"Tokuichi Towa, representative of Towa Group and\n"
+"Towa City, announced plans today to rebuild\n"
+"Towa Hills, a city landmark only trumped by\n"
+"Towa Tower. This time, reconstruction will\n"
+"upscale the business side of Towa Hills."
+msgstr ""
+
+#. 現在も世界有数規模の複合施設として、
+#. 住民、観光客を楽しませてきた塔和ヒルズだが、
+#. 改築後は住居スペースを大きく設け、
+#. より住民の生活に密着した施設たる事を目指す。
+#. 改築工事は一般営業と並行して行われ、
+#. 施工開始は１年後、施工完了は３年後を計画している。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"Towa Hills has entertained residents and tourists\n"
+"alike, and with the remodeling, the business and\n"
+"private sectors will be completely revitalized.\n"
+"Construction begins in 1 year, and is slated\n"
+"for completion 3 years later."
+msgstr ""

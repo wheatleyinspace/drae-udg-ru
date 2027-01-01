@@ -1,0 +1,73 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. モナカの手記
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Memoirs of Monaca"
+msgstr ""
+
+#. 愛してるなんて言葉じゃ足りないくらいに、
+#. 本当にジュンコお姉ちゃんが大好き。
+#. モナカの世界を照らしてくれたお姉ちゃんが大好き！
+#. もしももう１度ジュンコお姉ちゃんに会えるなら、
+#. あのクソみたいな１日をなかったことにできるのなら…
+#. モナカはなんだってしてみせる。
+#. 自分で自分の手首をちょん切ったって構わないし、
+#. 自分で噛みちぎるのだって楽勝だよ。
+#. 泥水だって喜んで飲むし、目も耳も鼻も口もいらない。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"I really, really love Big Sis Junko, so much that\n"
+"the word \"love\" isn't enough! I love Big Sis\n"
+"Junko, who shined light upon Monaca's world! If\n"
+"only I could see her one more time, if only\n"
+"that horrible day never happened...\n"
+"Monaca will do anything it takes. Monaca will\n"
+"cut her wrists, Monaca will drink poison. Monaca\n"
+"doesn't need her eyes, ears, nose, or mouth."
+msgstr ""
+
+#. でも…うん。わかってる。
+#. どんなに痛い事をしても、
+#. どんなに恥ずかしい事をしても、
+#. そんなのはモナカが痛くて恥ずかしいだけで、
+#. 何がどうにかなるわけじゃないんだよね。
+#. わかってるよ。わかってる。
+#. モナカはちゃんとわかってる。
+#. わかってるから、
+#. 寂しくて哀しくて虚しくて死にたいんだよ。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"But...yeah, I know. No matter how many painful\n"
+"things I do, no matter how many shameful things I\n"
+"do, it won't change the facts. Monaca will just\n"
+"end up hurt and ashamed. I know that. Monaca\n"
+"knows that. But because I know that, without\n"
+"a doubt, Monaca feels lonely, and sad, and empty.\n"
+"I just want to die."
+msgstr ""
+
+#. わかってるから、
+#. 憎くて悔しくて腹が立って殺してやりたいんだよ。
+#. わかってるから、２代目なんかを考えついたんだよ。
+#. あと少し、あと少しだけ待ってね。
+#. あと少しで、世界はもう１度絶望に染まるからね…
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"I know. That's why I feel hatred, that's why I\n"
+"want to kill them all so bad. That's why I\n"
+"thought of the idea of The Successor. Just a\n"
+"little bit more. Please, just a little bit\n"
+"more, and the world will know despair\n"
+"once again..."
+msgstr ""

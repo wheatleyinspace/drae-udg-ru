@@ -1,0 +1,542 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ………………
+msgctxt "0001 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. ………………え？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "...What...?"
+msgstr ""
+
+#. な、何これ…？　嘘…でしょ…？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "N-No, what's happening!?"
+msgstr ""
+
+#. ………………
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. ふ、腐川さん…どうしよう…
+#. 早く助けに行かないと…朝日奈くんがっ！
+msgctxt "0005 | KOMARU NAEGI"
+msgid ""
+"T-Toko! What do we do!? We've gotta hurry\n"
+"and save him! Yuta is--"
+msgstr ""
+
+#. あんた…本気で言ってるの？
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "Are you serious?"
+msgstr ""
+
+#. …え？
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Huh?"
+msgstr ""
+
+#. 今のを見て…あいつがまだ生きてるって、
+#. 本気で思ってるの？
+msgctxt "0008 | TOUKO FUKAWA"
+msgid ""
+"What we just saw... Do you seriously think that it's\n"
+"possible for him to be alive after that!?"
+msgstr ""
+
+#. …う、ううっ！
+msgctxt "0009 | KOMARU NAEGI"
+msgid "No... Nooo... Ugh..."
+msgstr ""
+
+#. い、いくら最悪で…絶望的だからって…
+#. 現実から目を背けてどうするのよ…
+msgctxt "0010 | TOUKO FUKAWA"
+msgid ""
+"You gain nothing from averting your eyes from\n"
+"reality. No matter how horrible or painful."
+msgstr ""
+
+#. いい？　さっきまでピンピンしてた朝日奈悠太は、
+#. 訳のわからない爆発に巻き込まれて…
+msgctxt "0011 | TOUKO FUKAWA"
+msgid ""
+"Listen. We saw Yuta Asahina, and we saw that\n"
+"huge explosion."
+msgstr ""
+
+#. …死んだのよ。
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "He's dead."
+msgstr ""
+
+#. 死ん…だ…？
+msgctxt "0013 | KOMARU NAEGI"
+msgid "He...died?"
+msgstr ""
+
+#. あ、朝日奈くん…死んじゃったの？
+#. そんな…どうして…？
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Y-Yuta died? But... B-But... Why?"
+msgstr ""
+
+#. 理由なんか…どうだっていいのよ…
+#. 納得しようがしまいが…それが事実よ。
+msgctxt "0015 | TOUKO FUKAWA"
+msgid ""
+"The reason...doesn't matter. Even if we refuse\n"
+"to accept or understand it, it's the truth."
+msgstr ""
+
+#. それが…現実なのよ。
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "That's reality."
+msgstr ""
+
+#. ……うっ…ううううっ…
+msgctxt "0017 | KOMARU NAEGI"
+msgid "Ugh... Ughhh..."
+msgstr ""
+
+#. あ、あんたねぇ…
+#. 泣いたからってどうなる訳でも…
+msgctxt "0018 | TOUKO FUKAWA"
+msgid ""
+"Y-You... N-Nothing's going to change, no matter\n"
+"how hard you cry..."
+msgstr ""
+
+#. …ぅ…う…うぅぅ…っひ…うぅ…
+msgctxt "0019 | KOMARU NAEGI"
+msgid "*sob*"
+msgstr ""
+
+#. ………………
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. ううぅ…ぅぅっ…うぅ……
+msgctxt "0021 | KOMARU NAEGI"
+msgid "*sob*"
+msgstr ""
+
+#. ………………
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. …う…ぅぅ………
+msgctxt "0023 | KOMARU NAEGI"
+msgid "Ugh... Ugh..."
+msgstr ""
+
+#. ………………………………
+msgctxt "0024 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. ほら…もういいでしょ？
+#. だったら…そろそろ行くわよ。
+msgctxt "0025 | TOUKO FUKAWA"
+msgid ""
+"Come on, that's enough. I-If you're done crying,\n"
+"we should get going..."
+msgstr ""
+
+#. こんな所でじっとしてたら…
+#. モノクマのいい標的になるだけよ。
+msgctxt "0026 | TOUKO FUKAWA"
+msgid ""
+"If we stay here, we're going to be an easy\n"
+"target for Monokumas."
+msgstr ""
+
+#. も、もう…無理だよぉ…
+msgctxt "0027 | KOMARU NAEGI"
+msgid "I-It's impossible..."
+msgstr ""
+
+#. 無理って…あんた何言ってんのよ。
+#. ここで諦めたら死ぬのよ。
+msgctxt "0028 | TOUKO FUKAWA"
+msgid ""
+"Impossible? What are you talking about? If you\n"
+"just give up now, you're going to die."
+msgstr ""
+
+#. どうせ…死んじゃうんだよ…
+msgctxt "0029 | KOMARU NAEGI"
+msgid "Well...I'm just gonna die anyway..."
+msgstr ""
+
+#. わたしは…腐川さんみたいな凄い人と違って…
+#. 何もできない…普通の平凡な人間だし…
+msgctxt "0030 | KOMARU NAEGI"
+msgid ""
+"Unlike you, I'm... I'm just some normal, regular\n"
+"girl. I-I can't even do anything..."
+msgstr ""
+
+#. きっと…いくら頑張ったところで…
+#. 簡単に死んじゃうんだよ…
+msgctxt "0031 | KOMARU NAEGI"
+msgid ""
+"No matter what I do, or how hard I try, I'm...\n"
+"I'm just gonna die here..."
+msgstr ""
+
+#. だから…諦めるって言うの？
+msgctxt "0032 | TOUKO FUKAWA"
+msgid "So you're saying you're just giving up?"
+msgstr ""
+
+#. ふざけないでっ！
+#. そんなの…絶対に許さないわよっ！
+msgctxt "0033 | TOUKO FUKAWA"
+msgid "Stop screwing around! I won't let you!"
+msgstr ""
+
+#. あんた…死にたいの？
+#. どうしても死にたいって言うなら止めないけど…
+msgctxt "0034 | TOUKO FUKAWA"
+msgid ""
+"You wanna die, huh? Well if you really want\n"
+"to die that much, I won't stop you..."
+msgstr ""
+
+#. …本当にそれでいいの？
+msgctxt "0035 | TOUKO FUKAWA"
+msgid "But are you really sure you want to die?"
+msgstr ""
+
+#. こ、こんな訳のわからない所で…
+#. 家族とか大事な人にも会えないまま死んで…
+msgctxt "0036 | TOUKO FUKAWA"
+msgid ""
+"Y-You wanna die right here? In this place? Not\n"
+"seeing your family or friends ever again?"
+msgstr ""
+
+#. 本当に…そんなんでいいの！？
+msgctxt "0037 | TOUKO FUKAWA"
+msgid "Are you really just gonna accept that!?"
+msgstr ""
+
+#. いい訳…ないじゃん…
+#. わたしだって…家族と会いたいよ…
+msgctxt "0038 | KOMARU NAEGI"
+msgid ""
+"Of course not... I want... I want to see\n"
+"my family..."
+msgstr ""
+
+#. でも…もう１年以上もバラバラで、
+#. どこにいるかもわからないんだよ？
+msgctxt "0039 | KOMARU NAEGI"
+msgid ""
+"But we've been separated for over a year.\n"
+"I don't even know where they are..."
+msgstr ""
+
+#. どうせ…もう無理なんだよ…
+#. もう２度と…会えないんだよ…
+msgctxt "0040 | KOMARU NAEGI"
+msgid ""
+"It's probably too late, anyway... I'll probably\n"
+"never see them again."
+msgstr ""
+
+#. ううっ…うううっ…
+msgctxt "0041 | KOMARU NAEGI"
+msgid "*sob*"
+msgstr ""
+
+#. そうやって諦めてばっかいないで、
+#. もうちょっとくらい前向きになれないの？
+msgctxt "0042 | TOUKO FUKAWA"
+msgid ""
+"Can't you just be a little more positive\n"
+"instead of giving up right away all the time?"
+msgstr ""
+
+#. だって…どうせ希望を持ったって…
+#. もっと、酷い絶望が待ってるだけじゃん…
+msgctxt "0043 | KOMARU NAEGI"
+msgid ""
+"No, you don't understand... The worst\n"
+"despair of all comes from having hope like that."
+msgstr ""
+
+#. 今だって…そうだったし…
+msgctxt "0044 | KOMARU NAEGI"
+msgid ""
+"Having such strong hope and just losing it\n"
+"in an instant... Like what we just saw."
+msgstr ""
+
+#. だったら…その絶望も乗り越えればいいじゃない。
+msgctxt "0045 | TOUKO FUKAWA"
+msgid ""
+"So why don't you just overcome that\n"
+"despair as well?"
+msgstr ""
+
+#. なんて…今のあんたに言っても無駄でしょうけど、
+#. それなら…せめて逃げなさいよ。
+msgctxt "0046 | TOUKO FUKAWA"
+msgid ""
+"Although I doubt you're even willing to listen,\n"
+"in your state. If that's the case, at least run."
+msgstr ""
+
+#. <CLT 03>『どうせ死ぬ』<CLT>って言えるなら…
+#. 死ぬ覚悟くらいはあるんでしょう？
+msgctxt "0047 | TOUKO FUKAWA"
+msgid ""
+"You're saying that <CLT 03>you're going to die\n"
+"anyway<CLT>... So you're at least prepared, right?"
+msgstr ""
+
+#. それなら…死ぬ覚悟で逃げなさいよ。
+#. それで、本当にどこかで死んだとしたって…
+msgctxt "0048 | TOUKO FUKAWA"
+msgid ""
+"If you think you're going to die, at least run\n"
+"away. If you're wrong, you live."
+msgstr ""
+
+#. ここで立ち止まったまま死ぬよりは…遙かにマシよ。
+msgctxt "0049 | TOUKO FUKAWA"
+msgid ""
+"If you were right, then at least you die on\n"
+"the run and not just standing here, suffering."
+msgstr ""
+
+#. ………………
+msgctxt "0050 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. どうして…腐川さんは…
+#. わたしなんかをそんなに励ましてくれるの？
+msgctxt "0051 | KOMARU NAEGI"
+msgid ""
+"Why...? Why do you bother trying to cheer\n"
+"someone like me up...?"
+msgstr ""
+
+#. だ、だから…言ってるじゃない…
+#. 未来機関として…見捨てる訳にはいかないって…
+msgctxt "0052 | TOUKO FUKAWA"
+msgid ""
+"L-Like I said! I'm a member of Future Foundation,\n"
+"and I can't just...abandon you."
+msgstr ""
+
+#. けど…これ以上メソメソしているなら、
+#. 問答無用で見捨てるわよ。
+msgctxt "0053 | TOUKO FUKAWA"
+msgid ""
+"But if you keep up that sniveling and crying,\n"
+"I'll start to seriously consider it."
+msgstr ""
+
+#. わかった…もう少し頑張ってみる。
+msgctxt "0054 | KOMARU NAEGI"
+msgid ""
+"O-Okay... I'll try. At least a little bit\n"
+"longer."
+msgstr ""
+
+#. まったく…手間がかかるわね…
+msgctxt "0055 | TOUKO FUKAWA"
+msgid "Jeez, you're such a burden."
+msgstr ""
+
+#. でもさ…逃げるって言っても、
+#. これからどうすればいいのかな…？
+msgctxt "0056 | KOMARU NAEGI"
+msgid ""
+"You said to just run, but what are our\n"
+"options at this point?"
+msgstr ""
+
+#. 橋はもう無理だし…
+#. 他にこの街から出る方法なんてないよね？
+msgctxt "0057 | KOMARU NAEGI"
+msgid ""
+"The bridge is a no-go, and there's no other\n"
+"way to get out of town, right?"
+msgstr ""
+
+#. 言った傍から…諦めてんじゃないわよ…
+msgctxt "0058 | TOUKO FUKAWA"
+msgid ""
+"Did you forget what I *just* told you? You can't\n"
+"just give up right away!"
+msgstr ""
+
+#. えーっと…そう言えば、ちょうど思い出したけど…
+#. この街には地下鉄が通ってたはずよ。
+msgctxt "0059 | TOUKO FUKAWA"
+msgid ""
+"Anyway, now that I think about it, I remember\n"
+"a subway running through this town."
+msgstr ""
+
+#. …えっ？　地下鉄？
+msgctxt "0060 | KOMARU NAEGI"
+msgid "Huh? A subway?"
+msgstr ""
+
+#. それって、街の外にも繋がってるの！？
+msgctxt "0061 | KOMARU NAEGI"
+msgid "Did the subway line go out of the city!?"
+msgstr ""
+
+#. え、えぇ…多分そうでしょうね…
+msgctxt "0062 | TOUKO FUKAWA"
+msgid "Y-Yeah, I think it did."
+msgstr ""
+
+#. それ、早く言ってよ！
+msgctxt "0063 | KOMARU NAEGI"
+msgid "You should have said that before!"
+msgstr ""
+
+#. 仕方ないじゃない…今思い出したんだから…
+#. それに…もう電車は動いてないかもしれないし…
+msgctxt "0064 | TOUKO FUKAWA"
+msgid ""
+"Well, s-sorry! I just remembered it right now!\n"
+"And besides, there's no way the trains work..."
+msgstr ""
+
+#. そうだよね…動いてる訳ないよね。
+msgctxt "0065 | KOMARU NAEGI"
+msgid ""
+"You're right, if the power's out, they\n"
+"definitely won't be working... We're trapped."
+msgstr ""
+
+#. だから…諦めんのが早いのよっ！
+msgctxt "0066 | TOUKO FUKAWA"
+msgid "Ugh, like I said, you can't give up so easily!"
+msgstr ""
+
+#. 電車が動いてなくても…
+#. 線路を歩けば、街から出られるかもしれないじゃない…
+msgctxt "0067 | TOUKO FUKAWA"
+msgid ""
+"Even if the trains stopped working, we can get\n"
+"out of town if we just walk along the tracks!"
+msgstr ""
+
+#. だから…諦めないで頑張りなさいよ。
+msgctxt "0068 | TOUKO FUKAWA"
+msgid "So don't give up, and let's go!"
+msgstr ""
+
+#. う、うん…わかったよ…
+msgctxt "0069 | KOMARU NAEGI"
+msgid "Y-Yeah... Okay!"
+msgstr ""
+
+#. 朝日奈くんの分まで…って言っていいかわからないけど
+#. わたしが頑張らないとね。
+msgctxt "0070 | KOMARU NAEGI"
+msgid ""
+"Well, I don't know if it's okay to say this,\n"
+"but... I'll do it for Yuta's sake, as well."
+msgstr ""
+
+#. まったく…単純な女ね。
+#. あんな安い受け売り文句でその気になっちゃって…
+msgctxt "0071 | TOUKO FUKAWA"
+msgid ""
+"Jeez, you're simple-minded. Getting all riled\n"
+"up from a half-assed speech like that..."
+msgstr ""
+
+#. ………………
+msgctxt "0072 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. …けど、気が重いわね。
+msgctxt "0073 | TOUKO FUKAWA"
+msgid "But still, I..."
+msgstr ""
+
+#. さっきの爆発の件…
+#. あの水泳バカに…伝えない訳にもいかないし…
+msgctxt "0074 | TOUKO FUKAWA"
+msgid ""
+"The way Yuta died... There's no way I can just\n"
+"keep it secret from that idiot swimmer."
+msgstr ""
+
+#. まぁ、それも…あたしと白夜様が
+#. 無事にこの街から帰れたらの話だけど…
+msgctxt "0075 | TOUKO FUKAWA"
+msgid ""
+"Well, either way, first Master and I need to get\n"
+"out of this town."
+msgstr ""
+
+#. でもさ、地下鉄ってどこにあるのかな？
+#. ここに来るまでには見なかったよね？
+msgctxt "0076 | KOMARU NAEGI"
+msgid ""
+"So where's the subway? We didn't see it on\n"
+"the way over here."
+msgstr ""
+
+#. そ、そこまでは知らないわよ…
+#. 自力で探すしかないんじゃない。
+msgctxt "0077 | TOUKO FUKAWA"
+msgid ""
+"I-I'm not sure, exactly. We'll just have to\n"
+"find it ourselves."
+msgstr ""
+
+#. でも…腐川さんと一緒なら、
+#. なんか見つかりそうな気がしてきたよ。
+msgctxt "0078 | KOMARU NAEGI"
+msgid ""
+"Well, Toko... I'm starting to think that, if we\n"
+"work together, we can find it for sure."
+msgstr ""
+
+#. バカな事言ってないで…さっさと出発するわよ。
+msgctxt "0079 | TOUKO FUKAWA"
+msgid ""
+"Stop wasting your breath on sentimental crap\n"
+"and let's get moving already."
+msgstr ""
+
+#. 腐川さん…絶対に、
+#. 一緒にこの街から帰ろうね。
+msgctxt "0080 | KOMARU NAEGI"
+msgid "Toko... Let's get out of here together, okay?"
+msgstr ""
+
+#. ………………
+msgctxt "0081 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."

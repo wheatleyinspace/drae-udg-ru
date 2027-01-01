@@ -1,0 +1,210 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 確かに、キミ達の両親は酷かったかもしれないけど、
+#. だからって関係ない大人まで…
+msgctxt "0001 | KOMARU NAEGI"
+msgid ""
+"It's true that your parents were cruel to you, but\n"
+"that doesn't mean you can kill all the adults!"
+msgstr ""
+
+#. 今更そんな戯言か…
+#. そんな事くらい、言われなくたってわかってる。
+msgctxt "0002 | NAGISA SHINGETSU"
+msgid ""
+"Again with that nonsense, after all this? We\n"
+"are well aware that we are killing innocents."
+msgstr ""
+
+#. でも、これは戦争なんだ。
+msgctxt "0003 | NAGISA SHINGETSU"
+msgid "This is war."
+msgstr ""
+
+#. 敵国を焼き払う際に、
+#. まともな人間をより分けたりはしないだろ。
+msgctxt "0004 | NAGISA SHINGETSU"
+msgid ""
+"When you're burning the enemy's country to the\n"
+"ground, do you stop to spare the \"good\" people?"
+msgstr ""
+
+#. そんな温いやり方じゃ、
+#. どれだけ時間があっても勝利なんかできない。
+msgctxt "0005 | NAGISA SHINGETSU"
+msgid ""
+"Even if we had years, we would never achieve our\n"
+"dream with that...benevolence."
+msgstr ""
+
+#. で、でも…
+msgctxt "0006 | KOMARU NAEGI"
+msgid "B-But..."
+msgstr ""
+
+#. これは運命なんだよ。
+msgctxt "0007 | NAGISA SHINGETSU"
+msgid "Consider it fate."
+msgstr ""
+
+#. 僕達は同じ街で生まれ育ち、
+#. 揃いも揃って最悪な仕打ちを受けてきた。
+msgctxt "0008 | NAGISA SHINGETSU"
+msgid ""
+"We were born and raised here. We were treated\n"
+"as if we weren't even human."
+msgstr ""
+
+#. そんな風にして運命に選ばれた僕達が、
+#. 革命を起こさない方が冗談だろ。
+msgctxt "0009 | NAGISA SHINGETSU"
+msgid ""
+"Wouldn't it be a cruel twist of fate if we\n"
+"*didn't* fight back?"
+msgstr ""
+
+#. でも、自分がされたから、し返すって言うのは…
+msgctxt "0010 | KOMARU NAEGI"
+msgid ""
+"But for you to just do to them what\n"
+"they've done to you..."
+msgstr ""
+
+#. 僕らは不幸のままでいるべきだったって言うのか？
+msgctxt "0011 | NAGISA SHINGETSU"
+msgid ""
+"Perhaps you think we should have *stayed*\n"
+"sub-human? Just *accepted* it?"
+msgstr ""
+
+#. そ、そうじゃないけど…
+msgctxt "0012 | KOMARU NAEGI"
+msgid "N-No, not like that..."
+msgstr ""
+
+#. じゃあ、教えてくれよ。
+#. 僕達は何をどうするのが正解だったんだ。
+msgctxt "0013 | NAGISA SHINGETSU"
+msgid ""
+"Then you tell me. What should we have done?\n"
+"What was the right thing to do?"
+msgstr ""
+
+#. 何をどうすれば、まともな<CLT 03>『コドモとしての生活』<CLT>を
+#. 手に入れる事ができたんだ。
+msgctxt "0014 | NAGISA SHINGETSU"
+msgid ""
+"What should we have done to earn the privilege\n"
+"of a <CLT 03>normal, happy childhood<CLT>?"
+msgstr ""
+
+#. 悲劇のヒロインぶってんじゃないわよっ！
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Oh stop being such a drama queen!"
+msgstr ""
+
+#. 国家機関とかそういう法人を頼るとか…
+#. いくらでも方法はあったはずよ！
+msgctxt "0016 | TOUKO FUKAWA"
+msgid ""
+"You could have relied on the police! On\n"
+"the government!"
+msgstr ""
+
+#. オトナに命を潰されかけていた僕達が、
+#. オトナを頼れる訳ないだろっ！
+msgctxt "0017 | NAGISA SHINGETSU"
+msgid ""
+"You're asking those who have had their lives\n"
+"destroyed by adults...to trust other adults."
+msgstr ""
+
+#. …ッ！
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "Tch..."
+msgstr ""
+
+#. とにかく…僕ら５人が塔和シティに生まれついた所から
+#. すべては必然だったんだ。
+msgctxt "0019 | NAGISA SHINGETSU"
+msgid ""
+"Ever since we five were born in Towa City,\n"
+"our destiny was decided."
+msgstr ""
+
+#. 誰にも僕達を止める事はできない。
+#. この街のコドモ全員で、理想の楽園を作り上げてやる。
+msgctxt "0020 | NAGISA SHINGETSU"
+msgid ""
+"No one can stop us. With all the children in\n"
+"this town, we will build an ideal paradise."
+msgstr ""
+
+#. この街の子供全員って…
+#. あの被りモノをしてるザコ達の事も言ってるの？
+msgctxt "0021 | TOUKO FUKAWA"
+msgid ""
+"With all the children in this town? You're talking\n"
+"about all those brats in the helmets?"
+msgstr ""
+
+#. 当然だ…僕達だけじゃなくてモノクマキッズも含めた
+#. この街のコドモ全員でだ。
+msgctxt "0022 | NAGISA SHINGETSU"
+msgid ""
+"Of course. It's not just us, but also the\n"
+"Monokuma Kids. All the children."
+msgstr ""
+
+#. そ、そんなのおかしいわよ…！
+#. 街の子供全員が大人に殺意を抱くだなんて…！
+msgctxt "0023 | TOUKO FUKAWA"
+msgid ""
+"Funny that all the kids in this town just happen\n"
+"to have murderous intentions like you!"
+msgstr ""
+
+#. フン、少し喋り過ぎたみたいだな。
+msgctxt "0024 | NAGISA SHINGETSU"
+msgid "...Hmph, perhaps I've said too much."
+msgstr ""
+
+#. これ以上お前らに教えてやる事はないし、
+#. 今更もう僕らを止める事なんかできない…
+msgctxt "0025 | NAGISA SHINGETSU"
+msgid ""
+"I have nothing else to say to you. You\n"
+"cannot stop us now."
+msgstr ""
+
+#. ガ、ガキが雰囲気だけの言葉で
+#. イキがってんじゃないわよ…！
+msgctxt "0026 | TOUKO FUKAWA"
+msgid ""
+"P-Pretty bold for a shrimpy little brat like\n"
+"you to talk big!"
+msgstr ""
+
+#. あんたらがどんだけ不幸でも、
+#. 人間を殺して良い訳がないじゃない。
+msgctxt "0027 | TOUKO FUKAWA"
+msgid ""
+"I don't care how unfortunate your childhoods were,\n"
+"killing humans will never be okay."
+msgstr ""
+
+#. どうせ…血の腐った魔物なんかにわかりっこない。
+msgctxt "0028 | NAGISA SHINGETSU"
+msgid "I didn't expect a Demon to understand."
+msgstr ""

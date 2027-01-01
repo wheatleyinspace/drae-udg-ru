@@ -1,0 +1,68 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 産むんじゃなかった
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "I Shouldn't Have Had Him"
+msgstr ""
+
+#. 息子がいなかったらしたいこと、
+#. 息子がいなかったらしていた事が山のようにある。
+#. 資格も免許も取りたかったし、
+#. 海外旅行にも行きたかったし、
+#. 習い事もしたかったし、もっと働いてみたかった。
+#. 私の人生は、息子の人生の発射装置じゃない。
+#. 毎晩、寝る前に思う。
+#. 朝起きて息子が死んでいたら、どんなにいいだろう
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"There's so much I can do if my son didn't exist.\n"
+"So much I could have done if I never had him.\n"
+"I could have obtained qualifications and\n"
+"licenses, taken lessons, worked more.\n"
+"Instead, my entire life is just a platform\n"
+"for my son's life. I think about it every night\n"
+"before I go to sleep. If I woke up in the morning\n"
+"and my son was dead, how splendid would that be?"
+msgstr ""
+
+#. 毎朝、目覚めるたびに溜息が漏れる。
+#. なんで普通に生きてるのよ。
+#. お前に望んでるのは、健康でも成長でもなくて、
+#. ただただ私の人生から消えてくれる事なんだよ。
+#. それだけでいいんだよ。
+#. なんでそんな簡単な事ができないんだよ。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"But every time I wake up and see him, I sigh.\n"
+"Why are you still alive? Why do you have a\n"
+"normal life? I yearn for the day he stops being\n"
+"healthy and stops growing and just disappears.\n"
+"That's all I want.\n"
+"Why can't you just do something that simple\n"
+"for me?"
+msgstr ""
+
+#. 死んで欲しすぎて涙が出る。
+#. 無駄に顔の造形が整っているのが余計に悲しい。
+#. まるで育てる価値があるみたいじゃないか。
+#. まるで私が間違っているみたいじゃないか。
+#. お前なんか産むんじゃなかった。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"I want him to die so badly it makes me cry.\n"
+"And the fact that he has such a worthless face\n"
+"just makes me even more sad. It makes me think\n"
+"I'm the one who's wrong. I shouldn't\n"
+"have had you."
+msgstr ""

@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. シロクマが狙われてるよ！
+msgctxt "0001 | KOMARU NAEGI"
+msgid "They're going after Shirokuma!"
+msgstr ""
+
+#. 助けないとね…あんたが。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "*sigh*...Well I guess you gotta save him."
+msgstr ""
+
+#. ちょ、ちょっと、やめてよー！
+#. 壊れちゃうよー！
+msgctxt "0003 | SHIROKUMA"
+msgid "H-Hey, stop! I'll break!"
+msgstr ""
+
+#. いーやー！　死んじゃうー！
+msgctxt "0004 | SHIROKUMA"
+msgid "Nooo! I don't wanna die!"
+msgstr ""
+
+#. あぁ…光が広がってゆく…
+msgctxt "0005 | SHIROKUMA"
+msgid "Ah, the light...is getting brighter..."
+msgstr ""
+
+#. もうっ…いい加減にしてよぉ！
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Jeez, enough already!"
+msgstr ""
+
+#. こまるちゃん、助けてぇ！
+msgctxt "0007 | SHIROKUMA"
+msgid "Komaru, save me!"
+msgstr ""
+
+#. シロクマ、もう少しだから頑張って！
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Hold on Shirokuma! Just a little more!"
+msgstr ""
+
+#. 助かったよ！　じゃあ橋を掛けるね！
+msgctxt "0009 | SHIROKUMA"
+msgid "I'm saved! Okay, I'm gonna extend that bridge!"
+msgstr ""
+
+#. うん、よろしくね！
+msgctxt "0010 | KOMARU NAEGI"
+msgid "Thank you!"
+msgstr ""
+
+#. きゃあ！　モノクマ怖いッ！
+msgctxt "0011 | SHIROKUMA"
+msgid "Kyaaa! Monokuma scary!"
+msgstr ""
+
+#. きゃああ！　出たぁ！
+msgctxt "0012 | SHIROKUMA"
+msgid "Kyaaa! They're here!"
+msgstr ""
+
+#. ありがとうね、シロクマ！
+msgctxt "0013 | KOMARU NAEGI"
+msgid "Thank you, Shirokuma!"
+msgstr ""
+
+#. えへへへ！
+msgctxt "0014 | SHIROKUMA"
+msgid "Ehehehehe!"
+msgstr ""
+
+#. き、気を抜いてんじゃないわよっ！
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "D-Don't let your guard down!"
+msgstr ""

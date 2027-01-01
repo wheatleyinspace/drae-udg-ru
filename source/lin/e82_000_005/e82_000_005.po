@@ -1,0 +1,59 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ここはオフィスになってるんだね…
+#. あたしもいつか普通に就職して働けるかな。
+msgctxt "0001 | KOMARU NAEGI"
+msgid ""
+"So this is a real office, huh? Do you think I\n"
+"could ever have my own office some day?"
+msgstr ""
+
+#. 就職に期待するのはやめなさい。
+#. 氷河期で凍え死ぬだけよ…
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"I think another ice age would come before\n"
+"you end up in a place like this."
+msgstr ""
+
+#. まずは会長室に行ってみようか…
+#. あんまり気が乗らないけど。
+msgctxt "0003 | KOMARU NAEGI"
+msgid ""
+"Let's try the Chairman's Office. Although...\n"
+"I can't say I'm excited about what we'll find."
+msgstr ""
+
+#. ………………
+msgctxt "0004 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. 顔色が悪いけど大丈夫…じゃないわよね。
+#. そうね、わかってるわ。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"You look pale, are you okay? Well, actually,\n"
+"never mind. I know you're not."
+msgstr ""
+
+#. 道…こっちで合ってるのかな？
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Is this the right way?"
+msgstr ""
+
+#. あんた…どこ行くのよ…？
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Where are you going...?"
+msgstr ""

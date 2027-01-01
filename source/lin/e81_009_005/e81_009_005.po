@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. やった、ロボットが移動したよ。
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Yay, the robot moved!"
+msgstr ""
+
+#. これで扉を開けられるね！
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Now we can open the door!"
+msgstr ""
+
+#. うわ…参考書だらけだよ。
+#. 落ち着かないなぁ…
+msgctxt "0003 | KOMARU NAEGI"
+msgid "So many reference books... I feel nauseous."
+msgstr ""
+
+#. あたしは落ち着くわよ…
+#. 忘れてると思うけど…文学少女って設定だから。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"I feel right at home. Maybe you already forgot\n"
+"this, but I'm a liberal arts girl."
+msgstr ""

@@ -1,0 +1,62 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. …酷い。
+msgctxt "0001 | KOMARU NAEGI"
+msgid "...This is far too cruel."
+msgstr ""
+
+#. ちょっとずつ慣れてきた自分が…嫌になるわね。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"The fact that I'm starting to get used to\n"
+"this kind of thing...disgusts me."
+msgstr ""
+
+#. あれ？　なんだろう、これ。
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Huh, what's this?"
+msgstr ""
+
+#. 血に濡れた手帳に、文章が書かれている。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "A passage is written in the bloodstained notebook."
+msgstr ""
+
+#. <CLT 03>『今年は第３土曜日が息子の誕生日らしい。<CLT>
+#. <CLT 03>久しぶりの家族団らんだ』<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid ""
+"<CLT 03>\"The 3rd Saturday is my son's birthday this<CLT>\n"
+"<CLT 03>year. I can't wait to spend time together.\"<CLT>"
+msgstr ""
+
+#. <CLT 03>『息子と妻の笑顔が目に浮かぶ。<CLT>
+#. <CLT 03>プレゼントは何を買おうか』<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid ""
+"<CLT 03>\"I can see my son and my wife's smiles in my<CLT>\n"
+"<CLT 03>mind. What should I buy for a present?\"<CLT>"
+msgstr ""
+
+#. 誕生日は…息子さんと過ごせたのかな。
+msgctxt "0007 | KOMARU NAEGI"
+msgid ""
+"I wonder if he was able to spend time with his\n"
+"son on his birthday..."
+msgstr ""
+
+#. …感傷に浸ってる時間はないわよ。
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "...No time for tears right now."
+msgstr ""

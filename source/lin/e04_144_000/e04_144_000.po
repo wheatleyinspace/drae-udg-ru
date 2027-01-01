@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. そっか…足元のスイッチを押している間だけ、
+#. あの扉が開く仕掛けなんだね。
+msgctxt "0001 | KOMARU NAEGI"
+msgid ""
+"I see... That door over there opens when\n"
+"someone steps on the switch."
+msgstr ""
+
+#. よし、メガネはスイッチを踏んでくれ。
+#. その隙にオレとこまるが先に進む。
+msgctxt "0002 | HAIJI TOUWA"
+msgid ""
+"Alright Four Eyes, step on the switch. Then,\n"
+"Komaru and I can go through."
+msgstr ""
+
+#. あ、あたしが取り残されるじゃないの！
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Th-That would leave me behind!"
+msgstr ""
+
+#. クソッ！　出て来やがった！
+#. いったん逃げるぞ！
+msgctxt "0004 | HAIJI TOUWA"
+msgid "Damn, here they come! We gotta run for now!"
+msgstr ""
+
+#. あっ、ちょっと！
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Ah, hey!"
+msgstr ""
+
+#. そうだ…あのモノクマを使えば先に進めるかも。
+msgctxt "0006 | KOMARU NAEGI"
+msgid ""
+"I know! We can use a Monokuma to press\n"
+"the switch!"
+msgstr ""

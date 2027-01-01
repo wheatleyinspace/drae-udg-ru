@@ -1,0 +1,69 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 失望させる訳にはいかない
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "There's no way I can let him be disappointed"
+msgstr ""
+
+#. 最悪だ。最悪の結果だった。
+#. ダメダメすぎて死にたくなる。
+#. なんで僕はこうなんだ。
+#. なんでこんなにもダメなんだ。
+#. せっかくお父さんが期待してくれているのに、
+#. それに１ミリだって応える事ができていない。
+#. 僕である意味なんてないじゃないか。
+#. 僕に期待しているお父さんがバカみたいじゃないか。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"I'm the worst. It was a horrible result. I feel\n"
+"so worthless I want to die. Why am I like this?\n"
+"Why can't I just be better? Father had such high\n"
+"hopes for me, but I couldn't meet his\n"
+"expectations. Not even once. It was all\n"
+"meaningless, just because I wasn't good enough.\n"
+"It was stupid of Father to expect so much\n"
+"from a worthless fool like me."
+msgstr ""
+
+#. なんで僕は僕なんだろう。
+#. なんでもっと出来のいい子に、
+#. お父さんが欲しかった通りの子に、
+#. 生まれて来なかったんだろう。
+#. 　
+#. いや、こんな言い訳をしても仕方がない。
+#. 自己嫌悪で時間を浪費するのなんて、
+#. 救いようのないバカのする事だ。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"Why am I me?\n"
+"Why wasn't I just born better?\n"
+"Why am I not the child Father wanted?\n"
+"\n"
+"But excuses aren't going to help me now. Only\n"
+"hopeless idiots fritter away their lives with\n"
+"self-hatred."
+msgstr ""
+
+#. 僕には時間がない。
+#. 僕はもっと頑張らなくちゃいけない。
+#. お父さんの期待に応えなくちゃいけない。
+#. せっかく僕に期待してくれているお父さんを、
+#. 失望させる訳にはいかない。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"I don't have time. I need to work even harder.\n"
+"I need to live up to Father's expectations.\n"
+"It doesn't matter how high they are. I don't\n"
+"want to disappoint him. Never again."
+msgstr ""

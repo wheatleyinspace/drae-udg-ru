@@ -1,0 +1,116 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. じゃあ…さっきの鍵で開くか試してみるね。
+msgctxt "0001 | KOMARU NAEGI"
+msgid ""
+"Alright, I'm going to try to open it with\n"
+"that key from earlier."
+msgstr ""
+
+#. ううっ…ダメだったらどうしよう…
+#. 緊張するなぁ…
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Ugh, what if it's no good? I'm so nervous..."
+msgstr ""
+
+#. や、やった…
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Y-Yay!"
+msgstr ""
+
+#. やったよ、腐川さん！　鍵が開いたよ！
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Yay! Toko, it worked! It's open!"
+msgstr ""
+
+#. み、見ればわかるわよ…
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "I-I can see that..."
+msgstr ""
+
+#. 腐川さん、シャッターを開けようよ！
+#. 手を貸して！
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Toko, let's open the shutter! Give me a hand!"
+msgstr ""
+
+#. し、仕方ないわね…
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "I-I guess I've got no choice, right?"
+msgstr ""
+
+#. …この階段を下りて地下鉄に行けば、
+#. 助かるんだよね？
+msgctxt "0008 | KOMARU NAEGI"
+msgid ""
+"...If we go down these stairs and through the\n"
+"subway, we're saved, right?"
+msgstr ""
+
+#. そ、そんなのわかんないわよ…
+#. むしろ…逆に危険に巻き込まれる可能性だって…
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"Y-You can't know for sure... We might run into\n"
+"danger instead..."
+msgstr ""
+
+#. じゃあ…やっぱり行かない方がいいのかな？
+msgctxt "0010 | KOMARU NAEGI"
+msgid "Well... Should we not go, then?"
+msgstr ""
+
+#. さぁ…どうかしらね。
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "...I don't know."
+msgstr ""
+
+#. ふ、腐川さんがやめた方がいいって言うなら、
+#. わたしはそうするけど…
+msgctxt "0012 | KOMARU NAEGI"
+msgid ""
+"I-If you say it's better not to go, then I'll\n"
+"trust you."
+msgstr ""
+
+#. でも…せっかくここまで来たんだし…
+#. それに…他の逃げ道なんて心当たりないし…
+msgctxt "0013 | KOMARU NAEGI"
+msgid ""
+"But... We've come all this way, and we don't have\n"
+"any better escape plans right now..."
+msgstr ""
+
+#. あー、まどろっこしいわね！
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "Argh, so indecisive..."
+msgstr ""
+
+#. わかったわよ！　じゃあ行くわよ！
+#. あたしの決定だから、あんたはそれに従いなさい！
+msgctxt "0015 | TOUKO FUKAWA"
+msgid ""
+"Fine! I'll go! We're going this way, I decided,\n"
+"so now just do what I say!"
+msgstr ""
+
+#. ほら…これでいいんでしょう？
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "Happy?"
+msgstr ""
+
+#. う、うん。
+msgctxt "0017 | KOMARU NAEGI"
+msgid "Y-Yeah...?"
+msgstr ""

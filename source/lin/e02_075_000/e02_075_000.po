@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. うふふふふふ…
+msgctxt "0001 | MONOKUMA KID"
+msgid "Ufufufufu..."
+msgstr ""
+
+#. あっ！　鍵が掛かっちゃったよ！？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Ah, it's locked!"
+msgstr ""
+
+#. あぁ、もうっ…！
+#. またガキの遊びに付き合わされるのね…！
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"Argh, jeez! So once *again* we have to\n"
+"play along with these little brats!"
+msgstr ""

@@ -1,0 +1,108 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ここ…鍵が掛かってるね。
+msgctxt "0001 | KOMARU NAEGI"
+msgid "This door is locked..."
+msgstr ""
+
+#. 今度こそ…間違いなさそうね。
+#. 白夜様が閉じ込められているのは…きっとこの奥よ。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"No doubt about it, Master *has* to be\n"
+"on the other side of this door."
+msgstr ""
+
+#. ………………
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "..."
+msgstr "..."
+
+#. …あれ？　取り乱さないの？
+msgctxt "0004 | KOMARU NAEGI"
+msgid ""
+"...Huh? You're not gonna lose your\n"
+"composure this time?"
+msgstr ""
+
+#. ドアにすがりついてワンワン泣き叫んで、
+#. 鼻水と涙でグチャグチャになったりしないの！？
+msgctxt "0005 | KOMARU NAEGI"
+msgid ""
+"You're not gonna like, cling to the door and\n"
+"cry and shout and make ugly faces?"
+msgstr ""
+
+#. 確かに、やりそうだけど…
+#. そうやって他人から言われると気分悪いわね。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid ""
+"Well, it's true that I *might* do that, but it's\n"
+"weird hearing it from someone else."
+msgstr ""
+
+#. 目的が目の前にある時こそ…
+#. ほの暗い井戸のような冷静さが必要なのよ。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid ""
+"When your purpose lies just before you, sometimes\n"
+"you need be as calm as a corpse."
+msgstr ""
+
+#. …薄気味悪いたとえだね。
+msgctxt "0008 | KOMARU NAEGI"
+msgid "...That's a creepy example."
+msgstr ""
+
+#. とにかく…ヌカ喜びなんてしないわよ。
+#. その代わり…後で思いっきり喜ぶんだから。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"Anyway, I'm not going to have some half-assed\n"
+"reunion now, but a full, joyous reunion later."
+msgstr ""
+
+#. その時は…白夜様の胸でワンワン泣き叫んで、
+#. 鼻水と涙でグチャグチャになるかもしれないわね。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid ""
+"And when *that* happens, I'll cry and shout\n"
+"and make ugly faces in Master's arms..."
+msgstr ""
+
+#. …大丈夫？　嫌がられない？
+msgctxt "0011 | KOMARU NAEGI"
+msgid "...Are you sure he'd be okay with that?"
+msgstr ""
+
+#. 嫌がる訳ないじゃない…！
+#. あんた、男心がまるでわかってないわね…！
+msgctxt "0012 | TOUKO FUKAWA"
+msgid ""
+"There's no way he'd dislike it! Jeez, you\n"
+"don't understand men at all!"
+msgstr ""
+
+#. もっと…恋をしなさいよ。
+#. 女は…恋で磨かれてキレイになるのよ。
+msgctxt "0013 | TOUKO FUKAWA"
+msgid ""
+"You need to be in love... A woman in love is\n"
+"the most beautiful woman of all..."
+msgstr ""
+
+#. …お、覚えておくよ。
+msgctxt "0014 | KOMARU NAEGI"
+msgid "...I'll try to remember that."
+msgstr ""

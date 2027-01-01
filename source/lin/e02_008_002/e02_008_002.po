@@ -1,0 +1,150 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ………………
+msgctxt "0001 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. 見ない…見ないわよ…
+#. ど、どうせ…良からぬ物に決まってるもの…
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"I'm not gonna look... I'm not g-gonna look!\n"
+"It must be something horrible..."
+msgstr ""
+
+#. んーと、こっちのヤツは商店街で狩って…
+#. こっちのは、トイレに隠れてたのを狩ったんだっけ？
+msgctxt "0003 | JATARO KEMURI"
+msgid ""
+"So, this guy, I hunted him down at the shopping\n"
+"district... And this one I hunted in the bathroom."
+msgstr ""
+
+#. う…うううっ！
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Ugh..."
+msgstr ""
+
+#. あ、ドン引きしちゃった？
+msgctxt "0005 | JATARO KEMURI"
+msgid "Oh? Are you disgusted?"
+msgstr ""
+
+#. でもね…どうしてもやめられないんだ。
+#. ジオラマ作りは、ボクちんの唯一の趣味だからね。
+msgctxt "0006 | JATARO KEMURI"
+msgid ""
+"But I can't just stop... Making dioramas is\n"
+"like, the only hobby I have..."
+msgstr ""
+
+#. どう？　こんな悪趣味な物を見せられたら、
+#. さすがに、ボクちんの事が嫌いになるんじゃない？
+msgctxt "0007 | JATARO KEMURI"
+msgid ""
+"So how about it? I put a bad taste in your mouth,\n"
+"so now you hate me, right?"
+msgstr ""
+
+#. あ、それとも…意外とお姉ちゃん達も、
+#. ボクちんと同じで趣味が悪かったり…
+msgctxt "0008 | JATARO KEMURI"
+msgid ""
+"Or maybe... You guys aren't affected by this...\n"
+"Because you have disgusting hobbies, too."
+msgstr ""
+
+#. も、もうやめてぇっ！！
+msgctxt "0009 | KOMARU NAEGI"
+msgid "P-Please, just stop already!"
+msgstr ""
+
+#. ………………
+msgctxt "0010 | JATARO KEMURI"
+msgid "..."
+msgstr "..."
+
+#. なんで、やめて欲しいの？
+msgctxt "0011 | JATARO KEMURI"
+msgid "Why do you want me to stop?"
+msgstr ""
+
+#. ボクちんが十分嫌いになったから？
+#. ボクちんを嫌いになりたくないから？
+msgctxt "0012 | JATARO KEMURI"
+msgid ""
+"Because you already hate me enough? Or because\n"
+"you don't *wanna* hate me?"
+msgstr ""
+
+#. 時間がもったいないから？　自分の時間が大事だから？
+#. なんかもう疲れちゃったから？　疲れたくないから？
+msgctxt "0013 | JATARO KEMURI"
+msgid ""
+"Because it's a waste of time? Because you're\n"
+"tired of it? Because you don't *want* to be?"
+msgstr ""
+
+#. わかんないよ…含みのある事を言うのはやめてよ…
+#. ボクちんはコドモだからわかんないよ。
+msgctxt "0014 | JATARO KEMURI"
+msgid ""
+"I mean, I don't know for sure... I'm just a kid,\n"
+"so I dunno what you really mean..."
+msgstr ""
+
+#. あ、あんた…どこまでイカれてるのよ…！
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Y-You! How crazy can you be!?"
+msgstr ""
+
+#. …誰のせいで？
+msgctxt "0016 | JATARO KEMURI"
+msgid "...And if I am, whose fault is it?"
+msgstr ""
+
+#. ま、別にいいけどね…
+msgctxt "0017 | JATARO KEMURI"
+msgid "Well, it doesn't really matter..."
+msgstr ""
+
+#. だって、ボクちんは今の方がずっと楽しいもん。
+#. 魔物さんにはむしろお礼を言いたい位だよ。
+msgctxt "0018 | JATARO KEMURI"
+msgid ""
+"After all, I have so much fun now compared to\n"
+"before. I should thank Mr. and Mrs. Demons."
+msgstr ""
+
+#. ボクちんが醜くて汚くて最低な汚物だって、
+#. 教えてくれてありがとう…ってね。
+msgctxt "0019 | JATARO KEMURI"
+msgid ""
+"I want to say, \"Thank you for teaching me that\n"
+"I'm nothing but ugly, nasty, worthless filth.\""
+msgstr ""
+
+#. ボクちんは、汚物らしく汚物にまみれて生きてくよ！
+#. 誰にも邪魔されないコドモだけの楽園でね！
+msgctxt "0020 | JATARO KEMURI"
+msgid ""
+"I live like filth, surrounded by filth! Inside\n"
+"this paradise, where no adults can get in the way!"
+msgstr ""
+
+#. えへっ、えへへへへへ～～っ！！
+msgctxt "0021 | JATARO KEMURI"
+msgid "Ehe, ehehehehe!"
+msgstr ""

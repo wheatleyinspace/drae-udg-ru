@@ -1,0 +1,80 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. この人のスーツって…あの十神って人と同じ…？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "That suit... It's the same as that Byakuya guy's!"
+msgstr ""
+
+#. ん…んんっ…
+msgctxt "0002 | ???"
+msgid "Ugh...mnf..."
+msgstr ""
+
+#. あっ！　だ、大丈夫ですかっ！？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Ah! A-Are you alright!?"
+msgstr ""
+
+#. だ、誰だ…キミは…？
+#. 何をしている…さっさと逃げ…ろ…
+msgctxt "0004 | ???"
+msgid ""
+"Wh-Who are you? You shouldn't be here...\n"
+"Hurry up and run!"
+msgstr ""
+
+#. あ、あの…
+#. あなたって未来機関…の人ですよね？
+msgctxt "0005 | KOMARU NAEGI"
+msgid "U-Um... You're from Future Foundation...right?"
+msgstr ""
+
+#. な、なんで…それを？
+msgctxt "0006 | ???"
+msgid "H-How did you know?"
+msgstr ""
+
+#. わ、わたし…十神白夜って人に言われて…
+#. ここであなたと合流しろって…
+msgctxt "0007 | KOMARU NAEGI"
+msgid ""
+"I-I... I was told by a guy named Byakuya Togami\n"
+"to meet you here!"
+msgstr ""
+
+#. もしかして…キミは<CLT 03>“要救助民”<CLT>か？
+msgctxt "0008 | FUTURE FONDATION A"
+msgid "Could you be...? Are you a <CLT 03>Captive<CLT>?"
+msgstr ""
+
+#. だ、だったら…公園に行け。
+#. この裏口から出て…真っ直ぐ道なりに進むんだ。
+msgctxt "0009 | FUTURE FONDATION A"
+msgid ""
+"G-Go to the park... Head through this door...\n"
+"And...go straight down the road..."
+msgstr ""
+
+#. そ、そこに…未来機関のヘリが停まっているはずだ。
+#. 早く…行くんだ…
+msgctxt "0010 | FUTURE FONDATION A"
+msgid ""
+"Th-There should be a...Future Foundation\n"
+"helicopter there... Hurry... Go..."
+msgstr ""
+
+#. でも…あなたは？
+msgctxt "0011 | KOMARU NAEGI"
+msgid "But! What about you!?"
+msgstr ""

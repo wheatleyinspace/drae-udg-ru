@@ -1,0 +1,77 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. クスクス…！
+msgctxt "0001 | MONOKUMA KID"
+msgid "Hehe...!"
+msgstr ""
+
+#. それって…新しいプログラムの弾？
+#. なかなか役に立ちそうじゃない。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"Is that...a new kind of bullet? This looks\n"
+"pretty useful."
+msgstr ""
+
+#. …うん、そうだね。
+msgctxt "0003 | KOMARU NAEGI"
+msgid "...Yeah, you're right."
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "<CLT 06>It's not too late for a tutorial!<CLT>"
+msgstr ""
+
+#. <CLT 03>『モエロ』<CLT><CLT 06>を手に入れたようでございますね。<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "<CLT 06>It appears you have obtained<CLT> <CLT 03>Burn<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>『モエロ』<CLT><CLT 06>はモノクマの電機回路を焼き切り、<CLT>
+#. <CLT 06>発火させる事でダメージを与えるコトダマです。<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid ""
+"<CLT 03>Burn<CLT> <CLT 06>is a Truth Bullet that, y'know,<CLT>\n"
+"<CLT 06>burns off Monokuma's generator device.<CLT>"
+msgstr ""
+
+#. <CLT 06>他のコトダマと比べて連射性能が高く、<CLT>
+#. <CLT 06>素早い動きの敵を狙うのに非常に適しております。<CLT>
+msgctxt "0007 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>It has a high rate of fire, so it's perfect<CLT>\n"
+"<CLT 06>for shooting at enemies who move swiftly.<CLT>"
+msgstr ""
+
+#. <CLT 06>素早い敵。あのビーストモノクマを相手取るのに、<CLT>
+#. <CLT 06>ウルトラ向いているのでございます。<CLT>
+msgctxt "0008 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>It's downright awesome against<CLT>\n"
+"<CLT 06>those Beast Monokumas.<CLT>"
+msgstr ""
+
+#. <CLT 06>その他にも、猛スピードで向かってくる敵なんかがいれば、<CLT>
+#. <CLT 06>そいつにもとても有効かと…<CLT>
+msgctxt "0009 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>I think it would also be really good against<CLT>\n"
+"<CLT 06>enemies who are running straight at you...<CLT>"
+msgstr ""
+
+#. <CLT 06>ぜひともお試し下さいませ。<CLT>
+msgctxt "0010 | EMPTY SPEAKER"
+msgid "<CLT 06>Go try it out!<CLT>"
+msgstr ""

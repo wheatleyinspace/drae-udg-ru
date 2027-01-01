@@ -1,0 +1,58 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ？？月？？日
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "？？月？？日"
+msgstr ""
+
+#. ？？型
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "？？型"
+msgstr ""
+
+#. ？？？ｃｍ
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "？？？ｃｍ"
+msgstr ""
+
+#. ？？ｋｇ
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "？？ｋｇ"
+msgstr ""
+
+#. ？？ｃｍ
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "？？ｃｍ"
+msgstr ""
+
+#. ？？？
+#. ？？？
+msgctxt "0006 | EMPTY SPEAKER"
+msgid ""
+"？？？\n"
+"？？？"
+msgstr ""
+
+#. ？？？
+#. ？？？
+msgctxt "0007 | EMPTY SPEAKER"
+msgid ""
+"？？？\n"
+"？？？"
+msgstr ""
+
+#. ？？？
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "？？？"
+msgstr ""

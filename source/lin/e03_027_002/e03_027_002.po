@@ -1,0 +1,69 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. さっき、妙な物音が聞こえた気がしたけど…
+#. 大丈夫だよな？　子供に見つかったりしてないよな？
+msgctxt "0001 | ADULT J"
+msgid ""
+"I thought I heard a strange noise earlier.\n"
+"It's okay though, right? We aren't found out?"
+msgstr ""
+
+#. 大丈夫…だと思います。
+msgctxt "0002 | KOMARU NAEGI"
+msgid "It's going to be just fine... I think."
+msgstr ""
+
+#. だ、だったらいいんだけど…
+msgctxt "0003 | ADULT J"
+msgid "I-I sure hope so..."
+msgstr ""
+
+#. でも、やっぱり聞こえる気がするんだ。
+#. 子供の笑い声が…
+msgctxt "0004 | ADULT J"
+msgid ""
+"...But I really do feel like I can hear them.\n"
+"Their laugh..."
+msgstr ""
+
+#. 本当に…本当に大丈夫なんだよな！？
+#. 急にモノクマが襲ってきたりしないよな！？
+msgctxt "0005 | ADULT J"
+msgid ""
+"I-It's going to be alright... Sure it is, right?\n"
+"Monokumas aren't going to get down here..."
+msgstr ""
+
+#. だ、大丈夫ですよ…！
+msgctxt "0006 | KOMARU NAEGI"
+msgid "I-It's gonna be fine!"
+msgstr ""
+
+#. う、ううぅ…ダメだぁ…！
+#. やっぱり聞こえる…子供の笑い声がぁ…！
+msgctxt "0007 | ADULT J"
+msgid ""
+"U-Ugh... It's no use...\n"
+"I can hear them! The laughing!"
+msgstr ""
+
+#. だ、だいぶ…参ってるみたいね。
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "H-He's losing it..."
+msgstr ""
+
+#. ………………
+msgctxt "0009 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."

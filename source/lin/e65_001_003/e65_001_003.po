@@ -1,0 +1,64 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. こ、こんなに暗闇が続くと…寿命が縮むわね。
+#. そろそろお迎えが来そうよ。
+msgctxt "0001 | TOUKO FUKAWA"
+msgid ""
+"If it stays dark like this...my life is getting\n"
+"shorter and shorter. I can feel Death behind me."
+msgstr ""
+
+#. …もうちょっと長生きしようよ。
+msgctxt "0002 | KOMARU NAEGI"
+msgid "...Well, try holding out a bit longer then."
+msgstr ""
+
+#. こっちの部屋にも何かありそうだね。
+msgctxt "0003 | KOMARU NAEGI"
+msgid "There might be something in this room."
+msgstr ""
+
+#. さっさと終わらせるわよ…
+#. 無駄なくきびきび動きなさい。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Let's get this over with... Pick up your pace!"
+msgstr ""
+
+#. あの６ケタの数字を４ケタにするのかな？
+#. どうすればいいんだろ…
+msgctxt "0005 | KOMARU NAEGI"
+msgid ""
+"Do I have to make those six digit numbers four\n"
+"digits? What do I have to do...?"
+msgstr ""
+
+#. そういう時は…まずは周りを『観察』してみたら？
+msgctxt "0006 | TOUKO FUKAWA"
+msgid ""
+"Okay, I'm sorry, but how many times am I going to\n"
+"have to tell you to use the damn \"Detect\"?"
+msgstr ""
+
+#. ちょ、ちょっと、なんで暗くすんのよっ！
+#. あたしへの嫌がらせっ！？
+msgctxt "0007 | TOUKO FUKAWA"
+msgid ""
+"H-Hey! What are you making it dark for!? Y-You're\n"
+"doing it just to mess with me, aren't you!?"
+msgstr ""
+
+#. そ、そうじゃないって…
+msgctxt "0008 | KOMARU NAEGI"
+msgid "I-It's not like that..."
+msgstr ""

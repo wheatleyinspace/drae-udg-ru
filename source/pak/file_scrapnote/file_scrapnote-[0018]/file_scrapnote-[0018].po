@@ -1,0 +1,34 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 絶対に食べたい春のスイーツ１００
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Top 100 Sweets You Don't Want to Miss"
+msgstr ""
+
+#. 塔和シティで絶対に食べたい春のスイーツ１００選！
+#. ＩＴ産業の街のイメージが強い塔和シティだけど、
+#. 今の塔和シティはそれだけじゃないっ！
+#. 埋め立て地ということもあって、実はシービューイング
+#. にうってつけ！
+#. そんな塔和シティならではのスイ――
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"Prepare your sweet teeth! We have chosen the top\n"
+"100 sweets to eat in Towa City this Spring.\n"
+"Although the city is mostly known for its\n"
+"technology, Towa has tons of other attractions,\n"
+"like beautiful sea views and delicious\n"
+"sweets! We are going to introduce these\n"
+"Towa specialties—"
+msgstr ""

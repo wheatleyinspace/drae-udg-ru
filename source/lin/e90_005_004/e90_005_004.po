@@ -1,0 +1,64 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. <CLT 06>チュートリアルのお時間です。
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>You know what it's time for!"
+msgstr ""
+
+#. <CLT><CLT 06>この怪しげな部屋には、<CLT><CLT 03>監視カメラ<CLT><CLT 06>があります。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"<CLT><CLT 06>This suspicious-looking room has a<CLT>\n"
+"<CLT 03>surveillance camera<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>監視カメラに<CLT><CLT 03>「ウゴケ」<CLT><CLT 06>をあてると、<CLT>
+#. <CLT 03>隣の部屋の様子を見る<CLT><CLT 06>ことができます。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Shoot the arcade machine with<CLT> <CLT 03>Move<CLT>\n"
+"<CLT 06>and you can<CLT> <CLT 03>check out the room next door<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>隣の部屋にはモノクマがうじゃうじゃいます。
+#. 一見すると危険なだけですが…、
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>The room is swarming with Monokumas! It\n"
+"looks dangerous..."
+msgstr ""
+
+#. <CLT><CLT 06>監視カメラで見られる部屋には必ず、<CLT>
+#. <CLT 03>「攻略法」<CLT><CLT 06>が用意されています。<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid ""
+"<CLT><CLT 06>But there is always a<CLT> <CLT 03>strategy<CLT>\n"
+"<CLT 06>for these kinds of rooms!<CLT>"
+msgstr ""
+
+#. <CLT 06>この部屋では、<CLT><CLT 03>あるルート<CLT><CLT 06>を通ると、
+#. #. モノクマに気付かれることなく進むことができます。<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>In this room, you can use a<CLT> <CLT 03>certain route<CLT>\n"
+"<CLT 06>to avoid being seen by the Monokumas entirely.<CLT>"
+msgstr ""
+
+#. <CLT 06>実際に監視カメラを動かして、
+#. 確認してみましょう！
+msgctxt "0007 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Now try shooting the arcade machine to control\n"
+"the camera and formulate a plan!"
+msgstr ""

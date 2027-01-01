@@ -1,0 +1,94 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ははっ、やった！　やってやったわ…！
+msgctxt "0001 | ADULT"
+msgid "Haha, yes! I did it!"
+msgstr ""
+
+#. …やったって、何をですか？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "...What did you do...?"
+msgstr ""
+
+#. 子供とモノクマを、
+#. 私１人で全滅させたのよ！
+msgctxt "0003 | ADULT"
+msgid ""
+"I killed a child and destroyed a Monokuma\n"
+"all by myself!"
+msgstr ""
+
+#. これで塔和シティは守られたの！
+#. もう怯えて隠れる必要はないわ！
+msgctxt "0004 | ADULT"
+msgid ""
+"Towa is safe now! There's no need to\n"
+"hide anymore!"
+msgstr ""
+
+#. ………………
+msgctxt "0005 | KOMARU NAEGI"
+msgid "..."
+msgstr "..."
+
+#. 家族を友人を自分を、
+#. 殺される心配はしなくていいの！
+msgctxt "0006 | ADULT"
+msgid ""
+"You no longer need to worry about your\n"
+"families and friends being killed!"
+msgstr ""
+
+#. 殺されて泣く事はしなくていいの！
+msgctxt "0007 | ADULT"
+msgid "You no longer need to see others killed!"
+msgstr ""
+
+#. アハハハハ！　みんな私に感謝するでしょうね！
+#. 私のお陰だって泣いて喜ぶわ！
+msgctxt "0008 | ADULT"
+msgid ""
+"Hahaha, you should all be grateful! Cry in tears\n"
+"of joy that I've saved you all!"
+msgstr ""
+
+#. …完全にぶっ壊れてるみたいね。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "...She's completely gone."
+msgstr ""
+
+#. 夫と娘の死も無駄じゃなかったの！
+#. お陰でモノクマの弱点がわかったんだから！
+msgctxt "0010 | ADULT"
+msgid ""
+"My husband and daughter didn't die in vain!\n"
+"Thanks to them, I know Monokuma's weakness!"
+msgstr ""
+
+#. あの人達の死は報われたの！
+msgctxt "0011 | ADULT"
+msgid "Their deaths have been avenged!"
+msgstr ""
+
+#. そっとしておいてあげて、いいよね…
+msgctxt "0012 | KOMARU NAEGI"
+msgid "I think it's best to just...leave her be."
+msgstr ""
+
+#. えぇ、覚めない方が良い夢もあるもの…
+msgctxt "0013 | TOUKO FUKAWA"
+msgid ""
+"Yeah... Sometimes its better not to\n"
+"wake up from a dream."
+msgstr ""

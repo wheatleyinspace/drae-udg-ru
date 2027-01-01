@@ -1,0 +1,85 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. なんか…変な機械が置いてあるよ。
+msgctxt "0001 | KOMARU NAEGI"
+msgid "There's some...weird machine lying here."
+msgstr ""
+
+#. 世界有数のＩＴ企業って割に…
+#. 塔和の連中は、変なモンばっか作ってるのね。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid ""
+"For a world-famous IT organization, Towa sure\n"
+"likes to make weird crap."
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 06>Another tutorial for ya.<CLT>"
+msgstr ""
+
+#. <CLT 06>こちらの装置は、塔和の技術を結集して作られた<CLT>
+#. <CLT 06>ホログラムＴＶとなっております。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>This device is a Hologram Projector TV<CLT>\n"
+"<CLT 06>built by scavenging Towa's technology.<CLT>"
+msgstr ""
+
+#. <CLT 06>子供によって改造されているのでしょうか…<CLT>
+#. <CLT 06>電源を入れると子供の映像が浮かび上がります。<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>If you turn it on, a video of a child will<CLT>\n"
+"<CLT 06>appear. Perhaps the kids modified it...<CLT>"
+msgstr ""
+
+#. <CLT 06>モノクマも現代技術の進歩に興味津々のようで、<CLT>
+#. <CLT 06>テレビに子供達が映ると、我を忘れて駆け寄ってきます。<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>It appears the Monokumas love modern<CLT>\n"
+"<CLT 06>technology, because they are drawn to it.<CLT>"
+msgstr ""
+
+#. <CLT 06>しかしこちらのテレビ、音声は発しませんので、<CLT>
+#. <CLT 06>テレビが視界に入っているモノクマしか反応しません。<CLT>
+msgctxt "0007 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>But this unit doesn't emit any sound, so<CLT>\n"
+"<CLT 06>only enemies who can see it will react to it.<CLT>"
+msgstr ""
+
+#. <CLT 06>この特性を活用する事で、<CLT>
+#. <CLT 06>あっさり敵を一網打尽にできるかも知れません。<CLT>
+msgctxt "0008 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>By utilizing this special ability, I bet you<CLT>\n"
+"<CLT 06>can wipe out the enemy in one blow!<CLT>"
+msgstr ""
+
+#. <CLT 06>なお、ご承知の事とは思いますが、<CLT>
+#. <CLT 06>テレビの電源は<CLT><CLT 03>『ウゴケ』<CLT><CLT 06>で入れる事ができます。<CLT>
+msgctxt "0009 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>And if you haven't already figured this out,<CLT>\n"
+"<CLT 06>turn it on with<CLT> <CLT 03>Move<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>上手に活用して、ゲームを有利にお進め下さいませ。<CLT>
+msgctxt "0010 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Use these Hologram TVs skillfully to<CLT>\n"
+"<CLT 06>progress forward!<CLT>"
+msgstr ""

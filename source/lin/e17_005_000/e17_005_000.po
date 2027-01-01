@@ -1,0 +1,158 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. なんで…この街に落ちてる本はどれも低俗なの？
+#. 脳みその腐った人間しか住んでなかった訳？
+msgctxt "0001 | TOUKO FUKAWA"
+msgid ""
+"Why are all the books we find in this town trashy?\n"
+"Did everyone with good taste die off or something?"
+msgstr ""
+
+#. 今回のに関しては、落としたのは子供じゃないかな？
+#. ヒーロー戦隊モノって、男の子は誰でも通る道だし。
+msgctxt "0002 | KOMARU NAEGI"
+msgid ""
+"I'm sure the person who dropped this was just a\n"
+"kid. All boys have a superhero phase, after all."
+msgstr ""
+
+#. だ、誰でもって、適当言うんじゃないわよ！
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "A-All boys!? Don't you dare!"
+msgstr ""
+
+#. 白夜様みたいな高貴なお方は、
+#. 子供騙しのクソ娯楽なんて、存在も知らないはずだわ！
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"My noble master Byakuya would never befoul himself\n"
+"with this childish crap!"
+msgstr ""
+
+#. あ、十神さんってちょっとヒーローっぽいよね？
+msgctxt "0005 | KOMARU NAEGI"
+msgid ""
+"Hm, don't you think Byakuya is kinda\n"
+"like a superhero, in a way?"
+msgstr ""
+
+#. …は？
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "What do you mean?"
+msgstr ""
+
+#. 十神さんがわたしを助けてくれたタイミングとか、
+#. あまりにも完璧で、ヒーローみたいだったなぁって。
+msgctxt "0007 | KOMARU NAEGI"
+msgid ""
+"Like when he rescued me, his timing was so\n"
+"perfect, just like a hero's."
+msgstr ""
+
+#. 白夜様は…あんたなんて、なんとも思ってないわよ！
+#. お、思い上がりもいい加減にしなさいよっ！
+msgctxt "0008 | TOUKO FUKAWA"
+msgid ""
+"Master...doesn't think of you as his damsel in\n"
+"distress at all! You're no Lois Lane, woman!"
+msgstr ""
+
+#. そ、そういうつもりで言ったんじゃ…
+msgctxt "0009 | KOMARU NAEGI"
+msgid "I-I didn't mean it like *that*..."
+msgstr ""
+
+#. 油断も隙もないわ…
+#. どいつが泥棒猫だか、わかったもんじゃないもの。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid ""
+"Well, I can never be too careful... You never know\n"
+"who's a homewrecker until it's too late..."
+msgstr ""
+
+#. でも、確かに…あたしも不思議に思ってたのよ。
+#. 色んなタイミングが良過ぎるって…
+msgctxt "0011 | TOUKO FUKAWA"
+msgid ""
+"But I know what you mean, about the perfect\n"
+"timing. Lots of strange coincidences lately..."
+msgstr ""
+
+#. 未来機関が駆けつけたのを合図みたいに、
+#. モノクマが街を襲い始めたじゃない？
+msgctxt "0012 | TOUKO FUKAWA"
+msgid ""
+"The Monokumas ambushed this town exactly when\n"
+"Future Foundation arrived to save you..."
+msgstr ""
+
+#. 偶然で済ますには…出来過ぎてるわ。
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "It's too convenient to be coincidence."
+msgstr ""
+
+#. 十神さん達がこの街に来たのは、
+#. 匿名の救助要請があったからだって言ってたけど…
+msgctxt "0014 | KOMARU NAEGI"
+msgid ""
+"Byakuya said the reason they came here was\n"
+"because they received an anonymous rescue plea..."
+msgstr ""
+
+#. もしかして…子供達の罠だったの？
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Do you think...the children did it?"
+msgstr ""
+
+#. そう考えるのが妥当でしょうね。
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "Wouldn't surprise me."
+msgstr ""
+
+#. じゃあ…子供達は最初から未来機関を狙ってたの？
+#. なんで？　未来機関に恨みでもあるの？
+msgctxt "0017 | KOMARU NAEGI"
+msgid ""
+"Then...the children were targeting Future\n"
+"Foundation from the beginning? Why?"
+msgstr ""
+
+#. 知らないわよ。
+#. ただ、そんな可能性も考えられなくもないってだけ。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "Hmph, how would I know? But it does seem to fit."
+msgstr ""
+
+#. それにしたって、未来機関になんの用があるのかは、
+#. 見当もつかないけど…
+msgctxt "0019 | TOUKO FUKAWA"
+msgid ""
+"Still, I can't imagine what kind of grudge they\n"
+"could have against Future Foundation..."
+msgstr ""
+
+#. 子供だからって舐めて掛かると、
+#. 痛い目を見るっていうのだけは確かね。
+msgctxt "0020 | TOUKO FUKAWA"
+msgid ""
+"The only thing I know for sure is that we can't\n"
+"underestimate these brats, or we'll end up dead."
+msgstr ""
+
+#. …これ以上、大事にならないといいんだけど。
+msgctxt "0021 | KOMARU NAEGI"
+msgid ""
+"Hm... I hope there aren't any more\n"
+"unpleasant surprises..."
+msgstr ""

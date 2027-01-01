@@ -1,0 +1,69 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. やっぱ、お前らに頼んで正解だったぜ。
+msgctxt "0001 | HAIJI TOUWA"
+msgid "Haha, I knew I could count on you two!"
+msgstr ""
+
+#. …どうかしらね。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Oh, so *now* you like us..."
+msgstr ""
+
+#. ダメだ、ロックが掛かってる！
+#. 先に警報を止めるぞ！
+msgctxt "0003 | HAIJI TOUWA"
+msgid ""
+"No good! It's locked!\n"
+"We gotta shut off the alarm first!"
+msgstr ""
+
+#. ダメだ、ロックが掛かってる！
+#. 先に警報を止めるぞ！
+msgctxt "0004 | HAIJI TOUWA"
+msgid ""
+"No good! It's locked!\n"
+"We gotta shut off the alarm first!"
+msgstr ""
+
+#. ダメだ、ロックが掛かってる！
+#. 先に警報を止めるぞ！
+msgctxt "0005 | HAIJI TOUWA"
+msgid ""
+"No good! It's locked!\n"
+"We gotta shut off the alarm first!"
+msgstr ""
+
+#. やっぱりさ…ここで作られてるモノって…
+#. 見た事あるよね…
+msgctxt "0006 | KOMARU NAEGI"
+msgid ""
+"It's just like I thought, I *have* seen\n"
+"these things before..."
+msgstr ""
+
+#. どうして…塔和の施設で、
+#. “こんな物”が作られてるのよ…！
+msgctxt "0007 | TOUKO FUKAWA"
+msgid ""
+"Why is something like this being made\n"
+"at a Towa facility!?"
+msgstr ""
+
+#. もうすぐだ…もうすぐであの希望がオレらの手に…！
+msgctxt "0008 | HAIJI TOUWA"
+msgid ""
+"Just a bit more... A bit more! The hope's\n"
+"almost in our hands!"
+msgstr ""

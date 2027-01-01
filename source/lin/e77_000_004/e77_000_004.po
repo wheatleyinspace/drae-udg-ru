@@ -1,0 +1,104 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. サーチライトを操作してるモノクマを倒せッ！
+#. 無尽蔵に湧いてくるぞ！
+msgctxt "0001 | HAIJI TOUWA"
+msgid ""
+"Defeat the Siren Monokuma!\n"
+"Or else they'll just keep coming!"
+msgstr ""
+
+#. ここの工場…何か機械を作ってるのかな？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Is this factory...making some kind of machine?"
+msgstr ""
+
+#. …みたいね。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "...Looks like it."
+msgstr ""
+
+#. よし、あのエレベーターで下に下りるぞ。
+msgctxt "0004 | HAIJI TOUWA"
+msgid "Alright, let's use the elevator to go down."
+msgstr ""
+
+#. ダメだ、ロックが掛かってる！
+#. 先に警報を止めるぞ！
+msgctxt "0005 | HAIJI TOUWA"
+msgid ""
+"No good! It's locked!\n"
+"We gotta shut off the alarm first!"
+msgstr ""
+
+#. ダメだ、ロックが掛かってる！
+#. 先に警報を止めるぞ！
+msgctxt "0006 | HAIJI TOUWA"
+msgid ""
+"No good! It's locked!\n"
+"We gotta shut off the alarm first!"
+msgstr ""
+
+#. ダメだ、ロックが掛かってる！
+#. 先に警報を止めるぞ！
+msgctxt "0007 | HAIJI TOUWA"
+msgid ""
+"No good! It's locked!\n"
+"We gotta shut off the alarm first!"
+msgstr ""
+
+#. ダメだ、ロックが掛かってる！
+#. 先に警報を止めるぞ！
+msgctxt "0008 | HAIJI TOUWA"
+msgid ""
+"No good! It's locked!\n"
+"We gotta shut off the alarm first!"
+msgstr ""
+
+#. ダメだ、ロックが掛かってる！
+#. 先に警報を止めるぞ！
+msgctxt "0009 | HAIJI TOUWA"
+msgid ""
+"No good! It's locked!\n"
+"We gotta shut off the alarm first!"
+msgstr ""
+
+#. ダメだ、ロックが掛かってる！
+#. 先に警報を止めるぞ！
+msgctxt "0010 | HAIJI TOUWA"
+msgid ""
+"No good! It's locked!\n"
+"We gotta shut off the alarm first!"
+msgstr ""
+
+#. ダメだ、ロックが掛かってる！
+#. 先に警報を止めるぞ！
+msgctxt "0011 | HAIJI TOUWA"
+msgid ""
+"No good! It's locked!\n"
+"We gotta shut off the alarm first!"
+msgstr ""
+
+#. いいか、サーチライトに当たらないように、
+#. 慎重に進むんだぞ。
+msgctxt "0012 | HAIJI TOUWA"
+msgid ""
+"Be careful, don't get caught in\n"
+"the lasers, okay?"
+msgstr ""
+
+#. …今ので十分過ぎるほど学んだわ
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "Oh, trust me, I know."
+msgstr ""

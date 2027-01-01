@@ -1,0 +1,49 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>Time for a tutorial.<CLT>"
+msgstr ""
+
+#. <CLT 06>目の前にございますのは、子供達に人気の玩具販売機、<CLT>
+#. <CLT 06>通称モノモノマシーンでございます。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>This right here is a toy vending machine<CLT>\n"
+"<CLT 06>popular with the kids, the MonoMono Machine.<CLT>"
+msgstr ""
+
+#. <CLT 06>こちらのマシーンは、<CLT><CLT 03>『ウゴケ』<CLT><CLT 06>を当てる事で、<CLT>
+#. <CLT 06>１度だけ無料で回すことができるようになっております。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>By shooting<CLT> <CLT 03>Move<CLT> <CLT 06>at this machine,<CLT> \n"
+"<CLT 06>you can spin it for free just once.<CLT>"
+msgstr ""
+
+#. <CLT 06>タダより怖いモノはない…<CLT>
+#. <CLT 06>なんて事が無いと良いですね。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>There's nothing scarier than free things...<CLT>\n"
+"<CLT 06>...I sure hope nothing bad happens.<CLT>"
+msgstr ""
+
+#. <CLT 06>戦いに役立つアイテムが出てきますので、<CLT>
+#. <CLT 06>積極的に活用していきましょう。<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid ""
+"<CLT 06>Items that might be useful in battle will<CLT>\n"
+"<CLT 06>drop, so use it whenever you see one.<CLT>"
+msgstr ""

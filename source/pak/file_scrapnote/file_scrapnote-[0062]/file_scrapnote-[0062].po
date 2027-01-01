@@ -1,0 +1,47 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. コロシアイ学園生活の生き残り
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Survivors of the Killing School Life"
+msgstr ""
+
+#. ぱんぱかぱーん！　かの超絶バトルロワイアル、
+#. コロシアイ学園生活で生き残ったのは、
+#. 次の６名であーる！
+#. 　
+#. 苗木誠・十神白夜・霧切響子・腐川冬子・
+#. 朝日奈葵・葉隠康比呂
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"Tadaaa! The ones who survived the super famous\n"
+"battle royale are these 6 lucky students!\n"
+"\n"
+"Makoto Naegi, Byakuya Togami, Kyoko Kirigiri,\n"
+"Toko Fukawa, Aoi Asahina, and Yasuhiro Hagakure."
+msgstr ""
+
+#. 彼らは悪の秘密結社である未来機関に所属して、今日も
+#. 今日とて世界征服を企んでいる！
+#. つまりは世界の敵なのであーる！　君も見つけたらフリ
+#. ーダイヤル！
+#. ぶっ・さ・し・こ・ろ・せ！
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"They are currently members of a secret evil\n"
+"society, planning world domination! They are\n"
+"the enemies of the entire world! If you find\n"
+"them, call the toll-free number!\n"
+"\n"
+"S-T-A-B-K-I-L-L"
+msgstr ""

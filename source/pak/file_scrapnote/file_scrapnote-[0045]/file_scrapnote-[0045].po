@@ -1,0 +1,49 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 被験者の変更を検討
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Debating on Switching Subjects"
+msgstr ""
+
+#. 期待していた実験結果が得られない。
+#. 実験環境が悪いのか被験者に問題があるのか…
+#. まずは実験条件を見直す必要があるだろう。
+#. 今までは目視のみでの観察としていたが、
+#. 今後は被験者の行動範囲すべてに観察用のカメラを設け
+#. 横着や規定時間以上の休息に厳しく目を光らせる。
+#. また、カメラ設置後も引き続き、
+#. ２４時間体制の監察員を配置。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid ""
+"I cannot obtain the result I was expecting\n"
+"with my experiment. I cannot discern whether\n"
+"the environment or the subject himself is the\n"
+"problem. I shall look into the experiment\n"
+"conditions in more detail.\n"
+"Until now, I have used solely visual observation,\n"
+"but I should erect cameras to watch the subject\n"
+"at all times and discipline the subject when\n"
+"resting longer than allowed."
+msgstr ""
+
+#. これらの体制でも望ましい実験結果が得られなかった
+#. 場合は被験者に問題があると見なし、
+#. 新規の被験者に実験対象を切り替える。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid ""
+"If I do not obtain any desirable results\n"
+"with the experiment, I will conclude that the\n"
+"problem lies with the subject, and change\n"
+"my experimental target."
+msgstr ""

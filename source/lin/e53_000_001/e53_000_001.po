@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. おーい、どこ行くんだよ！
+#. そっちじゃないぞー！
+msgctxt "0001 | YUUTA ASAHINA"
+msgid "Hey, where ya goin'!? It's not that way!"
+msgstr ""
+
+#. こっちだ、行こうぜ！
+msgctxt "0002 | YUUTA ASAHINA"
+msgid "This way, let's go!"
+msgstr ""
+
+#. 朝日奈くん！　ちょっと速過ぎるって！
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Yuta! Slow down!"
+msgstr ""
+
+#. さすがの運動神経ね…血は争えないって事かしら。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid ""
+"So he's athletic too... Must be\n"
+"in the genes."
+msgstr ""
+
+#. 急げ、こっちだ！
+msgctxt "0005 | YUUTA ASAHINA"
+msgid "Hurry, this way!"
+msgstr ""
+
+#. この橋を渡れば塔和シティーの外だ。
+#. きっと、あのガキ達も追って来ねーはずだ。
+msgctxt "0006 | YUUTA ASAHINA"
+msgid ""
+"If we get across this bridge, we're outside\n"
+"Towa City. I'm sure those kids won't chase us."
+msgstr ""
+
+#. この街から出たらさ、
+#. まずはスポーツドリンクで乾杯しようぜっ！
+msgctxt "0007 | YUUTA ASAHINA"
+msgid ""
+"Once we're out of this town, let's celebrate\n"
+"by toasting with sports drinks!"
+msgstr ""
+
+#. え…？　ちょ、ちょっと待ってくれよ…！
+msgctxt "0008 | YUUTA ASAHINA"
+msgid "Huh? W-Wait, hold on..."
+msgstr ""

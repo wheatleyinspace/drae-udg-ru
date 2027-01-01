@@ -1,0 +1,37 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. ク、クマ！？　白黒の…クマ！？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "A b-bear!? A black and white bear...?"
+msgstr ""
+
+#. エレベーター…どこっ！？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Where's the elevator!?"
+msgstr ""
+
+#. なんで燃えてんの！？　通れないよ！
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Why is there a fire!? I can't get through!"
+msgstr ""
+
+#. どうしよ…どうしよ…！
+msgctxt "0004 | KOMARU NAEGI"
+msgid "What should I do, what should I do!?"
+msgstr ""
+
+#. 誰かっ…助けてー！
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Someone...help me!"
+msgstr ""

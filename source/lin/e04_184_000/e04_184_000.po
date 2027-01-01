@@ -1,0 +1,94 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 死体の息子の誕生日について、
+#. ここまで出揃った情報を整理するぞ。
+msgctxt "0001 | HAIJI TOUWA"
+msgid ""
+"So thinking about the son's birthday... Let's\n"
+"summarize everything we've learned."
+msgstr ""
+
+#. 誕生日は第３土曜日である。
+#. 誕生日は蟹座の期間にある。
+msgctxt "0002 | HAIJI TOUWA"
+msgid ""
+"The birthday is on a 3rd Saturday, under the\n"
+"sign of Cancer."
+msgstr ""
+
+#. ここまではいいな？
+msgctxt "0003 | HAIJI TOUWA"
+msgid "All good so far?"
+msgstr ""
+
+#. …でも、それ以降はこんがらがっちゃって。
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Yeah but...I can't figure out anything else..."
+msgstr ""
+
+#. これらの条件は、言い換えると次のようになるよな。
+msgctxt "0005 | HAIJI TOUWA"
+msgid "Well think about it like this..."
+msgstr ""
+
+#. 誕生日は月を問わず、
+#. １５日から２１日の間にある。
+msgctxt "0006 | HAIJI TOUWA"
+msgid ""
+"Regardless of the month, the birthday has\n"
+"to be between the 15th and the 21st."
+msgstr ""
+
+#. 誕生日は６月２２日から７月２２日の間にある。
+msgctxt "0007 | HAIJI TOUWA"
+msgid "And it's got to be between 6/22 and 7/22."
+msgstr ""
+
+#. これら２つの条件を満たすのは、
+#. ７月１５日から７月２１日の７日間だけだ。
+msgctxt "0008 | HAIJI TOUWA"
+msgid ""
+"To fulfill both requirements, it's some time\n"
+"between 7/15 and 7/21, so 7 days."
+msgstr ""
+
+#. …その中で日付に８が付く日が正解って事ね。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid ""
+"And within those 7 days, the correct date\n"
+"has an 8 in it."
+msgstr ""
+
+#. という事は…７月１８日？
+msgctxt "0010 | KOMARU NAEGI"
+msgid "So that means... 7/18?"
+msgstr ""
+
+#. ああ、そういう事だ。
+msgctxt "0011 | HAIJI TOUWA"
+msgid "Yeah, I think that's it."
+msgstr ""
+
+#. 死体の息子の誕生日は７月１８日で間違いねぇ。
+#. 正解のパスワードは<CLT 03>『０７１８』<CLT>だ。
+msgctxt "0012 | HAIJI TOUWA"
+msgid "It's got to be. The correct password is <CLT 03>0718<CLT>."
+msgstr ""
+
+#. とっとと入力して、血生臭い部屋を出るわよぉっ！
+msgctxt "0013 | TOUKO FUKAWA"
+msgid ""
+"Hurry up and input it so we\n"
+"can get out of this room..."
+msgstr ""

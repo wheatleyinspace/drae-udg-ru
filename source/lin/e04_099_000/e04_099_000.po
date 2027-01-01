@@ -1,0 +1,112 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DRAE (PC)\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 今度は…後をつけられてないよね？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "They're not following us this time, right?"
+msgstr ""
+
+#. だ、大丈夫…だと思うけど…
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "I-I think we're okay..."
+msgstr ""
+
+#. 問題は…やっぱりあの連中の方よ。
+#. まともに話を聞いて貰えるかどうか…
+msgctxt "0003 | TOUKO FUKAWA"
+msgid ""
+"The problem is the adults... I don't know\n"
+"if they'll even listen to us."
+msgstr ""
+
+#. きっと大丈夫だって！
+#. 頑張って説得すれば、なんとかなるよ！
+msgctxt "0004 | KOMARU NAEGI"
+msgid ""
+"I'm sure it will be fine! If we do our best to\n"
+"persuade them, I'm sure it'll work out."
+msgstr ""
+
+#. フン…以前だったら<CLT 03>『ふぇぇ…腐川しゃぁん』<CLT>って
+#. 泣きべそをかいてる場面なのにね…
+msgctxt "0005 | TOUKO FUKAWA"
+msgid ""
+"Hmph... The former you would have been sobbing\n"
+"and crying out, <CLT 03>\"Waaah, Toko, Tokooo\"<CLT>!"
+msgstr ""
+
+#. そんな喋り方しないって！
+msgctxt "0006 | KOMARU NAEGI"
+msgid "I don't talk like that!"
+msgstr ""
+
+#. まぁ…失敗したとしても、
+#. あんたのガッカリな活躍はしっかり見届けてやるわよ…
+msgctxt "0007 | TOUKO FUKAWA"
+msgid ""
+"Well, even if you're bound to fail, I'll\n"
+"always proudly watch over you."
+msgstr ""
+
+#. うん、腐川さんが見ててくれたら心強いよ。
+msgctxt "0008 | KOMARU NAEGI"
+msgid ""
+"Yeah. Just having you here by\n"
+"my side is reassuring."
+msgstr ""
+
+#. 今の…嫌味のつもりで言ったんだけど？
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "...You know I was being sarcastic, right?"
+msgstr ""
+
+#. へぇ…それが応援してるように聞こえたって事は、
+#. もしかしたら、変わったのは腐川さんの方かもね？
+msgctxt "0010 | KOMARU NAEGI"
+msgid ""
+"Ah, right. If you meant it as actual\n"
+"encouragement, then you're the one who's changed."
+msgstr ""
+
+#. そ、それはマズイわね…
+#. 心はキレイで口は悪いってのがあたしの持ち味で…
+msgctxt "0011 | TOUKO FUKAWA"
+msgid ""
+"Th-That'd be no good! Having a dirty mouth and\n"
+"a heart of gold is like, my *thing*."
+msgstr ""
+
+#. …あ、待って！
+msgctxt "0012 | KOMARU NAEGI"
+msgid "Ah, wait!"
+msgstr ""
+
+#. ねぇ…何か聞こえない？
+msgctxt "0013 | KOMARU NAEGI"
+msgid "Do you hear that?"
+msgstr ""
+
+#. な、何かって…？
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "Wh-What...?"
+msgstr ""
+
+#. さ、叫び声…！？
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Sc-Screams!?"
+msgstr ""
+
+#. 腐川さん…急ごう！
+msgctxt "0016 | KOMARU NAEGI"
+msgid "Toko, hurry!"
+msgstr ""
