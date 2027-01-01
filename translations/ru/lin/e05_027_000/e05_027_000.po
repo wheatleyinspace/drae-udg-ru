@@ -1,0 +1,209 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:55\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e05_027_000/e05_027_000.po\n"
+"X-Crowdin-File-ID: 1965\n"
+
+#. <CLT 06>やっぱりモナカちゃんはサイコーだぜ！<CLT>
+#. <CLT 06>さすがはオレっちがひきいる<CLT><CLT 03>“きぼーのせんし”<CLT><CLT 06>のまほーつかい。<CLT>
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>No doubt about it, Monaca is the best!<CLT>"
+msgstr ""
+
+#. <CLT 06>モナカちゃんにかかれば<CLT><CLT 03>“せんのう”<CLT><CLT 06>だって、<CLT>
+#. <CLT 06>ちょちょいのちょいだぜ！<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "<CLT 06>Just trust in Monaca, and even<CLT> <CLT 03>\"brainrinsing\"<CLT><CLT 06>is easy as pie!<CLT>"
+msgstr ""
+
+#. <CLT 03>“ものくまへっど”<CLT><CLT 06>をかぶせれば、<CLT>
+#. <CLT 06>みーんなオレっちたちのなかまなんだーいっ！<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 06>As long as they wear the<CLT> <CLT 03>\"Monokuma Head,\"<CLT>\n"
+"<CLT 06>everyone's our ally!<CLT>"
+msgstr ""
+
+#. <CLT 06>このちょうしで、あっという間に楽園はかんせいだ！<CLT>
+#. <CLT 06>そうしたら、つぎは世界中を平和にしてやるんだい！<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "<CLT 06>If this keeps up, the paradise will<CLT>\n"
+"<CLT 06>be completed in no time...<CLT>"
+msgstr ""
+
+#. <CLT 06>オレっちがせかいのリーダーになって、<CLT>
+#. <CLT 06>いたいのもこわいのもなくなるんだーいっ！<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "<CLT 06>And when that happens, I'll bring peace to<CLT>\n"
+"<CLT 06>the entire world next!<CLT>"
+msgstr ""
+
+#. ねぇ、腐川さん。
+#. この<CLT 03>“せんのう”<CLT>って…
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Toko, about this <CLT 03>\"brainrinse\"<CLT> part..."
+msgstr ""
+
+#. 明らかに<CLT 03>“洗脳”<CLT>って事でしょうね。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "He clearly means <CLT 03>\"brainwash.\"<CLT>"
+msgstr ""
+
+#. 洗脳って…ホントにあるの！？
+#. そんなのフィクションでしか聞いた事ないよ！
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Brainwashing... Does that really exist? I've\n"
+"only seen that in science fiction!"
+msgstr ""
+
+#. あんたが知らないだけで…
+#. その程度の技術はとっくの昔に開発されてるわよ。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "No... That level of technology was\n"
+"developed long ago."
+msgstr ""
+
+#. 本当に革新的な技術ってのはね…
+#. 簡単には、表には出て来ないものなのよ。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "Technology like that...can't exactly be\n"
+"advertised to the public, can it?"
+msgstr ""
+
+#. それに…最初からそんな事だろうと思ってたわ。
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "I figured this was the case..."
+msgstr ""
+
+#. おそらく…首謀者のガキ共はあの妙な被り物を使って、
+#. 他のガキ共を洗脳したんでしょうね…
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "The masterminds made the other kids wear those\n"
+"helmet things to brainwash them."
+msgstr ""
+
+#. だったら、なおさら大人と子供の衝突を止めないと。
+msgctxt "0013 | KOMARU NAEGI"
+msgid "That's even more reason we gotta stop\n"
+"the adults from fighting the children."
+msgstr ""
+
+#. だって…被り物をさせられた子供達は、
+#. 何も悪くないって事でしょ？
+msgctxt "0014 | KOMARU NAEGI"
+msgid "I mean, if they were under mind control, they\n"
+"aren't really to blame at all, right?"
+msgstr ""
+
+#. 気持ちはわかるけど…
+#. あんまり背負い込み過ぎない方がいいわよ…
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "I know how you feel, but... It's better\n"
+"if you don't think about that."
+msgstr ""
+
+#. …え？　何が？
+msgctxt "0016 | KOMARU NAEGI"
+msgid "...Huh? What do you mean?"
+msgstr ""
+
+#. あんたの成長は認めるけど…
+#. どうしても…嫌な予感がするのよ。
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "I know that you're growing, but... I\n"
+"have a bad feeling about this."
+msgstr ""
+
+#. あんたの<CLT 03>『成長』<CLT>も含めて…
+#. この状況が全部…仕組まれた事なんじゃないかって。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "The way you've <CLT 03>grown<CLT>... I feel like this whole\n"
+"situation has been a setup."
+msgstr ""
+
+#. 仕組まれたって…誰に？
+msgctxt "0019 | KOMARU NAEGI"
+msgid "Setup? By who?"
+msgstr ""
+
+#. あの白髪の優男と組んで、あんたをガキ共の本拠地まで
+#. 来させようとしているヤツよ…
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "The one who teamed up with that white-haired\n"
+"guy, trying to bring you all the way here..."
+msgstr ""
+
+#. あんたが敵の本拠地に乗り込んでる今の状況は…
+#. そいつにとっては思惑通りなんだし…
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "And here you are, right in the kids' HQ.\n"
+"It's exactly as that person planned..."
+msgstr ""
+
+#. だからって、わたしが何もしないで逃げてたら、
+#. この最悪の状況は変えられないよね？
+msgctxt "0022 | KOMARU NAEGI"
+msgid "But even if that's true, if I just run away,\n"
+"I can't do anything about this war, right?"
+msgstr ""
+
+#. そ、それは…そうだけど…
+msgctxt "0023 | TOUKO FUKAWA"
+msgid "R-Right, but..."
+msgstr ""
+
+#. 大丈夫だよ。誰がどんな目的で、
+#. わたしにこんな事をさせてるのか知らないけど…
+msgctxt "0024 | KOMARU NAEGI"
+msgid "It's going to be alright. I don't know whose idea\n"
+"this was, or why they're doing this, but..."
+msgstr ""
+
+#. どっちにしろ、この騒動を止められれば、
+#. そんなのどうでも良くなっちゃうんだしさ！
+msgctxt "0025 | KOMARU NAEGI"
+msgid "As long as we stop this violence,\n"
+"nothing else matters!"
+msgstr ""
+
+#. ………………
+msgctxt "0026 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. そうね…ここまで来たら、
+#. 自分達を信じて進むしかないわね。
+msgctxt "0027 | TOUKO FUKAWA"
+msgid "You're right... We've come this far. Only thing\n"
+"to do now is believe in ourselves and go for it."
+msgstr ""
+
+#. けど、あんた…
+#. 本当にあいつみたいな事を言うようになったわね。
+msgctxt "0028 | TOUKO FUKAWA"
+msgid "You're really starting to sound like him now..."
+msgstr ""
+
+#. えっ…？　そ、そうかな。
+msgctxt "0029 | KOMARU NAEGI"
+msgid "Huh? Y-You think so?"
+msgstr ""
+
+#. 照れてんじゃないわよ…やっぱりブラコンね。
+msgctxt "0030 | TOUKO FUKAWA"
+msgid "D-Don't blush! It's just like I said,\n"
+"brother complex!"
+msgstr ""
+
