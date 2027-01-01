@@ -1,0 +1,108 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:50\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e01_003_001/e01_003_001.po\n"
+"X-Crowdin-File-ID: 1495\n"
+
+#. <CLT 06>ジェノサイダー翔での戦いはいかがでしたか？<CLT>
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>So how did you like using Genocide Jack?<CLT>"
+msgstr ""
+
+#. <CLT 06>おっと、言い忘れていましたが、<CLT>
+#. <CLT 06>本来ジェノサイダー翔の使用には時間制限がございます。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "<CLT 06>Oops, I forgot to mention...<CLT>\n"
+"<CLT 06>There's a time limit for using Genocide Jack.<CLT>"
+msgstr ""
+
+#. <CLT 06>こちら画面左上のバッテリーを消費しきると、<CLT>
+#. <CLT 06>自動的に腐川の人格に戻ってしまうのです。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 06>Use up the batteries in the top left of the<CLT>\n"
+"<CLT 06>screen, and you automatically revert to Toko.<CLT>"
+msgstr ""
+
+#. <CLT 06>また、チョッキンフィーバーも、<CLT>
+#. <CLT 06>無尽蔵に使える訳ではございません。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "<CLT 06>Also, you can't just use Slash Lust<CLT>\n"
+"<CLT 06>limitlessly.<CLT>"
+msgstr ""
+
+#. <CLT 06>画面右下のフィーバーゲージを溜める事で、<CLT>
+#. <CLT 06>初めて発動可能状態となります。<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "<CLT 06>Charge the Lust Gauge on the bottom right,<CLT>\n"
+"<CLT 06>and when it's full you can use Slash Lust!<CLT>"
+msgstr ""
+
+#. <CLT 06>フィーバーゲージは、ジェノサイダー翔で<CLT>
+#. <CLT 06>敵を倒すことで溜まります。<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "<CLT 06>The Lust Gauge fills up when Genocide Jack<CLT>\n"
+"<CLT 06>defeats enemies.<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｌ２＋△ボタン<CLT><CLT 06>で、１ゲージ消費の単体攻撃。<CLT>
+#. <CLT 03>Ｌ２＋○ボタン<CLT><CLT 06>で、３ゲージ消費の複数攻撃となります。@@@<CLT>
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "<CLT 06>Do a single, 1 gauge attack with<CLT> <CLT 03>L2 + △ button<CLT>\n"
+"<CLT 06>and a 3 gauge combo move with<CLT> <CLT 03>L2 + ○ button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｌ２＋△ボタン<CLT><CLT 06>で、１ゲージ消費の単体攻撃。<CLT>
+#. <CLT 03>Ｌ２＋○ボタン<CLT><CLT 06>で、３ゲージ消費の複数攻撃となります。<CLT>
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "<CLT 06>Do a single, 1 gauge attack with<CLT> <CLT 03>L2 + △ button<CLT>\n"
+"<CLT 06>and a 3 gauge combo move with<CLT> <CLT 03>L2 + × button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>ＬＴ＋Ｙボタン<CLT><CLT 06>で、１ゲージ消費の単体攻撃。<CLT>
+#. <CLT 03>ＬＴ＋Ｂボタン<CLT><CLT 06>で、３ゲージ消費の複数攻撃となります。<CLT>
+msgctxt "0009 | EMPTY SPEAKER"
+msgid "<CLT 06>Do a single, 1 gauge attack with<CLT> <CLT 03>LT + Y button<CLT>\n"
+"<CLT 06>and a 3 gauge combo move with<CLT> <CLT 03>LT + A button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>マウス右ボタン＋SPACEキー<CLT><CLT 06>で、１ゲージ消費の単体攻撃。<CLT>
+#. <CLT 03>マウス右ボタン＋Ctrlキー<CLT><CLT 06>で、３ゲージ消費の複数攻撃となります。<CLT>
+msgctxt "0010 | EMPTY SPEAKER"
+msgid "<CLT 06>Do a single, 1 gauge attack with<CLT> <CLT 03>Right mouse button + SPACE Key<CLT>\n"
+"<CLT 06>and a 3 gauge combo move with<CLT> <CLT 03>Right mouse button + Ctrl Key<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>△ボタン<CLT><CLT 06>でいつでもこまるに戻れますので、<CLT>
+#. <CLT 06>上手に節電して、戦いを有利に進めましょう。<CLT>
+msgctxt "0011 | EMPTY SPEAKER"
+msgid "<CLT 06>You can go back to Komaru with<CLT> <CLT 03>△ button<CLT>\n"
+"<CLT 06>at any time, so be smart during battle!<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｙボタン<CLT><CLT 06>でいつでもこまるに戻れますので、<CLT>
+#. <CLT 06>上手に節電して、戦いを有利に進めましょう。<CLT>
+msgctxt "0012 | EMPTY SPEAKER"
+msgid "<CLT 06>You can go back to Komaru with<CLT> <CLT 03>Ｙ button<CLT>\n"
+"<CLT 06>at any time, so be smart during battle!<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｃキー<CLT><CLT 06>でいつでもこまるに戻れますので、<CLT>
+#. <CLT 06>上手に節電して、戦いを有利に進めましょう。<CLT>
+msgctxt "0013 | EMPTY SPEAKER"
+msgid "<CLT 06>You can go back to Komaru with<CLT> <CLT 03>C Key<CLT>\n"
+"<CLT 06>at any time, so be smart during battle!<CLT>"
+msgstr ""
+
