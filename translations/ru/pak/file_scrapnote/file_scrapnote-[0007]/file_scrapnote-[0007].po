@@ -1,0 +1,63 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:03\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0007]/file_scrapnote-[0007].po\n"
+"X-Crowdin-File-ID: 2665\n"
+
+#. 最も影響のあるグループ企業
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "The Most Influential Corporations in the World"
+msgstr ""
+
+#. 世界最多の発行部数を誇る『アレキサンダー誌』が、
+#. 年度末の恒例企画『世界に最も影響のあるグループ企業
+#. １００』を掲載した。
+#. 各国のそうそうたるグループ企業が並ぶ中、
+#. ランキングの栄えある第１位に、
+#. 我らが『塔和グループ』が選ばれた。
+#. 選評委員は“人類史上最大最悪の絶望的事件”にて
+#. 大きな被害を受けた地域での復興活動を大いに称え、
+#. 塔和グループの更なる発展を祈った。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "\"Alexander Magazine,\" a publication which boasts\n"
+"the highest circulation in the world, recently\n"
+"published their \"100 Most Influential Corporations\n"
+"in the World\" list. While groups from across\n"
+"the globe made the list, the unanimous first\n"
+"place went to Towa Group.\n"
+"The article praised Towa Group's quick\n"
+"response to The Tragedy and their unwavering\n"
+"support efforts."
+msgstr ""
+
+#. 塔和グループの復興活動の中でも最も評価されたのは、
+#. 世界中を汚染していた毒ガスに有効な、
+#. 空気清浄機の開発だ。
+#. それによって救われた人命は少なくない。
+#. 読者からも『ぜひとも宗教法人化させるべき』など、
+#. 塔和グループを大きく支持する声が集まっている。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "Far and away the greatest gift Towa Group had\n"
+"given to the world was the invention of the\n"
+"air purifier that allowed massive quantities of\n"
+"atmosphere to be breathable again. Potentially\n"
+"millions of lives have been saved with this\n"
+"invention. \n"
+"Many Towa Group supporters have a nearly\n"
+"religious devotion to the company, thanks to\n"
+"their efforts against the incident."
+msgstr ""
+
