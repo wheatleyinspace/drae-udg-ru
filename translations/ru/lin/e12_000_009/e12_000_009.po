@@ -1,0 +1,91 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:57\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e12_000_009/e12_000_009.po\n"
+"X-Crowdin-File-ID: 2097\n"
+
+#. やっぱりあんたらは、
+#. アタシの見込んだ通りだったよ。
+msgctxt "0001 | HIROKO HAGAKURE"
+msgid "Yup, you guys are just like I thought you'd be."
+msgstr ""
+
+#. あんたらのお陰で、基地の空気が変わったんだ。
+#. あのままだったらって考えると…ぞっとしちゃうよ。
+msgctxt "0002 | HIROKO HAGAKURE"
+msgid "Thanks to you two, the atmosphere of this place\n"
+"has really brightened up. It was creepy before..."
+msgstr ""
+
+#. そうですか？
+#. むしろ前よりも埃っぽくなってるような…
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Really? I don't think we made the place\n"
+"any brighter..."
+msgstr ""
+
+#. じゃなくて、雰囲気の事でしょ…
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "She doesn't mean it like *that*. She means\n"
+"the mood of the place."
+msgstr ""
+
+#. シロクマのアレとあんたの演説で、
+#. この基地のムードが変わったって。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "She's saying that thanks to you and Shirokuma,\n"
+"the ambience here has improved."
+msgstr ""
+
+#. さすが、腐川っちは説明上手だね。
+#. ま、とにかくさ、あんたらのお陰だよ。ありがとうね。
+msgctxt "0006 | HIROKO HAGAKURE"
+msgid "Exactly right, Fufu! You're good at explainin'\n"
+"stuff. Anyways, thanks guys."
+msgstr ""
+
+#. そんな…シロクマが頑張ったからですよ。
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Shirokuma deserves the most thanks..."
+msgstr ""
+
+#. だとしても…まともな大人っていうのは、
+#. 勇気を出した人間を褒めたくなるもんなんだ。
+msgctxt "0008 | HIROKO HAGAKURE"
+msgid "Maybe...but you were pretty courageous\n"
+"yourself, y'know?"
+msgstr ""
+
+#. えーっと、じゃあ、お言葉に甘えて…
+#. どういたしまして。
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Well...if you say so. Thank you."
+msgstr ""
+
+#. あはは、お調子者だね。
+#. でも思いつめた顔よか、何百倍もカワイイよ。
+msgctxt "0010 | HIROKO HAGAKURE"
+msgid "There, was that so hard? But I gotta say, compared\n"
+"to your sad face, you're much cuter like this."
+msgstr ""
+
+#. そうだ。また見つかったかい？
+#. <CLT 03>“腕輪の連中”<CLT>のリスト。
+msgctxt "0011 | HIROKO HAGAKURE"
+msgid "Oh, right. Did you find any more of these\n"
+"lists of <CLT 03>people with wristbands<CLT>?"
+msgstr ""
+
