@@ -1,0 +1,80 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e16_001_001/e16_001_001.po\n"
+"X-Crowdin-File-ID: 2169\n"
+
+#. なんでこんな酷い事をするんだろう…
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Why do they do such cruel things...?"
+msgstr ""
+
+#. 明確な理由はないんじゃないかしら。
+#. 見ている限り、ただ楽しいからって感じだわ。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "They probably don't have a real reason. From what\n"
+"I can tell, they're just doing it for fun."
+msgstr ""
+
+#. そんな理由で…どうしてこんな事ができるの？
+#. この子達って…なんなの？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "They're doing something like this...for fun?\n"
+"What *are* these kids...?"
+msgstr ""
+
+#. あたしがこの街に降りた時にはすでに、
+#. ヘルメットを被って街中を練り歩いてたわ。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "When I got here, they were already wearing\n"
+"those helmets and marching in the streets."
+msgstr ""
+
+#. まるでパレードみたいにモノクマを連れて、
+#. 大人を殺しながらね。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Killing the adults...and bringing\n"
+"Monokumas with them like a parade..."
+msgstr ""
+
+#. …何か大人に恨みでもあるのかな？
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Why do they hate the adults...?"
+msgstr ""
+
+#. だ、だから、わからないって言ってるじゃない！
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "L-Like I said, I have no idea!"
+msgstr ""
+
+#. あたしだって混乱してるんだから、
+#. なんでもかんでも聞いてくるんじゃないわよ！
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "I'm just as confused as you are! Stop\n"
+"asking me about every little thing!"
+msgstr ""
+
+#. うぅっ、そんなに怒らないでよ…
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Jeez... You don't have to be so angry..."
+msgstr ""
+
+#. あ、あんたがガキみたいに、
+#. しつこいのがいけないんじゃない…！
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "I-It's because you nag just like those brats!"
+msgstr ""
+
