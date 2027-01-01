@@ -1,0 +1,592 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:53\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e03_009_001/e03_009_001.po\n"
+"X-Crowdin-File-ID: 1753\n"
+
+#. 蛇太郎くん、帰ってきませんね…
+#. 例の２人組の魔物にやられてしまったのでしょうか？
+msgctxt "0001 | KOTOKO UTSUGI"
+msgid "Jataro's not coming back, huh? Think he got\n"
+"beat by those two chicks?"
+msgstr ""
+
+#. ま、嫌いなのでどうでもいいんですけど。
+msgctxt "0002 | KOTOKO UTSUGI"
+msgid "Well, not like I care. I hate him anyway."
+msgstr ""
+
+#. きっと…蛇ちゃんは無残に殺されちゃったんだね。
+msgctxt "0003 | MONACA"
+msgid "Taro probably got himself killed..."
+msgstr ""
+
+#. ちょんぎってすり潰してペースト状に伸ばされて、
+#. 焼き殺されて食べられちゃったんだね。
+msgctxt "0004 | MONACA"
+msgid "Cut, ground down, crushed and stretched,\n"
+"squashed into paste, burned and eaten!"
+msgstr ""
+
+#. 可哀想な蛇ちゃん…嫌いだったけど。
+msgctxt "0005 | MONACA"
+msgid "Poor little Taro... Even though I hated him."
+msgstr ""
+
+#. ………………
+msgctxt "0006 | KOTOKO UTSUGI"
+msgid "..."
+msgstr ""
+
+#. ところで、モナカちゃん…
+#. 今回はお葬式はよろしいのですか？
+msgctxt "0007 | KOTOKO UTSUGI"
+msgid "Anyways, Monaca... Why are we not holding\n"
+"a funeral this time?"
+msgstr ""
+
+#. …お葬式？
+msgctxt "0008 | MONACA"
+msgid "...A funeral?"
+msgstr ""
+
+#. あぁ、飽きちゃったからもういいかなーって。
+#. 蛇ちゃんがいないと、お仏壇も作れないしねー。
+msgctxt "0009 | MONACA"
+msgid "Oh, that. I got bored of that. Doesn't really\n"
+"matter, we can't even fill the coffin anyway."
+msgstr ""
+
+#. そ、そうですか…
+#. 飽きちゃったなら…仕方ないですね。
+msgctxt "0010 | KOTOKO UTSUGI"
+msgid "W-Well... If you got bored of it, guess\n"
+"we don't really *have* to..."
+msgstr ""
+
+#. ………………
+msgctxt "0011 | KOTOKO UTSUGI"
+msgid "..."
+msgstr ""
+
+#. でも…本当なんですかね？
+#. 蛇太郎くんが死んでしまったのって…
+msgctxt "0012 | KOTOKO UTSUGI"
+msgid "But, um... Do you think Jataro really died?"
+msgstr ""
+
+#. …うん？
+msgctxt "0013 | MONACA"
+msgid "...Hm?"
+msgstr ""
+
+#. いえ…死んだのでしたら、
+#. 蛇太郎くんの遺体は今どこにあるのかなー、とか。
+msgctxt "0014 | KOTOKO UTSUGI"
+msgid "I mean, if he did die, we should have found\n"
+"his body, right?"
+msgstr ""
+
+#. 少ーしだけ…ほんの少ーしだけ、
+#. 気になってしまってたり…
+msgctxt "0015 | KOTOKO UTSUGI"
+msgid "I was just, y'know...a teeensy bit curious.\n"
+"That's all."
+msgstr ""
+
+#. もしかして、言子ちゃん…
+#. モナカが間違ってるって言いたいの？
+msgctxt "0016 | MONACA"
+msgid "...It sounds like you're saying Monaca\n"
+"is wrong."
+msgstr ""
+
+#. …えっ？
+msgctxt "0017 | KOTOKO UTSUGI"
+msgid "...Huh?"
+msgstr ""
+
+#. だー、かー、らー！
+msgctxt "0018 | MONACA"
+msgid "Like! I! Said!"
+msgstr ""
+
+#. 言子ちゃんはー、モナカがー、
+#. 間違ってるってー、言いたいんでしょー！
+msgctxt "0019 | MONACA"
+msgid "You're! Trying! To! Say! Monaca! Is! Wrong!"
+msgstr ""
+
+#. 言子ちゃんはー、早めのー、第２反抗期にー、
+#. 入っちゃったんでしょー！
+msgctxt "0020 | MONACA"
+msgid "You're! Questioning! Monaca!"
+msgstr ""
+
+#. め、めめ、滅相もないですっ！
+#. モナカちゃんが間違ってるなんてあり得ません！
+msgctxt "0021 | KOTOKO UTSUGI"
+msgid "N-N-No! Not at all! There's no *way*\n"
+"Monaca could be wrong!"
+msgstr ""
+
+#. ほら、あり得ないと言えば、
+#. 目玉焼きにソース派の人間もそうですよね！
+msgctxt "0022 | KOTOKO UTSUGI"
+msgid "And speaking of wrong, aren't the people who\n"
+"put Worcester sauce on fried eggs just wrong!?"
+msgstr ""
+
+#. 目玉焼きはメープルシロップの海に沈めて食べるのが
+#. １番美味しいに決まってますもんね！
+msgctxt "0023 | KOTOKO UTSUGI"
+msgid "I-It's so obvious that fried eggs taste best\n"
+"when you drown it in maple syrup, right!?"
+msgstr ""
+
+#. むー…
+msgctxt "0024 | MONACA"
+msgid "Mmgh..."
+msgstr ""
+
+#. え、えーっと…ちょっとだけ…
+#. ホントに、ちょっとだけ気になっただけですから。
+msgctxt "0025 | KOTOKO UTSUGI"
+msgid "Look, I was just a little curious, that's all!"
+msgstr ""
+
+#. どうしてポストって赤い色なのかなーってレベルで、
+#. 気になってしまっただけで…
+msgctxt "0026 | KOTOKO UTSUGI"
+msgid "My head's just a little out of place right now\n"
+"is all... I'm just a teensy bit curious!"
+msgstr ""
+
+#. どうして戦った敵がすぐに味方になるのか、
+#. 心がオーパーツ状態なだけで…
+msgctxt "0027 | KOTOKO UTSUGI"
+msgid "Like about why mailboxes are always white, or\n"
+"how enemies become friends right after a fight!"
+msgstr ""
+
+#. 言子ちゃんは…そんな事気にしなくていいんだよ。
+msgctxt "0028 | MONACA"
+msgid "You...don't have to worry about things like that."
+msgstr ""
+
+#. すっ、すみません！　モナカちゃんに意見があるとか、
+#. 全然そういうのじゃありませんからっ！
+msgctxt "0029 | KOTOKO UTSUGI"
+msgid "I-I'm sorry! It's not like I have bad\n"
+"feelings toward Monaca or anything!"
+msgstr ""
+
+#. だから…嫌わないでください！
+#. ずっとずっと、私を好きでいてくださーい！
+msgctxt "0030 | KOTOKO UTSUGI"
+msgid "So please, please don't hate me! Keep loving\n"
+"me forever and ever!"
+msgstr ""
+
+#. ………………
+msgctxt "0031 | MONACA"
+msgid "..."
+msgstr ""
+
+#. うんうん、わかってるよー。
+#. 言子ちゃんが謝る事じゃないってー。
+msgctxt "0032 | MONACA"
+msgid "Yep, yep, I already know that. It's not\n"
+"something to apologize over."
+msgstr ""
+
+#. だって…言子ちゃんは、
+#. 他の子よりちょっとだけ<CLT 03>“優しい”<CLT>だけだもんねー。
+msgctxt "0033 | MONACA"
+msgid "I know you're just a sweet, <CLT 03>gentle<CLT> little girl."
+msgstr ""
+
+#. …えっ？
+msgctxt "0034 | KOTOKO UTSUGI"
+msgid "...Huh?"
+msgstr ""
+
+#. や、さ……し…い……？
+msgctxt "0035 | KOTOKO UTSUGI"
+msgid "Gen...tle...?"
+msgstr ""
+
+#. 言子ちゃーん、今日も可愛かったよー。
+msgctxt "0036 | ADULT H"
+msgid "Kotoko, you were so cute, as always!"
+msgstr ""
+
+#. 監督もプロデューサーもスポンサーも、
+#. みーんな大喜びだよ。
+msgctxt "0037 | ADULT H"
+msgid "The director, the producer, the sponsors,\n"
+"everybody was super happy!"
+msgstr ""
+
+#. それでさ…また営業があるんだけど行ってくれるよね？
+#. もちろん、お母さんも一緒だよ。
+msgctxt "0038 | ADULT H"
+msgid "And now...there's another business you have to\n"
+"attend to. And your mom's gonna come with, okay?"
+msgstr ""
+
+#. 大丈夫…言子ちゃんは可愛いから、
+#. みんな優しくしてくれるよ。
+msgctxt "0039 | ADULT H"
+msgid "It's going to be alright... Kotoko is just so\n"
+"sweet... Everyone will be gentle with you..."
+msgstr ""
+
+#. 優しく優しく優しく優しく…ね。
+msgctxt "0040 | ADULT H"
+msgid "Very, very gentle..."
+msgstr ""
+
+#. い、嫌だ…
+#. 優しいのは…嫌だよぉ……
+msgctxt "0041 | KOTOKO UTSUGI"
+msgid "N-No...*sob*\n"
+"I don't want...gentle..."
+msgstr ""
+
+#. ………………
+msgctxt "0042 | MONACA"
+msgid "..."
+msgstr ""
+
+#. な、なんでもしまずがらぁ…
+#. 優じいのだけは…嫌なんでずぅ…
+msgctxt "0043 | KOTOKO UTSUGI"
+msgid "*sob* I-I'll do anything, please...\n"
+"Just not that...*sob*"
+msgstr ""
+
+#. ………………
+msgctxt "0044 | MONACA"
+msgid "..."
+msgstr ""
+
+#. お、お歌もぉ…お芝居もぉ…
+#. がが、がんばりばずからぁ…
+msgctxt "0045 | KOTOKO UTSUGI"
+msgid "I-I'll do my best, with singing *sob*,\n"
+"and acting...*sob*"
+msgstr ""
+
+#. お願いじばずぅ…！
+#. 優じいのだけばぁ…びゃなんでずぅうぅうぅっ！
+msgctxt "0046 | KOTOKO UTSUGI"
+msgid "So pleaaase...*sob*...\n"
+"Anything but gentle..."
+msgstr ""
+
+#. あー、いっけなーい。
+#. 言子ちゃんに<CLT 03>“優しい”<CLT>はＮＧワードだったっけー。
+msgctxt "0047 | MONACA"
+msgid "Oh, ooopsies! I *totally* forgot. <CLT 03>Gentle<CLT>\n"
+"is a bad, baaad word for Kotoko..."
+msgstr ""
+
+#. もー、言子ちゃんをこんな風にしちゃうなんて、
+#. やっぱり、魔物は最悪だなー。
+msgctxt "0048 | MONACA"
+msgid "Jeez, to make you end up like this...\n"
+"It's as I've always known, Demons are the worst."
+msgstr ""
+
+#. ホント…あいつらって、
+#. なんであんなに無自覚なんだろうねー？
+msgctxt "0049 | MONACA"
+msgid "How can they be so blind?"
+msgstr ""
+
+#. 自分の愚かさに醜悪さに有害さに悪臭につまらなさに、
+#. 終わっている事に地獄しか待っていない事に…
+msgctxt "0050 | MONACA"
+msgid "Blind to their foolishness, ugliness, noxiousness,\n"
+"bad smell, boringness... To their own damnation."
+msgstr ""
+
+#. あ、無自覚だから、
+#. 言子ちゃんをこんな風に改悪しちゃったのかー。
+msgctxt "0051 | MONACA"
+msgid "Even blind to the fact that they scarred\n"
+"Kotoko like this..."
+msgstr ""
+
+#. …大丈夫、モナカは優しくしないよ。
+msgctxt "0052 | MONACA"
+msgid "...It's okay. Monaca won't be gentle."
+msgstr ""
+
+#. ………………
+msgctxt "0053 | KOTOKO UTSUGI"
+msgid "..."
+msgstr ""
+
+#. ………………
+msgctxt "0054 | KOTOKO UTSUGI"
+msgid "..."
+msgstr ""
+
+#. 魔物なんて…汚くて臭くて醜いだけの肉の塊で…
+#. 存在する価値すらない汚物です…
+msgctxt "0055 | KOTOKO UTSUGI"
+msgid "Demons...are filthy, smelly, ugly chunks of\n"
+"meat, more worthless than dirt..."
+msgstr ""
+
+#. そんな汚らしい魔物には…
+#. できるだけ…汚らしい死に様がお似合いです…
+msgctxt "0056 | KOTOKO UTSUGI"
+msgid "And disgusting, filthy Demons...deserve a\n"
+"disgusting, filthy death."
+msgstr ""
+
+#. 魔物なんかっ、自分のウンチを喉に詰まらせて、
+#. 窒息してしまえばいいんですっ！
+msgctxt "0057 | KOTOKO UTSUGI"
+msgid "They should all choke on their own poop\n"
+"and suffocate!"
+msgstr ""
+
+#. ウンチを我慢して我慢して我慢して、
+#. 腸が爆発して死んでしまえばいいんですーーっ！！
+msgctxt "0058 | KOTOKO UTSUGI"
+msgid "They should just hold it in, and hold it, and\n"
+"hold it until their intestines explode!"
+msgstr ""
+
+#. もー！　言子ちゃんってばー！
+#. ばっちいよー！
+msgctxt "0059 | MONACA"
+msgid "Jeez, Kotoko! That's so gross!"
+msgstr ""
+
+#. お前達…何してんだよっ！？
+msgctxt "0060 | NAGISA SHINGETSU"
+msgid "Um... What are you guys doing?"
+msgstr ""
+
+#. あー、新月くんだー！
+msgctxt "0061 | MONACA"
+msgid "Ah, it's Nagisa!"
+msgstr ""
+
+#. じゃれ合ってる場合かよ！
+#. こっちは…大忙しだって言うのにさぁ！
+msgctxt "0062 | NAGISA SHINGETSU"
+msgid "Now's not the time for banter. We've\n"
+"got a lot of work to do here!"
+msgstr ""
+
+#. あらあらー？
+#. もしかして、新月くんは妬いているのですかー？
+msgctxt "0063 | KOTOKO UTSUGI"
+msgid "Oh my oh my, are you perhaps...jealous?"
+msgstr ""
+
+#. な、何言ってるんだよ…
+#. どうして…僕が妬かなくちゃならないんだ…
+msgctxt "0064 | NAGISA SHINGETSU"
+msgid "Wh-What're you talking about? What do I\n"
+"have to be jealous of?"
+msgstr ""
+
+#. 別に、あんたなんかに嫉妬してないんだからね。
+msgctxt "0065 | KOTOKO UTSUGI"
+msgid "\"It's not like I'm jealous of *you*\"..."
+msgstr ""
+
+#. …と、解釈してもよろしいですか？
+msgctxt "0066 | KOTOKO UTSUGI"
+msgid "...Is that what you're trying to sayyy?"
+msgstr ""
+
+#. だから…違うって言ってんだろ！
+msgctxt "0067 | NAGISA SHINGETSU"
+msgid "Like I said, it... It's not that at all!"
+msgstr ""
+
+#. ねーねー、嫉妬ってなんの話ー？
+msgctxt "0068 | MONACA"
+msgid "Hey, what do you mean, \"jealous\"?"
+msgstr ""
+
+#. きゃー、モナカちゃんったらウブいですねー。
+#. ホイップクリームを付けて食べてしまいたいでーす。
+msgctxt "0069 | KOTOKO UTSUGI"
+msgid "Kyaaa, Monaca, you're so innocent! I could just\n"
+"put whipped cream on you and eat you up!"
+msgstr ""
+
+#. あはは、意味わかんなーい！
+msgctxt "0070 | MONACA"
+msgid "Ahaha, I don't get it at all!"
+msgstr ""
+
+#. ねーねー、それよりさー、
+#. 大忙しって何があったのー？
+msgctxt "0071 | MONACA"
+msgid "And hey, more importantly, you mentioned there\n"
+"was work to be done... Did something happen?"
+msgstr ""
+
+#. あぁ…さっき偵察に出していたモノクマキッズから
+#. 連絡が入ったんだよ…
+msgctxt "0072 | NAGISA SHINGETSU"
+msgid "Yes, I've received a report from the Monokuma\n"
+"Kids I sent scouting earlier."
+msgstr ""
+
+#. 例の２人組の魔物が、
+#. 塔和タワーから通信してるってな。
+msgctxt "0073 | NAGISA SHINGETSU"
+msgid "Those two schoolgirl Demons are sending\n"
+"a communication from Towa Tower."
+msgstr ""
+
+#. まさか…魔物の秘密結社<CLT 03>“未来機関”<CLT>とですか？
+#. だとしたら大変ですね。
+msgctxt "0074 | KOTOKO UTSUGI"
+msgid "Don't tell me, they're trying to contact that\n"
+"Demon society, <CLT 03>Future Foundation<CLT>?"
+msgstr ""
+
+#. いや、問題ないさ…
+#. すぐに妨害電波を強化しておいたからな。
+msgctxt "0075 | NAGISA SHINGETSU"
+msgid "It's not a problem. I already scrambled\n"
+"their transmission."
+msgstr ""
+
+#. それに…こっちには人質がいるんだ。
+#. どっちにしろ、未来機関は手を出せっこない。
+msgctxt "0076 | NAGISA SHINGETSU"
+msgid "We also have a hostage. Future\n"
+"Foundation can't make a move regardless."
+msgstr ""
+
+#. むしろ…逆に良い作戦を思い付いたぞ。
+msgctxt "0077 | NAGISA SHINGETSU"
+msgid "And... I have a plan."
+msgstr ""
+
+#. その２人組の魔物を利用して
+#. 逃げ隠れしている魔物達を全滅させる作戦だ。
+msgctxt "0078 | NAGISA SHINGETSU"
+msgid "By taking advantage of those two Demons, we can\n"
+"massacre all of the remaining free-roaming Demons."
+msgstr ""
+
+#. それって…あのレジスタンスの事ですか？
+msgctxt "0079 | KOTOKO UTSUGI"
+msgid "You mean...the Resistance?"
+msgstr ""
+
+#. あいつらがいる限り、僕らの楽園は完成しないからな。
+#. これを機会に一気に街を浄化するぞ。
+msgctxt "0080 | NAGISA SHINGETSU"
+msgid "As long as they exist, our paradise cannot be\n"
+"completed. We should take this opportunity."
+msgstr ""
+
+#. すごい、すごーい！
+#. よくわかんないけど…なんかすっごーい！
+msgctxt "0081 | MONACA"
+msgid "Amazing, amaaazing! I don't really get it, but\n"
+"it sounds super amazing!"
+msgstr ""
+
+#. 新月くーん！　お手柄ですぞー！
+msgctxt "0082 | MONACA"
+msgid "Well done, Nagisa!"
+msgstr ""
+
+#. ちょっ、モナカちゃん…ちょっと！！
+msgctxt "0083 | NAGISA SHINGETSU"
+msgid "W-Wait, Mona... Hey!"
+msgstr ""
+
+#. んー？　どうしたのー？
+msgctxt "0084 | MONACA"
+msgid "Hm? What's wrong?"
+msgstr ""
+
+#. どど、どうもしないけど…
+#. ちょ、ちょっとだけ…くっ付き過ぎって言うか…
+msgctxt "0085 | NAGISA SHINGETSU"
+msgid "I-It's nothing, just... Y-You're a little close\n"
+"to me is all..."
+msgstr ""
+
+#. あははっ、新月くんったら、
+#. 恥ずかしがり屋さんだにゃー。
+msgctxt "0086 | MONACA"
+msgid "Awww, you're such a shy boy, Nagisa! Meow!"
+msgstr ""
+
+#. でもさー、その作戦が成功したら
+#. 本当に楽園が完成するねー。
+msgctxt "0087 | MONACA"
+msgid "Your plan... If it works, our paradise can\n"
+"finally be built..."
+msgstr ""
+
+#. そうしたら<CLT 03>“希望の戦士”<CLT>も
+#. 救世主にレベルアップなりー。
+msgctxt "0088 | MONACA"
+msgid "And when that happens, the <CLT 03>Warriors of Hope<CLT>\n"
+"will level up to Saviors!"
+msgstr ""
+
+#. ふむ、さすがは新リーダーですな。
+#. これからも、いっぱい期待してますぞ。
+msgctxt "0089 | MONACA"
+msgid "Hm, as our new leader, I will continue\n"
+"to have high expectations of you, sir!"
+msgstr ""
+
+#. あ、あぁ…うん…
+#. そうだな…期待しててくれ…
+msgctxt "0090 | NAGISA SHINGETSU"
+msgid "Y-Yeah, you're right... High expectations\n"
+"for me!"
+msgstr ""
+
+#. ねぇ、聞いた？　もうすぐでコドモ達が
+#. ずっと笑顔でいられる平和な楽園が完成するってー。
+msgctxt "0091 | MONACA"
+msgid "Didja hear that? Our children's paradise of\n"
+"smiles is going to be ready soon!"
+msgstr ""
+
+#. ねー、聞いてたんでしょー？
+#. クロクマー？
+msgctxt "0092 | MONACA"
+msgid "Hey, you're listening, right? Kurokuma?"
+msgstr ""
+
+#. あ、そっか…喋ってもいいよー。
+msgctxt "0093 | MONACA"
+msgid "Oh, right... You can talk now."
+msgstr ""
+
