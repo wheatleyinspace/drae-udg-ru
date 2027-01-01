@@ -1,0 +1,56 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:54\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e03_027_000/e03_027_000.po\n"
+"X-Crowdin-File-ID: 1785\n"
+
+#. あ、あの…
+msgctxt "0001 | KOMARU NAEGI"
+msgid "U-Um..."
+msgstr ""
+
+#. アー…
+msgctxt "0002 | ADULT D"
+msgid "Ah..."
+msgstr ""
+
+#. だ、大丈夫…ですか？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "A-Are you alright...?"
+msgstr ""
+
+#. アー…、アー…
+msgctxt "0004 | ADULT D"
+msgid "Ah... Ah..."
+msgstr ""
+
+#. こいつ…前にモニターに向かって騒いでたわね。
+#. 自分の奥さんがどうとかって…
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "This guy was the one shouting at the monitor\n"
+"before... Something about his wife..."
+msgstr ""
+
+#. アー…、アー…
+msgctxt "0006 | ADULT D"
+msgid "Ah... Ah..."
+msgstr ""
+
+#. それが…どうしてこんな風になっちゃったの…？
+msgctxt "0007 | KOMARU NAEGI"
+msgid "So...how'd he end up like this?"
+msgstr ""
+
