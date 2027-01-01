@@ -1,0 +1,246 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:57\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e05_114_000/e05_114_000.po\n"
+"X-Crowdin-File-ID: 2067\n"
+
+#. う、嘘だろ…ビッグバンモノクマが…
+#. オレ達の…希望が…
+msgctxt "0001 | HAIJI TOUWA"
+msgid "Y-You're kidding me... No... Big Bang Monokuma...\n"
+"Is our hope..."
+msgstr ""
+
+#. そ、そんな…
+msgctxt "0002 | HAIJI TOUWA"
+msgid "Th-That's..."
+msgstr ""
+
+#. ………………
+msgctxt "0003 | HAIJI TOUWA"
+msgid "..."
+msgstr ""
+
+#. う…ううぅ…
+msgctxt "0004 | MONACA"
+msgid "Ugh... Ugh..."
+msgstr ""
+
+#. これで…本当に終わりね。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "And now it's over."
+msgstr ""
+
+#. お、終わってない…
+#. 何も…終わってないよ…
+msgctxt "0006 | MONACA"
+msgid "I-It's not over yet...\n"
+"Nothing's finished yet..."
+msgstr ""
+
+#. こんなの…ただ結論を先送りにしただけじゃん。
+msgctxt "0007 | MONACA"
+msgid "This is just... It's just delaying the inevitable!"
+msgstr ""
+
+#. コドモの洗脳もそのままだし…
+#. オトナの復讐心だってそのままで…
+msgctxt "0008 | MONACA"
+msgid "The children are still brainwashed, the\n"
+"adults still want revenge..."
+msgstr ""
+
+#. ううん…むしろオトナ達はもっと怒り狂ってる。
+#. 自分達の希望を…あんな風に壊されて…
+msgctxt "0009 | MONACA"
+msgid "In fact, they're even more angry now, having\n"
+"their hope killed like that."
+msgstr ""
+
+#. だから…何も終わってないっ！！
+msgctxt "0010 | MONACA"
+msgid "So nothing's changed!"
+msgstr ""
+
+#. ハッピーエンドでもバッドエンドでもなくて、
+#. 希望でも絶望でもないなんてっ！
+msgctxt "0011 | MONACA"
+msgid "This isn't a happy ending or a sad one! This\n"
+"isn't hope *or* despair!"
+msgstr ""
+
+#. こんなの…最初の時と何も変わらないじゃん！
+msgctxt "0012 | MONACA"
+msgid "Nothing...has changed."
+msgstr ""
+
+#. ………………
+msgctxt "0013 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. モナカを殺して…ささやかに復讐する？
+msgctxt "0014 | MONACA"
+msgid "So are you gonna kiiill Monaca? Take a\n"
+"little revenge for yourself...?"
+msgstr ""
+
+#. いいよ…苗木誠の妹に殺されるなら…
+#. それはそれで…絶望的な終わり方だしね。
+msgctxt "0015 | MONACA"
+msgid "It's just fine, if Monaca is killed by Makoto\n"
+"Naegi's sister... That should be enough despair."
+msgstr ""
+
+#. 十神さんの部屋の鍵…渡して。
+msgctxt "0016 | KOMARU NAEGI"
+msgid "Give me...the key to Byakuya's room."
+msgstr ""
+
+#. …え？
+msgctxt "0017 | MONACA"
+msgid "...Huh?"
+msgstr ""
+
+#. 渡して。
+msgctxt "0018 | KOMARU NAEGI"
+msgid "Hand it over."
+msgstr ""
+
+#. ………………
+msgctxt "0019 | MONACA"
+msgid "..."
+msgstr ""
+
+#. ま、このあたりが妥協点かもね…
+msgctxt "0020 | MONACA"
+msgid "Hm... At this point, I suppose I have\n"
+"to compromise."
+msgstr ""
+
+#. 人質がいなくなれば、未来機関がこの街に来るだろうし、
+#. そうなれば<CLT 03>“絶望の残党”<CLT>もここに集まって来る…
+msgctxt "0021 | MONACA"
+msgid "With no more hostage, Future Foundation will\n"
+"come, and the <CLT 03>Remnants of Despair<CLT> will follow."
+msgstr ""
+
+#. 計画通り…とは程遠いけど、
+#. ある程度の規模の戦争は起こりそうだし…
+msgctxt "0022 | MONACA"
+msgid "Maybe it's not going exactly to plan... But maybe\n"
+"a small-scale war will start..."
+msgstr ""
+
+#. …妥協するよ。モナカもオトナになる。
+msgctxt "0023 | MONACA"
+msgid "...I'll compromise. Monaca has to be an\n"
+"adult sometimes, after all."
+msgstr ""
+
+#. ………………
+msgctxt "0024 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. けど…２人にはそんなの関係ないんだよね。
+msgctxt "0025 | MONACA"
+msgid "But this really has nothing to do with\n"
+"you two, does it?"
+msgstr ""
+
+#. ２人は、自分達さえハッピーエンドなら、
+#. この街とか世界とかはどうでも良くって…
+msgctxt "0026 | MONACA"
+msgid "This town, this planet, they don't matter to you\n"
+"two. You just want your happy ending..."
+msgstr ""
+
+#. モナカにも、絶望を味わわせてくれないんだもんねっ！
+msgctxt "0027 | MONACA"
+msgid "You're not even letting me have a small\n"
+"taste of despair!"
+msgstr ""
+
+#. フン…勝手にほざいてなさいよ。
+#. 行くわよ、こまる。
+msgctxt "0028 | TOUKO FUKAWA"
+msgid "Hmph, yak all you want. Let's go, Komaru."
+msgstr ""
+
+#. ………………
+msgctxt "0029 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. モナカの誤算は…あなたを過大評価し過ぎた事だね。
+msgctxt "0030 | MONACA"
+msgid "Monaca miscalculated... I overestimated you."
+msgstr ""
+
+#. でも…あなただけじゃないか。
+#. 高望みしてたのは…お互い様だもんね。
+msgctxt "0031 | MONACA"
+msgid "Though I guess Monaca was not the only one...\n"
+"You thought too highly of yourself as well."
+msgstr ""
+
+#. モナカがジュンコお姉ちゃんを真似しようとした事も…
+#. あなたがお兄さんの真似をしようとした事も…
+msgctxt "0032 | MONACA"
+msgid "Monaca tried to imitate Big Sis Junko, you tried\n"
+"to imitate your brother..."
+msgstr ""
+
+#. 結局、２人ともその器じゃなかったんだよ。
+msgctxt "0033 | MONACA"
+msgid "But in the end we both failed. Neither of us\n"
+"could live up to expectations."
+msgstr ""
+
+#. 真似なんて…できる訳ないよ。
+#. だって、わたしはお兄ちゃんじゃないもん。
+msgctxt "0034 | KOMARU NAEGI"
+msgid "...There's no way I could imitate him. And no\n"
+"way I'd want to. I am not my brother."
+msgstr ""
+
+#. わたしはわたし…
+#. お兄ちゃんはお兄ちゃんだもん。
+msgctxt "0035 | KOMARU NAEGI"
+msgid "Makoto is Makoto...and I am me."
+msgstr ""
+
+#. 何が…終わりだよ……ふざけんな…
+msgctxt "0036 | MONACA"
+msgid "Don't mess with me..."
+msgstr ""
+
+#. こんな…絶望も希望もしない終わりなんて…
+msgctxt "0037 | MONACA"
+msgid "And ending without hope or despair..."
+msgstr ""
+
+#. こんな終わりなんて…モナカは絶対に…
+msgctxt "0038 | MONACA"
+msgid "Monaca will definitely..."
+msgstr ""
+
+#. …ッ！？
+msgctxt "0039 | MONACA"
+msgid "Huh!?"
+msgstr ""
+
