@@ -1,0 +1,78 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e16_003_001/e16_003_001.po\n"
+"X-Crowdin-File-ID: 2175\n"
+
+#. 死体をいたぶってる子供って…
+#. いつもアイテムをくれる子供とは別の子なんだよね。
+msgctxt "0001 | KOMARU NAEGI"
+msgid "The children playing with the bodies... They're\n"
+"different than the ones who give us items..."
+msgstr ""
+
+#. 見た目はまったく同じに見えるけど、
+#. 何が違うんだろう…
+msgctxt "0002 | KOMARU NAEGI"
+msgid "They look the same, but... Something's\n"
+"definitely different about them."
+msgstr ""
+
+#. お、大人と同じように、
+#. いいヤツもいれば悪いヤツもいるってだけでしょ。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "J-Just like adults... Some are good,\n"
+"some are bad."
+msgstr ""
+
+#. そんな事、考えたってしょうがないわよ。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Don't waste time thinking about it."
+msgstr ""
+
+#. じゃあ…アイテムをくれる子は、
+#. 大人を殺すのは間違ってるってわかってるの？
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Then do you think the ones who help us know it's\n"
+"wrong to kill adults?"
+msgstr ""
+
+#. でも、そう言えば、腐川さんは前に
+#. 誰かの<CLT 03>“お使い”<CLT>みたいだって言ってなかったっけ？
+msgctxt "0006 | KOMARU NAEGI"
+msgid "But now that you mention it, didn't you tell me\n"
+"before that they seem like they're under <CLT 03>orders<CLT>?"
+msgstr ""
+
+#. あ、頭のおかしいガキの事なんか、
+#. 考えてもしょうがないって言ってるじゃない！
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "And d-didn't I tell you it's a waste of time\n"
+"thinking about brats who've gone insane!?"
+msgstr ""
+
+#. そんな事に頭を使ってるヒマがあるなら、
+#. もう少しちゃきちゃき歩きなさいよ！
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "If you have the energy to think about nonsense\n"
+"like that, use it for picking up your pace!"
+msgstr ""
+
+#. うぅっ…だって気になるんだもん…
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Well sorry, I can't help but wonder about it..."
+msgstr ""
+
