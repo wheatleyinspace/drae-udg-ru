@@ -1,0 +1,92 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:04\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0056]/file_scrapnote-[0056].po\n"
+"X-Crowdin-File-ID: 2763\n"
+
+#. 大人の手記２
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Memoirs of Adult 2"
+msgstr ""
+
+#. みんな死んだ。
+#. 　
+#. みんな殺された。
+#. 　
+#. 首を絞められたアヒルのような悲鳴の合唱が、
+#. 耳から離れない。
+#. 　
+#. みんな殺された。みんな殺された。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Everyone is dead.\n"
+"Everyone got killed.\n"
+"The sound of the chanting, the screaming like\n"
+"dogs being choked, never leaves my ears.\n\n"
+"Everyone got killed. Everyone got killed."
+msgstr ""
+
+#. 悪魔だ。あれは子供の形をした悪魔だ。
+#. 　
+#. 悪魔め！
+#. 　
+#. 悪魔め！悪魔め！悪魔め！悪魔め！悪魔め！悪魔め！
+#. 悪魔め！悪魔め！悪魔め！悪魔め！悪魔め！悪魔め！
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "Devils. They're devils in the bodies\n"
+"of children.\n"
+"Damn devils!\n"
+"Damn devils! Damn devils! Damn devils!\n"
+"Damn devils! Damn devils! Damn devils!"
+msgstr ""
+
+#. お前らを産み落とした親の腹をかっさばいて、
+#. お前らを詰め込んでやりたい。
+#. 　
+#. お前らの心臓も肝臓も腎臓もすべての臓器を、
+#. 目の粗いヤスリで粉にしてやりたい。
+#. 　
+#. 全員まとめて大きなミキサーにかけて、
+#. グチャグチャの家畜の餌にしてやりたい。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "I want to slash open the wombs of the mothers\n"
+"that birthed you and stuff you back in.\n\n"
+"I want to grind down your organs, your heart,\n"
+"liver, your kidneys, everything into dust.\n\n"
+"I want to throw you all into a blender\n"
+"and turn you all to sloshy livestock feed."
+msgstr ""
+
+#. お前らの眼球にザクザクザクと
+#. シャーペンの芯を突き刺してやりたい。
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "I want to stab your eyeballs with a pencil\n"
+"until I can write with your blood."
+msgstr ""
+
+#. お前達を詰め込んだ圧力鍋を、
+#. じっくりじっくり沸騰させてやりたい。
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "I want to boil you alive in a pressure cooker\n"
+"until your screams stop."
+msgstr ""
+
+#. 少しずつ少しずつ圧をかけて、
+#. 毛穴という毛穴からじわじわと血を流させてやりたい。
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "I want to squeeze your little bodies until\n"
+"blood leaks from every pore on your skin."
+msgstr ""
+
