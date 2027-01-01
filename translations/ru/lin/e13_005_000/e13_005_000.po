@@ -1,0 +1,157 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:57\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e13_005_000/e13_005_000.po\n"
+"X-Crowdin-File-ID: 2123\n"
+
+#. こんなお年寄りまでターゲットにして、
+#. あいつら本当に見境なしだね
+msgctxt "0001 | HIROKO HAGAKURE"
+msgid "Targeting the elderly, too... They really\n"
+"don't discriminate."
+msgstr ""
+
+#. わざわざ殺さなくても、
+#. ２、３日も放っておいたら勝手に死ぬんじゃないの？
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Jeez, if they just waited a week he would probably\n"
+"die of old age! Then there's no need to kill him."
+msgstr ""
+
+#. 腐川さん！　お年寄りの事はうま…うまや…
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Toko! That's rude! You have to resp... Respec...?"
+msgstr ""
+
+#. うまやわなきゃダメだよ！
+msgctxt "0004 | KOMARU NAEGI"
+msgid "...Respeculate your elders!"
+msgstr ""
+
+#. …最後まで言えてないわよ。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "...You can't even say it properly."
+msgstr ""
+
+#. ところで、<CLT 03>『探偵図書館』<CLT>っていうのはなんだっけね？
+msgctxt "0006 | HIROKO HAGAKURE"
+msgid "By the way, what was the <CLT 03>\"Detective Library\"<CLT>\n"
+"again?"
+msgstr ""
+
+#. 聞いた事がある気もするけど…
+#. どうにも思い出せなくてさ。
+msgctxt "0007 | HIROKO HAGAKURE"
+msgid "I feel like I've heard that somewhere before...\n"
+"But I can't remember."
+msgstr ""
+
+#. ここに書いてある情報を信じるなら、
+#. 探偵が登録する連盟みたいなものじゃない？
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "If we can trust what's written here, isn't it\n"
+"some kind of detective union?"
+msgstr ""
+
+#. あるいは、探偵に仕事を斡旋する団体とか。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "Or maybe a group that mediates jobs\n"
+"to private investigators."
+msgstr ""
+
+#. 少女マンガ家連盟みたいなものだね！
+msgctxt "0010 | KOMARU NAEGI"
+msgid "So it's just like a manga artist union!"
+msgstr ""
+
+#. 妙なたとえ方してんじゃないわよ…
+#. 逆にわかり辛いわよ。
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "...If that helps you, sure."
+msgstr ""
+
+#. それにしても、探偵の団体なんてカッコイイね！
+#. まるで秘密組織みたいじゃない？
+msgctxt "0012 | KOMARU NAEGI"
+msgid "Anyway, a union of detective sounds super cool!\n"
+"Kinda like a secret organization..."
+msgstr ""
+
+#. フン、現実の探偵なんてロクなもんじゃないわよ。
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "Hmph, real life detectives are no\n"
+"good at all."
+msgstr ""
+
+#. なんで？　カッコいい捜査で事件を解決しちゃうのは、
+#. 現実でも一緒でしょ？
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Why not? Don't detectives in real life solve\n"
+"super cool investigations like in manga?"
+msgstr ""
+
+#. いや、探偵がロクでもないと言うより…
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Well, I guess it's not that actual\n"
+"detectives are no good..."
+msgstr ""
+
+#. 探偵が必要とされるシチュエーションが
+#. しょうもないって言った方が正確ね。
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "More like, most situations don't\n"
+"even require a detective."
+msgstr ""
+
+#. 確かに、物騒な事件が起きなきゃ、
+#. 探偵なんて必要ないからね。
+msgctxt "0017 | HIROKO HAGAKURE"
+msgid "Yeah, that's right. Unless there's some super\n"
+"complicated case, detectives aren't really needed."
+msgstr ""
+
+#. まぁ、それは警察とか裁判官とかも同じで、
+#. 言ってもしょうがない事だけど。
+msgctxt "0018 | HIROKO HAGAKURE"
+msgid "Of course most police officers\n"
+"and judges fit that bill, too..."
+msgstr ""
+
+#. そうね…言ってもしょうがない。
+#. だから、いけすかないのかもしれないわ。
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "Right, that goes without saying. I guess that's\n"
+"why I'm repulsed by them so much."
+msgstr ""
+
+#. …なんだか哲学的な話だね。
+msgctxt "0020 | KOMARU NAEGI"
+msgid "...For some reason, that sounds philosophical."
+msgstr ""
+
+#. とにかく、探偵だろうが犯人だろうが助けなきゃね。
+msgctxt "0021 | HIROKO HAGAKURE"
+msgid "Anyway, regardless if they're detectives\n"
+"or culprits, we gotta save them now."
+msgstr ""
+
+#. アタシに任せてよ。それこそ名探偵みたいに、
+#. ズバッと解決してみせるからさ。
+msgctxt "0022 | HIROKO HAGAKURE"
+msgid "Leave it to me. I'll solve it in a flash,\n"
+"just like manga detectives!"
+msgstr ""
+
