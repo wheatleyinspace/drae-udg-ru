@@ -1,0 +1,744 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:52\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e02_001_000/e02_001_000.po\n"
+"X-Crowdin-File-ID: 1621\n"
+
+#. ぐすっ…大門くんが可哀想…
+#. こんなの酷い…あんまりだよぉ…
+msgctxt "0001 | MONACA"
+msgid "*sob*... I feel so bad for Masaru... This is\n"
+"just too cruel..."
+msgstr ""
+
+#. いつも偉そうでバカでエッチでしたけど、
+#. 基本的には…まぁまぁ良い人でした。
+msgctxt "0002 | KOTOKO UTSUGI"
+msgid "He always acted all big, and was a perverted\n"
+"idiot, but...he was a pretty good person."
+msgstr ""
+
+#. 壊れたエアコンを直してくれた事もありましたし、
+#. イスやテーブルなんかも…
+msgctxt "0003 | KOTOKO UTSUGI"
+msgid "I remember the time he fixed the air conditioner,\n"
+"and even the chairs and tables, too..."
+msgstr ""
+
+#. あ、それ…直したのボクちんなんだけど。
+msgctxt "0004 | JATARO KEMURI"
+msgid "Um... I was the one who did that..."
+msgstr ""
+
+#. とにかく…良い人でした。
+#. 神様、どうして良い人から先に死んでしまうのですか？
+msgctxt "0005 | KOTOKO UTSUGI"
+msgid "...Anyway, he was a good person. Oh Lord, why do\n"
+"the good ones always die first!?"
+msgstr ""
+
+#. いっそ…ボクちんが死ねば良かったよね。
+#. 実際、そういう空気だもんね。
+msgctxt "0006 | JATARO KEMURI"
+msgid "I should have been the one to die. Might as\n"
+"well. That's how it feels..."
+msgstr ""
+
+#. 嫌われ者のボクちんが死ねば良かったのにって空気を
+#. ボクちんに気付かれないように隠してる空気だもんね。
+msgctxt "0007 | JATARO KEMURI"
+msgid "Like you're trying to hide that you actually\n"
+"think I should have died, cuz no one likes me."
+msgstr ""
+
+#. けど、ボクちんもそれに賛成だよ。
+msgctxt "0008 | JATARO KEMURI"
+msgid "...But I agree with you."
+msgstr ""
+
+#. だって<CLT 03>“希望の戦士”<CLT>のリーダーだった大門クンより、
+#. 嫌われ者のボクちんが死んだ方がいいもんね。
+msgctxt "0009 | JATARO KEMURI"
+msgid "It would be much better for the hated one to die\n"
+"instead of the leader of the <CLT 03>Warriors of Hope<CLT>..."
+msgstr ""
+
+#. あ、そう言えばそうですよ！
+#. 大門くんって、リーダーじゃないですか！
+msgctxt "0010 | KOTOKO UTSUGI"
+msgid "Ah, that reminds me! That's totally true! Masaru\n"
+"*was* the leader, huh?"
+msgstr ""
+
+#. リーダーがいなくなって…
+#. モナカ達はこれからどうすればいいのぉ…
+msgctxt "0011 | MONACA"
+msgid "What are we to do without our leader?"
+msgstr ""
+
+#. うぇーん、うぇーん…大門くーん。
+msgctxt "0012 | MONACA"
+msgid "*sob*, *sob*... Oh, Masaru!"
+msgstr ""
+
+#. あらら、モナカちゃんが泣いてしまいましたよ。
+#. それならば、僭越ながら私もご一緒に…
+msgctxt "0013 | KOTOKO UTSUGI"
+msgid "Oh no, Monaca is crying... If that's the case,\n"
+"then allow me to join you."
+msgstr ""
+
+#. うわああああああああん！
+#. 大門くーん、もっと遊びたかったですよぉ！
+msgctxt "0014 | KOTOKO UTSUGI"
+msgid "Waaaaaaaaah! Oh, Masaruuu! Why, why, why!? I\n"
+"wanted to play with youuu!"
+msgstr ""
+
+#. うぅ…最初にザコキャラのボクちんが行ってれば、
+#. 大門クンは死なずに済んだのに…
+msgctxt "0015 | JATARO KEMURI"
+msgid "Ugh... If only I went first, Masaru wouldn't\n"
+"have died. I'm a useless loser..."
+msgstr ""
+
+#. 大門クンにトイレに閉じ込められてたなんて言い訳は、
+#. 通用する訳ないよね。
+msgctxt "0016 | JATARO KEMURI"
+msgid "And being locked in the bathroom by\n"
+"Masaru is no excuse!"
+msgstr ""
+
+#. そもそも、ボクちんがトイレでウンチしてたのを
+#. 大門クンに見つかりさえしなければ…
+msgctxt "0017 | JATARO KEMURI"
+msgid "It's my fault for being there. I shouldn't have\n"
+"been pooping in the first place."
+msgstr ""
+
+#. なぁ…何も死んだって、
+#. 決まった訳じゃないんじゃないのか？
+msgctxt "0018 | NAGISA SHINGETSU"
+msgid "Hey now... It's not as if we're positive that\n"
+"Masaru is dead, right?"
+msgstr ""
+
+#. うぇーん…あんなに元気な大門くんがぁ、
+#. お肉の塊にされちゃったよぉー。
+msgctxt "0019 | MONACA"
+msgid "Waaah, even though he was so strong, so full of\n"
+"life... Now he's just a chunk of meat!"
+msgstr ""
+
+#. だから…モノクマキッズの報告では、
+#. <CLT 03>『死んだ』<CLT>なんてなかったぞ。
+msgctxt "0020 | NAGISA SHINGETSU"
+msgid "Like I said... According to the Monokuma Kids'\n"
+"report, they did not say he was <CLT 03>dead<CLT>."
+msgstr ""
+
+#. 勇者ロボがやられた後で<CLT 03>『オトナに捕まった』<CLT>けど、
+#. その後は安否不明って報告しか…
+msgctxt "0021 | NAGISA SHINGETSU"
+msgid "The report indicated that he was\n"
+"<CLT 03>captured by adults<CLT>, and his status is unknown."
+msgstr ""
+
+#. 不明って事は…死んだって事でしょ？
+msgctxt "0022 | MONACA"
+msgid "But \"unknown\"... That means he's dead, right?"
+msgstr ""
+
+#. …え？
+msgctxt "0023 | NAGISA SHINGETSU"
+msgid "...Huh?"
+msgstr ""
+
+#. ワイドショーを思い出してよー。
+#. 平和だった頃によく見てたでしょー？
+msgctxt "0024 | MONACA"
+msgid "Think back to those talk shows that used to be\n"
+"on when times were peaceful."
+msgstr ""
+
+#. <CLT 03>“安否不明”<CLT>とか<CLT 03>“意識不明”<CLT>って文字を見て、
+#. <CLT 03>『どうせ死んでんだろ』<CLT>って思わなかった？
+msgctxt "0025 | MONACA"
+msgid "Hearing \"<CLT 03>status unknown<CLT>\" or \"<CLT 03>unconscious<CLT>\"...\n"
+"You knew they're <CLT 03>probably gonna die anyway<CLT>."
+msgstr ""
+
+#. モナカは思ったよ。
+msgctxt "0026 | MONACA"
+msgid "That's what I always thought, anyway."
+msgstr ""
+
+#. だ、だけど…確認してみない事には…
+msgctxt "0027 | NAGISA SHINGETSU"
+msgid "But, but even so, if we don't actually \n"
+"confirm it for ourselves..."
+msgstr ""
+
+#. 無駄に決まってるよ…
+#. 大門くんは…土に還っちゃったんだよ。
+msgctxt "0028 | MONACA"
+msgid "No, it would be pointless. Our precious Masaru...\n"
+"He's returned to the earth now."
+msgstr ""
+
+#. でも…念の為に、助けを向かわせるくらいは…
+msgctxt "0029 | NAGISA SHINGETSU"
+msgid "But... We should have someone go look into\n"
+"it, just in case..."
+msgstr ""
+
+#. むー、だー、なー、のー！
+#. 大門くんはー！　もうー、死んじゃってるのー！
+msgctxt "0030 | MONACA"
+msgid "It's! Gonna! Be! Useless! Masaru! Is! Dead!"
+msgstr ""
+
+#. お星になったー、王子様なのー！
+msgctxt "0031 | MONACA"
+msgid "A prince! Who became! A star!"
+msgstr ""
+
+#. 大切なものはー！　目に見えないのー！
+msgctxt "0032 | MONACA"
+msgid "What! Is essential! Is! Invisible! To! The! Eye!"
+msgstr ""
+
+#. あら大変。モナカちゃんを怒らせちゃいましたね。
+msgctxt "0033 | KOTOKO UTSUGI"
+msgid "My goodness! You made Monaca maaad."
+msgstr ""
+
+#. あーあ、これで新月クンは仲間外れだね。
+#. 嫌われ者のボクちんより最悪だね。
+msgctxt "0034 | JATARO KEMURI"
+msgid "Awww, now you're gonna be the hated one, Nagisa.\n"
+"Even more than me..."
+msgstr ""
+
+#. …えっ？
+msgctxt "0035 | NAGISA SHINGETSU"
+msgid "...Huh?"
+msgstr ""
+
+#. もう２度とー、動かないのー！
+msgctxt "0036 | MONACA"
+msgid "But it stopped short! Never to go again!"
+msgstr ""
+
+#. おじいさんのー、時計なのー！
+msgctxt "0037 | MONACA"
+msgid "When the old man died, y'know!?"
+msgstr ""
+
+#. わ、わかったよ！　モナカちゃんの言う通りだ！
+msgctxt "0038 | NAGISA SHINGETSU"
+msgid "R-Right, I understand! It's just as you say!"
+msgstr ""
+
+#. 大門は死んだ…そう考える事にすればいいんだろ。
+msgctxt "0039 | NAGISA SHINGETSU"
+msgid "Masaru...died. That's just...what I need to\n"
+"believe."
+msgstr ""
+
+#. じゃあ、悲しいのはみんな一緒だね。
+#. それなら、みんなで大門くんに祈りを捧げようよ。
+msgctxt "0040 | MONACA"
+msgid "Well then, now that we all feel the same way...\n"
+"Let's say our prayers to Masaru."
+msgstr ""
+
+#. 大門くん、安らかに眠ってね…
+msgctxt "0041 | MONACA"
+msgid "Rest in peace, our hero Masaru..."
+msgstr ""
+
+#. 偉大なリーダーだったあなたは…
+#. 臆病者の割には、勇者っぽく頑張ってたよ。
+msgctxt "0042 | MONACA"
+msgid "You were a grand leader. You worked your hardest,\n"
+"like a real hero should, though you were a coward."
+msgstr ""
+
+#. ふぅ、いっぱい泣いたらすっきりしちゃった。
+#. じゃあ、そろそろゲームに戻るのじゃー。
+msgctxt "0043 | MONACA"
+msgid "Phew! I feel much better now, after a good cry!\n"
+"Okay now, let's get back to the game."
+msgstr ""
+
+#. よーし、まだまだ楽しむぞー！
+msgctxt "0044 | MONACA"
+msgid "Alright? The fun's not over yeeet!"
+msgstr ""
+
+#. まだ…続けるのか？
+msgctxt "0045 | NAGISA SHINGETSU"
+msgid "You...want to continue with this?"
+msgstr ""
+
+#. それより、楽園の設立を急いだ方が…
+#. まだ…オトナの残党だって残ってるんだし…
+msgctxt "0046 | NAGISA SHINGETSU"
+msgid "Is it not more important to work on establishing\n"
+"Paradise further? There are other adults around--"
+msgstr ""
+
+#. 新月くん…もう付き合ってくれないの？
+#. わがままばっかりのモナカが嫌いになっちゃった？
+msgctxt "0047 | MONACA"
+msgid "Nagisa... You don't wanna play anymore? Do you\n"
+"hate Monaca now because Monaca's just so selfish!?"
+msgstr ""
+
+#. そんな訳ないだろ…
+#. 僕らは…一緒に楽園を作る仲間なんだから。
+msgctxt "0048 | NAGISA SHINGETSU"
+msgid "N-No, of course not. We're allies, and we'll\n"
+"create Paradise together, after all."
+msgstr ""
+
+#. じゃあ、モナカの事好きー？
+msgctxt "0049 | MONACA"
+msgid "Then... Do you like Monaca?"
+msgstr ""
+
+#. い、いきなり何言い出してんだよ。
+#. 好きとか嫌いとか…そういう話じゃなくて…
+msgctxt "0050 | NAGISA SHINGETSU"
+msgid "Wh-Where did that come from? I hardly think\n"
+"it's appropriate to discuss that now..."
+msgstr ""
+
+#. 好きじゃ…ないの？
+msgctxt "0051 | MONACA"
+msgid "So you...don't like me?"
+msgstr ""
+
+#. だ、だから…そういう問題じゃ…
+msgctxt "0052 | NAGISA SHINGETSU"
+msgid "L-Like I said, it's not *that*..."
+msgstr ""
+
+#. ねぇ、新月くんのそういう態度…
+#. ちょっと…オトナっぽいよ？
+msgctxt "0053 | MONACA"
+msgid "You know, Nagisa... That attitude of yours...\n"
+"You're acting just a little bit like an adult..."
+msgstr ""
+
+#. …オトナ？
+msgctxt "0054 | KOTOKO UTSUGI"
+msgid "...Adult?"
+msgstr ""
+
+#. …オトナなの？
+msgctxt "0055 | JATARO KEMURI"
+msgid "You're an adult?"
+msgstr ""
+
+#. バ、バカ言うな！
+#. 僕は…死ぬまでコドモのままだ！
+msgctxt "0056 | NAGISA SHINGETSU"
+msgid "D-Don't be stupid! That's not true! I'll be\n"
+"a kid until I die!"
+msgstr ""
+
+#. 魔物になるくらいなら死んだ方がマシだ！
+#. そんなの…わかり切ってるじゃないか！
+msgctxt "0057 | NAGISA SHINGETSU"
+msgid "I would rather die right now than become an\n"
+"adult! Don't you believe me?"
+msgstr ""
+
+#. じゃあ、モナカの事好きー？
+msgctxt "0058 | MONACA"
+msgid "Then... Do you like me?"
+msgstr ""
+
+#. す、す、す……好きだよ。
+msgctxt "0059 | NAGISA SHINGETSU"
+msgid "I... I like you."
+msgstr ""
+
+#. やったぁ！　新月くんはモナカの事好きだってー！
+msgctxt "0060 | MONACA"
+msgid "Yaaay! Nagisa liiikes Monaca!"
+msgstr ""
+
+#. そ、それは…一緒に楽園を目指す仲間としてであって…
+#. 別に…恋とかそういうのじゃ…
+msgctxt "0061 | NAGISA SHINGETSU"
+msgid "I l-like you as an ally, with whom I can build\n"
+"Paradise... It's not...*love* or anything."
+msgstr ""
+
+#. ああっ、大変だ。
+#. 新月クンがヤケド状態だよ。
+msgctxt "0062 | JATARO KEMURI"
+msgid "Oooh, this is bad. Nagisa is burning up..."
+msgstr ""
+
+#. 蛇太郎くんは僧侶なんですし、
+#. 回復魔法をかけてあげたらどうですか？
+msgctxt "0063 | KOTOKO UTSUGI"
+msgid "Jataro, you're our Priest! Chant some healing\n"
+"magic!"
+msgstr ""
+
+#. 天よー、賢者の祈りを命に代え、
+#. かの者に慈悲を与え給え！　えぇーいっ！
+msgctxt "0064 | JATARO KEMURI"
+msgid "O Heaven, change my words to life, give\n"
+"mercy to the lost soul! Haaaiyaaa!"
+msgstr ""
+
+#. きゃはははははははは！！
+msgctxt "0065 | KOTOKO UTSUGI"
+msgid "Kyahahaha!"
+msgstr ""
+
+#. や、やめろっ！　僕をからかうなっ！
+msgctxt "0066 | NAGISA SHINGETSU"
+msgid "S-Stop that! Don't tease me!"
+msgstr ""
+
+#. もーう、新月くんに意地悪しちゃダメだよー！
+msgctxt "0067 | MONACA"
+msgid "Jeez, don't be so mean to Nagisa!"
+msgstr ""
+
+#. 言子ちゃんも新月くんも仲間同士なんだから、
+#. ちゃんと仲良くしなくちゃダメなのー。
+msgctxt "0068 | MONACA"
+msgid "Nagisa, Kotoko, we are all allies here. We need\n"
+"to learn to get along."
+msgstr ""
+
+#. ボクちんが省かれたのは、単に嫌われてるせいだよね？
+#. 名前が言い辛いから…とかじゃないよね？
+msgctxt "0069 | JATARO KEMURI"
+msgid "...I'm standing right here... You didn't mention\n"
+"me because you hate me, right? That must be it..."
+msgstr ""
+
+#. ね、みんなで仲良くしようよ。
+#. 一緒に楽しく狩りをしようよ。ね？
+msgctxt "0070 | MONACA"
+msgid "So let's all get along, okay? Let's have\n"
+"fun hunting together, okay?"
+msgstr ""
+
+#. きゃー、さすがモナカちゃんでーす！
+#. モナカちゃんのそういうところが大好きでーす！
+msgctxt "0071 | KOTOKO UTSUGI"
+msgid "Kyaaa! As expected of our Monaca, positive as\n"
+"always! I just love that about you!"
+msgstr ""
+
+#. あ、そういうところと言うか…
+#. もう全体的に、全部大好きなんですけどね。
+msgctxt "0072 | KOTOKO UTSUGI"
+msgid "Ah, of course, it's not *just* that. I love\n"
+"everything about you."
+msgstr ""
+
+#. わ、わかったよ…ゲームを続けよう。
+#. モナカちゃんの言う事に異論はないよ。
+msgctxt "0073 | NAGISA SHINGETSU"
+msgid "Fine... Let's continue the game. I have no\n"
+"further objections."
+msgstr ""
+
+#. さすがは副リーダー…
+#. あ、今はもうリーダーだったか。
+msgctxt "0074 | MONACA"
+msgid "That's our vice leader... Oh wait, you're\n"
+"the leader now."
+msgstr ""
+
+#. …リーダー？
+msgctxt "0075 | NAGISA SHINGETSU"
+msgid "...The leader?"
+msgstr ""
+
+#. だって勇者の彼…えっと、名前なんだっけ？
+msgctxt "0076 | MONACA"
+msgid "Yeah, I mean, that hero guy... Um, what\n"
+"was his name...?"
+msgstr ""
+
+#. とにかく…リーダーの彼が死んじゃったんだから、
+#. 副リーダーの新月くんが新しいリーダーでしょ？
+msgctxt "0077 | MONACA"
+msgid "Well anyway, our last leader died, so since\n"
+"you were vice leader, you're promoted."
+msgstr ""
+
+#. 僕が…希望の戦士のリーダーに？
+msgctxt "0078 | NAGISA SHINGETSU"
+msgid "I'm...the leader of the Warriors of Hope?"
+msgstr ""
+
+#. うん、そうだよ。
+#. 期待してるね…新リーダーの新月くん。
+msgctxt "0079 | MONACA"
+msgid "Yeah, that's right. I have high expectations\n"
+"of you, our new leader Nagisa."
+msgstr ""
+
+#. あ、あぁ、そうだな…期待してくれ…
+msgctxt "0080 | NAGISA SHINGETSU"
+msgid "Y-Yeah... High expectations for me..."
+msgstr ""
+
+#. よろしい！　頼もしいですぞ！
+msgctxt "0081 | MONACA"
+msgid "Good! You're so reliable, I knew I can\n"
+"count on you!"
+msgstr ""
+
+#. おや？　モナカちゃんはお出かけですか？
+#. どちらに行かれるのですか？
+msgctxt "0082 | KOTOKO UTSUGI"
+msgid "Oh, you're headed out, Monaca? Where are ya\n"
+"going?"
+msgstr ""
+
+#. …んーとね、ちょっと用事なの。
+#. いってきまーす！
+msgctxt "0083 | MONACA"
+msgid "Hmm, I have a little business to take\n"
+"care of. Buh-byeee!"
+msgstr ""
+
+#. 用事って…何かな？
+#. モナカちゃん、時々１人でどっか行っちゃうけど…
+msgctxt "0084 | JATARO KEMURI"
+msgid "Business? What kinda business?\n"
+"Monaca always goes off on her own like that..."
+msgstr ""
+
+#. 女子の用事をあれこれ詮索するなんて、
+#. オトナなら社会的極刑レベルのセクハラですよ。
+msgctxt "0085 | KOTOKO UTSUGI"
+msgid "Prying into a lady's private life? If you were an\n"
+"adult, that'd be sexual harassment!"
+msgstr ""
+
+#. あっ！　もしかしてお通じかな！？
+#. お通じが悪いのかなっ！？
+msgctxt "0086 | JATARO KEMURI"
+msgid "Oh! Could it be her tummy? Do you think\n"
+"maybe she just has to poop?"
+msgstr ""
+
+#. 下に絡めるのは、もはや論外です。
+#. できるだけ悲惨に死んでくれたらいいのですが。
+msgctxt "0087 | KOTOKO UTSUGI"
+msgid "Ugh, you actually went there!? That topic is\n"
+"off-limits! Jeez, I hope you die in the worst way."
+msgstr ""
+
+#. でも、時々トイレに行くなら、
+#. むしろ健康なのかもっ！
+msgctxt "0088 | JATARO KEMURI"
+msgid "But I heard that...going to the bathroom once\n"
+"in a while is actually really healthy!"
+msgstr ""
+
+#. て言うか、モナカちゃんはウンチなんてしませーんっ！
+#. 女子のウンチが欲しいなら私のでガマンしてください！
+msgctxt "0089 | KOTOKO UTSUGI"
+msgid "Excuse you, but our little Monaca does not do\n"
+"number two! You'll just have to settle with mine."
+msgstr ""
+
+#. ま、待ってよ…それじゃあ
+#. まるでボクちんが変態みたいじゃないか。
+msgctxt "0090 | JATARO KEMURI"
+msgid "W-Wait... That makes it sound like I'm\n"
+"a pervert or something..."
+msgstr ""
+
+#. あぁ、弱ったなぁ…これでボクちんのイメージが
+#. 固まっちゃったらどうしよう。
+msgctxt "0091 | JATARO KEMURI"
+msgid "Ahhh, oh no! This is such a bother... What if my\n"
+"good image is soiled by this?"
+msgstr ""
+
+#. 行くとこ行くとこで人に避けられて、
+#. モーゼみたいに道が開くようになっちゃったら…
+msgctxt "0092 | JATARO KEMURI"
+msgid "What if people avoid me all the time, and I can\n"
+"split them like Moses?"
+msgstr ""
+
+#. …あ、意外と便利かもしれない。
+msgctxt "0093 | JATARO KEMURI"
+msgid "...Oh. That actually sounds pretty good..."
+msgstr ""
+
+#. とにかく…モナカちゃんがどこに行ってるのかなんて、
+#. 私達が気にする必要はまーったくありません。
+msgctxt "0094 | KOTOKO UTSUGI"
+msgid "Anyway, there's nooo need whatsoever to\n"
+"worry about where Monaca goes."
+msgstr ""
+
+#. だって、私達が知らなくていい事だから、
+#. 教えてくれないだけなんですから。
+msgctxt "0095 | KOTOKO UTSUGI"
+msgid "She's not telling us because it's something\n"
+"we don't need to know."
+msgstr ""
+
+#. そうだね…じゃあ、ボクちんは黙って魔物を狩るよ。
+#. ちゃんとご飯の前に歯も磨くし。
+msgctxt "0096 | JATARO KEMURI"
+msgid "Yeah... I should remember to just focus on\n"
+"hunting Demons. And also to always brush my teeth."
+msgstr ""
+
+#. あ、ずるい人発見ー！　抜け駆けは許しませーん！
+#. 私だって魔物を狩りまーす！
+msgctxt "0097 | KOTOKO UTSUGI"
+msgid "Ah ha! Cheater! I won't let you get a head start!\n"
+"I'm gonna go hunt down Demons as well!"
+msgstr ""
+
+#. そうだよな…モナカちゃんの事だし、
+#. このゲームだって無意味なんかじゃないはずだ。
+msgctxt "0098 | NAGISA SHINGETSU"
+msgid "You're right, we should focus. This is Monaca,\n"
+"after all. This game surely has some purpose."
+msgstr ""
+
+#. それこそ…街に潜伏している臆病なオトナ達に、
+#. 僕らに敵わないと思わせる為とか…
+msgctxt "0099 | NAGISA SHINGETSU"
+msgid "Perhaps it's to send a message to the coward\n"
+"adults that they cannot win against us..."
+msgstr ""
+
+#. そうだ…きっとそうだよ！
+#. これも楽園設立の為には必要な事なんだ！
+msgctxt "0100 | NAGISA SHINGETSU"
+msgid "Yes, that's probably it. This game can play a\n"
+"vital role in establishing our paradise!"
+msgstr ""
+
+#. あらあら、さっきまで反対していたクセに、
+#. リーダーになって浮かれてるんですかねー。
+msgctxt "0101 | KOTOKO UTSUGI"
+msgid "You were totally against it a minute ago. Did the\n"
+"power of being a leader go to your head?"
+msgstr ""
+
+#. …な、なんだって！？
+msgctxt "0102 | NAGISA SHINGETSU"
+msgid "Wh-What was that!?"
+msgstr ""
+
+#. あーあ…ケンカはダメだって、
+#. モナカちゃんが言ったばっかなのにぃ…
+msgctxt "0103 | JATARO KEMURI"
+msgid "Ahhh... Guys, Monaca said no fighting..."
+msgstr ""
+
+#. おーい、みんなー！
+msgctxt "0104 | SERVANT"
+msgid "Heeey you guys!"
+msgstr ""
+
+#. お待ちどうさまー！
+#. ほら、作りたてのミルクセーキだよ！
+msgctxt "0105 | SERVANT"
+msgid "Thanks for waiting! Here you go, some nice,\n"
+"freshly-made milkshakes."
+msgstr ""
+
+#. もー、遅いですよー。
+#. モナカちゃん、行っちゃったじゃないですかー。
+msgctxt "0106 | KOTOKO UTSUGI"
+msgid "You're too late! Monaca already left."
+msgstr ""
+
+#. ミルクセーキの作り方がわからなくてさ。
+#. ネットも繋がらないから調べられないし…
+msgctxt "0107 | SERVANT"
+msgid "My sincerest apologies. I didn't know how to make\n"
+"them. And of course, I couldn't look it up..."
+msgstr ""
+
+#. あれ…？　ミルクセーキって、
+#. こんなモヤモヤっとした色だったっけ？
+msgctxt "0108 | JATARO KEMURI"
+msgid "Uh... Is this how milkshakes are supposed to\n"
+"look? It's all murky..."
+msgstr ""
+
+#. うーん、どうかな。
+#. ちゃんと砂糖と背脂は入れたんだけど…
+msgctxt "0109 | SERVANT"
+msgid "I'm not certain. I did make sure to add the sugar\n"
+"and the rendered fat..."
+msgstr ""
+
+#. 背脂をっ！？
+msgctxt "0110 | JATARO KEMURI"
+msgid "Rendered fat!?"
+msgstr ""
+
+#. おい、こんな物を、
+#. 支配者である僕ら<CLT 03>“希望の戦士”<CLT>に飲ませるつもりか？
+msgctxt "0111 | NAGISA SHINGETSU"
+msgid "Did you really intend to make your rulers, the\n"
+"<CLT 03>Warriors of Hope<CLT>, drink this swill?"
+msgstr ""
+
+#. そのヘドロはお前が全部飲めよ。
+#. いいか、命令だからな。
+msgctxt "0112 | NAGISA SHINGETSU"
+msgid "I think *you'll* be the one drinking this slimy\n"
+"thing instead. That's an order."
+msgstr ""
+
+#. えー、参ったなぁ…
+#. こんなにたくさん飲んだら、お腹がタプタプだよ。
+msgctxt "0113 | SERVANT"
+msgid "Ah, but how troubling... If I keep drinking it\n"
+"down, I'll feel it filling up my stomach..."
+msgstr ""
+
+#. けど…命令とあらば仕方ないか。
+#. だって、ボクはみんなの<CLT 03>“召使い”<CLT>だもんね。
+msgctxt "0114 | SERVANT"
+msgid "But, if it's your order, master... I live to\n"
+"serve. I am your <CLT 03>servant<CLT>, after all."
+msgstr ""
+
+#. …あはははははははははっ。
+msgctxt "0115 | SERVANT"
+msgid "...Ahahahaha."
+msgstr ""
+
