@@ -1,0 +1,154 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:57\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e13_011_001/e13_011_001.po\n"
+"X-Crowdin-File-ID: 2149\n"
+
+#. は？　あんたって看護師だったの？
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "Huh? You were a nurse...?"
+msgstr ""
+
+#. 言ってなかった？　これでも病院じゃ、
+#. 白衣の天使として日夜バリバリ働いてるんだよ。
+msgctxt "0002 | HIROKO HAGAKURE"
+msgid "Didn't I tell you? I might not look like it, but\n"
+"I used to work day and night in that uniform."
+msgstr ""
+
+#. アタシの採血は１００発１００中だって、
+#. 病院じゃちょっと評判だったんだ。
+msgctxt "0003 | HIROKO HAGAKURE"
+msgid "I had a reputation in the hospital that my\n"
+"blood-drawing skills never missed a vein."
+msgstr ""
+
+#. 元ヤンの看護師だなんて、設定としてベタベタね。
+#. カツラの教頭先生も裸足で逃げ出すレベルよ。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "A nurse who's a former delinquent. Pretty\n"
+"cliché. Do you have a heart of gold, too?"
+msgstr ""
+
+#. それよりも、息子魔物に執着心って…
+#. 葉隠さんは息子さんがいるんですか？
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Well anyway, the bit about the \"son\"...\n"
+"Do you have a son, Miss Hagakure?"
+msgstr ""
+
+#. うん、２人よりもちょっと大きい息子が１人。
+#. 出来のいい自慢の息子がね…
+msgctxt "0006 | HIROKO HAGAKURE"
+msgid "Yeah, one. Little older than you two. Proud of\n"
+"him, a very successful boy."
+msgstr ""
+
+#. …どこの出来がいいのよ。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "...In what way, exactly?"
+msgstr ""
+
+#. うん？　腐川さん、何か言った？
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Hm? Did you say something, Toko?"
+msgstr ""
+
+#. 別に…親バカって言葉を思い出しただけよ。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "N-No, I was just thinking...what a doting\n"
+"parent she is."
+msgstr ""
+
+#. あたしの息子ったらすごくてさ。
+#. 頭もキレるし顔もいいし背も高いし優しいし…
+msgctxt "0010 | HIROKO HAGAKURE"
+msgid "He's a sharp boy. Handsome, tall, kind..."
+msgstr ""
+
+#. 本当に自分の息子なのかどうか、
+#. アタシが男だったら本気で疑ってるくらいだね。
+msgctxt "0011 | HIROKO HAGAKURE"
+msgid "If he didn't come out of me, I wouldn't\n"
+"believe he was my own kid!"
+msgstr ""
+
+#. …本気で疑った方がいいんじゃないかしら。
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "...Well thanks for that image."
+msgstr ""
+
+#. でも、そんな完璧な息子にも
+#. 少しだけ困った所があってね。
+msgctxt "0013 | HIROKO HAGAKURE"
+msgid "But even if my son *is* perfect, something\n"
+"has been bugging me..."
+msgstr ""
+
+#. 少しだけ、ほんの少しだけ、お金にだらしなくてさ。
+#. 結構な額の借金をしてるみたいなんだよ。
+msgctxt "0014 | HIROKO HAGAKURE"
+msgid "It's just a small thing, but... He's just a\n"
+"teeny, eentsy bit clumsy with money. He's in debt."
+msgstr ""
+
+#. そんなにできる人なら、
+#. 借金もすぐに返せますよ！
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Well if he's so successful, he should be able\n"
+"to pay off his debt right away, right?"
+msgstr ""
+
+#. それと、中高で合計３回もダブっててね。
+msgctxt "0016 | HIROKO HAGAKURE"
+msgid "Oh, and he also repeated middle and high school\n"
+"about 4 times."
+msgstr ""
+
+#. て、天才の人は、
+#. 自分のペースで生きるって聞きますから。
+msgctxt "0017 | KOMARU NAEGI"
+msgid "W-Well... I've heard that...really smart\n"
+"kids don't always do well in school..."
+msgstr ""
+
+#. 女性関係でも結構な問題を抱えていてさ…
+msgctxt "0018 | HIROKO HAGAKURE"
+msgid "Oh yeah, and he's also just terrible with women..."
+msgstr ""
+
+#. えーっと…きっとモテモテな、だけ…？
+msgctxt "0019 | KOMARU NAEGI"
+msgid "Oh I'm sure he's...popular...?"
+msgstr ""
+
+#. フォローしきれなくなってるじゃない…
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "...It's getting pretty tough to defend\n"
+"at this point, isn't it?"
+msgstr ""
+
+#. ま、そんな所も可愛いんだけどね。
+msgctxt "0021 | HIROKO HAGAKURE"
+msgid "Well, those flaws are kinda cute too, in a way."
+msgstr ""
+
+#. やっぱり、ただの親バカじゃない…
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "Yeah, I figured you'd say that. You really\n"
+"are a doting parent..."
+msgstr ""
+
