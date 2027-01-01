@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:55\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e04_178_000/e04_178_000.po\n"
+"X-Crowdin-File-ID: 1915\n"
+
+#. 気になる所は全部調べたよね？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "We searched through everything that\n"
+"looked interesting, right?"
+msgstr ""
+
+#. 今までの情報から、
+#. 死体の息子の誕生日を割り出すしかないみたいよ。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "We should be able to guess the son's birthday\n"
+"from all the information we've got."
+msgstr ""
+
+#. 第３土曜日が誕生日だっていうのと、
+#. 写真の<CLT 03>『６９』<CLT>と<CLT 03>『８』<CLT>の数字だよね？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Hm, his birthday is the 3rd Saturday, with the\n"
+"numbers <CLT 03>69<CLT> and <CLT 03>8<CLT> on the photo..."
+msgstr ""
+
+#. …これだけじゃ全然わからないよ。
+msgctxt "0004 | KOMARU NAEGI"
+msgid "...Argh, that's not enough info at all!"
+msgstr ""
+
+#. おい、簡単に諦めてんじゃねぇよ。
+msgctxt "0005 | HAIJI TOUWA"
+msgid "Hey, don't give up now!"
+msgstr ""
+
+#. 今は俺もお手上げだが…
+#. また後で話しかけてみてくれ。
+msgctxt "0006 | HAIJI TOUWA"
+msgid "I can't think of anything yet... But talk to\n"
+"me later."
+msgstr ""
+
+#. 何か思いつくかもしれねぇ。
+msgctxt "0007 | HAIJI TOUWA"
+msgid "I might think of something."
+msgstr ""
+
