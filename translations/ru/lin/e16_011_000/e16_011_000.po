@@ -1,0 +1,96 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e16_011_000/e16_011_000.po\n"
+"X-Crowdin-File-ID: 2197\n"
+
+#. あなたも私達に加勢してくれるの？
+msgctxt "0001 | ADULT"
+msgid "Are you guys coming with us, too?"
+msgstr ""
+
+#. 加勢って言うか…えっと…その…
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Ah, well, not...really..."
+msgstr ""
+
+#. ううん、無理しなくても大丈夫よ。
+msgctxt "0003 | ADULT"
+msgid "No, don't worry about it."
+msgstr ""
+
+#. あなた達みたいな若い子が、
+#. わざわざ命を危険に晒す事はないもの。
+msgctxt "0004 | ADULT"
+msgid "There's no need for you to risk your lives.\n"
+"You're still young women."
+msgstr ""
+
+#. ………………
+msgctxt "0005 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. こんなに清々しい気持ちは久しぶりだわ。
+#. やっと私達は自由を手に入れるのね。
+msgctxt "0006 | ADULT"
+msgid "It's been so long since I've felt this...\n"
+"I feel...completely free."
+msgstr ""
+
+#. なんで…もう勝った気になってるのよ。
+#. まだどっちに転ぶかわからないじゃない。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Why? Do you think you've already won?"
+msgstr ""
+
+#. 確かに、どんな結果が待っているかはわからないわ。
+msgctxt "0008 | ADULT"
+msgid "It's true, I don't know what's going\n"
+"to come of all this."
+msgstr ""
+
+#. でも、子供達に立ち向かえる日が来た。
+#. その事実だけでも嬉しいのよ。
+msgctxt "0009 | ADULT"
+msgid "But the day we stand up against these kids\n"
+"is finally here. It makes me happy."
+msgstr ""
+
+#. 怯えて隠れるだけのあんな生活に戻るくらいなら、
+#. 子供に特攻して死んだ方が、いくらも本望だわ。
+msgctxt "0010 | ADULT"
+msgid "I'd much rather fight a kid and die than return\n"
+"to a life of hiding and fear."
+msgstr ""
+
+#. …あの、くれぐれも気を付けてくださいね。
+msgctxt "0011 | KOMARU NAEGI"
+msgid "Um... Please, be careful."
+msgstr ""
+
+#. えぇ、もしも死ぬ時が来ても、
+#. 子供とモノクマも道連れにしてみせるわ。
+msgctxt "0012 | ADULT"
+msgid "Yeah. Even if it's my time to die, I'll be\n"
+"sure to take some kids and Monokumas with me."
+msgstr ""
+
+#. ………………
+msgctxt "0013 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
