@@ -1,0 +1,49 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:03\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_book/file_book-[0010]/file_book-[0010].po\n"
+"X-Crowdin-File-ID: 2625\n"
+
+#. いきたくないゆうれい
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "The Ghost That Wants to Die"
+msgstr ""
+
+#. 『いきたくないゆうれい』
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "\"The Ghost That Wants to Die\""
+msgstr ""
+
+#. もういきたくないと、ようちえんのやねからとんだ
+#. 『たろうくん』でしたが、こんどは『ゆうれい』として
+#. いきることになってしまいました。
+#. 『ゆうれい』のじんせいは、なかなかたいへんです。
+#. おわりたくても、おわれないのです。
+#. そこで『たろうくん』はかんがえました。
+#. 『いきる』ってことばのいみを、かえちゃおう。
+#. そのために『たろうくん』のとった、
+#. おかしなこうどうとは…
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "\"Taro\" jumped off the roof of the kindergarten,\n"
+"saying he no longer wanted to live. But now he has\n"
+"to live as a \"ghost.\"\n"
+"The life of a \"ghost\" is pretty hard.\n"
+"Even though he wants it to end, it can't end.\n"
+"But \"Taro\" had an idea.\n"
+"Let's just change the meaning of \"live.\"\n"
+"And to do that, \"Taro\" made a very strange move..."
+msgstr ""
+
