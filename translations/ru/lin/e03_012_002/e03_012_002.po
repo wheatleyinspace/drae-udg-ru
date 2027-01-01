@@ -1,0 +1,45 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:53\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e03_012_002/e03_012_002.po\n"
+"X-Crowdin-File-ID: 1759\n"
+
+#. 多分、カウンターのパソコンに暗証番号を入れると
+#. あのシャッターが開くんだろうね…
+msgctxt "0001 | KOMARU NAEGI"
+msgid "If you type in the password on that laptop on the\n"
+"counter, the shutter should open..."
+msgstr ""
+
+#. 前にも…似たような事やったわね。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "I feel like...we've done something\n"
+"like this before."
+msgstr ""
+
+#. ここはわたしに任せてよ！
+#. かつて、なぞなぞ女王を目指した本領を発揮するから！
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Leave it to me! I'm in my element! I,\n"
+"the Riddle Queen!"
+msgstr ""
+
+#. あ、あんた…なんて恥ずかしいもん目指してたの！？
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Wh-Why would you want to give yourself such\n"
+"an embarrassing title?"
+msgstr ""
+
