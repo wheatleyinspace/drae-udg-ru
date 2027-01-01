@@ -1,0 +1,305 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:54\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e04_095_000/e04_095_000.po\n"
+"X-Crowdin-File-ID: 1873\n"
+
+#. 最初から…僕らを騙してたんだな。
+msgctxt "0001 | NAGISA SHINGETSU"
+msgid "You fooled us. From the very beginning."
+msgstr ""
+
+#. とぼけても無駄だぞ！
+#. 僕は…全部聞いてたんだからなっ！
+msgctxt "0002 | NAGISA SHINGETSU"
+msgid "It's no use acting like you don't know!\n"
+"I heard it all!"
+msgstr ""
+
+#. ………………
+msgctxt "0003 | SERVANT"
+msgid "..."
+msgstr ""
+
+#. …んぐっ！
+msgctxt "0004 | SERVANT"
+msgid "...Ngh!"
+msgstr ""
+
+#. 白状しろ！　お前は僕らを騙してたんだろッ！
+msgctxt "0005 | NAGISA SHINGETSU"
+msgid "Confess! You were lying to us the whole time!"
+msgstr ""
+
+#. は…あははは…
+msgctxt "0006 | SERVANT"
+msgid "Ha... Ahahah..."
+msgstr ""
+
+#. おーい、仲間割れかー。
+#. どうせ割るならもっと割るべき物があんだろーが！
+msgctxt "0007 | KUROKUMA"
+msgid "Hey! You guys breakin' up or something? Why do\n"
+"that when there's plenty of other shit to break!?"
+msgstr ""
+
+#. クッキーとか瓦とか好きな娘んちのガラスとか、
+#. 腐るほどあんだろーがよ！
+msgctxt "0008 | KUROKUMA"
+msgid "Like cookies, glassware, the window at that girl\n"
+"you like's house... More than plenty, dammit!"
+msgstr ""
+
+#. う、うるさいっ！
+msgctxt "0009 | NAGISA SHINGETSU"
+msgid "Sh-Shut up!"
+msgstr ""
+
+#. 僕らは、この街を楽園にするって誓ったんだ！
+#. 歴史を変えるって約束したんだ！
+msgctxt "0010 | NAGISA SHINGETSU"
+msgid "We swore to make this town into a paradise!\n"
+"We promised that we'd change history!"
+msgstr ""
+
+#. こいつは…それをジャマしたんだぞ！
+msgctxt "0011 | NAGISA SHINGETSU"
+msgid "And this...guy...interfered."
+msgstr ""
+
+#. ヒストリーを変えるってか！
+#. ま、今のお前はヒステリーだけどなぁ！
+msgctxt "0012 | KUROKUMA"
+msgid "Changin' history!? I dunno, you seem\n"
+"pretty *hysterical* enough to me!"
+msgstr ""
+
+#. て言うか、新月ボーイは疲れてねーか？
+#. どうしちまったんだ？　まさか憑かれたのか？
+msgctxt "0013 | KUROKUMA"
+msgid "I mean, what the hell's with you, Nagisa?\n"
+"What's up *your* ass?"
+msgstr ""
+
+#. それとも、突かれちまったか！？
+#. そんなマニアックな展開は発禁になっちまうぜ！
+msgctxt "0014 | KUROKUMA"
+msgid "Y'know what, actually, don't answer that.\n"
+"I wanna keep the ratings down."
+msgstr ""
+
+#. ギャーハハハハハハハハハハハハ！
+msgctxt "0015 | KUROKUMA"
+msgid "Hahahaha!"
+msgstr ""
+
+#. うるさいって言ってんだろぉ！
+msgctxt "0016 | NAGISA SHINGETSU"
+msgid "Didn't I tell you to shut up!?"
+msgstr ""
+
+#. オゲェローーーーーーッ！！
+msgctxt "0017 | KUROKUMA"
+msgid "Ogeeerooo!"
+msgstr ""
+
+#. 怖いなぁ…ボクをどうするつもり？
+msgctxt "0018 | SERVANT"
+msgid "Oooh, so scary! And what are you\n"
+"going to do about me?"
+msgstr ""
+
+#. お、お前のせいで…
+#. お前のお前のお前のお前のお前のお前の！
+msgctxt "0019 | NAGISA SHINGETSU"
+msgid "Th-This is your fault... It's your fault it's\n"
+"your fault it's your fault!"
+msgstr ""
+
+#. お前のせいでーーーーっ！！
+msgctxt "0020 | NAGISA SHINGETSU"
+msgid "IT'S ALL YOUR FAULT!"
+msgstr ""
+
+#. そんなに怒んないでよ、新月くん。
+#. 召使いさんに頼んだのはモナカなんだから。
+msgctxt "0021 | MONACA"
+msgid "Don't be mad, Nagisa. The one who sent Mister\n"
+"Servant on his task was me."
+msgstr ""
+
+#. …えっ？
+msgctxt "0022 | NAGISA SHINGETSU"
+msgid "...Huh?"
+msgstr ""
+
+#. モ、モナカちゃん？　なんて言ったの？
+msgctxt "0023 | NAGISA SHINGETSU"
+msgid "M-Monaca!? What did you say!?"
+msgstr ""
+
+#. だからー、召使いさんに頼んだのは、
+#. モナカなんだよー。
+msgctxt "0024 | MONACA"
+msgid "Ahem, liiike I said, I was the one who asked\n"
+"Mister Servant to help me."
+msgstr ""
+
+#. な、何を…頼んだって？
+msgctxt "0025 | NAGISA SHINGETSU"
+msgid "Wh-What did you tell him to do?"
+msgstr ""
+
+#. 苗木こまるさんをー、ここまで連れて来てーって。
+msgctxt "0026 | MONACA"
+msgid "I asked him to bring Miss Komaru Naegi\n"
+"all the way back here."
+msgstr ""
+
+#. 嘘だよね…？
+#. 嫌だな…どうしてそんな冗談を…？
+msgctxt "0027 | NAGISA SHINGETSU"
+msgid "Y-You're lying, right? Th-This is...some\n"
+"kind of joke, right?"
+msgstr ""
+
+#. ゴメンねー。本当なんだー。
+msgctxt "0028 | MONACA"
+msgid "Sorry, it's the truuuth!"
+msgstr ""
+
+#. 嘘だよっ！
+#. だって…そんな事する意味ないじゃないか！
+msgctxt "0029 | NAGISA SHINGETSU"
+msgid "Lies! Why? Why would you do something\n"
+"like that!?"
+msgstr ""
+
+#. うーん、そっかー、
+#. いくら賢い新月くんでもわからないかー。
+msgctxt "0030 | MONACA"
+msgid "Oh, that's too bad. No matter how smart you might\n"
+"be, you still don't understand it, hm?"
+msgstr ""
+
+#. ま、しょうがないよね。
+#. だって…何も説明してないもんね。
+msgctxt "0031 | MONACA"
+msgid "But I guess that's to be expected. I never\n"
+"gave you a proper explanation."
+msgstr ""
+
+#. せ、説明って…なんの説明？
+#. 説明のいる事なんて…あるの？
+msgctxt "0032 | NAGISA SHINGETSU"
+msgid "E-Explanation? What are you talking about?\n"
+"What needs explaining?"
+msgstr ""
+
+#. 僕らは楽園を作るんだよね！？
+#. その為に…革命を起こしたんだよね！？
+msgctxt "0033 | NAGISA SHINGETSU"
+msgid "We're going to make a paradise, right? And...\n"
+"And that's why we caused this revolution, right?"
+msgstr ""
+
+#. ゴメンねー。モナカは楽園なんてどうでもいいんだー。
+msgctxt "0034 | MONACA"
+msgid "Sorryyy, Monaca doesn't care about paradise\n"
+"or anything like thaaat."
+msgstr ""
+
+#. …え？
+msgctxt "0035 | NAGISA SHINGETSU"
+msgid "...What?"
+msgstr ""
+
+#. と言うより…モナカの求める楽園が、
+#. 新月くん達の求める楽園とは違ったって事かな？
+msgctxt "0036 | MONACA"
+msgid "Oh, I guess you can say that the paradise I\n"
+"want and the one you want are different things."
+msgstr ""
+
+#. <CLT 03>『コドモ達が平和で穏やかに暮らせる楽園』<CLT>とか、
+#. モナカはなーんも興味ないのでしたー。
+msgctxt "0037 | MONACA"
+msgid "I have no interest whatsoever in\n"
+"<CLT 03>a paradise where kids can live peacefully<CLT>."
+msgstr ""
+
+#. ふ、ふざけるなッ！　なんだよそれッ！！
+msgctxt "0038 | NAGISA SHINGETSU"
+msgid "S-Stop kidding around, Monaca! What\n"
+"the heck is this?"
+msgstr ""
+
+#. だってー、しょうがないじゃーん。
+#. <CLT 03>“２代目江ノ島盾子”<CLT>ちゃんの為なんだもーん。
+msgctxt "0039 | MONACA"
+msgid "Sorry, but this is all for the sake of the\n"
+"<CLT 03>successor to Junko Enoshima<CLT>."
+msgstr ""
+
+#. …は？　２代目？
+msgctxt "0040 | NAGISA SHINGETSU"
+msgid "Huh? Successor...?"
+msgstr ""
+
+#. <CLT 03>“ジュンコお姉ちゃん”<CLT>の後を継ぐ２代目だよ。
+#. それが、モナカちゃんの求めるものなのじゃ。
+msgctxt "0041 | MONACA"
+msgid "Yes, the 2nd generation of <CLT 03>Big Sis Junko<CLT>.\n"
+"That's what I'm after."
+msgstr ""
+
+#. だから、召使いさんとは目的が違うんだよ。
+#. 途中までは一緒に頑張ろうって約束しただけなの。
+msgctxt "0042 | MONACA"
+msgid "My aim is different from Mister Servant's. But\n"
+"we agreed to work together at the beginning."
+msgstr ""
+
+#. そういう訳だから…
+#. あんまり嫉妬しないでよ、新月くん。
+msgctxt "0043 | MONACA"
+msgid "So don't get so jealous, Nagisa..."
+msgstr ""
+
+#. わ、わかんないよ…
+#. モナカちゃん…さっきから何言ってるの？
+msgctxt "0044 | NAGISA SHINGETSU"
+msgid "I-I don't understand... What are you\n"
+"talking about, Monaca?"
+msgstr ""
+
+#. いいからさ…新月くんはこれからも
+#. モナカの為に頑張ってよ。
+msgctxt "0045 | MONACA"
+msgid "It's fine, it's fine... You just have to\n"
+"keep doing your best for my sake."
+msgstr ""
+
+#. …ね？　モナカの為にさ。
+msgctxt "0046 | MONACA"
+msgid "Right? For Monaca's sake."
+msgstr ""
+
+#. …えっ？
+msgctxt "0047 | NAGISA SHINGETSU"
+msgid "...Huh?"
+msgstr ""
+
