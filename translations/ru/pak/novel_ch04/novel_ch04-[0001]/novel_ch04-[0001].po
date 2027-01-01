@@ -1,0 +1,746 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:05\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/novel_ch04/novel_ch04-[0001]/novel_ch04-[0001].po\n"
+"X-Crowdin-File-ID: 2807\n"
+
+#. 【仲島花音】
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "【Kanon Nakajima】"
+msgstr ""
+
+#. ひとり居間でごろにゃんコタツに潜っていると、玄関の
+#. 方からドアの開く音がして――
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "As I sit alone in my living room, I hear the\n"
+"sound of the front door opening."
+msgstr ""
+
+#. お母さんが帰って来たのかなと思ったら、居間に入って
+#. きたのは知らない男で――
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "I figured it was just Mom coming home, but when I\n"
+"looked, I saw a stranger standing before me..."
+msgstr ""
+
+#. は？　なんて思った次の瞬間にはもう、私は拘束されて
+#. 意識を失っていた。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "The moment I realized something was wrong, I\n"
+"was restrained and lost consciousness."
+msgstr ""
+
+#. 目覚めるとそこは、小奇麗なウィークリーマンションの
+#. ような部屋で――
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "When I woke up, I found myself inside a neat,\n"
+"well-decorated room."
+msgstr ""
+
+#. それから１年半、私はひとりぼっちで監禁された。
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "This was my prison for a year and a half."
+msgstr ""
+
+#. 暇で暇でしょうがなくて、レオンお兄ちゃんとの思い出
+#. だけが心の支えで、あぁ、お兄ちゃんは今ごろ何をして
+#. るかな？　私のことを心配してくれているかな？
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "I got bored. Bored, bored, bored. The memory of Big\n"
+"Brother Leon was the only thing keeping me sane."
+msgstr ""
+
+#. そんなことばかりを思いながら、日がな永遠のような監
+#. 禁生活を、なんとかやり過ごしていたのだけど…
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "I kept thinking about him. And even though my\n"
+"imprisoned life was Hell..."
+msgstr ""
+
+#. なんてことはない。
+msgctxt "0009 | EMPTY SPEAKER"
+msgid "It was nothing compared to what came next."
+msgstr ""
+
+#. 私が監禁されてしばらくして、お兄ちゃんは未来機関に
+#. 殺されていた。
+msgctxt "0010 | EMPTY SPEAKER"
+msgid "Shortly after I was imprisoned, Big Brother Leon\n"
+"was killed by Future Foundation."
+msgstr ""
+
+#. それを知ったのは、モノクマの襲撃によって監禁生活か
+#. ら解放されて、子供に訳のわからないゲームの参加を強
+#. 制されて、街へリリースされてすぐのことだった。
+msgctxt "0011 | EMPTY SPEAKER"
+msgid "I learned that right after I was freed. It happened\n"
+"while I was being forced into the children's game."
+msgstr ""
+
+#. こじんまりとした公園の公衆トイレに身を隠していると、
+#. タンクの上に置かれた薄いファイルが目に入った。
+msgctxt "0012 | EMPTY SPEAKER"
+msgid "I was hiding in a public bathroom when I saw a\n"
+"folder placed on top of the toilet tank."
+msgstr ""
+
+#. 何の気なしにそれを開くと、最悪な現実が私を襲った。
+msgctxt "0013 | EMPTY SPEAKER"
+msgid "Curious, I opened it. I wish I hadn't."
+msgstr ""
+
+#. 『コロシアイ学園生活について』
+msgctxt "0014 | EMPTY SPEAKER"
+msgid "\"The Killing Game at Hope's Peak Academy"
+msgstr ""
+
+#. 『希望ヶ峰学園７８期生の生徒１６名によって行われた
+#. ウルトラエキサイティングなゲーム。
+msgctxt "0015 | EMPTY SPEAKER"
+msgid "An ultra-exciting game took place among 16\n"
+"students from Hope's Peak Academy, class 78."
+msgstr ""
+
+#. ルールは簡単。
+msgctxt "0016 | EMPTY SPEAKER"
+msgid "The rules were simple."
+msgstr ""
+
+#. 学園の中で一生暮らし続けること、
+#. 外に出たければ誰か他の生徒を殺すこと。
+msgctxt "0017 | EMPTY SPEAKER"
+msgid "You must live the rest of your life inside the\n"
+"school. If you want to leave, kill your classmate."
+msgstr ""
+
+#. このメチャンコウルトラなゲームで、
+#. 次の１０名が命を落としました――』
+msgctxt "0018 | EMPTY SPEAKER"
+msgid "In this totally awesome game, the following 10\n"
+"students tragically lost their lives...\""
+msgstr ""
+
+#. その１０名の中に、レオンお兄ちゃんの名前を見つけた。
+msgctxt "0019 | EMPTY SPEAKER"
+msgid "Leon's name was on the list."
+msgstr ""
+
+#. ウソだ何かの間違いだと、もちろん私はそんな現実をす
+#. ぐには認めなかったけど――
+msgctxt "0020 | EMPTY SPEAKER"
+msgid "It had to be a lie. It had to be a mistake. I\n"
+"refused to believe it."
+msgstr ""
+
+#. しかし、そのファイルには死亡時の写真まで貼られてい
+#. た。
+msgctxt "0021 | EMPTY SPEAKER"
+msgid "But there were photos inside the file..."
+msgstr ""
+
+#. ゴムのチューブで縛られ、
+msgctxt "0022 | EMPTY SPEAKER"
+msgid "Tied up..."
+msgstr ""
+
+#. ボロぞうきんのようになった、
+msgctxt "0023 | EMPTY SPEAKER"
+msgid "Slumped over..."
+msgstr ""
+
+#. お兄ちゃんの、
+msgctxt "0024 | EMPTY SPEAKER"
+msgid "The body of..."
+msgstr ""
+
+#. ――死体
+msgctxt "0025 | EMPTY SPEAKER"
+msgid "Big Brother Leon."
+msgstr ""
+
+#. 「…あはは」
+msgctxt "0026 | EMPTY SPEAKER"
+msgid "\"...Heh...Haha...\""
+msgstr ""
+
+#. やっぱりウソでしょ何かの間違いだよね。
+msgctxt "0027 | EMPTY SPEAKER"
+msgid "No, it had to be a lie. It had to be a mistake."
+msgstr ""
+
+#. もちろん私は何度も現実を疑ったけど――
+msgctxt "0028 | EMPTY SPEAKER"
+msgid "I refused to believe it. Again and again, I refused."
+msgstr ""
+
+#. しかし、現実は堅牢だった。
+msgctxt "0029 | EMPTY SPEAKER"
+msgid "But the truth was staring me in the face."
+msgstr ""
+
+#. 私の疑念が付け入る隙なんて、どこにもなかった。
+msgctxt "0030 | EMPTY SPEAKER"
+msgid "I didn't see any way around it."
+msgstr ""
+
+#. どこから見てもお兄ちゃんだった。
+msgctxt "0031 | EMPTY SPEAKER"
+msgid "No matter how I looked at it, that was Leon."
+msgstr ""
+
+#. レオンお兄ちゃんだった。
+msgctxt "0032 | EMPTY SPEAKER"
+msgid "That was Leon."
+msgstr ""
+
+#. レオンお兄ちゃんの死体だった。
+msgctxt "0033 | EMPTY SPEAKER"
+msgid "That was Leon Kuwata's body."
+msgstr ""
+
+#. 無心でファイルをめくった。
+msgctxt "0034 | EMPTY SPEAKER"
+msgid "Stunned, I looked through the other\n"
+"pages in the folder."
+msgstr ""
+
+#. これまたふざけた現実に襲われた。
+msgctxt "0035 | EMPTY SPEAKER"
+msgid "And once again, I learned something horrible."
+msgstr ""
+
+#. 『コロシアイ学園生活の生き残りについて』
+msgctxt "0036 | EMPTY SPEAKER"
+msgid "\"The Survivors"
+msgstr ""
+
+#. 『他の参加者を生け贄にして、踏み台にして、次の６名
+#. のカッチョイイ生徒が生き残りました。
+msgctxt "0037 | EMPTY SPEAKER"
+msgid "By using the other participants as unwilling\n"
+"sacrifices, the following 6 students survived...\""
+msgstr ""
+
+#. （６名の生徒名・プロフィール詳細）
+msgctxt "0038 | EMPTY SPEAKER"
+msgid "The names and details of the 6 students were listed."
+msgstr ""
+
+#. 学園を卒業した彼らは、
+#. 持ち前の冷酷無情な人間性を活かして、未来機関に所属。
+msgctxt "0039 | EMPTY SPEAKER"
+msgid "\"These proud students have graduated from the\n"
+"academy and joined Future Foundation."
+msgstr ""
+
+#. 利権と名声を両手に、
+#. 素晴らしい正義面をブッコいておりまーす！』
+msgctxt "0040 | EMPTY SPEAKER"
+msgid "With glory and fame in hand, the survivors are\n"
+"showing the world their sense of justice!\""
+msgstr ""
+
+#. なんで私は終わっていないんだろう。
+msgctxt "0041 | EMPTY SPEAKER"
+msgid "...Why am I still alive?"
+msgstr ""
+
+#. …まず思ったのは、こんなことだった。
+msgctxt "0042 | EMPTY SPEAKER"
+msgid "That was my first thought."
+msgstr ""
+
+#. だって、私の世界はレオンお兄ちゃんそのものなのに…
+msgctxt "0043 | EMPTY SPEAKER"
+msgid "My entire world was Leon..."
+msgstr ""
+
+#. なんで私は息をして、心臓を動かしているんだろう。
+msgctxt "0044 | EMPTY SPEAKER"
+msgid "Why am I still breathing? Why is my heart\n"
+"still beating?"
+msgstr ""
+
+#. 動かせているんだろう。
+msgctxt "0045 | EMPTY SPEAKER"
+msgid "Why am I standing?"
+msgstr ""
+
+#. なんで私は終わっていないんだろう。
+msgctxt "0046 | EMPTY SPEAKER"
+msgid "Why am I not dead?"
+msgstr ""
+
+#. 終われていないんだろう。
+msgctxt "0047 | EMPTY SPEAKER"
+msgid "Why am I not able to kill myself...?"
+msgstr ""
+
+#. いや…
+msgctxt "0048 | EMPTY SPEAKER"
+msgid "No..."
+msgstr ""
+
+#. 当たり前だ。
+msgctxt "0049 | EMPTY SPEAKER"
+msgid "It's obvious."
+msgstr ""
+
+#. だって、死んだのは私じゃなくて、レオンお兄ちゃんな
+#. のだから。
+msgctxt "0050 | EMPTY SPEAKER"
+msgid "I didn't die. It was Leon who died."
+msgstr ""
+
+#. 私は今この瞬間、終わった世界で生きている。
+msgctxt "0051 | EMPTY SPEAKER"
+msgid "Now I live inside a world that's...over. Finished."
+msgstr ""
+
+#. ただ、それだけのことなのだから。
+msgctxt "0052 | EMPTY SPEAKER"
+msgid "That's the only thing."
+msgstr ""
+
+#. 私は
+msgctxt "0053 | EMPTY SPEAKER"
+msgid "I have"
+msgstr ""
+
+#. 絶望
+msgctxt "0054 | EMPTY SPEAKER"
+msgid "fallen"
+msgstr ""
+
+#. して
+msgctxt "0055 | EMPTY SPEAKER"
+msgid "into"
+msgstr ""
+
+#. いる。
+msgctxt "0056 | EMPTY SPEAKER"
+msgid "despair."
+msgstr ""
+
+#. ただ
+msgctxt "0057 | EMPTY SPEAKER"
+msgid "That's"
+msgstr ""
+
+#. それだけの
+msgctxt "0058 | EMPTY SPEAKER"
+msgid "it."
+msgstr ""
+
+#. ことなの
+msgctxt "0059 | EMPTY SPEAKER"
+msgid "That's"
+msgstr ""
+
+#. だから。
+msgctxt "0060 | EMPTY SPEAKER"
+msgid "all."
+msgstr ""
+
+#. しかし、それにしたって、どういうことだろう――
+msgctxt "0061 | EMPTY SPEAKER"
+msgid "But...what is this?"
+msgstr ""
+
+#. なぜか涙はこぼれない。
+msgctxt "0062 | EMPTY SPEAKER"
+msgid "Why aren't the tears coming?"
+msgstr ""
+
+#. そんな気配の１ミリも感じない。
+msgctxt "0063 | EMPTY SPEAKER"
+msgid "I don't feel anything at all..."
+msgstr ""
+
+#. あまりにもショック過ぎて感情がフリーズ？
+msgctxt "0064 | EMPTY SPEAKER"
+msgid "Have my emotions frozen in shock?"
+msgstr ""
+
+#. それとも、私は世界が終わっても泣けない不感症女？
+msgctxt "0065 | EMPTY SPEAKER"
+msgid "Or am I just the kind of woman who refuses\n"
+"to cry when the world ends?"
+msgstr ""
+
+#. 感情っていうのは世界に対する奉仕で、終わっている世
+#. 界に抱く感情なんてない？
+msgctxt "0066 | EMPTY SPEAKER"
+msgid "Emotions are how you feel about the world, so if\n"
+"the world has ended, maybe emotions end too..."
+msgstr ""
+
+#. とにかく――
+msgctxt "0067 | EMPTY SPEAKER"
+msgid "Anyway..."
+msgstr ""
+
+#. お兄ちゃんと同じ場所に行こう。
+msgctxt "0068 | EMPTY SPEAKER"
+msgid "I should go where Leon is."
+msgstr ""
+
+#. お兄ちゃんのいない世界で生きていても意味がない。
+msgctxt "0069 | EMPTY SPEAKER"
+msgid "There's no point in living in a world where\n"
+"Leon is gone."
+msgstr ""
+
+#. 私は公衆トイレのドアに手をかけて、外をうろつくモノ
+#. クマの餌食になろうとした。
+msgctxt "0070 | EMPTY SPEAKER"
+msgid "I placed my hand on the door, intending to walk\n"
+"right into the claws of a Monokuma."
+msgstr ""
+
+#. しかし――
+msgctxt "0071 | EMPTY SPEAKER"
+msgid "But..."
+msgstr ""
+
+#. 次の瞬間に気づいた。
+msgctxt "0072 | EMPTY SPEAKER"
+msgid "In that moment, I realized something."
+msgstr ""
+
+#. まだだ。
+msgctxt "0073 | EMPTY SPEAKER"
+msgid "Not yet."
+msgstr ""
+
+#. まだ、私は死ぬべきじゃない。
+msgctxt "0074 | EMPTY SPEAKER"
+msgid "Not today."
+msgstr ""
+
+#. だって、死ぬべき人間が生きている。
+msgctxt "0075 | EMPTY SPEAKER"
+msgid "Because there are people out there who\n"
+"deserve to die."
+msgstr ""
+
+#. お兄ちゃんを殺して、のうのうと正義面をしている奴ら
+#. がいる。
+msgctxt "0076 | EMPTY SPEAKER"
+msgid "There are people out there acting like they believe\n"
+"in justice, even though they killed Leon."
+msgstr ""
+
+#. 仲間の死を乗り越えるだとか、仲間の死を背負うだとか、
+#. 適当な耳障りの良い言葉で、自分の人間の浅はかさをご
+#. まかしているクズ共がいる。
+msgctxt "0077 | EMPTY SPEAKER"
+msgid "They're still alive, with their hollow words that\n"
+"sound nice, hiding how shallow they all are."
+msgstr ""
+
+#. ――私が死ぬのは、そいつらを殺してからだ。
+msgctxt "0078 | EMPTY SPEAKER"
+msgid "I'll die. After I kill them all."
+msgstr ""
+
+#. 皮膚にナイフで刻むように誓った。
+msgctxt "0079 | EMPTY SPEAKER"
+msgid "I swore it on my life, as if I were cutting\n"
+"the words right into my skin."
+msgstr ""
+
+#. しかし、私は葉隠を殺せなかった。
+msgctxt "0080 | EMPTY SPEAKER"
+msgid "But I couldn't kill Yasuhiro."
+msgstr ""
+
+#. 否、色んな要因が重なって殺さなかった。
+msgctxt "0081 | EMPTY SPEAKER"
+msgid "I had my reasons."
+msgstr ""
+
+#. 初めは民間人だと勘違いしてしまった。
+msgctxt "0082 | EMPTY SPEAKER"
+msgid "At first, I thought he was just some\n"
+"random civilian."
+msgstr ""
+
+#. タワシみたいな髪型をした民間人が、かのコロシアイ学
+#. 園生活の負の遺産である、モノクマに殺されそうになっ
+#. ている。
+msgctxt "0083 | EMPTY SPEAKER"
+msgid "Some weirdo with ridiculous hair was about to\n"
+"be killed by one of those monsters..."
+msgstr ""
+
+#. だから助けた。
+msgctxt "0084 | EMPTY SPEAKER"
+msgid "That's why I saved him."
+msgstr ""
+
+#. 助けてから知った。
+msgctxt "0085 | EMPTY SPEAKER"
+msgid "It was after I saved his life that I found out."
+msgstr ""
+
+#. そいつはコロシアイ学園生活の残党――
+msgctxt "0086 | EMPTY SPEAKER"
+msgid "He was a part of that twisted game..."
+msgstr ""
+
+#. クズその１、葉隠康比呂だった。
+msgctxt "0087 | EMPTY SPEAKER"
+msgid "Human Trash Number 1. Yasuhiro Hagakure."
+msgstr ""
+
+#. よっぽどその場で殺してやろうかと思ったけど――
+msgctxt "0088 | EMPTY SPEAKER"
+msgid "I wanted to kill him on the spot when he\n"
+"told me."
+msgstr ""
+
+#. 「ちょべりばとか言って激ダサだべ」
+msgctxt "0089 | EMPTY SPEAKER"
+msgid "\"Wow, 'wack'? That old 90's slang is\n"
+"pretty lame...\""
+msgstr ""
+
+#. お兄ちゃんとの思い出を精巧にトレースしたかのような
+#. セリフに、私はおえおえと泣き崩れてしまった。
+msgctxt "0090 | EMPTY SPEAKER"
+msgid "It was just so similar to what Leon told me...\n"
+"I fell to my knees and starting bawling on the spot."
+msgstr ""
+
+#. 葉隠とレオンお兄ちゃんを重ねてしまった。
+msgctxt "0091 | EMPTY SPEAKER"
+msgid "I saw Leon in Yasuhiro."
+msgstr ""
+
+#. 殺すのを先延ばし先延ばしで躊躇してしまった。
+msgctxt "0092 | EMPTY SPEAKER"
+msgid "I hesitated to kill him. Longer and longer..."
+msgstr ""
+
+#. 私のパパの財産を狙ってるぽいところとか、未来機関の
+#. くせに全然私を守ってくれないところとか、総じて激ダ
+#. サだったけど、だからこそ――
+msgctxt "0093 | EMPTY SPEAKER"
+msgid "I know he's aiming for Papa's money. I know he's\n"
+"Future Foundation. And he's also totally lame."
+msgstr ""
+
+#. そんな風に未来機関らしくなかったからこそ、私は葉隠
+#. を殺しそびれた。
+msgctxt "0094 | EMPTY SPEAKER"
+msgid "But...he wasn't anything like what I thought a\n"
+"member of Future Foundation would be..."
+msgstr ""
+
+#. こいつと話していると殺す気が削がれちゃうな…
+msgctxt "0095 | EMPTY SPEAKER"
+msgid "When I talk to him, I want to kill him less\n"
+"and less..."
+msgstr ""
+
+#. こいつは見逃してやろうかな…
+msgctxt "0096 | EMPTY SPEAKER"
+msgid "Maybe I should just let him be..."
+msgstr ""
+
+#. そんな気にさえなっていた。
+msgctxt "0097 | EMPTY SPEAKER"
+msgid "My feelings even went that far..."
+msgstr ""
+
+#. しかし――
+msgctxt "0098 | EMPTY SPEAKER"
+msgid "But."
+msgstr ""
+
+#. 思い詰めたような表情で葉隠は言った。
+msgctxt "0099 | EMPTY SPEAKER"
+msgid "He just casually says to me..."
+msgstr ""
+
+#. 「…あー、未来機関のことをどう思うとか、あるか？」
+msgctxt "0100 | EMPTY SPEAKER"
+msgid "\"What do you think of Future Foundation?\""
+msgstr ""
+
+#. 一瞬で理解した。
+msgctxt "0101 | EMPTY SPEAKER"
+msgid "I understood immediately."
+msgstr ""
+
+#. 私がトイレに行ってバッグを預けていた隙にだろう、手
+#. 帳を盗み見られていたのだ。
+msgctxt "0102 | EMPTY SPEAKER"
+msgid "It was probably while I was in the bathroom.\n"
+"He looked inside my purse."
+msgstr ""
+
+#. あの記述を見られてしまったのだ。
+msgctxt "0103 | EMPTY SPEAKER"
+msgid "He saw everything I wrote."
+msgstr ""
+
+#. 反射で身体が動いた。
+msgctxt "0104 | EMPTY SPEAKER"
+msgid "On impulse, my body moved."
+msgstr ""
+
+#. 脇腹に蹴りを入れて、その隙をついて枕木の上に組み敷
+#. いた。
+msgctxt "0105 | EMPTY SPEAKER"
+msgid "I kicked him in the ribs and tackled him to\n"
+"the tracks."
+msgstr ""
+
+#. 男っぽい首に手をかけた。
+msgctxt "0106 | EMPTY SPEAKER"
+msgid "I wrapped my hands around his throat."
+msgstr ""
+
+#. 古墳のような喉仏に、両の親指を押し当てた。
+msgctxt "0107 | EMPTY SPEAKER"
+msgid "I push my thumbs against his Adam's apple. Hard."
+msgstr ""
+
+#. ――で、今だ。
+msgctxt "0108 | EMPTY SPEAKER"
+msgid "...And that's what happened."
+msgstr ""
+
+#. 私は葉隠康比呂を殺そうとしている。
+msgctxt "0109 | EMPTY SPEAKER"
+msgid "I am going to kill Yasuhiro Hagakure."
+msgstr ""
+
+#. 一時はレオンお兄ちゃんを重ねて見た男を、殺そうとし
+#. ている。
+msgctxt "0110 | EMPTY SPEAKER"
+msgid "I'm trying to kill the man I used to see\n"
+"Leon in."
+msgstr ""
+
+#. 「………ケャ」
+msgctxt "0111 | EMPTY SPEAKER"
+msgid "\"...Gaaah...\""
+msgstr ""
+
+#. 葉隠の喉から、聞いたことのない音が聞こえる。
+msgctxt "0112 | EMPTY SPEAKER"
+msgid "I hear a sound I've never heard before come\n"
+"from Yasu's throat."
+msgstr ""
+
+#. その音で冷静になる。
+msgctxt "0113 | EMPTY SPEAKER"
+msgid "It calms me, somehow."
+msgstr ""
+
+#. 自分の眼球が上方へ昇って行くような錯覚。
+msgctxt "0114 | EMPTY SPEAKER"
+msgid "I can feel my eyeballs rolling up..."
+msgstr ""
+
+#. 俯瞰の視点を獲得したかのような幻覚。
+msgctxt "0115 | EMPTY SPEAKER"
+msgid "It's like I'm watching this happen from\n"
+"an outside perspective. I'm not me."
+msgstr ""
+
+#. 喉仏がゆっくりと肉に沈んでいくのがわかる。
+msgctxt "0116 | EMPTY SPEAKER"
+msgid "I can tell his Adam's apple is sinking\n"
+"into his throat."
+msgstr ""
+
+#. 「…………」
+msgctxt "0117 | EMPTY SPEAKER"
+msgid "\"...\""
+msgstr ""
+
+#. 私は今、この男を殺そうとしているんだ。
+msgctxt "0118 | EMPTY SPEAKER"
+msgid "I want to kill him so bad."
+msgstr ""
+
+#. これはレオンお兄ちゃんのため――なのかな。
+msgctxt "0119 | EMPTY SPEAKER"
+msgid "This is for Leon...right?"
+msgstr ""
+
+#. いや、実質的には、私が葉隠を殺す理由は、あの手帳を
+#. 見られたからだ。
+msgctxt "0120 | EMPTY SPEAKER"
+msgid "No... I want to kill him because he\n"
+"saw my pocketbook."
+msgstr ""
+
+#. きっと街の外へと出て未来機関と連絡が取れるようにな
+#. ったら、葉隠はあの手帳の内容を未来機関へと告げるだ
+#. ろう。
+msgctxt "0121 | EMPTY SPEAKER"
+msgid "Once we're out of here, he will tell Future\n"
+"Foundation everything he saw written in there."
+msgstr ""
+
+#. そうなったら、私の復讐も生きる意味も、何もかもが
+#. ご破算だ。
+msgctxt "0122 | EMPTY SPEAKER"
+msgid "And if that happens, my revenge, my purpose in\n"
+"life, will be thrown away."
+msgstr ""
+
+#. 口止めのために、私は葉隠を殺すしかないのだ。
+msgctxt "0123 | EMPTY SPEAKER"
+msgid "I have to kill him. I have to keep him\n"
+"from talking."
+msgstr ""
+
+#. 葉隠の瞳孔が開いていくのがわかる。
+msgctxt "0124 | EMPTY SPEAKER"
+msgid "His pupils are dilating."
+msgstr ""
+
+#. 葉隠が死へと近づいていくのがわかる。
+msgctxt "0125 | EMPTY SPEAKER"
+msgid "He's close to death."
+msgstr ""
+
+#. 私が人殺しへと落ちていくのがわかる。
+msgctxt "0126 | EMPTY SPEAKER"
+msgid "...I'm going to become a killer."
+msgstr ""
+
+#. 視界が揺れる。
+msgctxt "0127 | EMPTY SPEAKER"
+msgid "My vision is blurring over."
+msgstr ""
+
+#. 視線が横に線を描く。
+msgctxt "0128 | EMPTY SPEAKER"
+msgid "I can only see a thin line..."
+msgstr ""
+
+#. 身体中に激痛が走る。
+msgctxt "0129 | EMPTY SPEAKER"
+msgid "A sharp pain rushes through my body."
+msgstr ""
+
