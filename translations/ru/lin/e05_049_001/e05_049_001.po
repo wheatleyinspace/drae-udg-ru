@@ -1,0 +1,278 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:56\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e05_049_001/e05_049_001.po\n"
+"X-Crowdin-File-ID: 1993\n"
+
+#. あ、わわ…わわわ、あわわわわわ…
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Ah... Awawa...wawawa..."
+msgstr ""
+
+#. 何よ…？　どうしたの？
+#. いきなり大声出して…すっ転んで…
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "What...? What happened? What are you\n"
+"shouting about all of a sudden?"
+msgstr ""
+
+#. で、出たぁ…ゆ、ゆゆゆ、幽霊っ！
+#. 生首の幽霊だぁっ！
+msgctxt "0003 | KOMARU NAEGI"
+msgid "G-G-G-Ghost! The ghost of a severed head!"
+msgstr ""
+
+#. だから…ふざけてる場合じゃないって言うのに…
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "I told you, now's not the time for\n"
+"fooling around!"
+msgstr ""
+
+#. 本当なんだってばぁ！
+msgctxt "0005 | KOMARU NAEGI"
+msgid "I'm serious!"
+msgstr ""
+
+#. お嬢ちゃん…私の首を投げ捨てるとは酷いじゃないか。
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Miss... You're horrible... Throwing\n"
+"my head away like that..."
+msgstr ""
+
+#. ご、ごご、ご、ごめんなさいっ！
+#. 驚いちゃってつい…悪気はなかったんです！
+msgctxt "0007 | KOMARU NAEGI"
+msgid "I-I-I-I'm sorry! I was surprised, I dropped\n"
+"it on accident! I didn't mean to!"
+msgstr ""
+
+#. …は？
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "...Huh?"
+msgstr ""
+
+#. ほ、本当にごめんなさい…
+#. 謝りますから…の、呪わないでぇ！
+msgctxt "0009 | KOMARU NAEGI"
+msgid "I-I'm really sorry! I apologize, please!\n"
+"Don't curse me!"
+msgstr ""
+
+#. 呪う…？　この私がそんな下賤な真似を
+#. するはずないだろう。
+msgctxt "0010 | KOMARU NAEGI"
+msgid "Curse you...? There's no way I'd do\n"
+"something so lowly."
+msgstr ""
+
+#. 私はただ…話を聞いて欲しいだけだ。
+msgctxt "0011 | KOMARU NAEGI"
+msgid "I just...want you to listen."
+msgstr ""
+
+#. は、話…ですか？
+msgctxt "0012 | KOMARU NAEGI"
+msgid "L-Listen...?"
+msgstr ""
+
+#. こまるっ！　しっかりしなさい！
+#. それは幻覚よ！　気を確かに持つのよっ！
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "Komaru, get a hold of yourself! You're\n"
+"hallucinating!"
+msgstr ""
+
+#. 私の名は塔和十九一…
+#. かつて<CLT 03>『塔和グループ』<CLT>の会長だった男だ。
+msgctxt "0014 | KOMARU NAEGI"
+msgid "My name is Tokuichi Towa... I was the chairman\n"
+"of <CLT 03>Towa Group<CLT> in the past..."
+msgstr ""
+
+#. し、知ってます…
+#. 塔和灰慈さんの…お父さんですよね？
+msgctxt "0015 | KOMARU NAEGI"
+msgid "I-I know... You're Mister Haiji's father, right?"
+msgstr ""
+
+#. ほぅ…灰慈の事を知っているんか。
+#. では、妹の最中の事も知っているのか？
+msgctxt "0016 | KOMARU NAEGI"
+msgid "I see... You know Haiji. Then, do you know his\n"
+"little sister, Monaca, too?"
+msgstr ""
+
+#. 妹…？　えっ、モナカって…！
+msgctxt "0017 | KOMARU NAEGI"
+msgid "Little sister...? Monaca!?"
+msgstr ""
+
+#. モナカはねー、<CLT 03>“魔法使い”<CLT>なんだよー。
+msgctxt "0018 | MONACA"
+msgid "Monaca is a <CLT 03>Mage<CLT>."
+msgstr ""
+
+#. それとねー、小学校に通ってた時は、
+#. <CLT 03>“超小学生級の学活の時間”<CLT>って呼ばれてたんだー。
+msgctxt "0019 | MONACA"
+msgid "And when I attended elementary school, I was\n"
+"called the <CLT 03>Li'l Ultimate Homeroom<CLT>."
+msgstr ""
+
+#. じゃあ…あの子と灰慈さんって兄妹なのっ！？
+msgctxt "0020 | KOMARU NAEGI"
+msgid "Then...that kid and Mister Haiji are siblings!?"
+msgstr ""
+
+#. そうか、やはり最中の事も知っていたか。
+#. それならば話が早い。
+msgctxt "0021 | KOMARU NAEGI"
+msgid "Hm, so you do know about Monaca. In that case,\n"
+"I can get right to the point."
+msgstr ""
+
+#. 頼む！　手段は問わん！
+#. なんとかして最中の暴走を止めてくれ！
+msgctxt "0022 | KOMARU NAEGI"
+msgid "I beg you, no matter what, using any means\n"
+"necessary...stop Monaca from going out of control!"
+msgstr ""
+
+#. このままあいつを放っておけば…
+#. 塔和の栄光の歴史が終わってしまう！
+msgctxt "0023 | KOMARU NAEGI"
+msgid "If you let her do this, the name of\n"
+"Towa will be finished!"
+msgstr ""
+
+#. ………………
+msgctxt "0024 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. マズイわね…こまるが完全に幻覚と喋ってるわ。
+#. なんとかして正気に戻さないと…
+msgctxt "0025 | TOUKO FUKAWA"
+msgid "This is bad, Komaru's chatting up an illusion!\n"
+"I gotta bring her back to her senses..."
+msgstr ""
+
+#. あの恩知らずめ…拾ってやった恩を忘れて、
+#. 事もあろうか塔和に反旗を翻すとはな！
+msgctxt "0026 | KOMARU NAEGI"
+msgid "The ungrateful child, she forgets she is in my\n"
+"debt for taking her in, and revolts against me!?"
+msgstr ""
+
+#. 拾った…？
+msgctxt "0027 | KOMARU NAEGI"
+msgid "Taking her in...?"
+msgstr ""
+
+#. あぁ…アレの母親は元々は私の愛人だったんだ。
+msgctxt "0028 | KOMARU NAEGI"
+msgid "...That whelp's mother was my mistress."
+msgstr ""
+
+#. だが…あいつは子育てを放棄し、
+#. 赤子だった最中を私に押し付けて消えおった。
+msgctxt "0029 | KOMARU NAEGI"
+msgid "But that bitch abandoned her responsibility and\n"
+"forced Monaca on me when she was a baby."
+msgstr ""
+
+#. だけど…自分の子供なら、
+#. おじさんが育てるのは普通なんじゃないですか？
+msgctxt "0030 | KOMARU NAEGI"
+msgid "But isn't a father expected to raise his\n"
+"own child?"
+msgstr ""
+
+#. フン、母親に育てる気がないなら、
+#. 最初から産ませたりせんかったわ。
+msgctxt "0031 | KOMARU NAEGI"
+msgid "If her mother wasn't going to raise her, I \n"
+"wouldn't have tolerated the pregnancy at all!"
+msgstr ""
+
+#. そ、そんなのって…
+msgctxt "0032 | KOMARU NAEGI"
+msgid "Th-That's horrible..."
+msgstr ""
+
+#. しかも、本来なら施設に預けるところを、
+#. わざわざ家に置いて育ててやったと言うのに…
+msgctxt "0033 | KOMARU NAEGI"
+msgid "I even let her stay in our home and raised her. I\n"
+"could have easily left her in an orphanage..."
+msgstr ""
+
+#. あいつはその私をこんな目に遭わせおった！
+#. 実の父親を…殺しおったのだ！
+msgctxt "0034 | KOMARU NAEGI"
+msgid "But that child made me end up like this... She\n"
+"killed her own father!"
+msgstr ""
+
+#. おのれ…全部<CLT 03>“あの女”<CLT>のせいだ！
+#. あの女が最中を狂わせたのだ！
+msgctxt "0035 | KOMARU NAEGI"
+msgid "It's all <CLT 03>that woman<CLT>'s fault! She's the\n"
+"one who made Monaca insane..."
+msgstr ""
+
+#. 最中が<CLT 03>『塔和グループの裏切り』<CLT>に対して、
+#. 過剰な反抗心を見せた時から妙だとは思っていたが…
+msgctxt "0036 | KOMARU NAEGI"
+msgid "I knew something was wrong the moment I noticed\n"
+"Monaca growing more rebellious..."
+msgstr ""
+
+#. ちょ、ちょっと待ってください！
+#. <CLT 03>“あの女”<CLT>って…
+msgctxt "0037 | KOMARU NAEGI"
+msgid "Wait, <CLT 03>\"that woman\"<CLT>?"
+msgstr ""
+
+#. フン、あいつの名など
+#. 口に出すのもおぞましいが………ん？
+msgctxt "0038 | KOMARU NAEGI"
+msgid "Even thinking about her horrifies me... Hm?"
+msgstr ""
+
+#. 冠婚葬祭四面楚歌天真爛漫三寒四温！
+msgctxt "0039 | TOUKO FUKAWA"
+msgid "The power of Christ compels you! The power\n"
+"of Christ compels you!"
+msgstr ""
+
+#. …ぎゃあああああああああああ！！
+msgctxt "0040 | TOUICHI TOUWA"
+msgid "Gyaaaah!"
+msgstr ""
+
+#. 才気煥発桜花爛漫無学文盲無料動画！
+msgctxt "0041 | TOUKO FUKAWA"
+msgid "The power of Christ compels you!"
+msgstr ""
+
+#. た、頼む…最中を止めてくれ…！
+#. この無念…晴らさで…おく…べきか…！
+msgctxt "0042 | TOUICHI TOUWA"
+msgid "I-I beg you... Please stop Monaca...\n"
+"Avenge...me!"
+msgstr ""
+
