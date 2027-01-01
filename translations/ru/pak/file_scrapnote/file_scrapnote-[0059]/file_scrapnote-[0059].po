@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:04\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0059]/file_scrapnote-[0059].po\n"
+"X-Crowdin-File-ID: 2769\n"
+
+#. 橋から逃げられるはずだ
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "I should be able to escape from the bridge..."
+msgstr ""
+
+#. だぁーッ！
+#. もうマジでモノクマとか言って意味わかんねーっ！
+#. なんでやっと監禁から解放されたと思ったら、
+#. こんな目に合わなくちゃなんねえんだよ！
+#. 子供のテロとか楽園とか言ってマジで理解不能だ！
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Argh! Seriously! This stuff makes no sense!\n"
+"Monokumas!? To think that I was finally released\n"
+"from imprisonment just to end up like this!\n"
+"Are these kids terrorists or something!?\n"
+"Paradise!? None of it makes any sense at all!"
+msgstr ""
+
+#. とっととこんな街は出ないといけねえ。
+#. まずは橋を目指すのがいいだろうな。
+#. 姉ちゃんだったらザパンと海に飛び込んで、
+#. そのまま向こう岸まで渡りきっちゃうんだろうけど、
+#. あいにく俺はそこまで水泳が得意じゃない。
+#. とにかく橋だ！　橋橋橋橋！
+#. とっとと橋を渡って、家族や友達と再会するんだ！
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "I gotta get out of this town. First, I'll head\n"
+"to the bridge. If it were my sister, I'm sure\n"
+"she would just dive headfirst into the ocean and\n"
+"swim right across, but I'm not as strong a\n"
+"swimmer. Anyway, to the bridge! I gotta make\n"
+"it across that bridge if I wanna see my\n"
+"friends and family again!"
+msgstr ""
+
