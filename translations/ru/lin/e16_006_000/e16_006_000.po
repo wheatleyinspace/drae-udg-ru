@@ -1,0 +1,152 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e16_006_000/e16_006_000.po\n"
+"X-Crowdin-File-ID: 2179\n"
+
+#. あのぉ…大丈夫ですか？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Um, are you okay?"
+msgstr ""
+
+#. 大丈夫か大丈夫じゃないかで言ったら、
+#. 大丈夫じゃないな…
+msgctxt "0002 | ADULT"
+msgid "If my options are \"okay\" and \"not okay\"...\n"
+"I'm pretty friggin' far from okay."
+msgstr ""
+
+#. そんな２択だったら、
+#. あたし達だって大丈夫じゃないわよ。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Well we're not exactly okay either."
+msgstr ""
+
+#. そもそも、この街の大人で大丈夫な人間なんて、
+#. １人もいないわ。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "I don't think a single adult in this\n"
+"town is okay."
+msgstr ""
+
+#. そりゃそうだけどよ。
+#. だからって俺が大丈夫じゃねぇのは変わらねぇ。
+msgctxt "0005 | ADULT"
+msgid "Maybe. But that don't make me feel any better."
+msgstr ""
+
+#. チッ、１０年も住んだこの街が、
+#. まさかこんな事になるとはな…
+msgctxt "0006 | ADULT"
+msgid "Never expected somethin' like this...\n"
+"Been livin' here 10 years..."
+msgstr ""
+
+#. １０年って事は…この街の人って事ですよね。
+#. なんで子供達がこんな事をするのか知りませんか？
+msgctxt "0007 | KOMARU NAEGI"
+msgid "10 years? You're from here? Then do you know\n"
+"why the children are acting like this?"
+msgstr ""
+
+#. さあな、１ミリだって知らねぇよ…
+#. ただ、あいつらがどんな事をしたのかなら知っている。
+msgctxt "0008 | ADULT"
+msgid "Don't have a friggin' clue. But I know\n"
+"what they done."
+msgstr ""
+
+#. あいつらは…あいつは…あのガキは…
+msgctxt "0009 | ADULT"
+msgid "They... Those kids..."
+msgstr ""
+
+#. 俺の家族を殺して…
+#. 死体で下らねぇジオラマを作りやがった…
+msgctxt "0010 | ADULT"
+msgid "They killed my family...and made a diorama\n"
+"with the bodies..."
+msgstr ""
+
+#. ………………
+msgctxt "0011 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. ………………
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. 想像できるか？
+msgctxt "0013 | ADULT"
+msgid "...Can you imagine it?"
+msgstr ""
+
+#. 家族の身体に釘を打たれる気持ちが…
+#. 針金で首を固定される気持ちが…
+msgctxt "0014 | ADULT"
+msgid "Seeing your family's bodies nailed to a wall...\n"
+"Necks...fixed into position with a wire..."
+msgstr ""
+
+#. それを隠れて見ているしかなかった…俺の気持ちが…
+msgctxt "0015 | ADULT"
+msgid "And knowing you just...you have to just\n"
+"hide, and watch them do it..."
+msgstr ""
+
+#. ………………
+msgctxt "0016 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. …想像できねえだろ。
+#. それでいいんだ。それで正常なんだ。
+msgctxt "0017 | ADULT"
+msgid "...You can't imagine it, can you? That's\n"
+"fine, that's...normal."
+msgstr ""
+
+#. そんな気持ち、
+#. 一生味わわないで人生を終えるのが普通なんだ。
+msgctxt "0018 | ADULT"
+msgid "You shouldn't have to imagine something like\n"
+"that your whole damn life."
+msgstr ""
+
+#. だけど、だけど…なんで俺だけ…
+#. そんな普通を送れねぇんだよっ！
+msgctxt "0019 | ADULT"
+msgid "So why...? Why me? I wish I could be \n"
+"normal again, I wish I hadn't seen it..."
+msgstr ""
+
+#. …俺が…何したってんだよぉぉ…うぅっ…！
+msgctxt "0020 | ADULT"
+msgid "What did I do!? What did I do to deserve this!?"
+msgstr ""
+
+#. ………………
+msgctxt "0021 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. ………………
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
