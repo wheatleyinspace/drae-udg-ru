@@ -1,0 +1,78 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:04\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0044]/file_scrapnote-[0044].po\n"
+"X-Crowdin-File-ID: 2739\n"
+
+#. 娘のため
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "For the sake of my daughter"
+msgstr ""
+
+#. あの子のあれには、私のあれの８倍以上の値段が付く。
+#. 若ければ若いほど価値があるという事に、
+#. 若い女ほど気づいていない。
+#. 大きな費用対効果を期待するならば、
+#. 若い内に売らなくてはいけない。
+#. でもまあ、１０そこらの女の子に理解しろと言うのが
+#. 無理な話だ。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Her thing is worth like 8 times more than mine.\n"
+"Younger women. Thing is, poor bitch doesn't\n"
+"understand that she's worth more the younger\n"
+"she is. If you're looking for cost-effectiveness,\n"
+"you gotta sell it when you're still young. But\n"
+"it's a waste of time telling a 10 year old\n"
+"any of that, I guess."
+msgstr ""
+
+#. だから私が売ってあげている。
+#. 私とセットで売ってあげている。
+#. あの子は痛い怖いと涙を流すけれど、
+#. あの子が泣けば泣くほど、先方は喜んでくれる。
+#. 涙にさえ価値が付くのだ。
+#. 若さというのは恐ろしい。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "That's why mommy has to sell it for you. I'll\n"
+"sell it with you, as a set. Even if you cry\n"
+"and say it hurts, or it's too scary, the men\n"
+"still pay. Sometimes, they even pay more.\n"
+"Even tears have value.\n\n"
+"Being young is a horrifying thing."
+msgstr ""
+
+#. 別にお金が欲しい訳じゃない。
+#. 娘に夢を託している訳でもない。
+#. そういう変態って訳でもない。
+#. 親心だ。
+#. あの子がずっとキラキラしていられるように。
+#. あの子を思っての事なのだ。
+#. いつか娘から忌み嫌われようが、
+#. いつか世間から袋叩きにされようが、
+#. 私の行いはどこまでも正しい。
+#. 娘にスポットライトを当てるのは、親の仕事だ。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "It's not like I want money. It's not like I want\n"
+"to entrust my dream to my daughter. It's not\n"
+"like I'm a pervert. I do this, all of this, for\n"
+"the love of my child. I do it for her sake, so\n"
+"she can sparkle forever. No matter how much\n"
+"she hates me, or how much society will beat me\n"
+"up for it, I know my actions are right.\n"
+"It's the parent's job to shine the spotlight\n"
+"on their child."
+msgstr ""
+
