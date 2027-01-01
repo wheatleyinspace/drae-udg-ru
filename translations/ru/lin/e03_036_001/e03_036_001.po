@@ -1,0 +1,154 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:54\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e03_036_001/e03_036_001.po\n"
+"X-Crowdin-File-ID: 1823\n"
+
+#. …ったく、ガキなんかに捕まってんじゃねーよ。
+msgctxt "0001 | GENOCIDER SHOU"
+msgid "...Jeez, now don't go getting captured by some\n"
+"little runt!"
+msgstr ""
+
+#. 助けに…来てくれないと思ってた…
+#. あんな風に…ケンカした後だったし…
+msgctxt "0002 | KOMARU NAEGI"
+msgid "I thought...you wouldn't come... I mean,\n"
+"right after we had that fight..."
+msgstr ""
+
+#. ケンカ！？　何それ、シラネ！
+#. アタシはただ白夜様を助け…
+msgctxt "0003 | GENOCIDER SHOU"
+msgid "Fight? What the hell are you talking about? I\n"
+"just want to save Master Byaku--"
+msgstr ""
+
+#. …うほほっ！？
+msgctxt "0004 | GENOCIDER SHOU"
+msgid "...Uhoho!?"
+msgstr ""
+
+#. うわああああん！
+#. 腐川さーーん！　怖かったよーーー！
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Waaah! Toko, I was so scared!"
+msgstr ""
+
+#. きゃーん！　これって、まさかの百合展開？
+msgctxt "0006 | GENOCIDER SHOU"
+msgid "Kyaaa! What's this, unexpected girl on girl\n"
+"development!?"
+msgstr ""
+
+#. …って、趣味じゃねーし！
+#. とっとと離せっつーの！
+msgctxt "0007 | GENOCIDER SHOU"
+msgid "Whoa there lady, I ain't got that kind of\n"
+"taste! Get off me!"
+msgstr ""
+
+#. ごめんね…本当にごめんねっ！
+msgctxt "0008 | KOMARU NAEGI"
+msgid "I'm sorry! I'm sorry... I'm so sorry..."
+msgstr ""
+
+#. わたし…腐川さんを置いて…
+#. １人で逃げようとして…
+msgctxt "0009 | KOMARU NAEGI"
+msgid "I...I tried to leave you... I tried to\n"
+"run away..."
+msgstr ""
+
+#. それに…<CLT 03>『友達がいない』<CLT>とか…
+#. 酷い事言っちゃって…
+msgctxt "0010 | KOMARU NAEGI"
+msgid "And I said such horrible things, like that\n"
+"<CLT 03>\"you don't have any friends\"<CLT>..."
+msgstr ""
+
+#. 本当にっ…！
+#. 本当にごめんね、腐川さんっ！
+msgctxt "0011 | KOMARU NAEGI"
+msgid "I'm sorry! I'm truly sorry, Toko!"
+msgstr ""
+
+#. ………………
+msgctxt "0012 | GENOCIDER SHOU"
+msgid "..."
+msgstr ""
+
+#. …謝られる筋合いなんてねーし。
+msgctxt "0013 | GENOCIDER SHOU"
+msgid "...I have no right to accept that apology."
+msgstr ""
+
+#. …えっ？
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Huh?"
+msgstr ""
+
+#. オメーって、マジで間抜けだな…
+#. 殺人鬼なんかを信じてんじゃねーよ。
+msgctxt "0015 | GENOCIDER SHOU"
+msgid "You seriously are stupid! Why the hell are you\n"
+"trusting a serial killer!?"
+msgstr ""
+
+#. …な、何？　どうしたの？
+msgctxt "0016 | KOMARU NAEGI"
+msgid "...What? What happened?"
+msgstr ""
+
+#. 別にー、なーんでもなーいしー！
+msgctxt "0017 | GENOCIDER SHOU"
+msgid "Nothing, nooothing at all!"
+msgstr ""
+
+#. サティスファクション！
+msgctxt "0018 | GENOCIDER SHOU"
+msgid "Satisfaction!"
+msgstr ""
+
+#. …あ。
+msgctxt "0019 | KOMARU NAEGI"
+msgid "...Oh."
+msgstr ""
+
+#. ………………
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. ど、どーなってるのよ、これぇ！！
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "Wh-Wh-What is going on here?"
+msgstr ""
+
+#. あ、えーっと…とりあえず外に出よっか。
+#. 説明するのも面倒だし…
+msgctxt "0022 | KOMARU NAEGI"
+msgid "Um, let's just go for now... It would be a\n"
+"hassle to explain..."
+msgstr ""
+
+#. そうね…よくわからないけど…
+#. とりあえず…あたしも外の空気が吸いたいわ。
+msgctxt "0023 | TOUKO FUKAWA"
+msgid "Y-Yeah, okay... I don't really get it, but I\n"
+"definitely don't want to be down here anymore."
+msgstr ""
+
