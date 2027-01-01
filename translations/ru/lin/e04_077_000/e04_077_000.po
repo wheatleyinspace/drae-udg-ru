@@ -1,0 +1,77 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:54\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e04_077_000/e04_077_000.po\n"
+"X-Crowdin-File-ID: 1867\n"
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>Time for a tutorial.<CLT>"
+msgstr ""
+
+#. <CLT 03>『ツナガレ』<CLT><CLT 06>を手に入れたようでございますね。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "<CLT 06>Looks like you picked up<CLT> <CLT 03>Link<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>『ツナガレ』<CLT><CLT 06>は対象の操作系統を乗っ取ることで、<CLT>
+#. <CLT 06>モノクマを自由自在に操れてしまうコトダマです。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 03>Link<CLT> <CLT 06>is a Truth Bullet that can control<CLT>\n"
+"<CLT 06>Monokumas by taking over their cyberbrains.<CLT>"
+msgstr ""
+
+#. <CLT 06>戦闘にはあまり向きませんが、<CLT>
+#. <CLT 06>使い方次第では、あなた様の大きな力となります。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "<CLT 06>It's not really fit for combat, but that<CLT>\n"
+"<CLT 06>doesn't mean you can't put it to good use.<CLT>"
+msgstr ""
+
+#. <CLT 06>例えば、ボンバーモノクマを壁まで移動させて壊せば、<CLT>
+#. <CLT 06>壁を破壊し、新たな道を切り開くことができます。<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "<CLT 06>For example, you can link that Bomber Monokuma<CLT>\n"
+"<CLT 06>and then use it to break open the wall.<CLT>"
+msgstr ""
+
+#. <CLT 06>なお、<CLT><CLT 03>『ツナガレ』<CLT><CLT 06>状態は<CLT>
+#. <CLT 03>△ボタン<CLT><CLT 06>で解除となります。<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "<CLT 06>Also, you can release a<CLT> <CLT 03>Link<CLT>\n"
+"<CLT 06>with the<CLT> <CLT 03>△ button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>なお、<CLT><CLT 03>『ツナガレ』<CLT><CLT 06>状態は<CLT>
+#. <CLT 03>Ｙボタン<CLT><CLT 06>で解除となります。<CLT>
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "<CLT 06>Also, you can release a<CLT> <CLT 03>Link<CLT>\n"
+"<CLT 06>with the<CLT> <CLT 03>Y button<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>なお、<CLT><CLT 03>『ツナガレ』<CLT><CLT 06>状態は<CLT>
+#. <CLT 03>Ｃキー<CLT><CLT 06>で解除となります。<CLT>
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "<CLT 06>Also, you can release a<CLT> <CLT 03>Link<CLT>\n"
+"<CLT 06>with the<CLT> <CLT 03>C Key<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>使い道は無限大ですので、色々お試し下さいませ。<CLT>
+msgctxt "0009 | EMPTY SPEAKER"
+msgid "<CLT 06>Now your \"Hacking Gun\" can actually hack<CLT>\n"
+"<CLT 06>things! Use it lots!<CLT>"
+msgstr ""
+
