@@ -1,0 +1,129 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:01\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e70_000_003/e70_000_003.po\n"
+"X-Crowdin-File-ID: 2449\n"
+
+#. １００万個アターック！
+msgctxt "0001 | KOTOKO UTSUGI"
+msgid "Mega Attack!"
+msgstr ""
+
+#. １００万個ピストン！
+msgctxt "0002 | KOTOKO UTSUGI"
+msgid "Mega Piston!"
+msgstr ""
+
+#. １００万個タイフーン！
+msgctxt "0003 | KOTOKO UTSUGI"
+msgid "Mega Typhoon!"
+msgstr ""
+
+#. １００万個トルネード！
+msgctxt "0004 | KOTOKO UTSUGI"
+msgid "Mega Tornado!"
+msgstr ""
+
+#. 必殺！　１００万個スプラーッシュ！
+msgctxt "0005 | KOTOKO UTSUGI"
+msgid "Special attack! Mega Splaaash!"
+msgstr ""
+
+#. 私に優しくする人は…
+#. さっさと死んでくださーーーい！
+msgctxt "0006 | KOTOKO UTSUGI"
+msgid "You want to be gentle with me!?\n"
+"I'll kill you! I'll kill you!"
+msgstr ""
+
+#. 回るー、世界が回ってるー。
+msgctxt "0007 | KOTOKO UTSUGI"
+msgid "Turning, turning, a swiftly tilting world..."
+msgstr ""
+
+#. 魔方陣じゃなくても、ぐーるぐるー。
+msgctxt "0008 | KOTOKO UTSUGI"
+msgid "Even without a magic circle, spinny spinny..."
+msgstr ""
+
+#. なんで…魔物なんかに負けそうなの？
+#. コドモはオトナに勝てないの…？
+msgctxt "0009 | KOTOKO UTSUGI"
+msgid "Why...? Am I about to lose to a Demon?\n"
+"Kids...can't win against adults...?"
+msgstr ""
+
+#. ド汚い魔物なんて…
+#. すり潰してすり下ろして便所のウンコに混ぜてやります！
+msgctxt "0010 | KOTOKO UTSUGI"
+msgid "Filthy Demons get grinded, grated, flushed\n"
+"down the toilet!"
+msgstr ""
+
+#. 『デモンズハンティング』の賞金でコウノトリを買って
+#. モナカちゃんとのコドモを授かるんでーす。
+msgctxt "0011 | KOTOKO UTSUGI"
+msgid "With the Demon Hunting prize money, I'm gonna\n"
+"buy a stork so Monaca and I can have a kid!"
+msgstr ""
+
+#. その為にも…負けられませんッ！
+msgctxt "0012 | KOTOKO UTSUGI"
+msgid "I can't lose... I won't lose!"
+msgstr ""
+
+#. あのロボットにも…どっかに弱点があるんだよね！？
+msgctxt "0013 | KOMARU NAEGI"
+msgid "That robot has to have a weak spot\n"
+"somewhere, right!?"
+msgstr ""
+
+#. まずは…それを探すわよっ！
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "Let's try to find it!"
+msgstr ""
+
+#. そんな銃は反則ですよッ！ルール違反です！
+#. 使ったらダメです！
+msgctxt "0015 | KOTOKO UTSUGI"
+msgid "Hey, that gun is totally cheating! You\n"
+"can't use it! It's against the rules!"
+msgstr ""
+
+#. そんなの知らないよっ！
+#. そっちが勝手に作ったルールでしょ！
+msgctxt "0016 | KOMARU NAEGI"
+msgid "Well, how was *I* supposed to know that rule!?\n"
+"You guys came up with them!"
+msgstr ""
+
+#. …あんたも言うようになったじゃない。
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "...You sure have gotten mouthy."
+msgstr ""
+
+#. 斧が地面に刺さってるタイミングが
+#. チャンスかもしれないわね…
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "Right when the axe connects with the ground\n"
+"seems like a good time to strike..."
+msgstr ""
+
+#. 弱点があったよ！　鎧で隠してたんだね！
+msgctxt "0019 | KOMARU NAEGI"
+msgid "There's the weak spot! Hiding under the armor!"
+msgstr ""
+
