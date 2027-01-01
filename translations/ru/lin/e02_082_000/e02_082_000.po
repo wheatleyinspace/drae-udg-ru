@@ -1,0 +1,86 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:53\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e02_082_000/e02_082_000.po\n"
+"X-Crowdin-File-ID: 1723\n"
+
+#. うーん…さすがは塔和シティーだ。
+#. 最新のセキュリティシステムを使ってるね。
+msgctxt "0001 | ???"
+msgid "Hm, as expected of Towa City. They're using the\n"
+"newest security systems out there."
+msgstr ""
+
+#. これは…ちょっと手強いな。
+msgctxt "0002 | ???"
+msgid "This is gonna be tough..."
+msgstr ""
+
+#. でも…できるんですよね？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "But...you can do it, right?"
+msgstr ""
+
+#. そ、そうだね…できる限り頑張ってみるよ。
+msgctxt "0004 | ???"
+msgid "Y-Yeah. I'll do my best."
+msgstr ""
+
+#. フン…頼りない返答ね。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "That's a pretty vague answer."
+msgstr ""
+
+#. ははっ…頼りないか…
+#. 確かに、そうかもしれないね。
+msgctxt "0006 | ???"
+msgid "Ha, yeah, I guess that's true..."
+msgstr ""
+
+#. 家族にもよく言われたもんだよ。
+#. 頼りない父親だって…
+msgctxt "0007 | ???"
+msgid "My family used to think I was pretty\n"
+"unreliable too..."
+msgstr ""
+
+#. 家族…ですか…
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Family, huh..."
+msgstr ""
+
+#. あ、あんたら…これからって時に、
+#. しんみりしてどうすんのよ…！
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "Y-You guys, we just started! You don't have to\n"
+"get depressed right away..."
+msgstr ""
+
+#. そ、そうだったね…
+msgctxt "0010 | ???"
+msgid "Y-You're right."
+msgstr ""
+
+#. じゃあ…さっそくやってみるよ。
+msgctxt "0011 | ???"
+msgid "Alright, I'll try."
+msgstr ""
+
+#. はい、お願いします。
+msgctxt "0012 | KOMARU NAEGI"
+msgid "Okay, I leave it to you."
+msgstr ""
+
