@@ -1,0 +1,56 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:03\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0012]/file_scrapnote-[0012].po\n"
+"X-Crowdin-File-ID: 2675\n"
+
+#. 選りによって塔和シティが
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Towa City, of all places..."
+msgstr ""
+
+#. 私の今までの人生は、すべて塔和シティの為にあったと
+#. 言っても過言ではない。
+#. 塔和シティの技術力に憧れて、
+#. この街で働く事を夢見て
+#. その為だけに今の今まで生きてきた。
+#. その夢が叶ったと思った矢先に…これだ。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "It's not an exaggeration to say that my entire\n"
+"life up until now has been for the sake of Towa\n"
+"City. I admired Towa City's tech sector and\n"
+"dreamed of working in this town, and I've lived\n"
+"my whole life for that dream. And finally,\n"
+"finally my dream comes true, and this\n"
+"is what happens."
+msgstr ""
+
+#. なんで選りによってこの街だったんだ。
+#. なんで選りによってこのタイミングだったんだ。
+#. まるで私への当てつけのようじゃないか。
+#. 私は私の腕をこの街で試すはずだったんだ。
+#. ああ、命なんかはどうでもいい。
+#. そんな物はいくらでもくれてやるから…
+#. 私の夢を…夢だけは奪わないでくれ…
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "Why did it have to be here of all places? Why\n"
+"did it have to be now!? Is the world doing\n"
+"this out of spite!?\n"
+"I was supposed to test my skills in this city,\n"
+"but instead I'm running for my life. I wish\n"
+"I could take it back. I want my dream back."
+msgstr ""
+
