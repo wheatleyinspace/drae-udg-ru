@@ -1,0 +1,71 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:05\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/profile/profile-[0009]/profile-[0009].po\n"
+"X-Crowdin-File-ID: 2833\n"
+
+#. ？？？
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "???"
+msgstr ""
+
+#. ？？？
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "???"
+msgstr ""
+
+#. １００ｃｍ
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "3'3\""
+msgstr ""
+
+#. ？？？
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "???"
+msgstr ""
+
+#. ？？？
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "???"
+msgstr ""
+
+#. グッドバイブス
+#. ドープなもの
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "Good Vibes\n"
+"Dope things"
+msgstr ""
+
+#. ワックなもの
+#. ヘボクソライマー
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "Wack things\n"
+"Shit rhymes"
+msgstr ""
+
+#. 希望の戦士に大人を殺すアイディアを入
+#. れ知恵しているクマ型ロボット。ヒップ
+#. ホップを感じさせるゴールドの装飾品を
+#. 身にまとっている。１度口を開いたら止
+#. まらないマシンガントークが持ち味。
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "Bear-shaped robot who pushed the idea\n"
+"of killing all the adults. Wears gold\n"
+"accessories to be more \"hip hop.\" A\n"
+"rapid-fire talker who doesn't shut up\n"
+"once he starts talking."
+msgstr ""
+
