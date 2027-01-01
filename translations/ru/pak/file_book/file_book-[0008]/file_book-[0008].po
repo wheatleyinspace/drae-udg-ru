@@ -1,0 +1,63 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:02\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_book/file_book-[0008]/file_book-[0008].po\n"
+"X-Crowdin-File-ID: 2621\n"
+
+#. あの子の中の爆弾２
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "The Bomb Inside Her 2"
+msgstr ""
+
+#. 『あの子の中の爆弾２』
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "\"The Bomb Inside Her 2\""
+msgstr ""
+
+#. 恋をすると爆発してしまう体内の爆弾を気にかけて、
+#. 焼太君と付かず離れずの距離を取り続ける火薬田ゆみ。
+#. 強引な焼太君にはドキッとさせられる事もあるけれど、
+#. 少しでも恋心が芽生えそうな予感を覚えたら、
+#. 焼太君に『いじわる』をしてもらって、
+#. 恋の消火活動に励んでいる。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "Worried about the bomb inside her body that will\n"
+"explode if she \"falls in love,\" Yumi Kayakuda\n"
+"continues to keep her distance from Shota, but\n"
+"even she can't keep her heart from longing for\n"
+"the forceful Shota. Whenever she realizes she is\n"
+"falling in love, she asks Shota to \"bully\" her\n"
+"to keep the flames of passion away from her bomb."
+msgstr ""
+
+#. しかし、今日も今日とて放課後の教室で、
+#. 焼太君に『いじわる』をされていると――！？
+#. 恋心が消えると命の灯が消えてしまう、
+#. 転校生・氷山溶子も大活躍！
+#. 「恋ができないくらいなら、死んだ方がマシだよ！」
+#. 恋の二酸化炭素中毒にご用心！
+#. ちょっとエッチなハラハララブストーリー第２巻！
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "However, one day, while she was getting \"bullied\"\n"
+"by Shota in the classroom after school as usual...\n"
+"The transfer student Tokeko Koriyama, whose light\n"
+"of life goes dark whenever the feeling of love\n"
+"vanishes, steps in!\n"
+"\"If I can't be in love, I'd rather die!\"\n"
+"Beware the carbon dioxide poisoning of life!\n"
+"The 2nd volume of the steamy, torrid love story!"
+msgstr ""
+
