@@ -1,0 +1,265 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:56\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e05_107_001/e05_107_001.po\n"
+"X-Crowdin-File-ID: 2055\n"
+
+#. それが…あんたの筋書きなんじゃないの？
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "That's the idea, isn't it?"
+msgstr ""
+
+#. …ううん、違うよ。
+msgctxt "0002 | MONACA"
+msgid "...Nope, that's not quite it!"
+msgstr ""
+
+#. だって、塔和シティーと未来機関の戦争だけじゃ
+#. 終わらないもん。
+msgctxt "0003 | MONACA"
+msgid "Cuz it won't just end with a war between\n"
+"Towa and Future Foundation."
+msgstr ""
+
+#. …え？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. 塔和シティーのオトナ達を<CLT 03>“絶望の残党”<CLT>だと見るのは
+#. 未来機関の人達だけじゃないよ。
+msgctxt "0005 | MONACA"
+msgid "Future Foundation isn't the only one who'd\n"
+"see the adults as <CLT 03>Remnants of Despair<CLT>."
+msgstr ""
+
+#. 世界中のあっちこっちに散らばっている、
+#. <CLT 03>“絶望の残党”<CLT>の人達もじゃないかな。
+msgctxt "0006 | MONACA"
+msgid "The true <CLT 03>Remnants of Despair<CLT> that are\n"
+"spread all over the world..."
+msgstr ""
+
+#. その勢力は、塔和シティーと未来機関の戦争を知って、
+#. きっと、この街に集まって来るだろうね。
+msgctxt "0007 | MONACA"
+msgid "They'd learn about the war in Towa City, and\n"
+"they'd come charging in."
+msgstr ""
+
+#. そして、ジュンコお姉ちゃんの起こした絶望が、
+#. もう１度この街を起点にして始まるんだよ。
+msgctxt "0008 | MONACA"
+msgid "Towa City would become the heart of a resurgence\n"
+"of the despair that Big Sis Junko left us."
+msgstr ""
+
+#. そこまでやればさ…
+#. もう<CLT 03>“２代目江ノ島盾子”<CLT>を名乗ってもいいよね？
+msgctxt "0009 | MONACA"
+msgid "Worthy of the name of <CLT 03>Junko Enoshima<CLT>, wouldn't\n"
+"you agree?"
+msgstr ""
+
+#. そんな事…本気で考えてるの？
+msgctxt "0010 | KOMARU NAEGI"
+msgid "Are you serious with this?"
+msgstr ""
+
+#. し、心配すんな…どうせハッタリだ。
+msgctxt "0011 | HAIJI TOUWA"
+msgid "She can't be... She's bluffing anyway."
+msgstr ""
+
+#. 大体…もし本当だったとしても、
+#. お前が未来機関に説明すれば収まる話だろ？
+msgctxt "0012 | HAIJI TOUWA"
+msgid "Even if it were true, all you'd have to do is\n"
+"explain the situation to Future Foundation, right?"
+msgstr ""
+
+#. お前が未来機関の人間なら…
+#. それくらいはできるはずだぞ。
+msgctxt "0013 | HAIJI TOUWA"
+msgid "And you're with them, right, Toko? I mean,\n"
+"you could straighten this all out easily."
+msgstr ""
+
+#. うーん、それはどうかなー。
+msgctxt "0014 | MONACA"
+msgid "Hm, I dunnooo..."
+msgstr ""
+
+#. この街が<CLT 03>“あの事件”<CLT>の片棒を担いだ過去がある以上、
+#. いくら説得したって無駄じゃないかな。
+msgctxt "0015 | MONACA"
+msgid "Because this city shares a past with <CLT 03>the<CLT>\n"
+"<CLT 03>incident<CLT>, they won't take any chances."
+msgstr ""
+
+#. そもそも、街中にコドモの死体が転がってる時点で、
+#. もう完全にアウトだよー。
+msgctxt "0016 | MONACA"
+msgid "The moment they see the headless bodies of\n"
+"children in the streets... It's over."
+msgstr ""
+
+#. きっと…腐川さんの説得どころか、
+#. 人質の件さえお構いなしになっちゃうんじゃない？
+msgctxt "0017 | MONACA"
+msgid "They wouldn't even care about their hostage\n"
+"or Miss Toko's testimony, don't you think?"
+msgstr ""
+
+#. …なッ！
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "...What!?"
+msgstr ""
+
+#. <CLT 03>『子供の被害者』<CLT>ってね…それくらい強烈なんだよ。
+msgctxt "0019 | MONACA"
+msgid "<CLT 03>Child victims<CLT> have quite an impact\n"
+"on people."
+msgstr ""
+
+#. ほら、モナカが最初に言ったでしょ？
+#. 可哀想な子供は最強だってさ。
+msgctxt "0020 | MONACA"
+msgid "It's just like I said from the beginning. Pitiful\n"
+"children are the most powerful."
+msgstr ""
+
+#. それが…あんたの目的だったのね。
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "So that was your plan..."
+msgstr ""
+
+#. <CLT 03>『子供の被害者』<CLT>を作り出す為に、
+#. あえて、大人達に復讐させようとしてるのね？
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "You need the adults to take revenge, so they\n"
+"will cause more <CLT 03>child victims<CLT>."
+msgstr ""
+
+#. <CLT 03>『子供のいない大人』<CLT>を選んで生き残らせたのも、
+#. その復讐をやりやすくする為だったのね？
+msgctxt "0023 | TOUKO FUKAWA"
+msgid "You chose <CLT 03>adults with no children<CLT> because you\n"
+"thought they'd kill the kids with no remorse."
+msgstr ""
+
+#. だってー、<CLT 03>『子供のいないオトナ』<CLT>の方が、
+#. 遠慮なく子供達に復讐してくれそうでしょ？
+msgctxt "0024 | MONACA"
+msgid "I mean, <CLT 03>adults with no children<CLT> wouldn't have\n"
+"a single bit of mercy, would they?"
+msgstr ""
+
+#. ま、待てよ…じゃあオレらは…
+#. お前に選別されて…生き残らされてたってのか？
+msgctxt "0025 | HAIJI TOUWA"
+msgid "W-Wait, then... We were... We were sorted\n"
+"and kept alive...?"
+msgstr ""
+
+#. すべては大人に復讐させる為…
+#. あんたがこまるを利用したのも…その為なんでしょ？
+msgctxt "0026 | TOUKO FUKAWA"
+msgid "You used Komaru to incite the adults to take\n"
+"revenge against the kids, didn't you?"
+msgstr ""
+
+#. …えっ？
+msgctxt "0027 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. うふ、うふふふ。
+msgctxt "0028 | MONACA"
+msgid "Ufu, fufufu..."
+msgstr ""
+
+#. …うぷぷぷぷぷぷぷぷ。
+msgctxt "0029 | MONACA"
+msgid "...Puhuhuhu..."
+msgstr ""
+
+#. いくらモナカからのサポートがあったとは言え、
+#. お姉ちゃんの活躍は、本当に見事だったよ。
+msgctxt "0030 | MONACA"
+msgid "Monaca may have helped things along... But\n"
+"Miss Komaru's transformation was her own doing."
+msgstr ""
+
+#. か弱い少女が、絶望を乗り越えて成長していく姿は、
+#. <CLT 03>“希望”<CLT>そのものだったね。
+msgctxt "0031 | MONACA"
+msgid "That delicate little girl maturing, growing\n"
+"to overcome the despair as <CLT 03>hope<CLT> itself."
+msgstr ""
+
+#. やがて、街を救おうと思えるまでに成長したあなたは、
+#. 秘密基地にいる大人達の<CLT 03>“希望”<CLT>になった…
+msgctxt "0032 | MONACA"
+msgid "You even grew to care about this town, wanting\n"
+"to save it, becoming the <CLT 03>hope<CLT> for the adults..."
+msgstr ""
+
+#. でもね…<CLT 03>“希望”<CLT>なんて、
+#. そんなにいいものじゃないんだよ。
+msgctxt "0033 | MONACA"
+msgid "But even so... You know <CLT 03>hope<CLT> isn't\n"
+"always a good thing."
+msgstr ""
+
+#. <CLT 03>“希望”<CLT>は時に他人を傷付ける敵意にもなる…
+#. ちょうど…今みたいにね。
+msgctxt "0034 | MONACA"
+msgid "At times, <CLT 03>hope<CLT> can be a terrible burden... It\n"
+"can be a drive to hurt others. Just like now."
+msgstr ""
+
+#. そ、そんな…！
+msgctxt "0035 | KOMARU NAEGI"
+msgid "Th-That's..."
+msgstr ""
+
+#. 大切な人の解体ショーを生中継された人間に、
+#. <CLT 03>“希望”<CLT>を与えたらどうなると思ったー？
+msgctxt "0036 | MONACA"
+msgid "What did you think would happen if you gave people\n"
+"who watched their loved ones die <CLT 03>hope<CLT>?"
+msgstr ""
+
+#. 明るく前向きに頑張ってくれると思ったー？
+#. そんな訳ないじゃーん。
+msgctxt "0037 | MONACA"
+msgid "Didja think they'd all be positive, working\n"
+"together, nice and peacefully? Of cooourse not!"
+msgstr ""
+
+#. その人は、絶対に…
+#. 復讐に生きる魔物に進化しちゃうんだよ。
+msgctxt "0038 | MONACA"
+msgid "They will turn into Demons. Demons who\n"
+"live for revenge."
+msgstr ""
+
+#. ほら…聞いてみなよ…
+msgctxt "0039 | MONACA"
+msgid "You see? Just *listen* to them..."
+msgstr ""
+
