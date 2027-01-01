@@ -1,0 +1,478 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:54\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e04_040_001/e04_040_001.po\n"
+"X-Crowdin-File-ID: 1851\n"
+
+#. 最初に、キミがパラシュートで病院に降りた時、
+#. どうして都合良く腐川さんが現れたと思う？
+msgctxt "0001 | SERVANT"
+msgid "When you first arrived at the hospital on your\n"
+"parachute, did you know why Toko turned up there?"
+msgstr ""
+
+#. キミが落ちてくる場所を教えて貰ってたからこそ、
+#. 彼女はあの場に助けに行けたんだよ。
+msgctxt "0002 | SERVANT"
+msgid "She came to save you because she was\n"
+"told where you would be landing."
+msgstr ""
+
+#. そうじゃなきゃ…
+#. あんなご都合主義丸出しの展開は起こらないでしょ。
+msgctxt "0003 | SERVANT"
+msgid "How else could you possibly explain such\n"
+"a contrived encounter?"
+msgstr ""
+
+#. つまり、腐川さんがキミと行動を共にしてたのは、
+#. ボクとの約束を果たす為だったんだよ。
+msgctxt "0004 | SERVANT"
+msgid "The reason Toko has been your companion through\n"
+"all this was because of her deal with me."
+msgstr ""
+
+#. う、嘘だよ…そんなの絶対に嘘だよ…！
+msgctxt "0005 | KOMARU NAEGI"
+msgid "L-Lies! You're lying..."
+msgstr ""
+
+#. ………………
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. ボクがわざわざ腐川さんに協力をお願いしたのも、
+#. キミにこのゲームをクリアして貰いたかったからだよ。
+msgctxt "0007 | SERVANT"
+msgid "I went through considerable trouble making\n"
+"sure you would complete this little game."
+msgstr ""
+
+#. １度失った未来機関の銃を渡したのもそうだし…
+#. モノクマキッズがキミにアイテムを渡したのもそう…
+msgctxt "0008 | SERVANT"
+msgid "Returning the Hacking Gun you had lost, having\n"
+"the Monokuma Kids deliver items... That was me."
+msgstr ""
+
+#. ゲームバランスってヤツだよ。
+#. ほら、ゲームやってて思った事あるでしょ？
+msgctxt "0009 | SERVANT"
+msgid "Consider it \"game balance,\" as they say. You've\n"
+"thought about it before, I'm sure."
+msgstr ""
+
+#. どうして、敵は都合良くアイテムを落としたり、
+#. ギリギリで進めるような基地なんかを作るのかって。
+msgctxt "0010 | SERVANT"
+msgid "Why enemies conveniently drop items, why the path\n"
+"you must travel on to advance is always clear..."
+msgstr ""
+
+#. このゲームは子供達が楽しむ為に始めたものだけど、
+#. 同時に<CLT 03>『キミに成長して貰う為のゲーム』<CLT>だったんだ。
+msgctxt "0011 | SERVANT"
+msgid "The game began as a way for the children to have\n"
+"fun, but it was also a <CLT 03>game to help you grow<CLT>."
+msgstr ""
+
+#. …ボクがそうしたんだけどね。
+msgctxt "0012 | SERVANT"
+msgid "And I am the one who made it that way."
+msgstr ""
+
+#. な、なんで…わたしに…？
+msgctxt "0013 | KOMARU NAEGI"
+msgid "Wh-Why me...?"
+msgstr ""
+
+#. …ん？　どうしてそんなにキミにこだわったのかって？
+msgctxt "0014 | SERVANT"
+msgid "Hm? You mean, why was I so particular\n"
+"about choosing you?"
+msgstr ""
+
+#. もちろん、<CLT 03>『キミのお兄さん』<CLT>のせいだよ。
+msgctxt "0015 | SERVANT"
+msgid "Well, that is all <CLT 03>your brother's<CLT> fault,\n"
+"of course."
+msgstr ""
+
+#. お兄ちゃんの…？
+msgctxt "0016 | KOMARU NAEGI"
+msgid "Makoto?"
+msgstr ""
+
+#. <CLT 03>“彼”<CLT>があの憎き江ノ島盾子を倒してしまった時、
+#. ボクはまったくの蚊帳の外だったからね。
+msgctxt "0017 | SERVANT"
+msgid "<CLT 03>He<CLT> defeated Junko Enoshima, the one I truly\n"
+"hate... And I wasn't there to witness it."
+msgstr ""
+
+#. だから今度こそ…間近でその活躍が見たかったんだ。
+msgctxt "0018 | SERVANT"
+msgid "That's why, this time around... I wanted to\n"
+"see the action up close."
+msgstr ""
+
+#. それに…キミは素質があった彼とは違って、
+#. 正真正銘<CLT 03>『何もできない普通の女の子』<CLT>でしかない…
+msgctxt "0019 | SERVANT"
+msgid "And not only that. Unlike him, an Ultimate, you\n"
+"are a <CLT 03>normal girl who can't do anything<CLT>..."
+msgstr ""
+
+#. でもね…だからこそなんだ。
+msgctxt "0020 | SERVANT"
+msgid "That was particularly compelling."
+msgstr ""
+
+#. 実の兄は<CLT 03>『希望の象徴』<CLT>とも呼べるヒーローなのに、
+#. それと比べるにも値しない退屈すぎる妹…
+msgctxt "0021 | SERVANT"
+msgid "Her brother, a hero, the <CLT 03>Symbol of Hope<CLT>. The\n"
+"little sister, utterly boring by comparison..."
+msgstr ""
+
+#. そんなキミが絶望から立ち上がる姿こそ、
+#. 人々の希望になれるんだよ。
+msgctxt "0022 | SERVANT"
+msgid "If someone like you were to stand against\n"
+"despair...that would bring hope to the people."
+msgstr ""
+
+#. いつだって<CLT 03>“希望”<CLT>は、
+#. 弱者の側から生まれるものなんだ。
+msgctxt "0023 | SERVANT"
+msgid "<CLT 03>Hope<CLT> is exclusively found on the side of the\n"
+"weak. The losing side."
+msgstr ""
+
+#. 大金星、ジャイアントキリング…
+#. 弱小チームが強豪チームに勝つ姿に感動するようにね。
+msgctxt "0024 | SERVANT"
+msgid "People are touched by underdog stories. Slaying\n"
+"Goliath, the weaker team winning a game..."
+msgstr ""
+
+#. 世の中の大半はなんの才能もない弱者だからこそ、
+#. 人々は弱者の勝利に共感するんだよ。
+msgctxt "0025 | SERVANT"
+msgid "The majority of society is made up of the weak\n"
+"and untalented. They are inspired by such tales."
+msgstr ""
+
+#. な、何言ってるの…？
+msgctxt "0026 | KOMARU NAEGI"
+msgid "Wh-What are you saying?"
+msgstr ""
+
+#. ボクの考えが確かなら…
+#. キミは間違いなく、彼以上の輝きを放てるはずなんだ。
+msgctxt "0027 | SERVANT"
+msgid "If my assumptions are correct... You will\n"
+"release a light even brighter than his."
+msgstr ""
+
+#. その為にも、キミには活躍して貰わないと困るんだよ。
+msgctxt "0028 | SERVANT"
+msgid "And in order for that to happen, I need you\n"
+"to participate in my game."
+msgstr ""
+
+#. キミはゲームを通じて成長し、
+#. ラスボスを倒して、この街の希望になるんだ。
+msgctxt "0029 | SERVANT"
+msgid "Through the game, you will grow, defeat the\n"
+"Final Boss, and become the hope for this town."
+msgstr ""
+
+#. だから、途中でやめるなんて絶対にダメなんだよ。
+msgctxt "0030 | SERVANT"
+msgid "That's why it would be quite disappointing if you\n"
+"give up halfway through."
+msgstr ""
+
+#. さぁ、この街を絶望から救ってくれよ！
+#. めくるめく絶望に打ち勝つ<CLT 03>希望<CLT>の光をボクに見せてよ！
+msgctxt "0031 | SERVANT"
+msgid "Please! Save this town from despair! Show me your\n"
+"dazzling light of <CLT 03>hope<CLT> to crush despair!"
+msgstr ""
+
+#. わたしが<CLT 03>“希望”<CLT>って…何？
+#. あなたの言ってる事…全然わかんないよ…
+msgctxt "0032 | KOMARU NAEGI"
+msgid "What do you mean? I'm...<CLT 03>hope<CLT>?\n"
+"I don't understand what you mean at all..."
+msgstr ""
+
+#. そっか…まだわかって貰えないんだ。
+#. きっと、ボクの熱意が足りないせいだね。
+msgctxt "0033 | SERVANT"
+msgid "Ah, I see, so you still don't understand. I blame\n"
+"myself, I should have been more enthusiastic."
+msgstr ""
+
+#. けど…どう思われようとも、
+#. ボクは本当に信じてるんだよ。
+msgctxt "0034 | SERVANT"
+msgid "But regardless... I truly do believe in you."
+msgstr ""
+
+#. たとえ、どんなに大きな絶望が立ちはだかろうと、
+#. 必ず最後には希望が勝つってね。
+msgctxt "0035 | SERVANT"
+msgid "No matter how big the despair... Hope will\n"
+"always win in the end."
+msgstr ""
+
+#. だから…ボクは安心して絶望にもなれるんだ。
+msgctxt "0036 | SERVANT"
+msgid "That is why I feel no remorse becoming\n"
+"despair myself."
+msgstr ""
+
+#. あ、あなたも…おかしいよ…！
+#. 絶対まともじゃないって…！
+msgctxt "0037 | KOMARU NAEGI"
+msgid "Y-You're just as crazy as those kids... You must\n"
+"be insane!"
+msgstr ""
+
+#. ま、ボクの事なんかどうでもいいんだよ。
+#. それより…２人はこれからどうするつもりなの？
+msgctxt "0038 | SERVANT"
+msgid "Who cares about me? The more important thing is\n"
+"what you two are going to do now."
+msgstr ""
+
+#. 腐川さんの<CLT 03>“嘘”<CLT>は、
+#. もうすっかりバレちゃった訳だけどさ…
+msgctxt "0039 | SERVANT"
+msgid "I mean, now that Toko's <CLT 03>lie<CLT> has\n"
+"been uncovered..."
+msgstr ""
+
+#. 腐川さん…
+#. お願いだから…本当の事を教えてよ…
+msgctxt "0040 | KOMARU NAEGI"
+msgid "Toko... Please, just...tell me the truth..."
+msgstr ""
+
+#. ………………
+msgctxt "0041 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. あの人が言ってるの…嘘だよね？
+msgctxt "0042 | KOMARU NAEGI"
+msgid "What he's saying, it's a lie...right?"
+msgstr ""
+
+#. わたしが十神さんの身代わりって…
+#. だから…今まで守ってくれたんだって…
+msgctxt "0043 | KOMARU NAEGI"
+msgid "That I'm...gonna be traded for Byakuya...\n"
+"And you've been lying this whole time..."
+msgstr ""
+
+#. …そんなの、嘘だよね？
+msgctxt "0044 | KOMARU NAEGI"
+msgid "That's... That's got to be a lie, right?"
+msgstr ""
+
+#. ………………
+msgctxt "0045 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. 答えてよ、腐川さんっ！
+msgctxt "0046 | KOMARU NAEGI"
+msgid "Answer me, Toko!"
+msgstr ""
+
+#. だ、誰が…好きであんたみたいのを助けるのよっ！
+#. そんな訳ないじゃない！
+msgctxt "0047 | TOUKO FUKAWA"
+msgid "Wh-Who would actually want to save someone\n"
+"like you!? Of course it's not a lie!"
+msgstr ""
+
+#. …ッ！
+msgctxt "0048 | KOMARU NAEGI"
+msgid "What...?"
+msgstr ""
+
+#. 今まで…あんたを守ってやったのも…
+#. あんたを励ましてきたのも…
+msgctxt "0049 | TOUKO FUKAWA"
+msgid "All this time I was protecting you and\n"
+"cheering you up..."
+msgstr ""
+
+#. 全部、白夜様の為に決まってんじゃないのっ！
+msgctxt "0050 | TOUKO FUKAWA"
+msgid "It was all for the sake of Master Byakuya!"
+msgstr ""
+
+#. 腐川…さん…？
+msgctxt "0051 | KOMARU NAEGI"
+msgid "Toko..."
+msgstr ""
+
+#. そうよ…あたしはあんたをハメたのよ。
+msgctxt "0052 | TOUKO FUKAWA"
+msgid "That's right. I was deceiving you."
+msgstr ""
+
+#. それも知らずに…腐川さん腐川さんって、
+#. バカみたいにあたしを頼ってた…あんたが悪いのよ。
+msgctxt "0053 | TOUKO FUKAWA"
+msgid "And you just kept relying on me! \"Toko, Toko!\"\n"
+"Trusting me like an idiot... It's your fault."
+msgstr ""
+
+#. わたしは…腐川さんを信じてたから…
+msgctxt "0054 | KOMARU NAEGI"
+msgid "I... I believed in you..."
+msgstr ""
+
+#. だから…信じてんじゃないわよっ！
+msgctxt "0055 | TOUKO FUKAWA"
+msgid "W-Well you shouldn't have done that!"
+msgstr ""
+
+#. なんで…あたしみたいな女を信じるのよ…
+#. 二重人格で…しかも殺人鬼なんて…異常な女を。
+msgctxt "0056 | TOUKO FUKAWA"
+msgid "Why would you believe in me!? I have a split\n"
+"personality with a serial killer! I'm abnormal!"
+msgstr ""
+
+#. い、今までずっと…
+#. 誰も…あたしなんか信用しなかったわよ…
+msgctxt "0057 | TOUKO FUKAWA"
+msgid "A-All my life, nobody...even tried to trust me."
+msgstr ""
+
+#. ずっと…ずっとそうだった…
+msgctxt "0058 | TOUKO FUKAWA"
+msgid "It's always been like that."
+msgstr ""
+
+#. それが当たり前だったから…
+#. あたしは…安心して騙してたのに…
+msgctxt "0059 | TOUKO FUKAWA"
+msgid "That's why...I've never had a problem\n"
+"lying to people."
+msgstr ""
+
+#. それなのにっ！
+#. なんで、あんたはあたしなんかを信じるのよっ！
+msgctxt "0060 | TOUKO FUKAWA"
+msgid "But regardless, why do you believe in\n"
+"someone like me!?"
+msgstr ""
+
+#. 腐川さん…
+msgctxt "0061 | KOMARU NAEGI"
+msgid "Toko..."
+msgstr ""
+
+#. あたしは…最初からあんたの事なんか大嫌いなのよ！
+#. 一緒にいるだけで…苦痛だったわ！
+msgctxt "0062 | TOUKO FUKAWA"
+msgid "From the very start, I hated you! Just\n"
+"being with you was insufferable!"
+msgstr ""
+
+#. 嘘だよ…そんなの嘘だよぉ…
+msgctxt "0063 | KOMARU NAEGI"
+msgid "Lies... It's all lies..."
+msgstr ""
+
+#. 嘘じゃない！　全部本当よっ！！
+msgctxt "0064 | TOUKO FUKAWA"
+msgid "I'm not lying! It's the truth!"
+msgstr ""
+
+#. 最初からずっとあんたを騙してたのよ！
+#. それに気付かなかった…あんたが間抜けなんじゃない！
+msgctxt "0065 | TOUKO FUKAWA"
+msgid "I tricked you from the start! You were a\n"
+"fool not to realize it!"
+msgstr ""
+
+#. あんたは…卑怯者の腐川冬子にハメられたクソ間抜け！
+#. それだけの…単純な話なのよっ！
+msgctxt "0066 | TOUKO FUKAWA"
+msgid "You're just a stupid idiot who got set up by\n"
+"the coward Toko Fukawa! Simple as that!"
+msgstr ""
+
+#. あのさぁ、腐川さん…
+#. それだと逆効果なんじゃないかな？
+msgctxt "0067 | SERVANT"
+msgid "Ah, Toko... Don't you think that maybe your\n"
+"ranting isn't helping...?"
+msgstr ""
+
+#. そんな風に言うと…彼女はなんの気兼ねもなく、
+#. キミを置いてっちゃうよね？
+msgctxt "0068 | SERVANT"
+msgid "If you put it like that, she will be even *more*\n"
+"motivated to leave you behind, will she not?"
+msgstr ""
+
+#. 止めるんだったら、もっと全力を尽くして止めないと。
+#. 十神クンが大切なんでしょう？
+msgctxt "0069 | SERVANT"
+msgid "If you want to stop her, you've got to try harder.\n"
+"Byakuya is important to you, right?"
+msgstr ""
+
+#. ………………
+msgctxt "0070 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. やるしか…ないみたいね…
+#. 力ずくだろうと…なんだろうと…
+msgctxt "0071 | TOUKO FUKAWA"
+msgid "Guess there's no other way... By force if I\n"
+"have to..."
+msgstr ""
+
+#. ち、力ずくって…
+msgctxt "0072 | KOMARU NAEGI"
+msgid "...Force?"
+msgstr ""
+
+#. 殺る殺る殺る殺る殺る殺る殺る殺る殺る殺る殺る殺る！
+#. 殺るっきゃなーい！
+msgctxt "0073 | GENOCIDER SHOU"
+msgid "Gotta kiiill! Kill kill kill kill! I got no\n"
+"choice, I gotta start the slicin'!"
+msgstr ""
+
+#. …ふ、腐川さん！？
+msgctxt "0074 | KOMARU NAEGI"
+msgid "Toko!?"
+msgstr ""
+
