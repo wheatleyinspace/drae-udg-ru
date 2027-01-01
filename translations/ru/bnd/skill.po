@@ -1,0 +1,331 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/bnd/skill.po\n"
+"X-Crowdin-File-ID: 2601\n"
+"Language-Team: Russian\n"
+"Language: ru_RU\n"
+"PO-Revision-Date: 2027-01-01 19:02\n"
+
+#. 期待の肉体
+msgctxt "0002"
+msgid "#i-2#.Highly-Anticipated Body"
+msgstr ""
+
+#. 最大体力値＋１
+msgctxt "0006"
+msgid "Max HP +1"
+msgstr ""
+
+#. 注目の肉体
+msgctxt "0010"
+msgid "#i-2#.Star Body"
+msgstr ""
+
+#. 最大体力値＋１
+msgctxt "0014"
+msgid "Max HP +1"
+msgstr ""
+
+#. 羨望の肉体
+msgctxt "0018"
+msgid "#i-2#.Envious Body"
+msgstr ""
+
+#. 最大体力値＋１
+msgctxt "0022"
+msgid "Max HP +1"
+msgstr ""
+
+#. 目覚めた女子力
+msgctxt "0026"
+msgid "#i-2#.Awakened Girl Power"
+msgstr ""
+
+#. 体力回復効果＋１
+msgctxt "0030"
+msgid "Healing Item Effect +1"
+msgstr ""
+
+#. 溢れる女子力
+msgctxt "0034"
+msgid "#i-2#.Brimming Girl Power"
+msgstr ""
+
+#. 体力回復効果＋１
+msgctxt "0038"
+msgid "Healing Item Effect +1"
+msgstr ""
+
+#. 揺るぎない女子力
+msgctxt "0042"
+msgid "#i-2#.Unwavering Girl Power"
+msgstr ""
+
+#. 体力回復効果＋１
+msgctxt "0046"
+msgid "Healing Item Effect +1"
+msgstr ""
+
+#. 暴力衝動
+msgctxt "0050"
+msgid "#i-2#.Violent Urge"
+msgstr ""
+
+#. 電池最大所持数＋１
+msgctxt "0054"
+msgid "Max Batteries +1"
+msgstr ""
+
+#. 破壊衝動
+msgctxt "0058"
+msgid "#i-2#.Destroying Urge"
+msgstr ""
+
+#. 電池最大所持数＋１
+msgctxt "0062"
+msgid "Max Batteries +1"
+msgstr ""
+
+#. 殺人衝動
+msgctxt "0066"
+msgid "#i-2#.Killing Urge"
+msgstr ""
+
+#. 電池最大所持数＋１
+msgctxt "0070"
+msgid "Max Batteries +1"
+msgstr ""
+
+#. レイズ
+msgctxt "0074"
+msgid "#i-2#.Raise"
+msgstr ""
+
+#. モノクマメダル獲得枚数が
+#. 少し増える
+msgctxt "0078"
+msgid "#l38#.Number of Monocoins \n"
+"obtained increases slightly"
+msgstr ""
+
+#. リレイズ
+msgctxt "0082"
+msgid "#i-2#.Reraise"
+msgstr ""
+
+#. モノクマメダル獲得枚数が
+#. 増える
+msgctxt "0086"
+msgid "#l38#.Number of Monocoins \n"
+"obtained increases"
+msgstr ""
+
+#. 超レイズ
+msgctxt "0090"
+msgid "#i-2#.Super Raise"
+msgstr ""
+
+#. モノクマメダル獲得枚数が
+#. たくさん増える
+msgctxt "0094"
+msgid "#l38#.Number of Monocoins \n"
+"obtained increases greatly"
+msgstr ""
+
+#. 一夜漬け
+msgctxt "0098"
+msgid "#i-2#.One Nighter"
+msgstr ""
+
+#. 経験値獲得量が
+#. 少し増える
+msgctxt "0102"
+msgid "#l38#.EXP obtained increases \n"
+"slightly"
+msgstr ""
+
+#. 日々の努力
+msgctxt "0106"
+msgid "#i-2#.Daily Effort"
+msgstr ""
+
+#. 経験値獲得量が
+#. 増える
+msgctxt "0110"
+msgid "EXP obtained increases "
+msgstr ""
+
+#. 超勉強法
+msgctxt "0114"
+msgid "#i-2#.Super Studying Technique"
+msgstr ""
+
+#. 経験値獲得量が
+#. たくさん増える
+msgctxt "0118"
+msgid "#l38#.EXP obtained increases \n"
+"greatly"
+msgstr ""
+
+#. 採集家
+msgctxt "0122"
+msgid "#i-2#.Gatherer"
+msgstr ""
+
+#. 敵を倒した時、アイテムが
+#. 少し出やすくなる
+msgctxt "0126"
+msgid "#l38#.Items slightly more likely to \n"
+"drop after defeating enemy"
+msgstr ""
+
+#. 発掘家
+msgctxt "0130"
+msgid "#i-2#.Excavator"
+msgstr ""
+
+#. 敵を倒した時、アイテムが
+#. 出やすくなる
+msgctxt "0134"
+msgid "#l38#.Items more likely to drop \n"
+"after defeating enemy"
+msgstr ""
+
+#. 冒険家
+msgctxt "0138"
+msgid "#i-2#.Adventurer"
+msgstr ""
+
+#. 敵を倒した時、アイテムが
+#. とても出やすくなる
+msgctxt "0142"
+msgid "#l38#.Items highly more likely to \n"
+"drop after defeating enemy"
+msgstr ""
+
+#. 速射技術
+msgctxt "0146"
+msgid "#i-2#.Quickfire Skill"
+msgstr ""
+
+#. 照準の移動速度が少しあがる
+msgctxt "0150"
+msgid "#l38#.Increases laser sight move \n"
+"speed slightly"
+msgstr ""
+
+#. 速射技術改
+msgctxt "0154"
+msgid "#i-2#.Super Quickfire Skill"
+msgstr ""
+
+#. 照準の移動速度があがる
+msgctxt "0158"
+msgid "#l38#.Increases laser sight move \n"
+"speed"
+msgstr ""
+
+#. 精密射撃
+msgctxt "0162"
+msgid "#i-2#.Precision Shot"
+msgstr ""
+
+#. 照準の移動速度を少しさげる
+msgctxt "0166"
+msgid "#l38#.Decreases laser sight move \n"
+"speed slightly"
+msgstr ""
+
+#. 精密射撃改
+msgctxt "0170"
+msgid "#i-2#.Super Precision Shot"
+msgstr ""
+
+#. 照準の移動速度をさげる
+msgctxt "0174"
+msgid "#l38#.Decreases laser sight move \n"
+"speed"
+msgstr ""
+
+#. 戦闘技術
+msgctxt "0178"
+msgid "#i-2#.Battle Skill"
+msgstr ""
+
+#. 銃を構えている時でも
+#. 走れるようになる
+msgctxt "0182"
+msgid "#l38#.Komaru can run even when \n"
+"the Hacking Gun is readied"
+msgstr ""
+
+#. オートロック
+msgctxt "0186"
+msgid "#i-2#.Autolock"
+msgstr ""
+
+#. 敵が近くにいるとき、
+#. 自動で照準を合わせる
+msgctxt "0190"
+msgid "#l38#.Automatically focuses the \n"
+"laser sight on the closest \n"
+"enemy"
+msgstr ""
+
+#. 電力アップ
+msgctxt "0194"
+msgid "#i-2#.Electric Up"
+msgstr ""
+
+#. ゼツボウタイム後の敵の
+#. 痺れ時間が少し増える
+msgctxt "0198"
+msgid "#l38#.Enemy paralysis time \n"
+"increases slightly after \n"
+"Despair Time"
+msgstr ""
+
+#. 二人の絆
+msgctxt "0202"
+msgid "#i-2#.A Girl's Bond"
+msgstr ""
+
+#. ゼツボウタイム後の敵の
+#. 痺れ時間が増える
+msgctxt "0206"
+msgid "#l38#.Enemy paralysis time \n"
+"increases after Despair Time"
+msgstr ""
+
+#. 節電上手
+msgctxt "0210"
+msgid "#i-2#.Saving God"
+msgstr ""
+
+#. ゼツボウタイムの
+#. 青色幅が広がる
+msgctxt "0214"
+msgid "#l38#.Despair Time's Yellow Range \n"
+"Increases"
+msgstr ""
+
+#. 自家発電
+msgctxt "0218"
+msgid "#i-2#.Inner Power Generator"
+msgstr ""
+
+#. ゼツボウタイムの
+#. 青色幅が広がる
+msgctxt "0222"
+msgid "#l38#.Despair Time's Blue Range \n"
+"Increases"
+msgstr ""
+
