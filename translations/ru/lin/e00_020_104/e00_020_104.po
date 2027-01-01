@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:50\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e00_020_104/e00_020_104.po\n"
+"X-Crowdin-File-ID: 1487\n"
+
+#. モナカはねー、モナカって言うんだー。
+#. <CLT 03>“希望の戦士”<CLT>で<CLT 03>“魔法使い”<CLT>をやってるのー。
+msgctxt "0001 | MONACA"
+msgid "Monaca is called Monaca! Monaca's a <CLT 03>Mage<CLT>\n"
+"in the <CLT 03>Warriors of Hope<CLT>."
+msgstr ""
+
+#. 小学校に通ってた頃は、
+#. <CLT 03>“超小学生級の学活の時間”<CLT>って呼ばれてたんだよー。
+msgctxt "0002 | MONACA"
+msgid "I was known as <CLT 03>Li'l Ultimate Homeroom<CLT> while\n"
+"I was in elementary school."
+msgstr ""
+
+#. 学活に<CLT 03>“超”<CLT>も<CLT 03>“凡”<CLT>もないって思うかもしれないけど
+#. 人をまとめられるのも立派な才能なんだってー。
+msgctxt "0003 | MONACA"
+msgid "You might think there are no <CLT 03>Ultimates<CLT> and\n"
+"<CLT 03>Commons<CLT> in a class like Homeroom, but there are!"
+msgstr ""
+
+#. でも…モナカにしたら、まとめるって言うか、
+#. 助けて貰ってるって感覚なんだけどねー。
+msgctxt "0004 | MONACA"
+msgid "For me, my skill isn't really about uniting\n"
+"people, it's about getting them all to help me."
+msgstr ""
+
+#. 不思議と、モナカの周りには、
+#. ステキな人ばっかり集まってくるんだー。
+msgctxt "0005 | MONACA"
+msgid "Believe it or not, I bring together a lot\n"
+"of wonderful people..."
+msgstr ""
+
+#. あなたも…モナカにとって、
+#. ステキな人になってくれると嬉しいな。
+msgctxt "0006 | MONACA"
+msgid "It would be nice if you could be a wonderful\n"
+"person for Monaca, too..."
+msgstr ""
+
