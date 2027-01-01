@@ -1,0 +1,85 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:59\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e53_001_001/e53_001_001.po\n"
+"X-Crowdin-File-ID: 2335\n"
+
+#. トレイラーが道を塞いでるよ！
+msgctxt "0001 | KOMARU NAEGI"
+msgid "The trailer is blocking the way!"
+msgstr ""
+
+#. どかせられねーのか！？
+msgctxt "0002 | YUUTA ASAHINA"
+msgid "Is there some way we can move this?"
+msgstr ""
+
+#. なんだよ、あの連中…！
+msgctxt "0003 | YUUTA ASAHINA"
+msgid "What's with them!?"
+msgstr ""
+
+#. おまる！　なんとかしなさいよっ！
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Omaru! Do something!"
+msgstr ""
+
+#. クソ、また出て来やがった…！
+msgctxt "0005 | YUUTA ASAHINA"
+msgid "Dammit, they came out again!"
+msgstr ""
+
+#. よし、一気に駆け抜けるぞ！
+msgctxt "0006 | YUUTA ASAHINA"
+msgid "Alright, let's run! Full speed!"
+msgstr ""
+
+#. 後もう少しだ、頑張れよ！
+msgctxt "0007 | YUUTA ASAHINA"
+msgid "Just a bit more now, let's go!"
+msgstr ""
+
+#. 早く逃げねーと崩れちまうぞ！
+msgctxt "0008 | YUUTA ASAHINA"
+msgid "We gotta run, it's gonna collapse!"
+msgstr ""
+
+#. わ、わかってるよ！
+msgctxt "0009 | KOMARU NAEGI"
+msgid "I know, I know!"
+msgstr ""
+
+#. あぁ！　もうダメだっ！
+msgctxt "0010 | YUUTA ASAHINA"
+msgid "Ah! We're done for!"
+msgstr ""
+
+#. あぁ！　もうダメだっ！
+msgctxt "0011 | YUUTA ASAHINA"
+msgid "Ah! We're done for!"
+msgstr ""
+
+#. うわあああああああ！
+msgctxt "0012 | YUUTA ASAHINA"
+msgid "Uwaaaah!"
+msgstr ""
+
+#. クソ…このままじゃ橋が崩れちまう…！
+msgctxt "0013 | YUUTA ASAHINA"
+msgid "Dammit, if this keeps up, the whole\n"
+"bridge is gonna collapse!"
+msgstr ""
+
