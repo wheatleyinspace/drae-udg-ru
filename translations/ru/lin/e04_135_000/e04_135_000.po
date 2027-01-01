@@ -1,0 +1,312 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:55\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e04_135_000/e04_135_000.po\n"
+"X-Crowdin-File-ID: 1889\n"
+
+#. ちょうど、敵の攻撃も小康状態みてーだ。
+#. 今の内に出発するぞ。
+msgctxt "0001 | HAIJI TOUWA"
+msgid "Looks like the Monokumas are easing off a bit.\n"
+"Now's a good time to head out."
+msgstr ""
+
+#. あの…行くってどこに？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Um...where are we going?"
+msgstr ""
+
+#. だから言ってんだろ…奥の手がある場所だってよ。
+msgctxt "0003 | HAIJI TOUWA"
+msgid "Didn't I tell you? The place where our\n"
+"trump card is hidden."
+msgstr ""
+
+#. だから…その<CLT 03>『奥の手』<CLT>ってなんなのよ。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "And just what the hell is this \"<CLT 03>trump card<CLT>\"\n"
+"and why didn't you say anything about it earlier?"
+msgstr ""
+
+#. …勿体ぶる訳じゃねーんだが、
+#. ちょっと、口で説明するのが難しくてな…
+msgctxt "0005 | HAIJI TOUWA"
+msgid "I'm not trying to be cryptic, it's just...\n"
+"hard to explain in words."
+msgstr ""
+
+#. だから…まずは自分の目で確認してくれ。
+#. 話はそれからだ。
+msgctxt "0006 | HAIJI TOUWA"
+msgid "It's much easier if you see it with your own\n"
+"eyes. Then you'll understand, I promise."
+msgstr ""
+
+#. 『行ってからのお楽しみ』なんて言い訳…
+#. ９０年代の少年誌じゃあるまいし。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Jeez, you sound like some manga protagonist\n"
+"from the 90s..."
+msgstr ""
+
+#. とにかく…あれはガキ共の暴走を止められる
+#. <CLT 03>“最後の希望”<CLT>だ…
+msgctxt "0008 | HAIJI TOUWA"
+msgid "Anyway, it's our <CLT 03>last hope<CLT> for stopping\n"
+"the kids before it gets any worse."
+msgstr ""
+
+#. それだけは…間違いねー。
+msgctxt "0009 | HAIJI TOUWA"
+msgid "If there's one thing I know for sure...\n"
+"This is our last shot."
+msgstr ""
+
+#. 本当に…そんなものがあるんですか？
+msgctxt "0010 | KOMARU NAEGI"
+msgid "Does something like that really exist?"
+msgstr ""
+
+#. オレはお前らを信じたからこうやって教えてるんだ。
+#. お前らもオレを信じろ…
+msgctxt "0011 | HAIJI TOUWA"
+msgid "I'm telling you because I trust you guys. And I\n"
+"need you two to trust me as well."
+msgstr ""
+
+#. …チキン野郎の割には俺様キャラなのね。
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "Ah, so not only are you chicken, you're also\n"
+"a narcissistic bastard."
+msgstr ""
+
+#. ただ…行くのがちょっと厄介な場所でな。
+#. うーん…そうだな…
+msgctxt "0013 | HAIJI TOUWA"
+msgid "However... Getting there is going to be\n"
+"a problem. Let me think..."
+msgstr ""
+
+#. お前の方が運動神経がありそうだな…
+#. よし、お前に任せるぞ。
+msgctxt "0014 | HAIJI TOUWA"
+msgid "You look like you're in better shape\n"
+"than her. I'll leave this to you."
+msgstr ""
+
+#. 俺とメガネは、後ろだ。
+#. ちょっと窮屈なのはガマンしろよ。
+msgctxt "0015 | HAIJI TOUWA"
+msgid "Me and Four Eyes will go in the back. It'll be\n"
+"cramped, but you'll have to deal with it for now."
+msgstr ""
+
+#. ま、任せるって…何を？
+msgctxt "0016 | KOMARU NAEGI"
+msgid "Wh-What do you mean leave it to me?"
+msgstr ""
+
+#. いいか、大事なのはビビらねー事だ。
+#. そうすりゃあ…後はなんとかなるはずだ。
+msgctxt "0017 | HAIJI TOUWA"
+msgid "Listen, it's important that you don't freak out.\n"
+"If you don't...we should be fine."
+msgstr ""
+
+#. 説明になってないよ！
+msgctxt "0018 | KOMARU NAEGI"
+msgid "That's not an explanation!"
+msgstr ""
+
+#. さっそくビビってんじゃないわよ。
+#. よくわからないけど…覚悟しなさい。
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "Didn't he just say not to freak out? I don't\n"
+"really get it, but...you should prepare yourself."
+msgstr ""
+
+#. ま、待ってよ…まだなんの心の準備も…
+msgctxt "0020 | KOMARU NAEGI"
+msgid "W-Wait, I haven't mentally prepared myself\n"
+"yet..."
+msgstr ""
+
+#. 四の五の言ってないで…さっさと出発よ！
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "Enough with the complaints, let's just go."
+msgstr ""
+
+#. ひゃっほーーーーーーい！！
+msgctxt "0022 | KOMARU NAEGI"
+msgid "Yahooo!"
+msgstr ""
+
+#. ぎゃあああああああああああああ！！
+msgctxt "0023 | TOUKO FUKAWA"
+msgid "Gyaaa!"
+msgstr ""
+
+#. も、もっとゆっくり…
+#. まだ…こ、心の準備が…っ！
+msgctxt "0024 | TOUKO FUKAWA"
+msgid "S-Slow down! I haven't mentally prepared\n"
+"myself yet!"
+msgstr ""
+
+#. 四の五の言ってないで…カッ飛ばすよーーーッ！
+msgctxt "0025 | KOMARU NAEGI"
+msgid "Enough with the complaints, let's gooo!"
+msgstr ""
+
+#. ビビるどころか…すっかりハマってんな。
+msgctxt "0026 | HAIJI TOUWA"
+msgid "Haha, I thought you'd be the one freaking\n"
+"out, Komaru!"
+msgstr ""
+
+#. バイクなんて初めて乗ったけど…すっごい楽しいね！
+msgctxt "0027 | KOMARU NAEGI"
+msgid "I've never ridden one of these before!\n"
+"This is so fun!"
+msgstr ""
+
+#. な、なんで…無免のこまるが運転してんのよぉ！
+#. あんたが運転しなさいよぉ！
+msgctxt "0028 | TOUKO FUKAWA"
+msgid "Wh-Why is Komaru the one driving!? She\n"
+"doesn't even have a license!"
+msgstr ""
+
+#. この腕でできると思うか？
+#. それに…今さら無免も何もねーだろ。
+msgctxt "0029 | HAIJI TOUWA"
+msgid "I can't drive with my arm like this! And it's\n"
+"not like cops are gonna pull us over or somethin'!"
+msgstr ""
+
+#. そ、そ、そうだけどぉ…！
+msgctxt "0030 | TOUKO FUKAWA"
+msgid "Y-You're right, but!"
+msgstr ""
+
+#. おい、いつモノクマ達が襲ってくるかわからねぇ。
+#. 安全運転でかっ飛ばしてくれよ。
+msgctxt "0031 | HAIJI TOUWA"
+msgid "Hey listen, we never know when the Monokumas\n"
+"might attack next. Let's speed it up!"
+msgstr ""
+
+#. りょーかーーーいっ！！
+msgctxt "0032 | KOMARU NAEGI"
+msgid "Rogeeer!"
+msgstr ""
+
+#. ぎゃあああああああああああああ！！
+msgctxt "0033 | TOUKO FUKAWA"
+msgid "Gyaaa!"
+msgstr ""
+
+#. …おーし、到着だ。
+msgctxt "0034 | HAIJI TOUWA"
+msgid "...Alright, we're here."
+msgstr ""
+
+#. 到着って…ここ、どこ？
+msgctxt "0035 | KOMARU NAEGI"
+msgid "We are...? Where are we?"
+msgstr ""
+
+#. さ、さては…人気のない場所に連れ込んで…
+#. あんな事やこんな事を…っ！
+msgctxt "0036 | TOUKO FUKAWA"
+msgid "A-Are you...taking us to a secluded spot to...\n"
+"To do \"stuff\" with us!?"
+msgstr ""
+
+#. やるなら…さっさと終わらせて！
+#. 抵抗して長引かせる気はないわっ！
+msgctxt "0037 | TOUKO FUKAWA"
+msgid "If that's your plan, hurry up and get it over\n"
+"with! I won't resist!"
+msgstr ""
+
+#. するかよ…
+#. それに…するなら苗木こまるにするさ。
+msgctxt "0038 | HAIJI TOUWA"
+msgid "...Um, no. That's not what I was thinking at all.\n"
+"Especially not with *you*."
+msgstr ""
+
+#. オレはロリコンなんだ。
+#. だから、できるだけ若い方がいい。
+msgctxt "0039 | HAIJI TOUWA"
+msgid "I...I like 'em younger. As young as possible."
+msgstr ""
+
+#. やっぱ…引き返していいかな？
+msgctxt "0040 | KOMARU NAEGI"
+msgid "...Actually, can I leave now?"
+msgstr ""
+
+#. さて、そろそろだな…足元に気を付けろよ。
+#. 喋ってると舌噛むぞ。
+msgctxt "0041 | HAIJI TOUWA"
+msgid "Anyway! It's time. Careful of where you stand,\n"
+"if you talk you might bite your tongue."
+msgstr ""
+
+#. これって…エレベーター！？
+msgctxt "0042 | KOMARU NAEGI"
+msgid "Is this...an elevator?"
+msgstr ""
+
+#. 『隠しエレベーター』なんて凝った仕掛けになってんのは
+#. ここが、それだけ重要な施設って事だ。
+msgctxt "0043 | HAIJI TOUWA"
+msgid "You'd never expect such an elaborate machine\n"
+"here, right? That's how you know it's important."
+msgstr ""
+
+#. 何せ…塔和グループの秘密工場だからな。
+msgctxt "0044 | HAIJI TOUWA"
+msgid "This is Towa Group's secret factory, after all."
+msgstr ""
+
+#. …秘密工場？
+msgctxt "0045 | KOMARU NAEGI"
+msgid "Secret factory?"
+msgstr ""
+
+#. 元々ここに入れるのは塔和の幹部でも一部だけなんだが、
+#. 非常時はさらに制限が厳しくなる…
+msgctxt "0046 | HAIJI TOUWA"
+msgid "This place was restricted to top executives only.\n"
+"During emergencies, the restrictions get tougher."
+msgstr ""
+
+#. 今、この隠しエレベーターを動かせるのは、
+#. オレと親父だけのはずだ。
+msgctxt "0047 | HAIJI TOUWA"
+msgid "Now, the only ones who can move this\n"
+"elevator are me and my old man."
+msgstr ""
+
+#. ふーん、ガキ共も入れない…秘密の場所って事ね。
+msgctxt "0048 | TOUKO FUKAWA"
+msgid "I see... So not even the brats can\n"
+"get into this place..."
+msgstr ""
+
