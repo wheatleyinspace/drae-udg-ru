@@ -1,0 +1,81 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:52\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e02_001_001/e02_001_001.po\n"
+"X-Crowdin-File-ID: 1623\n"
+
+#. 誰もいない駅って…なんか不安になるね。
+msgctxt "0001 | KOMARU NAEGI"
+msgid "For some reason...a completely empty station\n"
+"like this makes me anxious."
+msgstr ""
+
+#. う、薄暗くて不気味で…気持ちが沈むわ。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "I-It's dark and creepy... Weirds me out."
+msgstr ""
+
+#. それに…この感じだと、
+#. やっぱり電車は動いてなさそうね。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "And it's not just that. Like I thought, the\n"
+"trains aren't moving."
+msgstr ""
+
+#. でもさ、ここから線路を歩いて行けば、
+#. 街の外に出られるんだよね？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "But if we walk along the railway from here,\n"
+"we should be able to get out of the town, right?"
+msgstr ""
+
+#. そうだよね？　間違ってないよね？
+#. ちゃんと助かるんだよね？
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Right? There's no mistaking it, right? I mean,\n"
+"we're gonna be saved, right?"
+msgstr ""
+
+#. あー、うるさい…
+#. そんなの確認してみないとわかんないわよ…
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "Argh, so noisy... We won't know until we\n"
+"find out, will we?"
+msgstr ""
+
+#. だったら早く行こうよ！　ダッシュで駆け抜けよう！
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Let's hurry up and go! Let's just run from here!"
+msgstr ""
+
+#. あ、でも…モノクマに襲われないように
+#. 死んだフリをしながら歩いた方がいいかな？
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Oh, but, actually... Maybe it would be better if\n"
+"we pretended like we were dead to avoid attacks."
+msgstr ""
+
+#. ねぇ、腐川さんってゾンビ歩きできる？
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Hey, Toko, do you know how to do a good\n"
+"zombie impression?"
+msgstr ""
+
+#. …やらないわよ。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "...I'm not doing that."
+msgstr ""
+
