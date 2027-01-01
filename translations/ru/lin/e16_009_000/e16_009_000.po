@@ -1,0 +1,104 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e16_009_000/e16_009_000.po\n"
+"X-Crowdin-File-ID: 2193\n"
+
+#. その武器ですけど…まさかそれで子供を…！？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "That weapon... Don't tell me you\n"
+"used it on a child!"
+msgstr ""
+
+#. 心配するな。こいつはモノクマをやる用だ。
+msgctxt "0002 | ADULT"
+msgid "Don't worry. This is for Monokumas."
+msgstr ""
+
+#. いくら最悪な仕打ちを受けてきたとはいえ、
+#. 俺達は物事の分別ってヤツがつく。
+msgctxt "0003 | ADULT"
+msgid "No matter how horribly we were treated, I can\n"
+"at least keep my sense of tact."
+msgstr ""
+
+#. ガキの頭でスイカ割りをしようなんて、
+#. 思っちゃいねぇさ。
+msgctxt "0004 | ADULT"
+msgid "I'm not going to just crush all their\n"
+"little heads like watermelons."
+msgstr ""
+
+#. で、ですよね…
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Y-Yeah...I thought not."
+msgstr ""
+
+#. だが、いざとなったら話は別だ。
+msgctxt "0006 | ADULT"
+msgid "But, if something were to happen... That\n"
+"would be a different story."
+msgstr ""
+
+#. 最悪の事態が起きたら、
+#. これをガキの頭に振るう時が来るかもしれない。
+msgctxt "0007 | ADULT"
+msgid "If some horrible, unthinkable situation occurred,\n"
+"well then I'd just have to use this on a kid."
+msgstr ""
+
+#. ど、どこが物事の分別がついてるのよ！
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "Wh-What happened to your sense of tact!?"
+msgstr ""
+
+#. 本当にそう言い切れるか？
+#. ガキを殺さないと、お前の隣の女が死んじまう…
+msgctxt "0009 | ADULT"
+msgid "You sound so certain, deriding me. If you don't\n"
+"kill the kid, the woman next to you is dead."
+msgstr ""
+
+#. そんな状況でも、
+#. お前は指を咥えて傍観してるって言うのか？
+msgctxt "0010 | ADULT"
+msgid "What if that were the situation? Would you just\n"
+"remain a spectator? Watch her die?"
+msgstr ""
+
+#. そ、それは…
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "Th-That's..."
+msgstr ""
+
+#. 俺らはそういう覚悟で地上に出てきたんだ。
+#. いざとなったら、こいつでガキ共の頭をかち割ってやる。
+msgctxt "0012 | ADULT"
+msgid "I went outside with a resolute mind. If something\n"
+"happens, I will not hesitate to kill."
+msgstr ""
+
+#. 温い事を言ってたら、こっちが殺されちまうからな。
+msgctxt "0013 | ADULT"
+msgid "If I hesitate, keep making excuses...\n"
+"I'm the one who will end up dead."
+msgstr ""
+
+#. 腐川さん…やっぱり急いだ方がいいみたいだね。
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Toko... We should go..."
+msgstr ""
+
