@@ -1,0 +1,258 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:56\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e05_107_000/e05_107_000.po\n"
+"X-Crowdin-File-ID: 2053\n"
+
+#. ………………
+msgctxt "0001 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. おい…なんでだよ…
+#. なんで…壊してくれねーんだよ…！
+msgctxt "0002 | HAIJI TOUWA"
+msgid "Hey... What are you doing? Why aren't you\n"
+"destroying it!?"
+msgstr ""
+
+#. だって…これを壊したら、
+#. 子供達が死ぬかもしれないって…
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Because...the children might die if I do..."
+msgstr ""
+
+#. そんなのハッタリだ！
+#. さっきからそう言ってんだろーが！
+msgctxt "0004 | HAIJI TOUWA"
+msgid "They're *bluffing*! I've been trying to\n"
+"tell you!"
+msgstr ""
+
+#. けど…万が一でも可能性があるなら、
+#. できないよ。
+msgctxt "0005 | KOMARU NAEGI"
+msgid "But even if there's a small chance they're\n"
+"not... I can't do it."
+msgstr ""
+
+#. だって…あれを被せられてる子供達は、
+#. 洗脳されただけなんだよ？
+msgctxt "0006 | KOMARU NAEGI"
+msgid "The kids wearing those helmets... They're just\n"
+"being brainwashed, none of this is their fault..."
+msgstr ""
+
+#. みんな…自分の意思で
+#. あんな事をした訳じゃないんだよ！？
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Not everyone involved was doing this\n"
+"of their own will!"
+msgstr ""
+
+#. 何が洗脳だ…そんなもん知るか…
+msgctxt "0008 | HAIJI TOUWA"
+msgid "Brainwashing? Are you serious? Who the\n"
+"hell cares about that...?"
+msgstr ""
+
+#. …え？
+msgctxt "0009 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. 今更、そんな言い訳が通用するかよ！
+#. ガキ共が死のうが自業自得だ！
+msgctxt "0010 | HAIJI TOUWA"
+msgid "After all this, that excuse is *not* gonna fly.\n"
+"Even *if* they all die, they had it coming!"
+msgstr ""
+
+#. 連中はそれだけの事をしてきたんだ！
+#. 当然の報いじゃねーか！
+msgctxt "0011 | HAIJI TOUWA"
+msgid "You've seen what they did to us! They\n"
+"deserve it!"
+msgstr ""
+
+#. ………………
+msgctxt "0012 | MONACA"
+msgid "..."
+msgstr ""
+
+#. あんた…本気で言ってんの？
+#. 復讐で…我を忘れてるんじゃないの？
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "You can't be serious... You're just\n"
+"blinded by revenge."
+msgstr ""
+
+#. そうなっても仕方ねーだろ…
+#. オレ達はそれだけの仕打ちを受けてきたんだ…
+msgctxt "0014 | HAIJI TOUWA"
+msgid "Maybe I am! But how could I not be!? After\n"
+"what they did to us..."
+msgstr ""
+
+#. いくら復讐しても…
+#. 復讐し足りねーだけの仕打ちをなぁ！
+msgctxt "0015 | HAIJI TOUWA"
+msgid "Not even the harshest revenge is\n"
+"enough to make me forget what I've been through!"
+msgstr ""
+
+#. もう１度、よく聞いてみろ！
+#. ガキ共にすべてを奪われた…オレらの叫びをっ！
+msgctxt "0016 | HAIJI TOUWA"
+msgid "Listen! Listen, outside! The screams of the\n"
+"adults, the ones who lost everything!"
+msgstr ""
+
+#. オレらは…ガキ共に身内を殺され、
+#. すべてを奪われた…
+msgctxt "0017 | HAIJI TOUWA"
+msgid "Our loved ones were butchered by those little\n"
+"brats... They took everything from us..."
+msgstr ""
+
+#. けど…お前はそんなオレらに<CLT 03>『立ち上がれ』<CLT>って
+#. 言ってくれたよな？
+msgctxt "0018 | HAIJI TOUWA"
+msgid "But you were the one who told us to\n"
+"<CLT 03>stand and fight<CLT>, right?"
+msgstr ""
+
+#. あの言葉があったから…
+#. オレらはこうして戦ってるんじゃねーか！
+msgctxt "0019 | HAIJI TOUWA"
+msgid "It's because of your speech that we're\n"
+"even here right now!"
+msgstr ""
+
+#. 味方をするなら最後までやれ！
+#. 中途半端な味方なら、最初からするんじゃねーよ！
+msgctxt "0020 | HAIJI TOUWA"
+msgid "If you really are our ally, then finish this!"
+msgstr ""
+
+#. う…ううぅ……
+msgctxt "0021 | KOMARU NAEGI"
+msgid "Ugh...ugh..."
+msgstr ""
+
+#. お前は…オレらにとっての希望なんだよ。
+#. 頼むから…オレらの気持ちを裏切らないでくれ…
+msgctxt "0022 | HAIJI TOUWA"
+msgid "You are... You're our hope. Please...\n"
+"Don't betray us..."
+msgstr ""
+
+#. そのコントローラーを壊して、
+#. この悪夢を終わらせてくれよ…なぁ？
+msgctxt "0023 | HAIJI TOUWA"
+msgid "Destroy the controller, please... Please just...\n"
+"End this for us... We just want it to be over..."
+msgstr ""
+
+#. ううぅ…ううぅううぅ…！
+msgctxt "0024 | KOMARU NAEGI"
+msgid "*sob*..."
+msgstr ""
+
+#. ちょ、ちょっと待ちなさいよ！
+msgctxt "0025 | TOUKO FUKAWA"
+msgid "H-Hold on a minute!"
+msgstr ""
+
+#. あんたの企みには…乗らないわよ。
+msgctxt "0026 | TOUKO FUKAWA"
+msgid "You can't fool me!"
+msgstr ""
+
+#. 企み…？
+msgctxt "0027 | HAIJI TOUWA"
+msgid "Me...?"
+msgstr ""
+
+#. あ、あんたよっ！
+#. あたしは…あんたに言ってるのよっ！
+msgctxt "0028 | TOUKO FUKAWA"
+msgid "No, idiot, you! I'm talking to you!"
+msgstr ""
+
+#. …ん？　モナカに？
+msgctxt "0029 | MONACA"
+msgid "...Hm? Are you talking to Monaca?"
+msgstr ""
+
+#. ようやくわかったわ…
+#. あんたが言ってた<CLT 03>“戦争”<CLT>の意味が…
+msgctxt "0030 | TOUKO FUKAWA"
+msgid "I get it now... What you meant by <CLT 03>\"war\"<CLT>..."
+msgstr ""
+
+#. あんた…<CLT 03>『塔和シティーと未来機関の戦争』<CLT>を
+#. 起こそうとしてるんでしょ…
+msgctxt "0031 | TOUKO FUKAWA"
+msgid "You're trying to start\n"
+"<CLT 03>a war between Towa City and Future Foundation<CLT>."
+msgstr ""
+
+#. …なんだって？
+msgctxt "0032 | HAIJI TOUWA"
+msgid "...What?"
+msgstr ""
+
+#. ………………
+msgctxt "0033 | MONACA"
+msgid "..."
+msgstr ""
+
+#. もし本当に、子供達が爆発するような事になって、
+#. それを未来機関が知ったらどうなると思う？
+msgctxt "0034 | TOUKO FUKAWA"
+msgid "If the children are killed, what would\n"
+"Future Foundation do when they found out?"
+msgstr ""
+
+#. まず間違いなく…生き残った大人達の仕業だと
+#. 疑われるでしょうね…
+msgctxt "0035 | TOUKO FUKAWA"
+msgid "They'd think the adults who survived\n"
+"were behind it..."
+msgstr ""
+
+#. その上…塔和グループがモノクマの製造やあの事件に、
+#. 深く関わっていたって知ったら？
+msgctxt "0036 | TOUKO FUKAWA"
+msgid "And then they'd find out Towa Group was involved\n"
+"with manufacturing the Monokumas..."
+msgstr ""
+
+#. おそらく…未来機関は塔和シティーの大人達を
+#. <CLT 03>“絶望の残党”<CLT>と見なすはずよ。
+msgctxt "0037 | TOUKO FUKAWA"
+msgid "From that evidence, I'm guessing Future Foundation\n"
+"would think the adults were <CLT 03>Remnants of Despair<CLT>."
+msgstr ""
+
+#. そうなったら…未来機関は目の色を変えて、
+#. この街を制圧しようとするでしょうね。
+msgctxt "0038 | TOUKO FUKAWA"
+msgid "And if that happens... Future Foundation\n"
+"would crush this town immediately."
+msgstr ""
+

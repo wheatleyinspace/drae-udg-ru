@@ -1,0 +1,252 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:54\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e03_028_000/e03_028_000.po\n"
+"X-Crowdin-File-ID: 1797\n"
+
+#. ガキだからって関係ねー！
+#. 殺される前にぶっ殺すしかねーだろ！
+msgctxt "0001 | ADULT M"
+msgid "It doesn't matter if they're just kids, we\n"
+"have to kill them before they kill us!"
+msgstr ""
+
+#. けど…子供達にはモノクマがいるんですよ？
+#. あれをなんとかしない限り、私達は無駄死にです。
+msgctxt "0002 | ADULT N"
+msgid "But the kids have those Monokumas on their side.\n"
+"We have to do something about them, first."
+msgstr ""
+
+#. なんとかって…どうするんだよ？
+msgctxt "0003 | ADULT O"
+msgid "What do you mean by that?"
+msgstr ""
+
+#. だ、だから…まずはその対策を立てようって、
+#. 言ってるんじゃないですか！
+msgctxt "0004 | ADULT N"
+msgid "It's like I said. We have to take them out\n"
+"somehow!"
+msgstr ""
+
+#. オレはもうガマンの限界だ！
+#. これ以上こんな地下にいたら頭がどうにかなっちまう！
+msgctxt "0005 | ADULT P"
+msgid "I'm at my wit's end here... If I stay underground\n"
+"another minute I'm gonna lose it!"
+msgstr ""
+
+#. だからって、今のまま全面戦争は、
+#. いくらなんでも危険過ぎます！
+msgctxt "0006 | ADULT N"
+msgid "I'm telling you, without a plan, a\n"
+"fight right now is far too risky!"
+msgstr ""
+
+#. 灰慈さん…リーダーのあんたはどう思ってんだ？
+msgctxt "0007 | ADULT O"
+msgid "Haiji... As leader, what do you think?"
+msgstr ""
+
+#. オレは…ここのみんなの命を預かってる身だ。
+#. 大事なみんなの命を、危険にさらす訳にはいかねー。
+msgctxt "0008 | HAIJI TOUWA"
+msgid "I have everyone's lives in my hands. There's no\n"
+"way I'd put you all in danger."
+msgstr ""
+
+#. …玉砕覚悟の特攻には反対だ。
+msgctxt "0009 | HAIJI TOUWA"
+msgid "I'm completely against a suicide attack, even\n"
+"for those who are prepared to die."
+msgstr ""
+
+#. じゃあ、ここで大人しくしてろって言うのか！？
+msgctxt "0010 | ADULT M"
+msgid "So you want us to just *stay* here?"
+msgstr ""
+
+#. こんなクソみたいな場所で、
+#. ガキ共の襲撃に怯えながら、震えて過ごせってのかよ！？
+msgctxt "0011 | ADULT M"
+msgid "You're telling us to spend our lives in this\n"
+"shitty place, constantly afraid of those kids?"
+msgstr ""
+
+#. オレの基本理念は<CLT 03>『命を大事に』<CLT>だ。
+#. リーダーとして、それに反する意見は採用できねー。
+msgctxt "0012 | HAIJI TOUWA"
+msgid "My principle is to <CLT 03>not waste lives<CLT>. As a\n"
+"leader, I cannot accept a plan that defies that."
+msgstr ""
+
+#. だ、だけど…っ！
+msgctxt "0013 | ADULT P"
+msgid "B-But..."
+msgstr ""
+
+#. 何も、ずっとここにいろって言ってる訳じゃねー。
+#. ただ、今はまだその時じゃねーんだよ。
+msgctxt "0014 | HAIJI TOUWA"
+msgid "I'm not telling you to stay here forever. I'm\n"
+"just saying now is not the right time."
+msgstr ""
+
+#. ………………
+msgctxt "0015 | ADULT P"
+msgid "..."
+msgstr ""
+
+#. …他に、案のあるヤツはいるか？
+msgctxt "0016 | HAIJI TOUWA"
+msgid "...Does anyone else have any ideas?"
+msgstr ""
+
+#. 灰慈クン、一区切りついたなら、
+#. この子達も会議に混ぜてあげてくれない？
+msgctxt "0017 | SHIROKUMA"
+msgid "Haiji? Is it alright if these girls join the\n"
+"conference after you guys take a break?"
+msgstr ""
+
+#. ど、どうも…
+msgctxt "0018 | KOMARU NAEGI"
+msgid "H-Hello..."
+msgstr ""
+
+#. お前ら…なんでここにいるんだ。
+#. もう話す事なんかねーって言ったはずだぞ。
+msgctxt "0019 | HAIJI TOUWA"
+msgid "You two... Why are you two here? I already told\n"
+"you, I don't wanna talk to you anymore."
+msgstr ""
+
+#. まぁまぁ、今は言い争ってる場合じゃないでしょ？
+#. ほら、こんな時こそ仲良くしなくちゃ。
+msgctxt "0020 | SHIROKUMA"
+msgid "Now now! It's not the time to argue. You guys\n"
+"have to get along, especially at a time like this!"
+msgstr ""
+
+#. どっちにしろ…会議はもう終わったぞ。
+msgctxt "0021 | HAIJI TOUWA"
+msgid "Regardless... This conference is over."
+msgstr ""
+
+#. ううん、まだだよ。
+#. だって、すべての意見を検討した訳じゃないでしょ？
+msgctxt "0022 | SHIROKUMA"
+msgid "No, not yet! It's not like you've considered\n"
+"all the options yet, right?"
+msgstr ""
+
+#. ほら、前にボクが提案した意見は？
+#. あれは検討してくれた？
+msgctxt "0023 | SHIROKUMA"
+msgid "Remember the idea I brought up before?\n"
+"Did you consider that?"
+msgstr ""
+
+#. あれか…だから無理だって言ってんだろ。
+msgctxt "0024 | HAIJI TOUWA"
+msgid "I already told you, it's impossible."
+msgstr ""
+
+#. シロクマさんの気持ちはわかるけど…
+#. いくらなんでも…
+msgctxt "0025 | ADULT N"
+msgid "I understand how you feel, but..."
+msgstr ""
+
+#. ちょっと…なんの話？
+msgctxt "0026 | TOUKO FUKAWA"
+msgid "Hey... What exactly are you guys talking about?"
+msgstr ""
+
+#. あのね…コドモ達を説得するんだよ。
+msgctxt "0027 | SHIROKUMA"
+msgid "It's...about persuading the children."
+msgstr ""
+
+#. せ、説得っ！？
+msgctxt "0028 | KOMARU NAEGI"
+msgid "Persuade!?"
+msgstr ""
+
+#. あんたの意見って…それ？
+#. そんなの今更…無理に決まってるじゃない。
+msgctxt "0029 | TOUKO FUKAWA"
+msgid "*That's* your idea? It's obviously a little\n"
+"late for that, don't you think!?"
+msgstr ""
+
+#. でもさ…同じ人間なんだし、
+#. 言葉でわかり合えないはずないと思うんだ。
+msgctxt "0030 | SHIROKUMA"
+msgid "But you guys are all humans! You can come to\n"
+"an agreement with words instead of violence..."
+msgstr ""
+
+#. 言ってわかる連中なら、
+#. 最初からこんな残酷な事するかよっ！
+msgctxt "0031 | ADULT P"
+msgid "You really think a group of monsters like those\n"
+"kids can be *reasoned* with?"
+msgstr ""
+
+#. むしろ、話し合いを持ちかけた瞬間に殺されても、
+#. 何もおかしくありません…
+msgctxt "0032 | ADULT N"
+msgid "I bet they'd kill us the moment we showed\n"
+"up to treat with them."
+msgstr ""
+
+#. それに、こっちの気だって済まねぇ。
+#. お前だって、あいつらが何をしたかわかってんだろ？
+msgctxt "0033 | HAIJI TOUWA"
+msgid "Plus, this group here... There can't be peace\n"
+"with those kids. You know what they've done."
+msgstr ""
+
+#. で、でも…試すくらいはしてもいいんじゃないですか？
+#. シロクマの言う通り…同じ人間なんだし…
+msgctxt "0034 | KOMARU NAEGI"
+msgid "B-But still, why don't you at least try!? It's\n"
+"like Shirokuma said, we're all humans..."
+msgstr ""
+
+#. あんた…あいつらがどんな連中か忘れたの？
+#. あの体育バカに見せられたモノを思い出しなさいよ。
+msgctxt "0035 | TOUKO FUKAWA"
+msgid "Did you already forget who we're dealing with?\n"
+"Remember what that P.E. punk showed us?"
+msgstr ""
+
+#. こいつらは…ちょっと産んで育てたってだけで、
+#. この客席にいるみんなを支配していた魔物だ…
+msgctxt "0036 | MASARU DAIMON"
+msgid "Just because they gave birth to us and raised us,\n"
+"they thought they could control us all!"
+msgstr ""
+
+#. 勇者であるオレっちがそれを狩って、
+#. みんなを自由にしてやったんだーい！
+msgctxt "0037 | MASARU DAIMON"
+msgid "As Hero, I hunted them down and let everyone\n"
+"go free!"
+msgstr ""
+

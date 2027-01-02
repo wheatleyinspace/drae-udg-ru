@@ -1,0 +1,266 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:56\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e05_065_000/e05_065_000.po\n"
+"X-Crowdin-File-ID: 2005\n"
+
+#. な、何これ…！
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Wh-What is this!?"
+msgstr ""
+
+#. だ、だから言ったじゃないのぉ！
+#. あー、もうっ、早く外に出るわよ！
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Th-That's why I warned you! Argh, jeez, let's\n"
+"get outside!"
+msgstr ""
+
+#. ま、待って…これって…？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Wait... This is..."
+msgstr ""
+
+#. 何これ…？
+#. 血で書いたみたいだけど…字だよね？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "What is this? It's written in blood...\n"
+"They're letters, right?"
+msgstr ""
+
+#. ねぇ、腐川さん。
+#. ちょっと、これ見…
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Hey, Toko, can you take a look at th--"
+msgstr ""
+
+#. ………………
+msgctxt "0006 | HAIJI TOUWA"
+msgid "..."
+msgstr ""
+
+#. きゃあああああああ！！
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Kyaaaah!"
+msgstr ""
+
+#. ぎゃああああああああああっ！！
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "Gyaaaah!"
+msgstr ""
+
+#. ………………
+msgctxt "0009 | HAIJI TOUWA"
+msgid "..."
+msgstr ""
+
+#. い、いきなり脅かさないで！
+#. 付いて来るなら…最初からそう言いなさいよっ！
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "D-Don't scare me like that! If you were gonna\n"
+"tag along with us, make your presence known! Jeez!"
+msgstr ""
+
+#. ………………
+msgctxt "0011 | HAIJI TOUWA"
+msgid "..."
+msgstr ""
+
+#. ここ…だったのか…
+msgctxt "0012 | HAIJI TOUWA"
+msgid "So...it was here..."
+msgstr ""
+
+#. あの…灰慈さん？
+msgctxt "0013 | KOMARU NAEGI"
+msgid "Um, Mister Haiji...?"
+msgstr ""
+
+#. この部屋がなんなのかわかってねーみてーだな。
+#. だったら、教えてやるよ…
+msgctxt "0014 | HAIJI TOUWA"
+msgid "You have no idea what this room is, huh? Well\n"
+"I'll tell you..."
+msgstr ""
+
+#. ここは…拷問部屋だ。
+#. ガキ共はここでオレらの身内を拷問してやがったんだ。
+msgctxt "0015 | HAIJI TOUWA"
+msgid "This is a torture room. Those kids were\n"
+"torturing our loved ones in here."
+msgstr ""
+
+#. …拷問！？
+msgctxt "0016 | KOMARU NAEGI"
+msgid "Torture!?"
+msgstr ""
+
+#. お前らも…あの放送を見ただろ？
+msgctxt "0017 | HAIJI TOUWA"
+msgid "You guys saw that broadcast too, right?"
+msgstr ""
+
+#. だ、誰か助けてやってくれ！
+#. あれは…ワシの妻なんだっ！
+msgctxt "0018 | ADULT D"
+msgid "S-Someone, help! That's my wife!"
+msgstr ""
+
+#. ガキ共はオレらを秘密基地からあぶり出す為に、
+#. 身内を切り刻んで見せ付けてきやがったんだ…
+msgctxt "0019 | HAIJI TOUWA"
+msgid "To try and flush us out from the base, those brats\n"
+"made us watch our loved ones get chopped up..."
+msgstr ""
+
+#. まぁ、逆にどいつもこいつも塞ぎこんじまって、
+#. まったく逆効果だったけどな…
+msgctxt "0020 | HAIJI TOUWA"
+msgid "It actually had the opposite effect, though. We\n"
+"were all too afraid to come out..."
+msgstr ""
+
+#. な、なんなのそれ…！？
+msgctxt "0021 | KOMARU NAEGI"
+msgid "Wh-What?"
+msgstr ""
+
+#. まるで誰かさんが考えそうな…絶望的なアイデアね。
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "Such a despair-inducing idea... Someone\n"
+"with experience must have planned it..."
+msgstr ""
+
+#. わかったろ…この部屋はオレらが味わわされた絶望の
+#. 象徴みてーな部屋なんだ。
+msgctxt "0023 | HAIJI TOUWA"
+msgid "You understand now, right? This room... It\n"
+"represents all the despair we were forced to feel."
+msgstr ""
+
+#. 何せ…あの秘密基地にいた<CLT 03>“オトナ全員”<CLT>が、
+#. ここで身内を殺されてるんだからな…
+msgctxt "0024 | HAIJI TOUWA"
+msgid "...<CLT 03>All the adults<CLT> back at the secret base...\n"
+"Their loved ones were killed right here."
+msgstr ""
+
+#. …えっ？　全員？
+msgctxt "0025 | TOUKO FUKAWA"
+msgid "...All of them?"
+msgstr ""
+
+#. 誇張なんかじゃねーぞ。
+#. オレらは１人残らず全員…ここで身内を殺されてるんだ。
+msgctxt "0026 | HAIJI TOUWA"
+msgid "It's not an exaggeration. Every single one of us\n"
+"had loved ones killed in this room."
+msgstr ""
+
+#. じゃあ…ガキ共は秘密基地にいる大人を調べ上げて、
+#. 狙ってその身内を拷問にかけたって事？
+msgctxt "0027 | TOUKO FUKAWA"
+msgid "Then...those kids somehow discovered all your\n"
+"identities and found your relatives...?"
+msgstr ""
+
+#. それが…どうしたの？
+msgctxt "0028 | KOMARU NAEGI"
+msgid "Yeah... So?"
+msgstr ""
+
+#. だ、だって…おかしいじゃない。
+#. あの子供達だけで…そんな事ができると思う？
+msgctxt "0029 | TOUKO FUKAWA"
+msgid "Well, doesn't that sound strange to you? Do you\n"
+"really think those brats are capable of that?"
+msgstr ""
+
+#. 可能か不可能かの問題じゃねー！
+#. あいつらは、実際にそれをやったんだ！
+msgctxt "0030 | HAIJI TOUWA"
+msgid "Well, \"capable\" or not, that's what happened!"
+msgstr ""
+
+#. だから…オレらも容赦しねー！
+#. 絶対にあいつらを許しちゃなんねーんだよ！！
+msgctxt "0031 | HAIJI TOUWA"
+msgid "And that's why we can't show any mercy, not anymore!\n"
+"I'll never forgive those bastards, never!"
+msgstr ""
+
+#. きっと…こっちは死体置き場だな。
+#. ガキのオモチャにされて壊された…オトナ達の。
+msgctxt "0032 | HAIJI TOUWA"
+msgid "This must be where they put the bodies... They\n"
+"threw them away like...broken toys."
+msgstr ""
+
+#. …なんなら見てみるか？
+#. あいつらの肩を持つ気が失せるはずだぜ。
+msgctxt "0033 | HAIJI TOUWA"
+msgid "...You want to see it? When you do... I'm\n"
+"sure you'll no longer want to take their side."
+msgstr ""
+
+#. べ、別に…あいつらの肩を持つ気なんてないわよ。
+#. ただ…ちょっと気になっただけで…
+msgctxt "0034 | TOUKO FUKAWA"
+msgid "W-We're not \"taking their side\"... It just...\n"
+"It seems like something's off to me..."
+msgstr ""
+
+#. ………………
+msgctxt "0035 | HAIJI TOUWA"
+msgid "..."
+msgstr ""
+
+#. お前らは先に行ってろ…
+#. オレは…もう少しここに残る…
+msgctxt "0036 | HAIJI TOUWA"
+msgid "You go on ahead... I want to stay\n"
+"here a little longer."
+msgstr ""
+
+#. ここの事を…あの連中に
+#. ちゃんと伝えなきゃなんねーからな。
+msgctxt "0037 | HAIJI TOUWA"
+msgid "I have to... I have to tell the others about\n"
+"this place. I want to be able to describe it."
+msgstr ""
+
+#. 灰慈さん、気持ちはわかりますけど…
+#. あの子供達も自分の意思って訳じゃなくて…
+msgctxt "0038 | KOMARU NAEGI"
+msgid "Mister Haiji, I understand how you feel, but...\n"
+"Those kids didn't do it of their own free will..."
+msgstr ""
+
+#. …もう行くわよ。
+msgctxt "0039 | TOUKO FUKAWA"
+msgid "...Let's just go."
+msgstr ""
+
+#. あ…でも…
+msgctxt "0040 | KOMARU NAEGI"
+msgid "Ah, but..."
+msgstr ""
+
+#. ………………
+msgctxt "0041 | HAIJI TOUWA"
+msgid "..."
+msgstr ""
+

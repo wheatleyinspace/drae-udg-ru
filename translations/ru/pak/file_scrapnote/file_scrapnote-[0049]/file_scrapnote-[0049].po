@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:04\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0049]/file_scrapnote-[0049].po\n"
+"X-Crowdin-File-ID: 2749\n"
+
+#. １番哀しいこと
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "What Makes Me Cry the Most"
+msgstr ""
+
+#. 大皿の上におおよもぎ餅　小皿の上にこよもぎ餅
+#. 　
+#. 早口言葉が言いにくい理由は様々ですが、
+#. これに関して言えば…
+#. 後半にいきなり、
+#. 新しい子音『Ｋ』が出てくるからなのです。
+#. 　
+#. 人間は『突然』というヤツに弱いのですよ。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Peter Piper picked a peck of pickled peppers, a\n"
+"peck of pickled peppers Peter Piper picked.\n"
+"There are tons of reasons tongue twisters are\n"
+"hard to say, but I think a lot of it comes from\n"
+"having to suddenly start another consonant sound.\n"
+"Humans are weak to sudden changes."
+msgstr ""
+
+#. 私も突然は嫌いなのです。
+#. 突然アレを出すおじさまも、突然涙を流すママも、
+#. 考えるとお腹の下がきゅぅ…っとなってしまうのです。
+#. 　
+#. 何ゆえに、私がこんな気持ちに
+#. ならなくてはいけないのでしょう。
+#. 私は普通でいいのです。
+#. キラキラなんていらないのです。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "I dislike sudden things, too. Old men just\n"
+"suddenly start talking about it. Mommy suddenly\n"
+"starts crying. Just thinking about it makes\n"
+"my tummy squeeze...\n\n"
+"Why do I have to feel like this? I'm fine\n"
+"with normal. I don't need to sparkle."
+msgstr ""
+
+#. ママは言います。
+#. 年をとってからでは遅いのだと。
+#. 若さは永遠ではないのだと。
+#. でも、ヘリクツな私はこんな風に思ってしまうのです。
+#. 遅いも何も始めたくなかったですよ。
+#. 若さは永遠じゃないかもですけど、
+#. きっと知識は永遠ですよ。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "Mommy tells me it's too late once you're old.\n"
+"Mommy says youth isn't \"eternal.\"\n\n"
+"But I didn't even want to start.\n\n"
+"Youth might not be eternal, but I'm sure\n"
+"knowledge is."
+msgstr ""
+
+#. でも、ママにそんな正論を言う事はできないのです。
+#. そんな事を言ったら、ママは泣いてしまうのです。
+#. 　
+#. おじさまに優しくされるのは、
+#. 痛くて怖くて哀しいですが、
+#. ママを泣かせてしまう方が、哀しいのです。
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "But I cannot say that to Mommy. If I say something\n"
+"like that, Mommy would cry.\n\n"
+"Even though it hurts, and it's scary, and it\n"
+"makes me sad when the old men are gentle to me...\n\n"
+"Making Mommy cry hurts more."
+msgstr ""
+
+#. だから、私が優しくされるのは、
+#. しょうがない事なのです。
+#. 　
+#. ちょっと痛くて怖くて哀しいのを我慢すれば、
+#. ママに涙を流させないで済むのです。
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "So I might as well just be gentle all the time.\n\n"
+"If I just hold in a little pain and fear and\n"
+"sadness, Mommy doesn't have to cry a single tear."
+msgstr ""
+

@@ -1,0 +1,198 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:01\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e78_000_004/e78_000_004.po\n"
+"X-Crowdin-File-ID: 2505\n"
+
+#. 僕はできる！　できるんだっ！
+msgctxt "0001 | NAGISA SHINGETSU"
+msgid "I can do it, I can do it!"
+msgstr ""
+
+#. 魔物は死ね！　魔物は死ね！　魔物は死ねぇ！
+msgctxt "0002 | NAGISA SHINGETSU"
+msgid "Demons must die, Demons must die, Demons must die!"
+msgstr ""
+
+#. おい、みんな見てないの！？
+#. みんな、どこ行っちゃったんだよぉ！？
+msgctxt "0003 | NAGISA SHINGETSU"
+msgid "Hey!? Aren't you going to watch me...? Where\n"
+"did you go!?"
+msgstr ""
+
+#. こまる、撃ち終わりがチャンスよ！
+#. そこを狙うのよっ！
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Komaru, there's an opening right after\n"
+"he finishes shooting!"
+msgstr ""
+
+#. こまる、チャンスよ！
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Now's your chance, Komaru!"
+msgstr ""
+
+#. な、何してんだ！　早く立てよぉ！
+msgctxt "0006 | NAGISA SHINGETSU"
+msgid "Wh-What're you doing!? Stand up straight!"
+msgstr ""
+
+#. やめろッ！　ボクの希望を潰さないでくれよぉ！
+msgctxt "0007 | NAGISA SHINGETSU"
+msgid "Stop it, stop it... Don't kill my hope!"
+msgstr ""
+
+#. お前らみたいに幸福に育ったオトナには
+#. 僕らのようなコドモの事なんてわからないんだッ！
+msgctxt "0008 | NAGISA SHINGETSU"
+msgid "There's no way adults who've lived in happiness\n"
+"could understand children like us!"
+msgstr ""
+
+#. 僕は人一倍の努力をしてる！
+#. だから、もっと期待されるべきなんだぁ！
+msgctxt "0009 | NAGISA SHINGETSU"
+msgid "I put in more effort than anyone! I should\n"
+"be given more expectations! More!"
+msgstr ""
+
+#. どうだ、凄いだろ！？
+#. ねぇ、僕って凄いよねぇ！？
+msgctxt "0010 | NAGISA SHINGETSU"
+msgid "So how is it!? Amazing, right!? A plus, right!?"
+msgstr ""
+
+#. お前らを狩れば…モナカちゃんも認めてくれる！
+#. 僕の言う事だって聞いてくれるはずだ！
+msgctxt "0011 | NAGISA SHINGETSU"
+msgid "If I hunt you down, Monaca will acknowledge me!\n"
+"She'll listen to me! She has to!"
+msgstr ""
+
+#. そして僕とモナカちゃんは…
+#. コドモの楽園の創始者になるんだッ！
+msgctxt "0012 | NAGISA SHINGETSU"
+msgid "Monaca and I...will be Creators of\n"
+"Paradise together!"
+msgstr ""
+
+#. あのロボット…眼帯が弱点みたいね。
+#. チャンスを窺って…あそこに当てるのよ。
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "The eyepatch... That looks like the weak\n"
+"spot! Wait for an opportunity, then shoot it!"
+msgstr ""
+
+#. やってみる…！
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Yeah, I'll try that!"
+msgstr ""
+
+#. モナカちゃんは僕に期待してくれてる…
+#. リーダーとして男として…
+msgctxt "0015 | NAGISA SHINGETSU"
+msgid "Monaca gives me high expectations... As a\n"
+"leader... As a man..."
+msgstr ""
+
+#. だからぁ…負けられないんだよぉ！
+msgctxt "0016 | NAGISA SHINGETSU"
+msgid "So I can't lose!"
+msgstr ""
+
+#. あの子…本当にどうしちゃったの？
+msgctxt "0017 | KOMARU NAEGI"
+msgid "That kid... Seriously, what happened to him?"
+msgstr ""
+
+#. 向こうは向こうで…色々あるみたいね。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "Sounds like he has his reasons, too..."
+msgstr ""
+
+#. クソッ、暑いな…暑くて…苦しいよぉ…！
+msgctxt "0019 | NAGISA SHINGETSU"
+msgid "D-Dammit, it's hot... It's hot... Can't breathe!"
+msgstr ""
+
+#. ただでさえイカれてるのに…
+#. また別のイカれ方してるわね。
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "I mean, he was already crazy...but he's\n"
+"crazy in a whole new way now."
+msgstr ""
+
+#. どうして…あんな風になっちゃったの？
+msgctxt "0021 | KOMARU NAEGI"
+msgid "Why did he end up like this...?"
+msgstr ""
+
+#. なんでっ、いっつもオトナはジャマするんだ！
+#. なんでなんだよぉ！
+msgctxt "0022 | NAGISA SHINGETSU"
+msgid "Why do adults always get in the way!? Why!?"
+msgstr ""
+
+#. もうやめてよっ！
+#. わたしはあなたと戦いたくなんかないよっ！
+msgctxt "0023 | KOMARU NAEGI"
+msgid "Please, stop! I don't wanna fight you!"
+msgstr ""
+
+#. 気持ちはわかるけど…
+#. あの様子じゃあ説得は無理よ。
+msgctxt "0024 | TOUKO FUKAWA"
+msgid "I know what you're trying to do, but the way he\n"
+"is, there's no reasoning with him."
+msgstr ""
+
+#. 弱点がもっと近くにある時じゃないと、
+#. 届かないね…
+msgctxt "0026 | KOMARU NAEGI"
+msgid "I need to get closer..."
+msgstr ""
+
+#. モナカちゅあーん！
+msgctxt "0027 | NAGISA SHINGETSU"
+msgid "Monaca!"
+msgstr ""
+
+#. ちぐしょおぉっ！
+msgctxt "0028 | NAGISA SHINGETSU"
+msgid "Dammit!"
+msgstr ""
+
+#. 期待してくれッ！
+msgctxt "0029 | NAGISA SHINGETSU"
+msgid "Expect more of me!"
+msgstr ""
+
+#. ふざけるな！
+msgctxt "0030 | NAGISA SHINGETSU"
+msgid "Don't mess with me!"
+msgstr ""
+
+#. 舐めるなッ！
+msgctxt "0031 | NAGISA SHINGETSU"
+msgid "Don't look down on me!"
+msgstr ""
+
+#. オトナめッ！
+msgctxt "0032 | NAGISA SHINGETSU"
+msgid "You damn adult!"
+msgstr ""
+

@@ -1,0 +1,77 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:04\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0039]/file_scrapnote-[0039].po\n"
+"X-Crowdin-File-ID: 2729\n"
+
+#. 新月渚の手記
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Memoirs of Nagisa Shingetsu"
+msgstr ""
+
+#. もう考える事はやめたはずなのに、
+#. ふとした瞬間に頭を過ぎる。
+#. 僕たち“希望の戦士”は本当に正しいんだろうか。
+#. わかってる。何度考えたって同じだ。僕たちは正しい。
+#. そんな結論に辿りつくのは、運命にも似た決定事項だ。
+#. それなのに『でも…』と、
+#. 結論をひっくり返したくなるのはなぜだろう。
+#. 僕はどこかで罪悪感のようなものを
+#. 覚えているのだろうか。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "I know I should stop thinking about it, but it\n"
+"crosses my mind when I least expect it. Are we,\n"
+"the \"Warriors of Hope,\" truly in the right? I tell\n"
+"myself that we are right and just every time, but\n"
+"sometimes I fail to convince myself. Do I not\n"
+"really want this? When was the last time I\n"
+"truly felt guilt? Or remorse?"
+msgstr ""
+
+#. そりゃ僕たちは最悪に最悪を重ねたような仕打ちを受け
+#. てきたけれど、それでもここまで育てて貰った事で、親
+#. に恩義のようなものを感じているのだろうか。
+#. だから胸の上がモヤモヤするのだろうか。
+#. こんな事は誰にも言えない。
+#. 大門にも蛇太郎にも言子ちゃんにも
+#. モナカちゃんにも言えない。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "Obviously, we were treated horribly. The worst\n"
+"of the worst. But even so, I feel that I am\n"
+"in debt to my parents for raising me. I hate it,\n"
+"but I can't stop feeling that, no matter how\n"
+"they treated me, I still owe them affection and\n"
+"respect. It's a heavy feeling in my chest.\n"
+"Something I can never tell Masaru, Jataro,\n"
+"Kotoko, or even Monaca."
+msgstr ""
+
+#. いや、こんな事で悩んでいる場合じゃない。
+#. 僕は、僕たちは革命を成功させて楽園を作り上げて、
+#. この街を、この街のコドモを…
+#. モナカちゃんを救わなければならない。
+#. 僕の悩みや不安よりも、モナカちゃんの方が尊い。
+#. 僕の人生はモナカちゃんの為にある。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "I need to stop thinking about things like this.\n"
+"I, we, have a revolution to think about now. A\n"
+"paradise to build. For us, and for all the\n"
+"children of this town.\n"
+"I need to save Monaca.\n"
+"It's her I need to think about. She is much more\n"
+"precious to me than my own life."
+msgstr ""
+

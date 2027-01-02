@@ -1,0 +1,364 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e17_017_000/e17_017_000.po\n"
+"X-Crowdin-File-ID: 2233\n"
+
+#. こんな本が出るほどの有名人だったんですね！
+#. わたし、驚いちゃいましたよ！
+msgctxt "0001 | KOMARU NAEGI"
+msgid "I didn't know you were so famous they made\n"
+"a book about you! I'm surprised!"
+msgstr ""
+
+#. なんで敬語になってんのよ…
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Does it really matter?"
+msgstr ""
+
+#. 有名人だと思うと構えちゃって。
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Well thinking of you as a celebrity\n"
+"makes me want to act more formal..."
+msgstr ""
+
+#. こんなので有名になっても、ちっとも嬉しくないわよ。
+#. あんな人格なんて、なければ良かったと思ってるし。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Being famous for something like this doesn't make\n"
+"me happy at all. I wish I never had the other me."
+msgstr ""
+
+#. でも、なんで腐川さんの中に、
+#. ジェノサイダー翔さんが入っちゃったの？
+msgctxt "0005 | KOMARU NAEGI"
+msgid "But why did Genocide Jack get into you\n"
+"in the first place?"
+msgstr ""
+
+#. …は、入る？　何言ってんのよ。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "...Get into me? What are you talking about?"
+msgstr ""
+
+#. だって、二重人格ってそういう事でしょ？
+msgctxt "0007 | KOMARU NAEGI"
+msgid "I mean, identity disorders are like\n"
+"that, right?"
+msgstr ""
+
+#. トラックに轢かれた途端に魂が入れ替わっちゃうような
+#. きっかけがあったんじゃないの？
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Was there a reason for it? Like, maybe your souls\n"
+"switched when you got hit by a truck or something?"
+msgstr ""
+
+#. そんな少し不思議系ＳＦみたいな事が、
+#. 現実に起こるはずないじゃない。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "There's no way something that ridiculously Sci-Fi\n"
+"would ever happen in real life."
+msgstr ""
+
+#. 確かにあいつはあたしの中にいるけど、
+#. 別に外部から入りこんで来た訳じゃないわ。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "It's true that she's inside me, but... She\n"
+"didn't come in from the outside."
+msgstr ""
+
+#. 抑圧されたあたしが作りだしたもう１つの人格、
+#. それがあいつよ。
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "She's more like...a personality I created\n"
+"out of suppressed emotions."
+msgstr ""
+
+#. わたしにしたら、
+#. その理由も充分<CLT 03>“少し不思議”<CLT>だけど…
+msgctxt "0012 | KOMARU NAEGI"
+msgid "That sounds kinda <CLT 03>\"Sci-Fi\"<CLT> to me..."
+msgstr ""
+
+#. でも、それならそれで、腐川さんがもう１つの人格を
+#. 作りだすきっかけがあったんじゃない？
+msgctxt "0013 | KOMARU NAEGI"
+msgid "But if that's the case, what was the\n"
+"reason you suppressed your emotions?"
+msgstr ""
+
+#. …母親よ。
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "...My mother."
+msgstr ""
+
+#. あたしの中に<CLT 03>“あいつ”<CLT>が生まれたのは、
+#. あたしの母親のせい。
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "It's my mother's fault that <CLT 03>she<CLT> was\n"
+"born inside me."
+msgstr ""
+
+#. もっとも、あたしは<CLT 03>“あいつら”<CLT>を、
+#. 母親だと思った事なんて、１度だってないけど。
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "I never thought of <CLT 03>them<CLT> as my real\n"
+"mothers, not even once."
+msgstr ""
+
+#. お母さんを<CLT 03>“あいつら”<CLT>って言うのはおかしくない？
+#. もしかして、お父さんとお母さんの事を言ってる？
+msgctxt "0017 | KOMARU NAEGI"
+msgid "Wait, <CLT 03>\"them\"<CLT> as your \"mothers\"? Don't\n"
+"you mean your mother and father?"
+msgstr ""
+
+#. あたしが日本語を間違えるはずがないじゃない。
+#. <CLT 03>“あいつら”<CLT>で合ってるのよ。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "I'm a novelist, I wouldn't misspeak like that.\n"
+"I said <CLT 03>\"them\"<CLT> and I meant it."
+msgstr ""
+
+#. あたしの母親は…２人いるんだから。
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "...I have two mothers."
+msgstr ""
+
+#. …お父さんが再婚したとか？
+msgctxt "0020 | KOMARU NAEGI"
+msgid "Oh... Did your dad remarry or something?"
+msgstr ""
+
+#. いや、再婚どころか、
+#. 父親は１度たりとも結婚してないわ。
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "No, he wasn't married to begin with."
+msgstr ""
+
+#. 複雑そうな話だね…
+msgctxt "0022 | KOMARU NAEGI"
+msgid "Sounds complicated..."
+msgstr ""
+
+#. あたしの生まれた病院で、あたしと同じ時期に
+#. 生まれた赤ん坊が、医療事故で死んだの。
+msgctxt "0023 | TOUKO FUKAWA"
+msgid "At the hospital where I was born, a baby born the\n"
+"same time as me died from a medical accident."
+msgstr ""
+
+#. ここまではよくある話だけど…
+msgctxt "0024 | TOUKO FUKAWA"
+msgid "That's not so uncommon. However..."
+msgstr ""
+
+#. 病院側のミスで、死んだ赤ん坊がどちらの母親の子供か
+#. わからなくなっちゃったのよ。
+msgctxt "0025 | TOUKO FUKAWA"
+msgid "Through some mix-up, the hospital wasn't able\n"
+"to determine which mother's baby had died."
+msgstr ""
+
+#. だからあたしには母親が２人いるって訳。
+#. 頭の弱いあんたでも理解できたでしょ？
+msgctxt "0026 | TOUKO FUKAWA"
+msgid "And that's why I have two mothers. You\n"
+"get it now?"
+msgstr ""
+
+#. でも、血液検査とかをすれば、
+#. 腐川さんがどっちの子供かわかるんじゃないの？
+msgctxt "0027 | KOMARU NAEGI"
+msgid "But wait, wouldn't they be able to find out which\n"
+"child was which with a blood test?"
+msgstr ""
+
+#. でも…２人の母親は検査を拒否したわ。
+msgctxt "0028 | TOUKO FUKAWA"
+msgid "...Both mothers declined the exam."
+msgstr ""
+
+#. 自分の子供が死んでいる可能性なんて、
+#. 確かめたくなかった…ならまだしも。
+msgctxt "0029 | TOUKO FUKAWA"
+msgid "A loving mother wouldn't want to face the\n"
+"possibility that the baby who died was theirs."
+msgstr ""
+
+#. どちらも、死んだのが自分の子供だったらいいと
+#. 思ってたのよ。
+msgctxt "0030 | TOUKO FUKAWA"
+msgid "But both of them...wanted their child to die."
+msgstr ""
+
+#. ………………
+msgctxt "0031 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. …って言うのも、子供の事故死と共に、
+#. ２人の母親の夫が同一人物だと判明したの。
+msgctxt "0032 | TOUKO FUKAWA"
+msgid "They also discovered that both women had slept\n"
+"with the same man."
+msgstr ""
+
+#. もちろん、そいつはあたしの父親に当たる人物だわ。
+msgctxt "0033 | TOUKO FUKAWA"
+msgid "Of course, that would be my father."
+msgstr ""
+
+#. じゅ、純情可憐なあたしの父親が、
+#. そんな遊び人だなんて意外でしょ？
+msgctxt "0034 | TOUKO FUKAWA"
+msgid "I mean, who could have thought an ugly, impure\n"
+"woman like me would have a player for a father...?"
+msgstr ""
+
+#. ………………
+msgctxt "0035 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. さ、誘い水を流してやってるんだから、
+#. <CLT 03>“純情可憐”<CLT>をツッコミなさいよ！
+msgctxt "0036 | TOUKO FUKAWA"
+msgid "Th-That was a prime opportunity! You were supposed\n"
+"to object to the <CLT 03>\"ugly\"<CLT> and <CLT 03>\"impure\"<CLT> part!"
+msgstr ""
+
+#. そんな顔をされたら、
+#. 惨めさが加速するじゃないの！
+msgctxt "0037 | TOUKO FUKAWA"
+msgid "You making that face is just making\n"
+"me feel worse!"
+msgstr ""
+
+#. ごめん…ちょっと想像を絶する話だったから…
+msgctxt "0038 | KOMARU NAEGI"
+msgid "Sorry...I just can't even imagine..."
+msgstr ""
+
+#. とにかく、そんな出自を抱えていたせいで、
+#. あたしの日々は常にストレスフル。
+msgctxt "0039 | TOUKO FUKAWA"
+msgid "Anyway, because of all that, my daily life\n"
+"was full of stress."
+msgstr ""
+
+#. 途中まではその負の感情を小説に向けてたんだけど、
+#. 物事には限界ってものがあるわ。
+msgctxt "0040 | TOUKO FUKAWA"
+msgid "For a while, I turned my negative feelings into\n"
+"novels, but it got harder and harder..."
+msgstr ""
+
+#. 小説で埋められない負の感情を解放する為に
+#. 生まれたのがあいつ…ジェノサイダー翔よ。
+msgctxt "0041 | TOUKO FUKAWA"
+msgid "To release the feelings that I couldn't bury with\n"
+"my novels, Genocide Jack was born."
+msgstr ""
+
+#. …なんだろう…凄い話だね。
+msgctxt "0042 | KOMARU NAEGI"
+msgid "Wow, that's...a pretty amazing story."
+msgstr ""
+
+#. まぁ、そんなメチャクチャな生まれだから、
+#. あたしは面白い小説が書けるんだろうし…
+msgctxt "0043 | TOUKO FUKAWA"
+msgid "Well, I'm sure my extraordinary birth helps a lot\n"
+"with writing extraordinary novels..."
+msgstr ""
+
+#. 今となってみれば大した事ないわよ。
+msgctxt "0044 | TOUKO FUKAWA"
+msgid "But thinking back on it all now, I\n"
+"don't think it was that big of a deal."
+msgstr ""
+
+#. ………………
+msgctxt "0045 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. あのさ…腐川さん…
+msgctxt "0046 | KOMARU NAEGI"
+msgid "Um... Toko..."
+msgstr ""
+
+#. 今の話でドン引いて、
+#. とっとと話題を変えたがってるんじゃないでしょうね！
+msgctxt "0047 | TOUKO FUKAWA"
+msgid "Oh don't you dare get weirded out by my story\n"
+"and try to change the subject now!"
+msgstr ""
+
+#. じ、自分から話を振ってきたんだから、
+#. あたしの不幸自慢に付き合いなさいよ！
+msgctxt "0048 | TOUKO FUKAWA"
+msgid "Y-You're the one who asked, so you're gonna\n"
+"wallow in these bad memories with me, dammit!"
+msgstr ""
+
+#. いや、そういう訳じゃないんだけど、
+#. なんて言うか…
+msgctxt "0049 | KOMARU NAEGI"
+msgid "No, it's not like that... How should I say it?"
+msgstr ""
+
+#. わたしは腐川さんの事が好きだよ。
+msgctxt "0050 | KOMARU NAEGI"
+msgid "I like you, Toko."
+msgstr ""
+
+#. は、はぁっ！？　急に何を言いだすのよ…！
+msgctxt "0051 | TOUKO FUKAWA"
+msgid "H-Huh!? What the hell are you talking about!?"
+msgstr ""
+
+#. あ、あれ？　なんかもっと別の事を
+#. 言いたかったんだけど…
+msgctxt "0052 | KOMARU NAEGI"
+msgid "Oh, sorry, that came out a little wrong."
+msgstr ""
+
+#. いや、でも、うん。
+#. わたしは腐川さんの事が友達として好きだから。
+msgctxt "0053 | KOMARU NAEGI"
+msgid "I like you as a friend, Toko."
+msgstr ""
+
+#. だから、えーと…なんだっけ？
+msgctxt "0054 | KOMARU NAEGI"
+msgid "So what did you wanna say?"
+msgstr ""
+
+#. …し、知らないわよ。
+msgctxt "0055 | TOUKO FUKAWA"
+msgid "...F-Forget it."
+msgstr ""
+
+#. 不幸のおすそ分けをしてやろうと思ったのに、
+#. 調子が狂うじゃないの…
+msgctxt "0056 | TOUKO FUKAWA"
+msgid "I was going to keep going on about my misfortunes,\n"
+"but I seem to have forgotten..."
+msgstr ""
+

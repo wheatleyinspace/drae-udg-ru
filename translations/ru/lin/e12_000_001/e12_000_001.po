@@ -1,0 +1,220 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:57\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e12_000_001/e12_000_001.po\n"
+"X-Crowdin-File-ID: 2083\n"
+
+#. ………………
+msgctxt "0001 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. 浮かない顔してどうしたの？
+msgctxt "0002 | HIROKO HAGAKURE"
+msgid "Why the long face?"
+msgstr ""
+
+#. わたし達…そのリストを拾う前に、
+#. 朝日奈くんに会ってるんです…
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Before we picked up the list...we met Yuta..."
+msgstr ""
+
+#. で、こいつはどうしてるんだい？
+#. なんで一緒にいないのさ…
+msgctxt "0004 | HIROKO HAGAKURE"
+msgid "Oh? How's he doin'? ...Why isn't he with you?"
+msgstr ""
+
+#. 朝日奈くんは…死んじゃったんです…
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Yuta...died..."
+msgstr ""
+
+#. 腕輪は塔和シティの外に出ようとすると、
+#. 爆発する仕組みになってるみたいで…
+msgctxt "0006 | KOMARU NAEGI"
+msgid "The wristband is built to explode if\n"
+"you try to get outside Towa City."
+msgstr ""
+
+#. それを知らないで、
+#. 朝日奈くんはこの街を泳いで出ようとして…
+msgctxt "0007 | KOMARU NAEGI"
+msgid "He didn't know that, and...he tried\n"
+"to swim out..."
+msgstr ""
+
+#. 爆発して…死んじゃったんです…
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Exploded... Died..."
+msgstr ""
+
+#. ………………
+msgctxt "0009 | HIROKO HAGAKURE"
+msgid "..."
+msgstr ""
+
+#. ………………
+msgctxt "0010 | HIROKO HAGAKURE"
+msgid "..."
+msgstr ""
+
+#. ………………
+msgctxt "0011 | HIROKO HAGAKURE"
+msgid "..."
+msgstr ""
+
+#. …許せねぇべっ！
+msgctxt "0012 | HIROKO HAGAKURE"
+msgid "...Dude, that's just...unforgiveable!"
+msgstr ""
+
+#. …べ？
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "...Dude?"
+msgstr ""
+
+#. なんの罪もない人間が、
+#. 頭のおかしいガキに命を奪われるなんて…
+msgctxt "0014 | HIROKO HAGAKURE"
+msgid "An innocent kid losing his life to some\n"
+"crazy-ass kids..."
+msgstr ""
+
+#. どう考えても、あっちゃいけない事だべッ！
+msgctxt "0015 | HIROKO HAGAKURE"
+msgid "No matter what you think, it shouldn't\n"
+"be allowed!"
+msgstr ""
+
+#. ちょ、ちょっと…葉隠さん…
+msgctxt "0016 | KOMARU NAEGI"
+msgid "H-Hey...Miss Hagakure..."
+msgstr ""
+
+#. いくらガキとは言え、落とし前は付けて貰うべ！
+#. 耳でも指でも、それ相応の反省の色を…！
+msgctxt "0017 | HIROKO HAGAKURE"
+msgid "They might be kids, but they're gonna get their\n"
+"just deserts! It will cost them at least a finger!"
+msgstr ""
+
+#. …元ヤンっていうか、完全に現役じゃない。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "...I'm sorry, you said you were\n"
+"a *former* delinquent?"
+msgstr ""
+
+#. ああんっ！？
+msgctxt "0019 | HIROKO HAGAKURE"
+msgid "Huuuh!?"
+msgstr ""
+
+#. ひぃぃっ！
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "Eeek!"
+msgstr ""
+
+#. ちょっと、葉隠さん…！
+msgctxt "0021 | KOMARU NAEGI"
+msgid "Hey, Miss Hagakure!"
+msgstr ""
+
+#. おっと…少し昔のクセが出ちゃったみたいだね。
+msgctxt "0022 | HIROKO HAGAKURE"
+msgid "Ooops... My past self came through a\n"
+"little bit there..."
+msgstr ""
+
+#. す、少しなんて迫力じゃなかったわよ…
+msgctxt "0023 | TOUKO FUKAWA"
+msgid "Th-That was totally not a \"little\"..."
+msgstr ""
+
+#. それにしても、笑えない話だね。
+#. 爆死だなんて…可哀そうに…
+msgctxt "0024 | HIROKO HAGAKURE"
+msgid "But more importantly, that's just terrible...\n"
+"An explosion, huh? Poor guy."
+msgstr ""
+
+#. 朝日奈くんはわたし達の為に…
+#. 街の外に助けを呼んでくれようとしたんです。
+msgctxt "0025 | KOMARU NAEGI"
+msgid "Yuta tried to get help...for all of us."
+msgstr ""
+
+#. もしもわたし達に会ってなければ…
+#. 朝日奈くんは…
+msgctxt "0026 | KOMARU NAEGI"
+msgid "If he... If he never met us, he wouldn't have..."
+msgstr ""
+
+#. こまるっちのせいじゃないよ。
+#. 女の前でカッコつけたいってのは、男の性なんだから。
+msgctxt "0027 | HIROKO HAGAKURE"
+msgid "It's not your fault, Koko. All boys really want\n"
+"to do is act cool in front of girls."
+msgstr ""
+
+#. すみません…ちょっと…思い出しちゃって…
+#. もう…大丈夫なんで…
+msgctxt "0028 | KOMARU NAEGI"
+msgid "Oh s-sorry, I was just... It's just hard\n"
+"to think about. I'm fine..."
+msgstr ""
+
+#. 落ち込みたかったら、
+#. 落ち込みたいだけ落ち込めばいいさ。
+msgctxt "0029 | HIROKO HAGAKURE"
+msgid "Hey, it's fine. If you're gonna be down, you\n"
+"should go as far as you'd like."
+msgstr ""
+
+#. それで前を向けるなら、安い買い物だよ。
+msgctxt "0030 | HIROKO HAGAKURE"
+msgid "The more down you are, the easier it is\n"
+"to stand up a little."
+msgstr ""
+
+#. はい…ありがとうございます。
+msgctxt "0031 | KOMARU NAEGI"
+msgid "Yeah... Thank you very much."
+msgstr ""
+
+#. 亀の甲より年の功ってヤツかしら…
+msgctxt "0032 | TOUKO FUKAWA"
+msgid "The older the wiser, huh..."
+msgstr ""
+
+#. 本当に血が繋がってるんだとしたら、
+#. あのオカルトバカも、いつかはマトモに…
+msgctxt "0033 | TOUKO FUKAWA"
+msgid "If he really is a blood relative, I wonder if that\n"
+"occult idiot might actually grow useful..."
+msgstr ""
+
+#. 腐川さん、何か言った？
+msgctxt "0034 | KOMARU NAEGI"
+msgid "Did you say something, Toko?"
+msgstr ""
+
+#. べ、別に、ただの独り言よ。
+msgctxt "0035 | TOUKO FUKAWA"
+msgid "N-Nope, just...talking to myself."
+msgstr ""
+

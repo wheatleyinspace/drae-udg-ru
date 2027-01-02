@@ -1,0 +1,50 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:02\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_book/file_book-[0005]/file_book-[0005].po\n"
+"X-Crowdin-File-ID: 2615\n"
+
+#. 竜巻戦隊マワルンジャー
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Tornado Sentai Spin Ranger"
+msgstr ""
+
+#. 『竜巻戦隊マワルンジャー』
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "\"Tornado Sentai Spin Ranger\""
+msgstr ""
+
+#. おでん屋を営みながら旅を続ける仲良し５人組。
+#. アケボノ、イレモノ、ウリモノ、ホノボノ、タベモノ。
+#. しかし選ばれた戦士は、
+#. いつまでもおでん屋ではいられない。
+#. 彼らはＡＲＡＳＨＩパワーで、
+#. 竜巻戦隊マワルンジャーへと変身し、
+#. 怪人達と日夜めまぐるしいバトルを繰り広げる。
+#. ――ここがエンタメの台風の目！
+#. ――マワルンジャーと世界を回そう！
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "Dawn, Container, Salable, Mellow, Food.\n"
+"These 5 friends run a small, unassuming soup shop. \n"
+"However, the chosen warriors cannot stay soup\n"
+"salesmen forever.\n"
+"With the mighty STORM power, they transform into \n"
+"Tornado Sentai Spin Rangers, and battle tirelessly\n"
+"day and night against the evil Phantoms.\n"
+"This is the eye of the tornado entertainment!\n"
+"Spin the world with Spin Ranger!"
+msgstr ""
+

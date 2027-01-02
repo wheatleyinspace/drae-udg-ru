@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:50\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e00_000_101/e00_000_101.po\n"
+"X-Crowdin-File-ID: 1443\n"
+
+#. <CLT 06>絶体絶命の際に恐縮ですが、
+#. チュートリアルのお時間です。<CLT>
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>Sorry to trouble you during such a perilous time,\n"
+"but it's time for a brief tutorial.<CLT>"
+msgstr ""
+
+#. <CLT 06>ハートが無くなりそうになると、
+#. 敵がトドメの攻撃をしてくることがあります。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "<CLT 06>When your health is about to run out, the\n"
+"enemy might come at you with a final attack.<CLT>"
+msgstr ""
+
+#. <CLT 06>この時、画面のようなゼツボウタイムがスタート！<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 06>When this happens, Despair Time begins, just\n"
+"like what you see here!<CLT>"
+msgstr ""
+
+#. <CLT 06>収縮する白いサークルを、
+#. △ボタンを押して黄色エリアで止められれば…<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "<CLT 06>If you can stop the shrinking white circle right\n"
+"on the yellow area with the △ button...<CLT>"
+msgstr ""
+
+#. <CLT 06>収縮する白いサークルを、
+#. Ｙボタンを押して黄色エリアで止められれば…<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "<CLT 06>If you can stop the shrinking white circle right\n"
+"on the yellow area with the Y button...<CLT>"
+msgstr ""
+
+#. <CLT 06>収縮する白いサークルを、
+#. Cキーを押して黄色エリアで止められれば…<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "<CLT 06>If you can stop the shrinking white circle right\n"
+"on the yellow area with the C Key...<CLT>"
+msgstr ""
+
+#. <CLT 06>バッテリーを１つ消費して、
+#. 腐川がスタンガンで敵を攻撃し助けてくれます。<CLT>
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "<CLT 06>Toko will save you by attacking the enemy with\n"
+"her stun gun, which uses up 1 battery.<CLT>"
+msgstr ""
+
+#. <CLT 06>さらに、青色エリアで止めることができれば、
+#. なんとバッテリー消費がゼロに！<CLT>
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "<CLT 06>But, if you can stop in the blue area...\n"
+"Surprise! She won't use up any battery!<CLT>"
+msgstr ""
+
+#. <CLT 06>自信のある方は、
+#. 狙ってみては、いかがでしょうか？<CLT>
+msgctxt "0009 | EMPTY SPEAKER"
+msgid "<CLT 06>For the more confident players out there, why\n"
+"don't you try aiming for the blue area?<CLT>"
+msgstr ""
+
+#. <CLT 06>なお、バッテリーが１つ未満の時は、
+#. 青色エリアしかございませんので、ご注意を…<CLT>
+msgctxt "0010 | EMPTY SPEAKER"
+msgid "<CLT 06>Furthermore, if you have less than 1 battery,\n"
+"there will only be a blue area, so be careful...<CLT>"
+msgstr ""
+
+#. <CLT 06>では、このテキストを送られますと、ゲーム再開です。
+#. 気を引き締めて、ご挑戦下さいませ。<CLT>
+msgctxt "0011 | EMPTY SPEAKER"
+msgid "<CLT 06>Now then, if you have finished reading this text,\n"
+"you can continue the game. Brace yourself!<CLT>"
+msgstr ""
+

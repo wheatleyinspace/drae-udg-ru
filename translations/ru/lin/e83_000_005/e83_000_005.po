@@ -1,0 +1,118 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:02\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e83_000_005/e83_000_005.po\n"
+"X-Crowdin-File-ID: 2549\n"
+
+#. やっと…ジャマがいなくなったわね。
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "Finally... We're free of interruptions."
+msgstr ""
+
+#. 後はあのへリに乗り込むだけだね。
+msgctxt "0002 | KOMARU NAEGI"
+msgid "All we gotta do now is get in the airship."
+msgstr ""
+
+#. とっとと…終わらせに行くわよ。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Then let's hurry and end this."
+msgstr ""
+
+#. ジャマしないでよッ！
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Don't get in my way!"
+msgstr ""
+
+#. もう目の前なのに…！
+msgctxt "0005 | KOMARU NAEGI"
+msgid "It's like, right in front of me!"
+msgstr ""
+
+#. こまる、ここが最後の頑張り所よ…っ！
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "Komaru, this is the last time you\n"
+"have to put up with it!"
+msgstr ""
+
+#. あー、うっとうしいわね…！
+#. いい加減にしなさいよ…！
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Argh, so damn annoying! Enough already!"
+msgstr ""
+
+#. さ、さすがに…少し疲れたわね。
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "I'm getting...a little tired."
+msgstr ""
+
+#. 大丈夫、腐川さん！？
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Are you alright, Toko!?"
+msgstr ""
+
+#. 当たり前じゃない…大丈夫よ！
+#. あんたは…自分の心配してなさい！
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "Of course I am! Worry about yourself!"
+msgstr ""
+
+#. うわっ！　すごい数だよっ！？
+msgctxt "0011 | KOMARU NAEGI"
+msgid "Whoa, that's a lot of them!"
+msgstr ""
+
+#. しょせんはザコ共よ…！
+#. とっとと、あいつで終わらせるわよっ！
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "Nothing but chumps! Let's end this!"
+msgstr ""
+
+#. ねぇ、腐川さん…
+msgctxt "0013 | KOMARU NAEGI"
+msgid "Hey, Toko..."
+msgstr ""
+
+#. 何よ…
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "What...?"
+msgstr ""
+
+#. この街でわたしに起きた事って、
+#. 本当にどれも最悪な出来事ばっかりだったけど…
+msgctxt "0015 | KOMARU NAEGI"
+msgid "A lot of terrible things happened to me in this\n"
+"city... And I have a lot of...bad memories..."
+msgstr ""
+
+#. でも、腐川さんと出会えたのは別だよ。
+#. わたし、本当に腐川さんと会えて良かった。
+msgctxt "0016 | KOMARU NAEGI"
+msgid "But I am so happy that I was able to meet you."
+msgstr ""
+
+#. い、いきなり何言ってんのよ…
+#. そういう話は…全部終わった後にしなさいよ。
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "Wh-Why are you saying this all of a sudden? You\n"
+"can say that stuff after everything's over..."
+msgstr ""
+
+#. …あ、そうだよね。
+msgctxt "0018 | KOMARU NAEGI"
+msgid "...Ah, you're right."
+msgstr ""
+

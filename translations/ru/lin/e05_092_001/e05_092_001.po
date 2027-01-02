@@ -1,0 +1,324 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:56\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e05_092_001/e05_092_001.po\n"
+"X-Crowdin-File-ID: 2031\n"
+
+#. それにね、パパもお兄ちゃんも
+#. 少しだけモナカに優しくなってくれたんだー。
+msgctxt "0001 | MONACA"
+msgid "And Papa and Big Brother were a little\n"
+"nicer to me, too."
+msgstr ""
+
+#. 自分のせいでモナカが車イスになったって勘違いして、
+#. 精一杯同情してくれたんだよ。
+msgctxt "0002 | MONACA"
+msgid "They thought they were the reason I ended up\n"
+"in a wheelchair, so they *really* pitied me."
+msgstr ""
+
+#. そうやって…ずっと、みんなを騙してたの？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "You tricked everyone all this time..."
+msgstr ""
+
+#. あんた…他のガキ共とは違う次元で…
+#. 本当の意味で最悪ね。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "You... You're the worst... You're more\n"
+"awful than all the other kids..."
+msgstr ""
+
+#. だってー、最悪にならないと生きられないくらい、
+#. 最悪の環境だったんだもーん。
+msgctxt "0005 | MONACA"
+msgid "Maybe. But to survive in that horrible\n"
+"world... I had to be."
+msgstr ""
+
+#. モナカが喋るとみんなの箸が止まるし、
+#. モナカが笑うとみんなの笑顔が消えるし…
+msgctxt "0006 | MONACA"
+msgid "When Monaca talks, everyone freezes...\n"
+"When Monaca smiles, everyone stops smiling..."
+msgstr ""
+
+#. 腫れ物でよそ者のモナカがあの家で生きるには、
+#. ああするしかなかったんだよー。
+msgctxt "0007 | MONACA"
+msgid "For Monaca, the outsider, the eyesore, to survive\n"
+"in that house, she did what she had to do."
+msgstr ""
+
+#. ………………
+msgctxt "0008 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. ちなみに聞いておきたいんだけど…
+#. そのパパとお兄ちゃんって…塔和の？
+msgctxt "0009 | KOMARU NAEGI"
+msgid "I wanna ask you... The \"Papa\" and \"Big Brother\"\n"
+"you mentioned... Are they from the Towa family?"
+msgstr ""
+
+#. …あ、それも知ってたんだ。
+msgctxt "0010 | MONACA"
+msgid "...Oh, so you know that much, too..."
+msgstr ""
+
+#. ほら、腐川さん！　幻覚じゃなかったんだよ！
+#. 幽霊は本当にいたんだよ！
+msgctxt "0011 | KOMARU NAEGI"
+msgid "See, Toko! It *wasn't* a hallucination! The\n"
+"ghost was real!"
+msgstr ""
+
+#. ぐ、偶然よ…！
+#. たまたま…妄想と現実が重なっただけよ…！
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "I-It's a coincidence! Delusion and fantasy\n"
+"with a little coincidence mixed in!"
+msgstr ""
+
+#. あー、あるある。妄想と現実が重なるのはあるな。
+#. て言うか、あるって信じたくて毎日必死だぜ。
+msgctxt "0013 | KUROKUMA"
+msgid "It's true, fantasy and reality overlap sometimes!\n"
+"I'm so desperate to make my fantasies real..."
+msgstr ""
+
+#. だから、オレ様は気に入った女は必ず脳内で裸にして
+#. 四つん這いのポーズにさせた上で…
+msgctxt "0014 | KUROKUMA"
+msgid "That's why, whenever I think about the girl I\n"
+"like, I strip her naked in my mind, and pose her--"
+msgstr ""
+
+#. 今いいところだから…マナーモードでっ！
+msgctxt "0015 | MONACA"
+msgid "Okay, now's not the time for that talk.\n"
+"Silent mode!"
+msgstr ""
+
+#. ………………………………
+msgctxt "0016 | KUROKUMA"
+msgid "..."
+msgstr ""
+
+#. で…あの白髪の優男を使って、
+#. こまるにここまで来させたのもあんたなのよね？
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "So... You're the one who made Komaru come here by\n"
+"using that skinny white-haired boy, right?"
+msgstr ""
+
+#. なんで…自分の計画を自分で潰すような真似をするの？
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "Why would you do something that could\n"
+"compromise your own plan?"
+msgstr ""
+
+#. 自分の計画って…あぁ、<CLT 03>『コドモの楽園』<CLT>の事？
+msgctxt "0019 | MONACA"
+msgid "My plan...? Oh, you mean the\n"
+"<CLT 03>Children's Paradise<CLT>."
+msgstr ""
+
+#. 別に、あんなのはどうでもいいんだよー。
+#. モナカにはもっと大事なお仕事があるんだもーん。
+msgctxt "0020 | MONACA"
+msgid "Well, personally, I don't really care about that.\n"
+"Monaca has a much more important job to do."
+msgstr ""
+
+#. それって…<CLT 03>“２代目江ノ島盾子”<CLT>になる事？
+msgctxt "0021 | KOMARU NAEGI"
+msgid "Does it have something to do with\n"
+"<CLT 03>The Successor<CLT>...?"
+msgstr ""
+
+#. うん、そうだよ…
+#. モナカが大事なのは<CLT 03>“２代目江ノ島盾子”<CLT>だけだから。
+msgctxt "0022 | MONACA"
+msgid "Yep, that's right. <CLT 03>The Successor<CLT> is the\n"
+"most important thing to Monaca."
+msgstr ""
+
+#. その為にも、お姉ちゃんには
+#. ここまで辿り着いて欲しかったんだ。
+msgctxt "0023 | MONACA"
+msgid "And for that plan, I wanted you to\n"
+"come this far, Big Sis."
+msgstr ""
+
+#. だって…お姉ちゃんは<CLT 03>“２代目江ノ島盾子”<CLT>に
+#. 必要不可欠な人だからね。
+msgctxt "0024 | MONACA"
+msgid "After all... You are essential\n"
+"for <CLT 03>The Successor<CLT>..."
+msgstr ""
+
+#. …え？
+msgctxt "0025 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. それにしても、さすがは<CLT 03>“超高校級の希望”<CLT>の妹さん！
+#. ここまでの活躍は期待通りだにゃー！
+msgctxt "0026 | MONACA"
+msgid "Just what I'd expect from the little sister of the\n"
+"<CLT 03>Ultimate Hope<CLT>! You're so impressive, meow!"
+msgstr ""
+
+#. 最初に会った時とは、まるで大違い！
+#. 今は、街を救おうとしている救世主の顔だもんねー！
+msgctxt "0027 | MONACA"
+msgid "Completely different than when I first met you!\n"
+"Now you have the face of a savior..."
+msgstr ""
+
+#. どこが救世主よ…
+#. こまるは…どこにでもいる女子高校生の顔よ。
+msgctxt "0028 | TOUKO FUKAWA"
+msgid "Savior? Komaru has the face of a high\n"
+"school girl you'd find anywhere..."
+msgstr ""
+
+#. そ、そんな妄言はどうでもいいから、
+#. さっさと白夜様がいる部屋の鍵を渡しなさいよ！
+msgctxt "0029 | TOUKO FUKAWA"
+msgid "B-But who cares about any of this!? Hurry up\n"
+"and hand over the key to Master's room!"
+msgstr ""
+
+#. 鍵って何ー？
+#. モナカ、そんなの持ってないよー？
+msgctxt "0030 | MONACA"
+msgid "Key? Monaca doesn't have anyyything like thaaat."
+msgstr ""
+
+#. とぼけてないで…さっさと渡しなさいって！
+msgctxt "0031 | TOUKO FUKAWA"
+msgid "Don't play dumb! Hand it over!"
+msgstr ""
+
+#. だからー、持ってないんだってー。
+#. そんなに言うならー、脱がせてみるー？
+msgctxt "0032 | MONACA"
+msgid "Like I said, I don't have it! You want\n"
+"to strip search me to make sure?"
+msgstr ""
+
+#. 別に、モナカはいいけどー、
+#. お姉ちゃん達は急いでるんじゃなかったのー？
+msgctxt "0033 | MONACA"
+msgid "Monaca doesn't mind... But weren't\n"
+"you guys in a hurry?"
+msgstr ""
+
+#. ほら、このコントローラーを壊して、
+#. 早くモノクマちゃん達を止めたいんでしょ？
+msgctxt "0034 | MONACA"
+msgid "You wanna break this controller, right? You\n"
+"wanna stop Mister Monokuma, riiight?"
+msgstr ""
+
+#. そ、それって…！
+msgctxt "0035 | KOMARU NAEGI"
+msgid "I-Is that!?"
+msgstr ""
+
+#. 塔和グループロボット開発部門最高責任者、
+#. 塔和モナカが開発した…
+msgctxt "0036 | MONACA"
+msgid "Monaca Towa, chief executive of Towa Group\n"
+"Robotics Branch..."
+msgstr ""
+
+#. 魔法なのじゃー！
+msgctxt "0037 | MONACA"
+msgid "This is the magic that Monaca invented!"
+msgstr ""
+
+#. この魔法があれば、モノクマちゃん達の操作はもちろん
+#. モノクマキッズの洗脳も思いのままなりー。
+msgctxt "0038 | MONACA"
+msgid "And as long as Monaca has her magic, Monaca can\n"
+"control the Monokumas and the Monokuma Kids..."
+msgstr ""
+
+#. …せ、洗脳もっ！？
+msgctxt "0039 | KOMARU NAEGI"
+msgid "Y-You're the one brainwashing them, too!?"
+msgstr ""
+
+#. あれ…？　それは知らなかったの？
+msgctxt "0040 | MONACA"
+msgid "Huh? You didn't know that?"
+msgstr ""
+
+#. フン、バカなガキが口を滑らせたわね…
+msgctxt "0041 | TOUKO FUKAWA"
+msgid "Hmph, this idiot brat slipped up."
+msgstr ""
+
+#. だったら…まずは力ずくでも、
+#. そのコントローラーを渡して貰うわよ！
+msgctxt "0042 | TOUKO FUKAWA"
+msgid "In that case, I'll make you hand over\n"
+"the controller by force!"
+msgstr ""
+
+#. そして、その後は…
+#. もっと力ずくで白夜様の部屋の鍵を渡して貰うわっ！
+msgctxt "0043 | TOUKO FUKAWA"
+msgid "And after that, I'm going to make you hand over\n"
+"the key to Master's room with even *more* force!"
+msgstr ""
+
+#. んー、それは無理だと思うなー。
+#. だって、モナカには奥の手があるもーん。
+msgctxt "0044 | MONACA"
+msgid "Hm... No, I don't think that's possible...\n"
+"After all, I have a trump card."
+msgstr ""
+
+#. 奥の手…？
+msgctxt "0045 | KOMARU NAEGI"
+msgid "A trump card...?"
+msgstr ""
+
+#. ほら、塔和グループロボット開発部門が作った
+#. 大型バトルロボット玩具だよ…
+msgctxt "0046 | MONACA"
+msgid "A super big awesome battle robot the Towa Group\n"
+"Robotics Branch created..."
+msgstr ""
+
+#. モナカのは最高傑作だからねー。
+#. <CLT 03>“希望の戦士”<CLT>達が使ってた物とは段違いですぞ。
+msgctxt "0047 | MONACA"
+msgid "That is Monaca's masterpiece! It's sooo much\n"
+"better than the other <CLT 03>Warriors of Hope<CLT> robots!"
+msgstr ""
+
+#. という訳で…クロクマちゃーん、お願いー！
+msgctxt "0048 | MONACA"
+msgid "Sooo, Mister Kurokuma! I leave it to you!"
+msgstr ""
+

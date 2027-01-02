@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:02\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_book/file_book-[0002]/file_book-[0002].po\n"
+"X-Crowdin-File-ID: 2609\n"
+
+#. 止まらない男
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Unstoppable Man"
+msgstr ""
+
+#. 『止まらない男』
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "\"Unstoppable Man\""
+msgstr ""
+
+#. トライアスロン、ボクシング、ロッククライミング…
+#. 立ち止まる事なく、新たな挑戦を続ける男・火輪三郎。
+#. 彼の新たな挑戦（チャレンジ）とは。
+#. 彼が止まらない理由（ワケ）とは。
+#. そして、彼を止める瞬間（ケシキ）とは――
+#. 読めばあなたも止まらなくなる、
+#. 火輪三郎自伝の決定版（マスターピース）！
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "Triathlon, boxing, rock climbing... \n"
+"Saburo Karin tackles them all nonstop.\n"
+"What is his newest (challenge)?\n"
+"What is the reason (why) he doesn't stop?\n"
+"And what is the single (scene) that will finally \n"
+"make him stop? \n"
+"If you start reading, you won't stop either!\n"
+"Saburo Karin's Autobiography: Unabridged\n"
+"(Masterpiece) Edition!"
+msgstr ""
+

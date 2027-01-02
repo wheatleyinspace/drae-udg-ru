@@ -1,0 +1,114 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e16_003_000/e16_003_000.po\n"
+"X-Crowdin-File-ID: 2173\n"
+
+#. ありえない、ありえないありえないありえない…
+#. ありえないわ…
+msgctxt "0001 | ADULT"
+msgid "It's not possible... Impossible, impossible,\n"
+"impossible..."
+msgstr ""
+
+#. 子供が<CLT 03>“あんなもの”<CLT>を使うだなんて…
+msgctxt "0002 | ADULT"
+msgid "A kid...actually using <CLT 03>a monster like that<CLT>..."
+msgstr ""
+
+#. <CLT 03>“あんなもの”<CLT>あっていいはずがないんだわ…
+#. <CLT 03>“あんなもの”<CLT>…<CLT 03>“あんなもの”<CLT>…ありえない…
+msgctxt "0003 | ADULT"
+msgid "<CLT 03>A monster like that<CLT> shouldn't exist...\n"
+"<CLT 03>A monster like that<CLT>... It's impossible..."
+msgstr ""
+
+#. あのぉ…
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Um..."
+msgstr ""
+
+#. あ、あなた達は…？
+#. 子供…じゃないわよね？
+msgctxt "0005 | ADULT"
+msgid "Y-You two... You're not children, right?"
+msgstr ""
+
+#. はい…わたし達も子供に狙われてるんです。
+msgctxt "0006 | KOMARU NAEGI"
+msgid "No, we're not. We're also being\n"
+"hunted by the children..."
+msgstr ""
+
+#. そう、そんなに若いのに…お互い災難ね…
+msgctxt "0007 | ADULT"
+msgid "I see. Even though you guys are still so young,\n"
+"huh? Looks like we're all out of luck..."
+msgstr ""
+
+#. あの…盗み聞きした訳じゃないんですけど、
+#. さっき言ってた<CLT 03>“あんなもの”<CLT>って…？
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Um, I didn't mean to eavesdrop, but... What did\n"
+"you mean when you said <CLT 03>monster<CLT>...?"
+msgstr ""
+
+#. ご、ごごご、ごめんなさい…
+#. く、口に出すのも…ちょ、ちょっと…
+msgctxt "0009 | ADULT"
+msgid "I-I-I'm sorry, I... Just...saying it out\n"
+"loud is... I can't..."
+msgstr ""
+
+#. 言いたくなかったら、大丈夫ですから！
+msgctxt "0010 | KOMARU NAEGI"
+msgid "If you can't say it, that's fine!"
+msgstr ""
+
+#. ごめんなさいごめんなさいごめんなさいごめんなさい…
+msgctxt "0011 | ADULT"
+msgid "I'm sorry, I'm sorry... I'm so sorry..."
+msgstr ""
+
+#. だ、大丈夫ですってば！
+msgctxt "0012 | KOMARU NAEGI"
+msgid "I-I said it's just fine!"
+msgstr ""
+
+#. ごめんなさいごめんなさいごめんなさいごめんなさい…
+#. 殺さないで下さい殺さないで下さい殺さないで下さい…
+msgctxt "0013 | ADULT"
+msgid "I'm sorry... I'm sorry, I'm sorry! Please, don't\n"
+"kill me, don't kill me..."
+msgstr ""
+
+#. ………………
+msgctxt "0014 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. まったく…何を見たら、
+#. いい大人がここまでぶっ壊れるって言うのよ…
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Jeez... What could break an adult down\n"
+"like this...?"
+msgstr ""
+
+#. ごめんなさいごめんなさいごめんなさいごめんなさい…
+msgctxt "0016 | ADULT"
+msgid "I'm sorry, I'm sorry... I'm so sorry..."
+msgstr ""
+

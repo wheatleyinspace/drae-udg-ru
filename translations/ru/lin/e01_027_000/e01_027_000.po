@@ -1,0 +1,599 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:51\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e01_027_000/e01_027_000.po\n"
+"X-Crowdin-File-ID: 1521\n"
+
+#. やっと出て来られたけど…
+#. ここって、どのあたりなのかな？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "We're finally out, but...\n"
+"Where are we?"
+msgstr ""
+
+#. あ、あんた…それもわからないの？
+#. この街に住んでたんじゃないの？
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Wh-What!? You don't know? Don't you\n"
+"live in this city?"
+msgstr ""
+
+#. 住んでたって言うか…ずっと監禁されてただけで、
+#. 出歩いた事もなかったから…
+msgctxt "0003 | KOMARU NAEGI"
+msgid "I wouldn't call it \"living\"... I was just\n"
+"imprisoned in an apartment the whole time."
+msgstr ""
+
+#. ハン、監禁ねぇ…
+#. 中々、オモシロ設定を持ってるじゃない。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Imprisoned, huh? Th-That's an\n"
+"interesting backstory..."
+msgstr ""
+
+#. でも、どうして腐川さんは
+#. わたしが、この街に住んでたのを知ってるの？
+msgctxt "0005 | KOMARU NAEGI"
+msgid "But how did you know I was living in this town?"
+msgstr ""
+
+#. …え？
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "...Huh?"
+msgstr ""
+
+#. それと、ずっと気になってたんだけど、
+#. 最初に会った時に言ったよね？
+msgctxt "0007 | KOMARU NAEGI"
+msgid "And while I'm at it, this has been on my mind for\n"
+"a while. You said something when we first met..."
+msgstr ""
+
+#. <CLT 03>『あんた、苗木こまるでしょう』<CLT>って。
+#. 腐川さん…わたしの事知ってたの？
+msgctxt "0008 | KOMARU NAEGI"
+msgid "You said, <CLT 03>\"You must be Komaru Naegi.\"<CLT> Toko...\n"
+"How did you know about me?"
+msgstr ""
+
+#. い、いきなり鋭くなってんじゃないわよ！
+#. ビックリするじゃないの！
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "D-Don't get all detective mode on me out of\n"
+"nowhere! You've caught me off guard!"
+msgstr ""
+
+#. だって…気になるんだもん。
+msgctxt "0010 | KOMARU NAEGI"
+msgid "Well, I think I deserve to know..."
+msgstr ""
+
+#. た、大した理由じゃないわよ…ここに来る途中の
+#. ヘリの中で…白夜様が話してるのを聞いたのよ…
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "I-It's not some big secret or anything. On the\n"
+"helicopter ride over, Master mentioned you and..."
+msgstr ""
+
+#. ヘリって…未来機関の？
+#. じゃあ、腐川さんも未来機関の人なのっ！？
+msgctxt "0012 | KOMARU NAEGI"
+msgid "Helicopter? You mean Future Foundation's?\n"
+"You're a member of Future Foundation?"
+msgstr ""
+
+#. と言っても…まだ研究生扱いよ…
+#. だから…制服だって貰えてないし…
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "W-Well, I'm more like an...intern. That's why\n"
+"I don't have my own uniform yet..."
+msgstr ""
+
+#. あ、それでスーツ姿じゃないんだ。
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Ahh, that's why you aren't in a suit..."
+msgstr ""
+
+#. ケ、ケチ臭い連中よ…
+#. 制服くらい…くれたっていいのに…
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "S-Such a cheap-ass organization, they could've\n"
+"at least given me a uniform!"
+msgstr ""
+
+#. まったく…いつになったら、
+#. この使い古した制服から着替えられるのかしら…
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "Ugh, when will I finally get to change out\n"
+"of this old ratty thing?"
+msgstr ""
+
+#. 服…それしかないんだね。
+msgctxt "0017 | KOMARU NAEGI"
+msgid "You only have that one uniform, huh?"
+msgstr ""
+
+#. けど…それも、もう少しの辛抱よ。
+#. だって…白夜様と約束したんだもの。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "Yeah, but...I'll endure it for a little bit\n"
+"longer... I made a promise with Master..."
+msgstr ""
+
+#. ちゃんと<CLT 03>“あいつ”<CLT>を制御できるようになれば、
+#. あたしも正式な隊員だって…
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "He said...if I can prove I can control <CLT 03>her<CLT>, I\n"
+"get to be an official member..."
+msgstr ""
+
+#. はぁ…はぁ…
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "Haa...haa..."
+msgstr ""
+
+#. 腐川…俺の傍から離れるなよ。
+#. 俺を守り続けろ。
+msgctxt "0021 | BYAKUYA TOGAMI"
+msgid "Toko... You must never leave my side.\n"
+"Protect me, always."
+msgstr ""
+
+#. それが…お前の生まれてきた理由だ。
+msgctxt "0022 | BYAKUYA TOGAMI"
+msgid "That is your purpose. Your destiny."
+msgstr ""
+
+#. け、けど…あたしは正式な隊員じゃ……あっ。
+msgctxt "0023 | TOUKO FUKAWA"
+msgid "B-But, I'm not an official member...ah!"
+msgstr ""
+
+#. 言い訳はやめろ。
+#. お前は俺の所有物…俺の家畜なんだ。
+msgctxt "0024 | BYAKUYA TOGAMI"
+msgid "Shh. Enough with the excuses. You are my property.\n"
+"I own you like livestock."
+msgstr ""
+
+#. は、はいっ…家畜です。
+msgctxt "0025 | TOUKO FUKAWA"
+msgid "Y-Yes... I'm your livestock."
+msgstr ""
+
+#. 俺の豚だ。
+msgctxt "0026 | BYAKUYA TOGAMI"
+msgid "My pig."
+msgstr ""
+
+#. は、はいっ…豚です。
+msgctxt "0027 | TOUKO FUKAWA"
+msgid "Y-Yes! I'm your pig!"
+msgstr ""
+
+#. おい、豚…俺との約束を言ってみろ。
+msgctxt "0028 | BYAKUYA TOGAMI"
+msgid "Hey, pig...repeat the promise you made with me."
+msgstr ""
+
+#. …ブヒ、ブヒブヒ。
+msgctxt "0029 | TOUKO FUKAWA"
+msgid "Uh, uh... Oink oink oink?"
+msgstr ""
+
+#. 人の言葉で喋れ、バカ者！
+msgctxt "0030 | BYAKUYA TOGAMI"
+msgid "In English, fool!"
+msgstr ""
+
+#. に、２度と…ジェノサイダー翔に人は殺させない…
+#. そうすれば…正式な隊員になれるって…
+msgctxt "0031 | TOUKO FUKAWA"
+msgid "I promise to never let Genocide Jack kill another\n"
+"human being! Then, I become an official member!"
+msgstr ""
+
+#. 俺には…お前が必要だ…
+#. その約束だけは…絶対に破るなよ…！
+msgctxt "0032 | BYAKUYA TOGAMI"
+msgid "I...need...you...\n"
+"You must never...break...that promise!"
+msgstr ""
+
+#. …ブヒ、ブヒヒヒヒッ！
+msgctxt "0033 | TOUKO FUKAWA"
+msgid "...Oink oink!"
+msgstr ""
+
+#. ブヒ…ブヒブヒ…！
+msgctxt "0034 | TOUKO FUKAWA"
+msgid "Oink oink oiiink!"
+msgstr ""
+
+#. …はっ！
+msgctxt "0035 | TOUKO FUKAWA"
+msgid "...Ah!"
+msgstr ""
+
+#. ………………
+msgctxt "0036 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. な、何よ…その豚を見るような目は…
+#. そんなに…酷い顔してた？
+msgctxt "0037 | TOUKO FUKAWA"
+msgid "Wh-What's with that face!? It's like you're\n"
+"looking at...a pig... Did I look that weird?"
+msgstr ""
+
+#. う、ううん…そこまで気持ち悪くなかったよ。
+msgctxt "0038 | KOMARU NAEGI"
+msgid "N-No, not at all! You didn't look\n"
+"disgustingly gross at all!"
+msgstr ""
+
+#. 気持ち悪いかなんて聞いてないわよっ！
+#. 酷い顔だったか聞いたんじゃないの！
+msgctxt "0039 | TOUKO FUKAWA"
+msgid "I didn't ask you if it was gross! I\n"
+"just said \"weird\"!"
+msgstr ""
+
+#. あ…そうだったっけ…
+msgctxt "0040 | KOMARU NAEGI"
+msgid "Oh...sorry?"
+msgstr ""
+
+#. ううっ…あたしが研究生ってばっかりに…
+#. こんなションベン臭いガキにまでバカにされて…！
+msgctxt "0041 | TOUKO FUKAWA"
+msgid "Jeez, even this immature schoolgirl treats\n"
+"me like an intern!"
+msgstr ""
+
+#. 不幸だわ…オカルト占いクソ野郎も水泳バカでさえ
+#. 正式な隊員なのにぃ…！
+msgctxt "0042 | TOUKO FUKAWA"
+msgid "Grr, and even that occult moron and the swimming\n"
+"idiot bimbo are official members!"
+msgstr ""
+
+#. クソとかバカとか…友達に凄いあだ名付けるんだね。
+msgctxt "0043 | KOMARU NAEGI"
+msgid "...Wow, you sure give your friends nice\n"
+"nicknames..."
+msgstr ""
+
+#. 友達じゃないわよ！
+#. あたしは未だかつて友達がいた事なんて…
+msgctxt "0044 | TOUKO FUKAWA"
+msgid "They're not my friends! My whole life I've never\n"
+"had a friend!"
+msgstr ""
+
+#. …って、思い出させないで！
+#. さりげなく、心の傷をえぐってんじゃないわよ！
+msgctxt "0045 | TOUKO FUKAWA"
+msgid "...And now you go making me remember stuff like\n"
+"that! Stop prodding my mental wounds, girl!"
+msgstr ""
+
+#. そんなつもりじゃ…なかったんだけど。
+msgctxt "0046 | KOMARU NAEGI"
+msgid "I didn't mean to!"
+msgstr ""
+
+#. フン、別に友達なんてどうだっていいわよ。
+#. あたしには…白夜様がいるんだし。
+msgctxt "0047 | TOUKO FUKAWA"
+msgid "Hmph, anyway, who cares about having friends.\n"
+"I have Master Byakuya!"
+msgstr ""
+
+#. そうよ、白夜様さえいれば…
+#. あたしには地球すらいらないのよっ！
+msgctxt "0048 | TOUKO FUKAWA"
+msgid "And as long as I have Master, I don't need\n"
+"anything, or anyone else..."
+msgstr ""
+
+#. そこまで想える人がいるなんて…それはそれで凄いね。
+msgctxt "0049 | KOMARU NAEGI"
+msgid "To actually care about someone that much...\n"
+"That's a pretty amazing feeling."
+msgstr ""
+
+#. それなのに…暴動のせいで肝心の白夜様ともはぐれて…
+#. お陰であたしは１人きりよ…
+msgctxt "0050 | TOUKO FUKAWA"
+msgid "But I got separated from my precious Master\n"
+"thanks to these damn riots! Now I'm all alone..."
+msgstr ""
+
+#. せっかく…未来機関の連中にも内緒で、
+#. こっそりヘリに忍び込んで白夜様に付いて来たのにぃ！
+msgctxt "0051 | TOUKO FUKAWA"
+msgid "Of course, I did sneak onto the helicopter\n"
+"without Master or anyone else knowing..."
+msgstr ""
+
+#. じゃあ、それからずっと１人なの？
+#. だったら、十神さんが捕まったのは誰から聞いたの？
+msgctxt "0052 | KOMARU NAEGI"
+msgid "Wait, so ever since then, you've been alone?\n"
+"Then who told you Byakuya was captured?"
+msgstr ""
+
+#. …え？
+msgctxt "0053 | TOUKO FUKAWA"
+msgid "...Huh?"
+msgstr ""
+
+#. い…色々…あったのよ…
+msgctxt "0054 | TOUKO FUKAWA"
+msgid "O-Oh, well, a lot of things happened..."
+msgstr ""
+
+#. そんな事より…あんたはこれからどうするつもりなの？
+msgctxt "0055 | TOUKO FUKAWA"
+msgid "A-And more importantly! What are you going\n"
+"to do from here on?"
+msgstr ""
+
+#. どうするって…
+msgctxt "0056 | KOMARU NAEGI"
+msgid "Me?"
+msgstr ""
+
+#. 逃げるしか…ないよね。
+#. だって…この街にいたら襲われちゃうんでしょ？
+msgctxt "0057 | KOMARU NAEGI"
+msgid "Well... I guess there's no choice but to escape.\n"
+"I'll be killed if I stay in this town, right?"
+msgstr ""
+
+#. ………………
+msgctxt "0058 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. でも、腐川さんは…
+#. これから、十神さんを捜しに行っちゃうんだよね？
+msgctxt "0059 | KOMARU NAEGI"
+msgid "But you... You want to look for Byakuya, right?"
+msgstr ""
+
+#. それは…わかってるんだけど…
+msgctxt "0060 | KOMARU NAEGI"
+msgid "I know that's what you want, but..."
+msgstr ""
+
+#. だけど、わたし怖くって…
+#. 怖くて怖くて…仕方なくって…
+msgctxt "0061 | KOMARU NAEGI"
+msgid "But I'm just so scared... I can't help it, I...\n"
+"I feel so afraid..."
+msgstr ""
+
+#. きっと、わたしなんか…
+#. この街から逃げるどころか、すぐに殺されちゃうよ…
+msgctxt "0062 | KOMARU NAEGI"
+msgid "I feel trapped. No matter what I do, I'll\n"
+"end up getting killed."
+msgstr ""
+
+#. ………………
+msgctxt "0063 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. あのね…だから…
+#. 無茶なお願いなのはわかってるんだけど…
+msgctxt "0064 | KOMARU NAEGI"
+msgid "So... Listen, I know this is...an unfair\n"
+"request, but..."
+msgstr ""
+
+#. …いいわよ。
+msgctxt "0065 | TOUKO FUKAWA"
+msgid "Fine."
+msgstr ""
+
+#. …えっ？
+msgctxt "0066 | KOMARU NAEGI"
+msgid "Huh?"
+msgstr ""
+
+#. あたしに付いてきて欲しいんでしょ？
+#. いいわよ、付いてってやるわよ。
+msgctxt "0067 | TOUKO FUKAWA"
+msgid "You want me to tag along with you, right?\n"
+"Fine. I'll go with you."
+msgstr ""
+
+#. い、いいの…？
+msgctxt "0068 | KOMARU NAEGI"
+msgid "I-It's…okay?"
+msgstr ""
+
+#. し、仕方ないじゃない…未来機関の人間として、
+#. 見捨てる訳にはいかないんだし…
+msgctxt "0069 | TOUKO FUKAWA"
+msgid "Th-There's no other choice! As a member of Future\n"
+"Foundation, it's my duty to protect you."
+msgstr ""
+
+#. ありがとう、腐川さん！
+msgctxt "0070 | KOMARU NAEGI"
+msgid "Thank you so much, Toko!"
+msgstr ""
+
+#. ちょ、ちょっと…何すんのよっ！？
+msgctxt "0071 | TOUKO FUKAWA"
+msgid "H-Hey, what are you doing!?"
+msgstr ""
+
+#. ホントにっ、ホントにありがとうねっ！
+msgctxt "0072 | KOMARU NAEGI"
+msgid "Thank you, thank you, thank you, thank you,\n"
+"thank you!"
+msgstr ""
+
+#. わたし、心から感謝するよ！
+#. 腐川さんと会わせてくれた…神様にっ！
+msgctxt "0073 | KOMARU NAEGI"
+msgid "From the bottom of my heart, just... Thank God\n"
+"I met Toko!"
+msgstr ""
+
+#. 素直に、あたしに感謝しなさいよ…！
+msgctxt "0074 | TOUKO FUKAWA"
+msgid "God? Just thank me directly!"
+msgstr ""
+
+#. でも…ホントにいいの？
+#. 十神さんを捜すのはどうするの？
+msgctxt "0075 | KOMARU NAEGI"
+msgid "But... Are you sure about this? What about your\n"
+"search for Byakuya?"
+msgstr ""
+
+#. あ、あんたなんかに心配されるまでもなく、
+#. ちゃんと考えてるわよ…色々と…
+msgctxt "0076 | TOUKO FUKAWA"
+msgid "Th-There's no need for you to worry about that.\n"
+"I've been thinking up a plan."
+msgstr ""
+
+#. そ、そうだよね…腐川さんは凄い人だもんね。
+#. わたしみたいな普通の子が心配しても…仕方ないよね。
+msgctxt "0077 | KOMARU NAEGI"
+msgid "Oh, you're right. An amazing girl like you would\n"
+"have a plan for sure. No point in me worrying."
+msgstr ""
+
+#. フン…
+msgctxt "0078 | TOUKO FUKAWA"
+msgid "Hmph..."
+msgstr ""
+
+#. でも…本当に嬉しいよ。
+msgctxt "0079 | KOMARU NAEGI"
+msgid "But... I'm glad."
+msgstr ""
+
+#. わたし、監禁されてからずっと１人だったから、
+#. 頼れる人なんて全然いなくって…
+msgctxt "0080 | KOMARU NAEGI"
+msgid "Ever since I was imprisoned, I've been all\n"
+"alone. I couldn't depend on anyone else..."
+msgstr ""
+
+#. だから、腐川さんが一緒なのが本当に嬉しいんだ！
+#. 本当にすっごくすっごく嬉しいんだ！
+msgctxt "0081 | KOMARU NAEGI"
+msgid "So I'm really happy you're with me! So, so happy!"
+msgstr ""
+
+#. れ、連呼しなくたってわかったわよ。
+#. それより…どうやって街から逃げるかは考えてるの？
+msgctxt "0082 | TOUKO FUKAWA"
+msgid "Y-You don't have to repeat yourself, I heard you\n"
+"the first time! Now, do you know a way out?"
+msgstr ""
+
+#. あたしも…この街に詳しい訳じゃないし…
+#. どこに行けばいいかなんて…わからないわよ…
+msgctxt "0083 | TOUKO FUKAWA"
+msgid "I don't know anything about this city, either.\n"
+"I don't know where we should go..."
+msgstr ""
+
+#. そうだよね…
+#. せめて、もう少しこの街の事がわかれば…
+msgctxt "0084 | KOMARU NAEGI"
+msgid "You're right. We have to figure out more\n"
+"about this town, first."
+msgstr ""
+
+#. この街は世界有数のＩＴ企業が支配する、
+#. 海に浮かぶ巨大な埋め立て地で…
+msgctxt "0085 | FUTURE FONDATION B"
+msgid "This town is an island off the coast and\n"
+"controlled by a powerful IT corporation."
+msgstr ""
+
+#. …通称<CLT 03>“塔和シティ”<CLT>と呼ばれている。
+msgctxt "0086 | FUTURE FONDATION B"
+msgid "It's commonly called <CLT 03>Towa City<CLT>."
+msgstr ""
+
+#. そうだ、この街は埋め立て地だって聞いたよ！
+#. って事はさ…
+msgctxt "0087 | KOMARU NAEGI"
+msgid "That's right, I heard this town is on\n"
+"an island! Which means..."
+msgstr ""
+
+#. ねぇ、腐川さん！　どこかで橋とか見なかった！？
+msgctxt "0088 | KOMARU NAEGI"
+msgid "Hey, Toko! Do you remember seeing a bridge\n"
+"anywhere?"
+msgstr ""
+
+#. は、橋…？
+msgctxt "0089 | TOUKO FUKAWA"
+msgid "A bridge?"
+msgstr ""
+
+#. た、確か…あっちの方で、
+#. やたらと大きな橋を見た気がするけど…
+msgctxt "0090 | TOUKO FUKAWA"
+msgid "I-If I-I remember correctly... I saw a huge\n"
+"bridge over that way."
+msgstr ""
+
+#. それだよ！　この街が埋め立て地なら、
+#. 橋を渡れば、街の外に出られるはずだよね！
+msgctxt "0091 | KOMARU NAEGI"
+msgid "Perfect! If this town really is an island,\n"
+"we should be able to escape over the bridge!"
+msgstr ""
+
+#. …え？　あ、えーっと…そ、そうね。
+msgctxt "0092 | TOUKO FUKAWA"
+msgid "Huh... I guess you're right."
+msgstr ""
+
+#. その橋に行ってみようよ！
+#. きっと、そこから逃げられるはずだよ！
+msgctxt "0093 | KOMARU NAEGI"
+msgid "Let's go to the bridge! We have to at least try!"
+msgstr ""
+
+#. はぁ、良かったー。
+#. なんとか希望が湧いてきたよぉ。
+msgctxt "0094 | KOMARU NAEGI"
+msgid "Ah, what a relief! I was starting to lose hope!"
+msgstr ""
+
+#. そ、そう…良かったわね…
+msgctxt "0095 | TOUKO FUKAWA"
+msgid "I-I see... Good for you..."
+msgstr ""
+

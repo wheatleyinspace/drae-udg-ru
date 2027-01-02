@@ -1,0 +1,156 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:57\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e13_013_000/e13_013_000.po\n"
+"X-Crowdin-File-ID: 2157\n"
+
+#. これを渡して、
+#. アタシにどうしろって言うの？
+msgctxt "0001 | HIROKO HAGAKURE"
+msgid "Hey, what's the big idea? Handing\n"
+"me somethin' like this!?"
+msgstr ""
+
+#. まさか、からかってるんじゃないだろうね…！
+msgctxt "0002 | HIROKO HAGAKURE"
+msgid "You better not be makin' fun of me!"
+msgstr ""
+
+#. なんとなくクセで渡しちゃっただけで、
+#. からかってなんて…
+msgctxt "0003 | KOMARU NAEGI"
+msgid "N-No! I wasn't thinking anything, I was just\n"
+"handing it over like I normally do..."
+msgstr ""
+
+#. あはは、冗談だよ。
+#. アタシはこのくらいで怒る女じゃないさ。
+msgctxt "0004 | HIROKO HAGAKURE"
+msgid "Ahaha, I'm just kiddin'. I'm not the kinda\n"
+"woman to get pissed off about somethin' like this."
+msgstr ""
+
+#. で、ですよね…
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Y-Yeah... Thought so."
+msgstr ""
+
+#. ですよねってあんた、
+#. あからさまにホッとしてるじゃないの。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "You really thought so? You look kinda\n"
+"relieved to me."
+msgstr ""
+
+#. どうせ、バールのような物で、
+#. ドツき回される想像でもしてたんでしょ？
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "You probably thought she was gonna hit you with\n"
+"a crowbar or something, right?"
+msgstr ""
+
+#. し、してないよ！　バールで叩かれた後に、
+#. バイクで引きずられる想像なんて…
+msgctxt "0008 | KOMARU NAEGI"
+msgid "N-No! Honest! I was *not* thinking about getting\n"
+"hit with a crowbar and dragged behind a bike..."
+msgstr ""
+
+#. …って、本当ですよ葉隠さん！
+#. わたしは無実です！
+msgctxt "0009 | KOMARU NAEGI"
+msgid "...No, really! I'm telling the truth, Miss\n"
+"Hagakure! I'm innocent!"
+msgstr ""
+
+#. ………………
+msgctxt "0010 | HIROKO HAGAKURE"
+msgid "..."
+msgstr ""
+
+#. 嘘が下手ってレベルじゃないわね…
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "Wow, you really, *really* suck at lying."
+msgstr ""
+
+#. そ、そんな事より！　このファイル、失礼過ぎるよ！
+#. もっと書く事があるはずなのにさ！
+msgctxt "0012 | KOMARU NAEGI"
+msgid "M-More importantly! This file is so...rude! I'm\n"
+"sure they could have written it a little nicer!"
+msgstr ""
+
+#. そう？　量産型って言い得て妙だと思うけど、
+#. あんただったらなんて書く訳？
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "What, really? I dunno, I think \"typical Demon\"\n"
+"is pretty well put. How would *you* describe it?"
+msgstr ""
+
+#. えーっと…髪型が特徴的だとか、
+#. 人よりは少女マンガをたくさん読んでるとか…
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Um... Like, how the hair is unique! Or how she\n"
+"reads tons of manga..."
+msgstr ""
+
+#. 扇風機に向かって声を出すのが好きだとか、
+#. ちょっと数学が苦手だとか…
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Or how she makes funny voices with an electric\n"
+"fan, or how she's not really good with numbers..."
+msgstr ""
+
+#. …やっぱり、特にないじゃない。
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "...And that's about it, right?"
+msgstr ""
+
+#. こまるっち、普通なのは別に恥ずかしい事じゃないよ。
+msgctxt "0017 | HIROKO HAGAKURE"
+msgid "Koko, there's nothing embarrassing\n"
+"about being normal."
+msgstr ""
+
+#. べ、別に恥ずかしいと思ってなんて…
+msgctxt "0018 | KOMARU NAEGI"
+msgid "I-It's not like I'm \"embarrassed\"..."
+msgstr ""
+
+#. そんな事より、<CLT 03>『潜伏予想地不明』<CLT>って、
+#. ガキ共はあんたの場所を掴めてないみたいよ。
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "But more importantly, they wrote <CLT 03>\"Unknown\"<CLT>\n"
+"for hunting grounds. They haven't found you."
+msgstr ""
+
+#. 量産型にへこむより、まずはこっちを喜びなさいよ。
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "You should be happy about that, not sad about\n"
+"the whole \"typical Demon\" part..."
+msgstr ""
+
+#. うん、普通のわたしは、普通に嬉しいよ…
+msgctxt "0021 | KOMARU NAEGI"
+msgid "Yeah... As a normal girl, I'm happy in\n"
+"a perfectly normal way..."
+msgstr ""
+
+#. あからさまに気にしてるじゃない…
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "...Remember when I told you you sucked at lying?"
+msgstr ""
+

@@ -1,0 +1,398 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:56\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e05_103_001/e05_103_001.po\n"
+"X-Crowdin-File-ID: 2047\n"
+
+#. 最初のきっかけは…まだモナカが、
+#. 希望ヶ峰学園付属小学校に通ってた頃だよ。
+msgctxt "0001 | MONACA"
+msgid "It all started when I was still attending the\n"
+"Hope's Peak Academy elementary school."
+msgstr ""
+
+#. モナカがふざけて<CLT 03>“希望の戦士”<CLT>のみんなに、
+#. 自殺をけしかけた時に…
+msgctxt "0002 | MONACA"
+msgid "Monaca did a little prank to convince the\n"
+"<CLT 03>Warriors of Hope<CLT> to commit suicide..."
+msgstr ""
+
+#. ちょっと待ってください！
+#. ふざけて…って？
+msgctxt "0003 | KOTOKO UTSUGI"
+msgid "W-Wait, what!? That was a prank?"
+msgstr ""
+
+#. あぁ…モナカは死ぬ気なんてなかったからさ。
+#. みんなは本気にしてたみたいだけどね。
+msgctxt "0004 | MONACA"
+msgid "Oh, of course. Monaca didn't intend to end her\n"
+"own life at all. But you all took it so seriously."
+msgstr ""
+
+#. ………………
+msgctxt "0005 | KOTOKO UTSUGI"
+msgid "..."
+msgstr ""
+
+#. で、そんな時にね…モナカは奇跡的なタイミングで、
+#. ジュンコお姉ちゃんと出会ったんだよ。
+msgctxt "0006 | MONACA"
+msgid "And around then, Monaca met Big Sis Junko\n"
+"with the most miraculous timing."
+msgstr ""
+
+#. ジュンコお姉ちゃんを見た瞬間に、
+#. モナカにはわかったんだ。
+msgctxt "0007 | MONACA"
+msgid "The moment Monaca saw her...Monaca understood."
+msgstr ""
+
+#. ジュンコお姉ちゃんは、
+#. モナカの退屈な世界を照らす光そのものなんだって。
+msgctxt "0008 | MONACA"
+msgid "Big Sis Junko is light itself that will shine\n"
+"down on Monaca's boring little world."
+msgstr ""
+
+#. わぁっ、なんて奇跡！　ありがとう、神様っ！
+msgctxt "0009 | MONACA"
+msgid "It's a miracle! Thank you, God!"
+msgstr ""
+
+#. …なーんて思ったりもしたけど、
+#. 実はそれって、奇跡じゃなくて必然だったんだ。
+msgctxt "0010 | MONACA"
+msgid "At least, at the time I thought it was a miracle.\n"
+"But later I learned it was inevitable."
+msgstr ""
+
+#. だって、お姉ちゃんは最初からモナカを利用する為に、
+#. モナカに接触してきたんだもん。
+msgctxt "0011 | MONACA"
+msgid "She came into my life just to take\n"
+"advantage of me."
+msgstr ""
+
+#. …利用？
+msgctxt "0012 | KOMARU NAEGI"
+msgid "...Take advantage...?"
+msgstr ""
+
+#. その時、モナカはもう塔和グループロボット開発部門の
+#. 最高責任者だったんだけど…
+msgctxt "0013 | MONACA"
+msgid "By then, Monaca was already a chief executive\n"
+"at Towa Group's robotics branch."
+msgstr ""
+
+#. あ、お兄ちゃん…あの時はゴメンね。
+#. 年の離れた妹ばっかり活躍して、苦痛だったでしょ？
+msgctxt "0014 | MONACA"
+msgid "Oh, Big Brother, I'm sorry about that... Wasn't it\n"
+"painful to watch your little sister surpass you?"
+msgstr ""
+
+#. ………………
+msgctxt "0015 | HAIJI TOUWA"
+msgid "..."
+msgstr ""
+
+#. それに…言子ちゃんもゴメンね。
+#. こんな残酷な真実は知りたくなかったよね？
+msgctxt "0016 | MONACA"
+msgid "And I'm also sorry to you, Kotoko. You didn't\n"
+"want to hear that little truth, did you?"
+msgstr ""
+
+#. ジュンコお姉ちゃんの目当てはモナカだけで、
+#. 他の<CLT 03>“希望の戦士”<CLT>はおまけだったなんてさ…
+msgctxt "0017 | MONACA"
+msgid "Big Sis Junko only cared about Monaca. The\n"
+"other <CLT 03>Warriors of Hope<CLT> were just bonuses."
+msgstr ""
+
+#. て、適当な事を言うな！
+#. お姉ちゃんは…私達をどっぷり愛してくれてたんだッ！
+msgctxt "0018 | KOTOKO UTSUGI"
+msgid "D-Don't make stuff up! Big Sis loved us all!"
+msgstr ""
+
+#. 愛って…えっ？　言子ちゃん何言ってんの？
+msgctxt "0019 | MONACA"
+msgid "Love? What are you talking about?"
+msgstr ""
+
+#. 親にも人間扱いされなかった言子ちゃんなんかを
+#. 誰かが愛してくれたりする訳ないじゃん。
+msgctxt "0020 | MONACA"
+msgid "There's no way someone would love you. Your own\n"
+"parents didn't even love you."
+msgstr ""
+
+#. うぐ…うぅ…！
+msgctxt "0021 | KOTOKO UTSUGI"
+msgid "Ugh... Ugh!"
+msgstr ""
+
+#. いいから…さっさと続けろ。
+msgctxt "0022 | HAIJI TOUWA"
+msgid "Enough. Just keep talking."
+msgstr ""
+
+#. ご、ごめんなさい…
+#. わかったから…やめてよ、お兄ちゃん。
+msgctxt "0023 | MONACA"
+msgid "I-I'm sorry, I got it... Stop, Big Brother..."
+msgstr ""
+
+#. も、元々…ジュンコお姉ちゃんは
+#. モノクマちゃんを量産できる企業を探してたんだよ。
+msgctxt "0024 | MONACA"
+msgid "A-At first... Big Sis Junko was looking for a\n"
+"corporation that could mass produce machines."
+msgstr ""
+
+#. もちろん<CLT 03>“人類史上最大最悪の絶望的事件”<CLT>に
+#. 投入する為にね。
+msgctxt "0025 | MONACA"
+msgid "So that she could use them for <CLT 03>The Tragedy<CLT>."
+msgstr ""
+
+#. だから…モナカはその期待に応える為に、
+#. すぐにモノクマちゃんの大量生産を始めたんだ。
+msgctxt "0026 | MONACA"
+msgid "That's why, to meet her expectations, Monaca\n"
+"started making all the Mister Monokumas."
+msgstr ""
+
+#. 塔和グループロボット開発部門の総力を
+#. 結集してね…
+msgctxt "0027 | MONACA"
+msgid "Concentrating all of the resources of\n"
+"Towa Group's Robotics Branch..."
+msgstr ""
+
+#. 他の塔和の連中は何してたのよ？
+#. どうして…誰も止めなかったの？
+msgctxt "0028 | TOUKO FUKAWA"
+msgid "And just what was everyone else at Towa doing!?\n"
+"Why did no one stop you...?"
+msgstr ""
+
+#. パパとお兄ちゃんには…嘘ついちゃった。
+msgctxt "0029 | MONACA"
+msgid "I lied. To Papa and Big Brother."
+msgstr ""
+
+#. 日常生活の補佐や被災地での救命活動に従事する為の
+#. マルチな次世代ロボットを開発したい…って。
+msgctxt "0030 | MONACA"
+msgid "I told them I was building robots that could be\n"
+"domestic helpers and emergency aid workers..."
+msgstr ""
+
+#. そんな低レベルの嘘に、
+#. 大人が騙されてんじゃないわよ！
+msgctxt "0031 | TOUKO FUKAWA"
+msgid "And the adults actually *bought* that story?"
+msgstr ""
+
+#. …って言うより、見て見ぬフリだったんだよ。
+msgctxt "0032 | HAIJI TOUWA"
+msgid "No... It's more like...we turned a blind eye."
+msgstr ""
+
+#. そいつは家族の中では腫れ物のクセに、
+#. 天才的な頭脳を持ってやがる厄介なヤツだった。
+msgctxt "0033 | HAIJI TOUWA"
+msgid "She was the outsider in our family... But she's\n"
+"tenacious, with a genius intellect."
+msgstr ""
+
+#. 稼いでくれる内は、好きに泳がせとけって事で、
+#. オレも親父も深く関わらねーようにしてたんだ。
+msgctxt "0034 | HAIJI TOUWA"
+msgid "As long as she kept earning Towa Group money...\n"
+"We let her do whatever she wanted."
+msgstr ""
+
+#. こいつは…そんな自分の立場を利用して、
+#. 勝手にモノクマの大量生産を始めやがったんだ。
+msgctxt "0035 | HAIJI TOUWA"
+msgid "This brat took advantage of her position and\n"
+"started mass producing these monsters on her own."
+msgstr ""
+
+#. オレも…その頃はモノクマの事も知らなかったし、
+#. いつも通り見逃しちまった…
+msgctxt "0036 | HAIJI TOUWA"
+msgid "I didn't know what the machines were even for,\n"
+"so as usual, I let her be..."
+msgstr ""
+
+#. …まぁ、妙なデザインだとは思ったけどよ。
+msgctxt "0037 | HAIJI TOUWA"
+msgid "...But I did think they had a weird design."
+msgstr ""
+
+#. お陰で、ジュンコお姉ちゃんには喜んで貰えたよ。
+#. すぐに<CLT 03>“あの事件”<CLT>にも投入してくれたしね。
+msgctxt "0038 | MONACA"
+msgid "And thanks to that, Monaca made Big Sis Junko so\n"
+"happy. She started using them for <CLT 03>the incident<CLT>."
+msgstr ""
+
+#. そうしたら、それをきっかけに
+#. <CLT 03>“あの事件”<CLT>自体も、どんどん大きくなっていって…
+msgctxt "0039 | MONACA"
+msgid "That's what helped <CLT 03>the incident<CLT> get\n"
+"bigger and bigger..."
+msgstr ""
+
+#. …そこで、事態に気付いて止めようとした親父を
+#. お前が脅したんだったな？
+msgctxt "0040 | HAIJI TOUWA"
+msgid "That's when the old man finally realized what was\n"
+"up. And when he tried to stop you..."
+msgstr ""
+
+#. うーん、今更モノクマちゃんの製造をストップしても、
+#. 遅いんじゃないかなー？
+msgctxt "0041 | MONACA"
+msgid "It's a little too late to stop\n"
+"producing the Monokumas anyway, right?"
+msgstr ""
+
+#. だってー、そんな事したら、
+#. ジュンコお姉ちゃんにバラされちゃうよ？
+msgctxt "0042 | MONACA"
+msgid "If we stopped, Big Sis Junko would\n"
+"reveal the whole thing..."
+msgstr ""
+
+#. 殺人マシーンのモノクマを大量生産してたのは、
+#. 実は塔和グループでしたーって。
+msgctxt "0043 | MONACA"
+msgid "She would make it known that Towa Group built\n"
+"all those murder machines."
+msgstr ""
+
+#. そんな事になったら…塔和グループはお終いだよ？
+msgctxt "0044 | MONACA"
+msgid "And if she did that... Towa Group's finished."
+msgstr ""
+
+#. 最中…貴様は私を脅すのか？
+msgctxt "0045 | TOUICHI TOUWA"
+msgid "Monaca... Are you threatening me?"
+msgstr ""
+
+#. もー、違うよ、パパー。
+#. そうじゃなくって…これはビジネスチャンスなんだよ。
+msgctxt "0046 | MONACA"
+msgid "Jeez, Papa! That's not it. It's more like...\n"
+"a business opportunity."
+msgstr ""
+
+#. こいつは、そこで親父に武器の製造を提案したんだ。
+#. モノクマに対抗する為の武器のな…
+msgctxt "0047 | HAIJI TOUWA"
+msgid "This little bitch sold us the idea of making a\n"
+"weapon to fight the Monokumas."
+msgstr ""
+
+#. 自分達でモノクマを作っておいて…
+#. それに対抗する為の武器も売ったって事？
+msgctxt "0048 | KOMARU NAEGI"
+msgid "You made them, and then you sold the weapons\n"
+"to fight against them as well?"
+msgstr ""
+
+#. モノクマが暴れるほど…
+#. 塔和グループが潤う構図って訳ね。
+msgctxt "0049 | TOUKO FUKAWA"
+msgid "The more out of hand the situation got, the\n"
+"more profitable Towa became..."
+msgstr ""
+
+#. フン…汚い魔物の手口です。
+msgctxt "0050 | KOTOKO UTSUGI"
+msgid "Hmph... Just what a filthy Demon would do."
+msgstr ""
+
+#. し、仕方ねーだろ…逆らう訳にはいかなかったんだよ…
+msgctxt "0051 | HAIJI TOUWA"
+msgid "We didn't have a choice... We were in too deep."
+msgstr ""
+
+#. 絶望の連中に逆らえば、
+#. 世間にモノクマ開発への関与をバラされちまう。
+msgctxt "0052 | HAIJI TOUWA"
+msgid "If we went against the Despair group, they'd\n"
+"reveal what Monaca did under Towa's name."
+msgstr ""
+
+#. そうなれば、塔和は両方の勢力を敵に回す事になる。
+#. 完全に孤立して…破滅だ。
+msgctxt "0053 | HAIJI TOUWA"
+msgid "Then Towa makes enemies with both forces. We'd\n"
+"be shunned... Go extinct."
+msgstr ""
+
+#. という事で、塔和グループは
+#. <CLT 03>“あの事件”<CLT>との共存を選んだのでした。
+msgctxt "0054 | MONACA"
+msgid "Anyyyways, Towa Group did the riiight thing and\n"
+"chose to coexist with the despair."
+msgstr ""
+
+#. で、表向きは<CLT 03>“あの事件”<CLT>と戦う唯一の企業って事で、
+#. 企業イメージも躍進的にアップしたけど…
+msgctxt "0055 | MONACA"
+msgid "And to the public, they looked like heroes,\n"
+"fighting against <CLT 03>the incident<CLT>."
+msgstr ""
+
+#. でもね、その裏では、
+#. まーったく逆の事が行われてたんだよ。
+msgctxt "0056 | MONACA"
+msgid "But behind the scenes... They were working\n"
+"for both sides."
+msgstr ""
+
+#. 毒ガスに有効な空気清浄機を開発できたのも、
+#. 毒ガスを開発したのが塔和グループだったからだし…
+msgctxt "0057 | MONACA"
+msgid "The reason that air purifier they developed was\n"
+"so effective was because..."
+msgstr ""
+
+#. 塔和シティーが<CLT 03>“あの事件”<CLT>の被害を受けてないのも、
+#. 塔和自体が<CLT 03>“あの事件”<CLT>に加担してたからなんだよ。
+msgctxt "0058 | MONACA"
+msgid "They were part of the cause in the first place.\n"
+"That's why <CLT 03>the incident<CLT> didn't hit them as hard."
+msgstr ""
+
+#. 世間のバカなオトナ達はそんな事も知らずに、
+#. 塔和グループを祭り上げてたんだね。
+msgctxt "0059 | MONACA"
+msgid "Those idiot adults didn't know that, so they\n"
+"worshipped Towa Group like they were saviors..."
+msgstr ""
+

@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:04\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0063]/file_scrapnote-[0063].po\n"
+"X-Crowdin-File-ID: 2777\n"
+
+#. 苗木誠クンについて
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "About Makoto Naegi"
+msgstr ""
+
+#. ふぇーばりっと女神ことジュンコお姉ちゃんは、
+#. 苗木誠クンに殺されてしまいました。
+#. 苗木誠クンはとてもカッコイイです。
+#. 希望の力で逆境を乗り切り、
+#. 自分達の望むべく未来を獲得したのです。
+#. 男の子なら１００％ドキドキ。
+#. どいつもこいつも憧れること間違いなし。
+#. そんなカッコマンは、完全に殺すべきなのです。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Big Sis Junko, AKA the Goddess, was killed\n"
+"by Makoto Naegi. Makoto is super cool. He\n"
+"overcame tough circumstances with the power of\n"
+"hope, and obtained the future they wanted.\n"
+"He even makes the boys' hearts race. There's\n"
+"no mistaking that each and every one of you will\n"
+"admire him. And a super cool guy like that\n"
+"absolutely has to be killed."
+msgstr ""
+
+#. 苗木誠クンのせいで不幸に陥った僕たちは、
+#. それ以外の選択肢を持たないのです。
+#. 自分の利益の為に他人を殺せる豚野郎は、
+#. 他人の利益の為に殺されるべき豚野郎なのです。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "We were led to misfortune by Makoto Naegi. So\n"
+"we have no other choice. Pigs who kill others\n"
+"for their own interest deserve to be killed\n"
+"by pigs for other people's interest."
+msgstr ""
+

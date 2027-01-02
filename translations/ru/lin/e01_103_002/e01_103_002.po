@@ -1,0 +1,45 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:51\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e01_103_002/e01_103_002.po\n"
+"X-Crowdin-File-ID: 1577\n"
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>And now, a tutorial.<CLT>"
+msgstr ""
+
+#. <CLT 06>さも当然のごとく、浮かんでいるあの物体Ｘは、<CLT>
+#. <CLT 06>ミチビキＵＦＯと呼ばれる物です。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "<CLT 06>That object floating above you as if it's<CLT>\n"
+"<CLT 06>always been there is called a Guiding UFO.<CLT>"
+msgstr ""
+
+#. <CLT 06>あちらのＵＦＯは<CLT><CLT 03>『ウゴケ』<CLT><CLT 06>を当てることで、<CLT>
+#. <CLT 06>あなた様を進むべき道に導いてくれる友邦なのです。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 06>It's your friendly ally that will guide you<CLT> \n"
+"<CLT 06>by shooting<CLT> <CLT 03>Move<CLT> <CLT 06>at it.<CLT>"
+msgstr ""
+
+#. <CLT 06>聞くは一時の恥、聞かぬは一生の恥、<CLT>
+#. <CLT 06>道に迷った際は、是非ともお役立てください。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "<CLT 06>Asking for directions is embarrassing, but<CLT>\n"
+"<CLT 06>getting lost is more embarrassing. So use it!<CLT>"
+msgstr ""
+

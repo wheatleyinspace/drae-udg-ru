@@ -1,0 +1,384 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:53\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e02_058_001/e02_058_001.po\n"
+"X-Crowdin-File-ID: 1699\n"
+
+#. ほら、こっちは個室になってるんだ。
+#. 怪我人や病人用の部屋だけど…ここなら安心でしょ？
+msgctxt "0001 | SHIROKUMA"
+msgid "See, this place is a private room. It's usually\n"
+"used for the injured and sick."
+msgstr ""
+
+#. 何が個室よ…どこからどう見ても牢屋じゃない！
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "\"Private room\"? No matter what you call it,\n"
+"this is a prison cell!"
+msgstr ""
+
+#. ろ、牢屋じゃないよ！
+#. それっぽく見えるだけで…牢屋じゃないんだよ！
+msgctxt "0003 | SHIROKUMA"
+msgid "N-No it's not! It just *looks* like one! But...\n"
+"It's not."
+msgstr ""
+
+#. まぁ、ここしかないなら…仕方ないよ。
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Well, this is the only place there is, so...\n"
+"We got no choice."
+msgstr ""
+
+#. ところで、さっきの話の続きなんだけどさ…
+#. 腐川さんって、未来機関の人なの？
+msgctxt "0005 | SHIROKUMA"
+msgid "And about what you mentioned before... Are you\n"
+"really a member of Future Foundation, Toko?"
+msgstr ""
+
+#. そ、それが…何よ…
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "S-So what if I am?"
+msgstr ""
+
+#. じゃあ、連絡さえ取れれば、
+#. 本当に未来機関が助けに来てくれるんだね？
+msgctxt "0007 | SHIROKUMA"
+msgid "And if you make contact with them,\n"
+"they will come and save us?"
+msgstr ""
+
+#. その連絡が…難しいんだけどね。
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Well, yeah, but reaching them is the problem..."
+msgstr ""
+
+#. 確かに難しいけど…方法がない訳じゃないよ。
+msgctxt "0009 | SHIROKUMA"
+msgid "It's true that it will be difficult... But it's\n"
+"not impossible."
+msgstr ""
+
+#. 良かったら、これを使ってくれないかな？
+msgctxt "0010 | SHIROKUMA"
+msgid "I'd like you to have this."
+msgstr ""
+
+#. …これって？
+msgctxt "0011 | KOMARU NAEGI"
+msgid "...This is..."
+msgstr ""
+
+#. 塔和グループが開発した<CLT 03>『最新の無線機』<CLT>だよ。
+#. 特別な電波を使用してるから、映像も送れるんだ。
+msgctxt "0012 | SHIROKUMA"
+msgid "It's the <CLT 03>newest wireless device<CLT> Togami Group\n"
+"developed. It can send audio and video."
+msgstr ""
+
+#. コストの問題で一般化はしなかったけど、
+#. 未来機関や警察なんかは、組織的に使ってるらしいよ。
+msgctxt "0013 | SHIROKUMA"
+msgid "It wasn't available to the public, but groups like\n"
+"the police and Future Foundation use it."
+msgstr ""
+
+#. じゃあ、これを使えば未来機関に助けを呼べるの！？
+msgctxt "0014 | KOMARU NAEGI"
+msgid "So if we use this, we can call Future Foundation?"
+msgstr ""
+
+#. …えっ？　よ、呼べちゃうの？
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Really? W-We can?"
+msgstr ""
+
+#. ううん、そういう訳にはいかないんだよ。
+#. ジャミングのせいでね…
+msgctxt "0016 | SHIROKUMA"
+msgid "No, it's not that easy. Because of the\n"
+"jamming..."
+msgstr ""
+
+#. ジャミングって…洗剤？
+#. それとも…モンスターとか？
+msgctxt "0017 | KOMARU NAEGI"
+msgid "Jamming? Like, raspberry?"
+msgstr ""
+
+#. …妨害電波の事よ。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "...He means radio interference."
+msgstr ""
+
+#. 塔和シティーの全域でジャミングが行われてるせいで、
+#. この無線機は、街中では使えないんだ。
+msgctxt "0019 | SHIROKUMA"
+msgid "Thanks to the signal jamming everywhere in Towa,\n"
+"this device can't be used in town."
+msgstr ""
+
+#. だったら…どうして、あたし達にこんな物を渡すのよ？
+#. 不法投棄で処分しとけって？
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "Then why give it to us? You want us to throw\n"
+"it away for you or something?"
+msgstr ""
+
+#. ううん、そうじゃなくって…
+msgctxt "0021 | SHIROKUMA"
+msgid "No, it's not that..."
+msgstr ""
+
+#. ジャミング電波が放射されてるのは、
+#. <CLT 03>“塔和ヒルズ”<CLT>って大きな建物からなんだけど…
+msgctxt "0022 | SHIROKUMA"
+msgid "The jamming radio waves are emitted from a huge\n"
+"building called <CLT 03>Towa Hills<CLT>."
+msgstr ""
+
+#. その塔和ヒルズより高い場所からだったら、
+#. ジャミングの影響を受けずに無線が使えるはずなんだ。
+msgctxt "0023 | SHIROKUMA"
+msgid "If you send a signal from a higher spot, you\n"
+"should be able to avoid the jamming."
+msgstr ""
+
+#. そして、ここからそう遠くない所に、
+#. 該当する建物が１つだけあるんだよ。
+msgctxt "0024 | SHIROKUMA"
+msgid "And of all the buildings in this city, there's\n"
+"one that just might work. And it's not far."
+msgstr ""
+
+#. それが<CLT 03>“塔和タワー”<CLT>って建物なんだ。
+msgctxt "0025 | SHIROKUMA"
+msgid "A skyscraper called <CLT 03>Towa Tower<CLT>."
+msgstr ""
+
+#. この塔和シティーのシンボルとも言える、
+#. とっても大きな塔なんだけど…
+msgctxt "0026 | SHIROKUMA"
+msgid "It's a huge tower, a landmark of Towa City."
+msgstr ""
+
+#. あの建物なら、塔和ヒルズよりも高いから、
+#. ジャミングの影響を受けずに無線を使えるはずだよ。
+msgctxt "0027 | SHIROKUMA"
+msgid "That building is taller than Towa Hills, so you\n"
+"should be able to send a signal from there."
+msgstr ""
+
+#. じゃあ、その塔和タワーって所に行けば、
+#. 未来機関を呼べるんだね！？
+msgctxt "0028 | KOMARU NAEGI"
+msgid "Then, if we go there, we can call Future\n"
+"Foundation?"
+msgstr ""
+
+#. そ、それだけわかってるなら…
+#. あたし達より…ここの連中にやらせればいいじゃない。
+msgctxt "0029 | TOUKO FUKAWA"
+msgid "I-If you already knew about this, why didn't\n"
+"you just use other adults? Why us?"
+msgstr ""
+
+#. ここのみんなには、とても無理だよ。
+#. 外はモノクマ達が徘徊してるしね。
+msgctxt "0030 | SHIROKUMA"
+msgid "It's impossible for anyone here. Monokumas\n"
+"are patrolling outside, after all."
+msgstr ""
+
+#. でも、モノクマと戦える力を持つキミ達なら、
+#. きっとなんとかできると思ったんだ。
+msgctxt "0031 | SHIROKUMA"
+msgid "But I've seen you two fight. You can beat those\n"
+"Monokumas and make it to the tower..."
+msgstr ""
+
+#. け、けど…あのモグラ男は
+#. 未来機関には頼りたくなさそうだったわよ？
+msgctxt "0032 | TOUKO FUKAWA"
+msgid "B-But that mole man said he didn't want\n"
+"to rely on Future Foundation."
+msgstr ""
+
+#. きっと、彼も納得してくれるはずだよ。
+#. 未来機関が来たら基地のみんなが助かるんだし。
+msgctxt "0033 | SHIROKUMA"
+msgid "I'm sure he'll understand. If Future Foundation\n"
+"comes, his people will be saved as well."
+msgstr ""
+
+#. もちろん、無理強いはしないよ…
+#. 危険が伴う行為なのは間違いないからね。
+msgctxt "0034 | SHIROKUMA"
+msgid "Of course, I won't force you. No doubt about it,\n"
+"this will be a dangerous mission."
+msgstr ""
+
+#. それに…本当ならボクが行きたいところなんだ。
+msgctxt "0035 | SHIROKUMA"
+msgid "I wish I could do it myself..."
+msgstr ""
+
+#. 正直、ボクはキミ達の強さが羨ましいよ。
+#. ボクには何かを守る力なんてないからね…
+msgctxt "0036 | SHIROKUMA"
+msgid "To tell you the truth, I'm jealous of you two...\n"
+"I wish I had the power to protect people..."
+msgstr ""
+
+#. ………………
+msgctxt "0037 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. ねぇ、腐川さん…
+msgctxt "0038 | KOMARU NAEGI"
+msgid "Hey, Toko?"
+msgstr ""
+
+#. わ、わかってるわよ…
+#. あたしに決めろって言うんでしょ？
+msgctxt "0039 | TOUKO FUKAWA"
+msgid "I-I know, you want *me* to decide, right?"
+msgstr ""
+
+#. まぁ、臆病なあんたじゃなくても決まり切ってるわね。
+#. わざわざ、そんな危険を冒す必要はないんだし…
+msgctxt "0040 | TOUKO FUKAWA"
+msgid "Well, it's been decided. Even if a competent\n"
+"adult were to go, it'd be too dangerous."
+msgstr ""
+
+#. …わたし、行きたいよ。
+msgctxt "0041 | KOMARU NAEGI"
+msgid "...I want to go."
+msgstr ""
+
+#. …はあっ？
+msgctxt "0042 | TOUKO FUKAWA"
+msgid "...What?"
+msgstr ""
+
+#. もちろん、危ないのはわかってるけど…
+#. でも、やっと助かる可能性が見つかったんだし…
+msgctxt "0043 | KOMARU NAEGI"
+msgid "I know it's dangerous, but we found a way\n"
+"to survive up until now..."
+msgstr ""
+
+#. だったら…頑張って行ってみたい。
+msgctxt "0044 | KOMARU NAEGI"
+msgid "So I want to keep trying. Keep going forward."
+msgstr ""
+
+#. き、気持ちはわかるけど…
+#. それはちょっと…か、考え直した方が…
+msgctxt "0045 | TOUKO FUKAWA"
+msgid "I-I understand how you feel, but... Maybe you\n"
+"should think this over..."
+msgstr ""
+
+#. …どうしたの、腐川さん？
+#. さっきまでは、逃げずに立ち向かえって言ってたのに。
+msgctxt "0046 | KOMARU NAEGI"
+msgid "What happened, Toko? Earlier you were telling me\n"
+"to stop hiding and fight back."
+msgstr ""
+
+#. べ、別に…どうもしないけど…
+#. えっと…その…
+msgctxt "0047 | TOUKO FUKAWA"
+msgid "N-No, it's just..."
+msgstr ""
+
+#. ………………
+msgctxt "0048 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. はぁ…まぁ…ここに閉じこもってるよりはマシかもね…
+#. そう考える事にするわ…
+msgctxt "0049 | TOUKO FUKAWA"
+msgid "W-Well, I guess it's better than just rotting away\n"
+"here. When I think of it that way..."
+msgstr ""
+
+#. じゃあ…いいんだね！？
+msgctxt "0050 | KOMARU NAEGI"
+msgid "Then...we are going!?"
+msgstr ""
+
+#. と、とりあえず…行ってみるだけよ。
+#. 未来機関うんぬんは…その後の話よ。
+msgctxt "0051 | TOUKO FUKAWA"
+msgid "F-For now, we'll check it out. We'll see about\n"
+"contacting Future Foundation when we're there."
+msgstr ""
+
+#. 結論が出たみたいだね。
+#. ありがとう、２人の勇気に感謝するよ。
+msgctxt "0052 | SHIROKUMA"
+msgid "Looks like you made your decision. Thank\n"
+"you so much. I'm grateful for your courage."
+msgstr ""
+
+#. じゃあ、今日のところはしっかり休んで、
+#. 明日に備えるとしようか！
+msgctxt "0053 | SHIROKUMA"
+msgid "Well, make sure you get plenty of rest today so\n"
+"you're prepared for tomorrow!"
+msgstr ""
+
+#. ありがとうね…
+#. シロクマのお陰で、やっと希望が見えてきたよ。
+msgctxt "0054 | KOMARU NAEGI"
+msgid "Thank you. I'm...finally starting to see some\n"
+"hope, thanks to you, Shirokuma."
+msgstr ""
+
+#. シロクマ、本当にありがとう！
+msgctxt "0055 | KOMARU NAEGI"
+msgid "Shirokuma, thank you so much!"
+msgstr ""
+
+#. わっ、わわわっ！
+msgctxt "0056 | SHIROKUMA"
+msgid "Wah! Wawawa!"
+msgstr ""
+
+#. よ、良かったじゃない…
+#. 女子高生の吸いつくような肌は…プライスレスなのよ。
+msgctxt "0057 | TOUKO FUKAWA"
+msgid "Oh, g-good for you, a t-tight and bouncy hug from\n"
+"a high school girl is priceless..."
+msgstr ""
+
+#. ぐー…ぐー……
+msgctxt "0058 | KOMARU NAEGI"
+msgid "ZZZ...ZZZ..."
+msgstr ""
+
+#. う…うぅ…さ、寒い…！
+#. 白夜様ぁ…！
+msgctxt "0059 | TOUKO FUKAWA"
+msgid "Ugh, s-so cold... Master Byakuya..."
+msgstr ""
+

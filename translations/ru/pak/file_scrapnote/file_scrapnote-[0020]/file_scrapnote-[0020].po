@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:03\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0020]/file_scrapnote-[0020].po\n"
+"X-Crowdin-File-ID: 2691\n"
+
+#. 『塔和十九一』について
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Tokuichi Towa"
+msgstr ""
+
+#. “人類史上最大最悪の絶望的事件”によって、
+#. 政府は深刻な機能不全に陥った。
+#. その回復を待つまでの間、塔和グループの治安管理を
+#. 一挙に請け負うと名乗りを上げたのが、
+#. 我らが塔和グループの会長・塔和十九一である。
+#. 政治経験こそなかったものの、
+#. 氏は期待を上回る形で我々の声に応えてくれた。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "While the government was left in complete\n"
+"disarray from The Tragedy, it was our very own\n"
+"Towa Group chairman, Tokuichi Towa, who\n"
+"undertook the task of managing peace and\n"
+"order. Though he was not experienced politically,\n"
+"he showed remarkable aptitude at listening to\n"
+"the voices of the people."
+msgstr ""
+
+#. わたし達住民が他の地域からうらやまれる程の『平和』
+#. を享受できているのは、ひとえに塔和十九一という
+#. 大きな傘のお陰であると言っても過言ではない。
+#. しかし、再度“あの事件”に匹敵する災害・事件が勃発
+#. すれば、現在の治安管理態勢で持ち堪えられるという
+#. 保証はない。
+#. 依然として、一刻も早い政府の機能回復が
+#. 待たれている。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "The residents of this city owe all the peace\n"
+"and prosperity we enjoy to Tokuichi Towa.\n"
+"However, despite our progress, the future\n"
+"remains uncertain. If we are struck again with\n"
+"a disaster equally as powerful as that incident,\n"
+"we will not be able to withstand. We await\n"
+"the fast recovery of the government and\n"
+"national order to be restored."
+msgstr ""
+

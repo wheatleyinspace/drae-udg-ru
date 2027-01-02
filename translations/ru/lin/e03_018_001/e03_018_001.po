@@ -1,0 +1,168 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:53\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e03_018_001/e03_018_001.po\n"
+"X-Crowdin-File-ID: 1773\n"
+
+#. さ、さすがに…疲れたわね…
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "Phew, now I'm tired..."
+msgstr ""
+
+#. 無事に出て来られたのはいいけど…
+msgctxt "0002 | KOMARU NAEGI"
+msgid "It's a good thing we got out of there okay..."
+msgstr ""
+
+#. どうして、急に閉じ込められたり、
+#. 停電になったりしたのかな？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "But being trapped, and that sudden blackout?\n"
+"What's with that...?"
+msgstr ""
+
+#. あのガキ共の仕業に決まってるじゃない…
+#. 未来機関に通信したのがバレたのよ。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "It's those brats, obviously. They found out\n"
+"we contacted Future Foundation somehow."
+msgstr ""
+
+#. そうじゃなかったら…あんなタイミングで
+#. 通信が遮断されたりしないわよ。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "That's why they interrupted the communication."
+msgstr ""
+
+#. これでもう本当に…
+#. 未来機関に連絡できなくなったわね。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "After that, we... We really won't be able\n"
+"to contact Future Foundation ever again..."
+msgstr ""
+
+#. …お兄ちゃん、助けに来てくれるかな？
+msgctxt "0007 | KOMARU NAEGI"
+msgid "...Will Makoto come save us?"
+msgstr ""
+
+#. だから…ダメだって言ってるじゃない！
+#. 未来機関が来たら…白夜様が危険な目に遭うのよっ！
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "Like I told you, he can't! If Future Foundation\n"
+"shows up, Master will be in danger!"
+msgstr ""
+
+#. だったら、わたしはどうなるの？
+#. わたしは危険な目に遭っていいの？
+msgctxt "0009 | KOMARU NAEGI"
+msgid "But what about me!? Is it okay that *I'm*\n"
+"in danger?"
+msgstr ""
+
+#. わたしは…未来機関でも希望ヶ峰学園でもない
+#. ただの普通の人間なのに？
+msgctxt "0010 | KOMARU NAEGI"
+msgid "I'm just a regular girl! I'm not part of Future\n"
+"Foundation or Hope's Peak or anything!"
+msgstr ""
+
+#. そんな事言ったって…仕方ないじゃない。
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "Yap all you want, you can't change the facts."
+msgstr ""
+
+#. ねぇ、腐川さん…
+#. さっきのって本気じゃないよね？
+msgctxt "0012 | KOMARU NAEGI"
+msgid "...Toko... What you said earlier... You\n"
+"weren't serious, were you?"
+msgstr ""
+
+#. な、何がよ…？
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "Wh-What do you mean?"
+msgstr ""
+
+#. わたしの事…殺すって。
+msgctxt "0014 | KOMARU NAEGI"
+msgid "You said...you were gonna kill me."
+msgstr ""
+
+#. あんたがしつこく未来機関を呼ぶ気なら…
+#. あたしは…全力でそれを阻止するわよ。
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "If you're going to just go ahead and summon\n"
+"Future Foundation, I will prevent it."
+msgstr ""
+
+#. 本気…って事？
+msgctxt "0016 | KOMARU NAEGI"
+msgid "So you were serious."
+msgstr ""
+
+#. そうよ！　本気よっ！
+#. あたしは白夜様の為だったら…なんだってするのよっ！
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "That's right, I am serious! I will do\n"
+"anything for the sake of my Master!"
+msgstr ""
+
+#. 友達を…殺す事も？
+msgctxt "0018 | KOMARU NAEGI"
+msgid "So you'd even kill...your friends?"
+msgstr ""
+
+#. な、何が<CLT 03>“友達”<CLT>よ…
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "What? <CLT 03>Friends<CLT>?"
+msgstr ""
+
+#. <CLT 03>“友達”<CLT>なんて言葉を使えば…
+#. あたしが喜んで守ってくれるとでも思った？
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "Did you think I'd feel differently if you\n"
+"started using the word \"<CLT 03>friend<CLT>\"?"
+msgstr ""
+
+#. 都合のいい事言ってんじゃないわよ…
+#. あたしは…騙されないわよ…
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "Don't even try it... I won't be fooled."
+msgstr ""
+
+#. そ、そんな…酷いよ…
+msgctxt "0022 | KOMARU NAEGI"
+msgid "B-But that's...horrible..."
+msgstr ""
+
+#. わたしは…そんなつもりじゃないのに…
+#. 本当に…腐川さんの事を信頼してただけなのに…
+msgctxt "0023 | KOMARU NAEGI"
+msgid "I didn't mean it that way at all...\n"
+"I really... I really do trust you..."
+msgstr ""
+
+#. フン…
+msgctxt "0024 | TOUKO FUKAWA"
+msgid "Hmph..."
+msgstr ""
+
+#. ………………
+msgctxt "0025 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+

@@ -1,0 +1,56 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:03\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0004]/file_scrapnote-[0004].po\n"
+"X-Crowdin-File-ID: 2659\n"
+
+#. 大門大の手記
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Memoirs of Masaru Daimon"
+msgstr ""
+
+#. うおおおおおおおおおおおおおお！
+#. ワクワクとドキドキが止まらねえぜ！
+#. えへへっ、楽しみだなあ。
+#. 早くできないかなあ、楽園。
+#. １匹も魔物がいない世界だもんな！
+#. “ちんちん”も“うんち”も言い放題だもんな！
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Uuuwhoaaa!\n"
+"My heart is pouuunding! Haha, I'm lookin' forward\n"
+"to it! Is the paradise ready yet?\n\n"
+"A world without a single Demon! I can say\n"
+"\"weenie\" and \"poop\" all I want!"
+msgstr ""
+
+#. 夕飯の代わりにお菓子を食べても、
+#. 誰も怒ったりしないんだもんな！
+#. 　
+#. あははははははは！
+#. 　
+#. 最高な楽園の為にも、
+#. リーダーのオレっちががんばんねえとな！
+#. リーダーのオレっちがみんなを引っ張って、
+#. 最高な楽園を完成させるんだーいっ！
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "And no one's gonna tell me I'm gonna spoil my\n"
+"appetite by eating candy for dinner!\n\n"
+"Ahahahahaha!\n"
+"For the sake of making the bestest possible\n"
+"paradise, I have to be the bestest leader!\n"
+"I'll lead everyone to victory!"
+msgstr ""
+

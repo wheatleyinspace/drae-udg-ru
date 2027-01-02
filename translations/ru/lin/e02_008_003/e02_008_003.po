@@ -1,0 +1,200 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:52\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e02_008_003/e02_008_003.po\n"
+"X-Crowdin-File-ID: 1637\n"
+
+#. うっ…ううっ…ふうううぅ……
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Ugh... Ugh..."
+msgstr ""
+
+#. ………………
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. …うぅっ…うぅ…うぅっ……
+msgctxt "0003 | KOMARU NAEGI"
+msgid "...Ugh... Uuugh..."
+msgstr ""
+
+#. こ、子供みたいに泣きじゃくったところで…
+#. 向こうは…仲間だとは思ってくれないわよ。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "C-Crying like a kid won't make them treat\n"
+"you like one."
+msgstr ""
+
+#. ううっ…うぅぅ……
+msgctxt "0005 | KOMARU NAEGI"
+msgid "*sob*..."
+msgstr ""
+
+#. このまま…あんな連中の餌食になっていいの？
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "Are you really going to just accept it? Be\n"
+"their prey?"
+msgstr ""
+
+#. だったら…やるしかないじゃない。
+#. 逃げられないなら…戦うしかないんだし。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "If not, there's only one thing to do. You can't\n"
+"run. You have to fight."
+msgstr ""
+
+#. だから…そんなの無理だって…
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Like I said, that's impossible..."
+msgstr ""
+
+#. む、無理じゃないわよ…！
+#. あんたには…白夜様の銃があるでしょ…！
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "No, it's not impossible! You have Master's\n"
+"gun, don't you!?"
+msgstr ""
+
+#. そうじゃ…なくって…
+msgctxt "0010 | KOMARU NAEGI"
+msgid "No, that's not what I mean."
+msgstr ""
+
+#. わたしは…腐川さんと違うんだよ？
+#. 普通の…何もできない女子高生なんだよ…？
+msgctxt "0011 | KOMARU NAEGI"
+msgid "I'm not like you. I'm just a normal high school\n"
+"student who can't do anything, y'know?"
+msgstr ""
+
+#. 逃げるだけでもどうにもならないのに…
+#. 戦うなんて…そんなの…
+msgctxt "0012 | KOMARU NAEGI"
+msgid "Just running would be hard enough, but to fight?"
+msgstr ""
+
+#. 絶対に…無理だよぉ！
+msgctxt "0013 | KOMARU NAEGI"
+msgid "That's impossible..."
+msgstr ""
+
+#. …なんの為に、あたしがいると思ってんのよ。
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "...And just why do you think I'm here?"
+msgstr ""
+
+#. …え？
+msgctxt "0015 | KOMARU NAEGI"
+msgid "What?"
+msgstr ""
+
+#. 別に…１人でなんとかしろなんて、
+#. 言ってないじゃない…
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "I'm not telling you to deal with it on\n"
+"your own..."
+msgstr ""
+
+#. あたしが一緒なのを…忘れてんじゃないわよ。
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "You better not forget... I'm with you, too."
+msgstr ""
+
+#. ふ、腐川…さん？
+msgctxt "0018 | KOMARU NAEGI"
+msgid "T-Toko?"
+msgstr ""
+
+#. あ、あんただけじゃ無理なら…
+#. あたしも…一緒に協力してやるから…
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "I-If it's impossible to do on your own, well then\n"
+"I guess I have to do it with you!"
+msgstr ""
+
+#. もうちょっとだけ…頑張って立ち向かいなさいよ。
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "So just a little more...just fight a\n"
+"little bit more."
+msgstr ""
+
+#. ………………
+msgctxt "0021 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. 頼って…いいの…？
+msgctxt "0022 | KOMARU NAEGI"
+msgid "It's okay to...rely on you?"
+msgstr ""
+
+#. さ、散々頼っておいて…今更何言ってんのよ。
+msgctxt "0023 | TOUKO FUKAWA"
+msgid "Y-You've already relied on me! Isn't it a\n"
+"bit late to ask that?"
+msgstr ""
+
+#. そうだよね…ごめん。
+msgctxt "0024 | KOMARU NAEGI"
+msgid "You're right... Sorry."
+msgstr ""
+
+#. 謝ってるヒマがあるなら…外に出るわよ。
+#. こんな空気の悪い所にいるから…気が滅入るのよ。
+msgctxt "0025 | TOUKO FUKAWA"
+msgid "If you have time to apologize, might as well do it\n"
+"outside. The atmosphere here is...oppressive."
+msgstr ""
+
+#. あのさ、腐川さん…
+msgctxt "0026 | KOMARU NAEGI"
+msgid "Hey, Toko..."
+msgstr ""
+
+#. だから…謝らないでいいって言ってるじゃないの。
+msgctxt "0027 | TOUKO FUKAWA"
+msgid "I already told you, don't apologize."
+msgstr ""
+
+#. ううん、そうじゃなくって…
+msgctxt "0028 | KOMARU NAEGI"
+msgid "No, it's not that..."
+msgstr ""
+
+#. …ありがとう。
+msgctxt "0029 | KOMARU NAEGI"
+msgid "Thank you."
+msgstr ""
+
+#. な、何よ改まって…
+#. そういうの…気持ち悪いわよ。
+msgctxt "0030 | TOUKO FUKAWA"
+msgid "Wh-What are you being so honest for? It's\n"
+"just...ugh, gross."
+msgstr ""
+
+#. ほ、ほら…いいからさっさと外に出るわよ。
+msgctxt "0031 | TOUKO FUKAWA"
+msgid "So c'mon, enough with that grossness and\n"
+"let's hurry up and get outside."
+msgstr ""
+
+#. …うん、わかった。
+msgctxt "0032 | KOMARU NAEGI"
+msgid "...Yeah, okay."
+msgstr ""
+

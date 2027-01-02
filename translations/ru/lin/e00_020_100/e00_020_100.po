@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:50\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e00_020_100/e00_020_100.po\n"
+"X-Crowdin-File-ID: 1479\n"
+
+#. オレっちは<CLT 03>“希望の戦士”<CLT>をズバババン、ってまとめる
+#. 超絶リーダー！　大門大だーいっ！
+msgctxt "0001 | MASARU DAIMON"
+msgid "I'm the super duper leader that unites the\n"
+"<CLT 03>Warriors of Hope<CLT> with a bang! Masaru Daimon!"
+msgstr ""
+
+#. 得意科目は体育で、
+#. <CLT 03>“超小学生級の体育の時間”<CLT>なんて呼ばれてたぜっ！
+msgctxt "0002 | MASARU DAIMON"
+msgid "My special subject was P.E., so they called me\n"
+"<CLT 03>Li'l Ultimate P.E.<CLT>!"
+msgstr ""
+
+#. 運動ならなんでも得意な体育王だゾ！
+#. ３６５日２４時間、走り続けるのだって楽勝だーい！
+msgctxt "0003 | MASARU DAIMON"
+msgid "I'm the P.E. King who can do every exercise\n"
+"ever! Running nonstop 24/7/365 is easy as pie!"
+msgstr ""
+
+#. おっと…言い忘れてたけど、<CLT 03>“希望の戦士”<CLT>では、
+#. <CLT 03>“勇者”<CLT>を担当してるんだぜっ！
+msgctxt "0004 | MASARU DAIMON"
+msgid "Oh, I almost forgot! My job in the <CLT 03>Warriors<CLT>\n"
+"<CLT 03>of Hope<CLT> is the <CLT 03>Hero<CLT>!"
+msgstr ""
+
+#. <CLT 03>“勇者”<CLT>でリーダーのオレっちが、
+#. この街の新しい支配者になるんだーいっ！
+msgctxt "0005 | MASARU DAIMON"
+msgid "And as <CLT 03>Hero<CLT> and the leader, I'm gonna be the\n"
+"new ruler of this town!"
+msgstr ""
+

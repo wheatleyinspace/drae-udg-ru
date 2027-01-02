@@ -1,0 +1,159 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e17_001_000/e17_001_000.po\n"
+"X-Crowdin-File-ID: 2201\n"
+
+#. JAPANESE LINE NOT FOUND
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "[EMPTY_LINE]"
+msgstr ""
+
+#. …間違いなく、作者はオタクね。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "...The author is some anime nerd. No \n"
+"doubt about it."
+msgstr ""
+
+#. うん？　なんでわかるの？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Hm? What makes you say that?"
+msgstr ""
+
+#. 銃器と薬物と女子高生の出てくる本は、
+#. ８割方オタクが作者って決まってるのよ。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "80% of authors who write books with drugs, guns,\n"
+"and high school girls in them are anime nerds."
+msgstr ""
+
+#. カレーうどんの汁が、
+#. 必ず白いシャツ目がけて飛ぶようにね。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "It's a safe bet, like knowing your white shirt\n"
+"is gonna get splashed when you eat curry."
+msgstr ""
+
+#. えーっと、カレーうどんは置いておくとして…
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Yeah, putting aside the curry thing..."
+msgstr ""
+
+#. わたしは女子高生だし、ハッキング銃も持ってるし、
+#. 今この状況もオタクっぽいって事？
+msgctxt "0007 | KOMARU NAEGI"
+msgid "I'm a high school girl, and I have this\n"
+"hacking gun... Is this some anime nerd fantasy?"
+msgstr ""
+
+#. 白夜様から貰ったその銃を、
+#. オタクの想像力の産物みたいに言うんじゃないわよ！
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "Do *not* associate a gift my Master gave you with\n"
+"anime nerd imagination nonsense!"
+msgstr ""
+
+#. あんまり舐めた事を言うと、
+#. マニアックな台所用品で痛い目に合わすわよ！
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "Keep being condescending and I'll cut you with a\n"
+"kitchen utensil only master chefs have heard of!"
+msgstr ""
+
+#. そ、想像がつかないだけ余計に怖いよ！
+msgctxt "0010 | KOMARU NAEGI"
+msgid "I-It's even more terrifying not knowing\n"
+"what it could possibly be!"
+msgstr ""
+
+#. でも、本当にわたし、この銃の事よくわかってなくて…
+#. プログラムのハックを…コードするって事くらいしか…
+msgctxt "0011 | KOMARU NAEGI"
+msgid "But, seriously... I don't know much about guns.\n"
+"I barely know how to work *this* thing."
+msgstr ""
+
+#. うろ覚えって騒ぎじゃないわね…
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "You really don't have a sharp memory, do you?"
+msgstr ""
+
+#. 正確には、プログラムコードを電波で飛ばして、
+#. 対象の機械にハッキングを仕掛ける事ができる…よ。
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "It sends program codes in the form of radio\n"
+"waves that hacks the target machine."
+msgstr ""
+
+#. …よくわからんがとにかく凄い銃だ！　って事だね。
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Yeah, I don't get that at all but...\n"
+"It sounds really cool!"
+msgstr ""
+
+#. …まったく伝わってない！
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Jeez, you didn't get my explanation\n"
+"at all, did you?"
+msgstr ""
+
+#. でも、この銃ってどんな機械にも効く訳じゃないよね？
+#. 効く機械と効かない機械と、何か違いでもあるのかな？
+msgctxt "0016 | KOMARU NAEGI"
+msgid "But this doesn't work on *every* machine, right?\n"
+"I wonder why not..."
+msgstr ""
+
+#. あたしも研究員だから詳しくは聞いてないけど、
+#. それはどこかでの隠密作戦用に作られた物らしいわね。
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "Well I'm just an intern, so I don't really know\n"
+"the details, but I know it's a research project."
+msgstr ""
+
+#. その作戦で狙撃する必要のない機械には…
+#. と、特に効かないようにできてるんじゃない？
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "M-Maybe it's made so that it doesn't work on\n"
+"machines you don't need to use...?"
+msgstr ""
+
+#. なんだか難しい話だったけど、
+#. １つだけわかったよ！
+msgctxt "0019 | KOMARU NAEGI"
+msgid "Well that's...convenient. But, I have\n"
+"learned one thing!"
+msgstr ""
+
+#. な、何がわかったのよ。
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "Wh-What's that?"
+msgstr ""
+
+#. この銃は人間には通じないんだね。
+#. クリスタルボーイに光線銃が通じないみたいに…
+msgctxt "0021 | KOMARU NAEGI"
+msgid "This gun works as well on humans as the ray\n"
+"guns do against Crystal Bowie!"
+msgstr ""
+
+#. た、たとえが古過ぎるわよ…
+#. あんた、いくつ！？
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "Wow, now *that's* an obscure reference...\n"
+"How old did you say you were?"
+msgstr ""
+

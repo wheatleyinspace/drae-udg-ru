@@ -1,0 +1,50 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:03\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0023]/file_scrapnote-[0023].po\n"
+"X-Crowdin-File-ID: 2697\n"
+
+#. 塔和タワー従業員の手記②
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Letter from a Towa Tower Employee 2"
+msgstr ""
+
+#. 未来機関…警察…
+#. そんなものを当てにしていた私が甘かった。
+#. いつだったか、そんな記事を見たじゃないか。
+#. 警察はともかくとしても、
+#. 未来機関は“あの事件”の首謀者と繋がっている。
+#. 誰も、何も、私を助けてくれる存在はいない。
+#. 私になす術はない。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Future Foundation, the police... It was naive of\n"
+"me to rely on them. I don't know when, but I\n"
+"remember seeing an article about them. Future\n"
+"Foundation is connected with the Mastermind of\n"
+"that incident somehow. So no one will save me,\n"
+"nothing will save me. I'm at my wit's end."
+msgstr ""
+
+#. 他の同僚みたいに、まるで作業のように殺されるのだ。
+#. そういう未来が訪れるのだ。
+#. 死にたくなくても死ぬしかないのだ。
+#. これはしょうがない事なのだ。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "Just like my other coworkers, I'm going to be\n"
+"killed. It's hopeless. I can't do anything\n"
+"to stop it. They are coming."
+msgstr ""
+

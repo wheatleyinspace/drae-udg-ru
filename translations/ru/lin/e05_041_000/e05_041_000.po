@@ -1,0 +1,337 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:56\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e05_041_000/e05_041_000.po\n"
+"X-Crowdin-File-ID: 1985\n"
+
+#. ダメだ…動かないよ…
+msgctxt "0001 | KOMARU NAEGI"
+msgid "It's no use... It's not budging."
+msgstr ""
+
+#. 塔和タワーのエレベーターみたいに、
+#. カードキーが必要なのかしら…？
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Do we need a card key like we did for the\n"
+"elevator at Towa Tower?"
+msgstr ""
+
+#. じゃあ…このエレベーターは使えないんだね。
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Then... We can't use this elevator, huh?"
+msgstr ""
+
+#. けど…他のエレベーターは動かなそうだし、
+#. これをなんとかするしかなさそうよ…
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "But it doesn't look like the other elevator's\n"
+"gonna move, so we have to work with this one."
+msgstr ""
+
+#. そうだ、灰慈さんならカードキー持ってないかな？
+#. ほら、塔和グループの御曹司なんだしさ。
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Wait a minute... Would Haiji maybe have a card\n"
+"key? He is the heir to the Towa Group..."
+msgstr ""
+
+#. だとしても…あのヘッポコモグラは、
+#. ビッグバンモノクマで暴れてる真っ最中だし…
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "Even if he did, that coward mole is in the middle\n"
+"of a fight with his Big Bang Monokuma..."
+msgstr ""
+
+#. その<CLT 03>“ヘッポコモグラ”<CLT>ってのは…オレの事か？
+msgctxt "0007 | HAIJI TOUWA"
+msgid "The <CLT 03>\"coward mole\"<CLT> you're talking about...\n"
+"That wouldn't be me, would it?"
+msgstr ""
+
+#. …灰慈さん！？
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Haiji!"
+msgstr ""
+
+#. な、なんで…あんたがここにいるのよ！？
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "Wh-Why are you here!?"
+msgstr ""
+
+#. おそらく…お前らと一緒だ。
+#. お前らも<CLT 03>『モノクマを操る装置』<CLT>を探してんだろ？
+msgctxt "0010 | HAIJI TOUWA"
+msgid "Same reason you're here. You're looking for the\n"
+"<CLT 03>device to control Monokumas<CLT>, right?"
+msgstr ""
+
+#. じゃあ…あんたも？
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "You too?"
+msgstr ""
+
+#. 塔和シティー中のモノクマが一斉に集まってきやがって
+#. ビッグバンモノクマでもキリがなくなってな…
+msgctxt "0012 | HAIJI TOUWA"
+msgid "The Monokumas from all over Towa swarmed me all\n"
+"at once. Even with Big Bang, there were too many."
+msgstr ""
+
+#. だから、まずはモノクマを操る装置をぶっ壊して、
+#. 敵を丸裸にしてやろうって作戦だ。
+msgctxt "0013 | HAIJI TOUWA"
+msgid "So the plan's changed. Destroy the controller\n"
+"first, make the enemy lose their edge."
+msgstr ""
+
+#. そうなりゃあ…連中はただのガキだ。
+#. 戦況をひっくり返してもツリがくるぞ。
+msgctxt "0014 | HAIJI TOUWA"
+msgid "After the Monokumas are out of the picture, we're\n"
+"just dealing with kids. We can turn this around."
+msgstr ""
+
+#. もしかして…それってシロクマの助言？
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Is that...Shirokuma's advice?"
+msgstr ""
+
+#. …ん？　それがどうかしたか？
+msgctxt "0016 | HAIJI TOUWA"
+msgid "...Hm? So what if it is?"
+msgstr ""
+
+#. あ、いや…別に…
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "Ah, no... Nothing."
+msgstr ""
+
+#. けど、お前らが先に乗り込んでたとは知らなかったな。
+#. どうりで、敵から大した襲撃もされなかった訳だ。
+msgctxt "0018 | HAIJI TOUWA"
+msgid "But I had no idea you two were already here. No\n"
+"wonder we didn't run into too many of 'em."
+msgstr ""
+
+#. とにかく…ちょうど良かったです。
+#. このエレベーターのカードキーを持ってませんか？
+msgctxt "0019 | KOMARU NAEGI"
+msgid "Anyways...good timing. Do you have a card\n"
+"key for this elevator?"
+msgstr ""
+
+#. ………………
+msgctxt "0020 | HAIJI TOUWA"
+msgid "..."
+msgstr ""
+
+#. いや…こいつを動かすのに必要なのは、
+#. カードキーじゃねー…
+msgctxt "0021 | HAIJI TOUWA"
+msgid "No, we don't need a card key for this..."
+msgstr ""
+
+#. このエレベーターのロックは…
+#. <CLT 03>『網膜認証』<CLT>じゃねーと解除できねー仕組みだ。
+msgctxt "0022 | HAIJI TOUWA"
+msgid "This elevator only works with\n"
+"<CLT 03>retinal identification<CLT>."
+msgstr ""
+
+#. モーマクって…動物？
+msgctxt "0023 | KOMARU NAEGI"
+msgid "Retinal? Is that an animal...?"
+msgstr ""
+
+#. 網膜は目の事よ…
+msgctxt "0024 | TOUKO FUKAWA"
+msgid "Retinal means eye..."
+msgstr ""
+
+#. けど…なんでだ…？
+msgctxt "0025 | HAIJI TOUWA"
+msgid "But... Why's it locked in the first place?"
+msgstr ""
+
+#. ここのロックは手動じゃねーと掛からねーはずだ。
+#. けど…オレが最後に見た時はロックされてなかったぞ…
+msgctxt "0026 | HAIJI TOUWA"
+msgid "This lock shouldn't be on unless it's been\n"
+"manually set. Last time I saw, it was open..."
+msgstr ""
+
+#. だったら…誰がここをロックしたんだ…
+msgctxt "0027 | HAIJI TOUWA"
+msgid "So who locked it?"
+msgstr ""
+
+#. まさか…これも<CLT 03>“あいつ”<CLT>の仕業か？
+#. オレへの当てつけか…？
+msgctxt "0028 | HAIJI TOUWA"
+msgid "Don't tell me... Is this also <CLT 03>her<CLT> doing?\n"
+"She trying to toy with me...?"
+msgstr ""
+
+#. ブツブツ言ってないで…さっさと開けなさいよ。
+#. あんたの網膜認証で動くんでしょ？
+msgctxt "0029 | TOUKO FUKAWA"
+msgid "Stop your creepy mumbling to yourself and open\n"
+"it. Your eyes will work fine, won't they?"
+msgstr ""
+
+#. いや…ここのロックを解除できるのは、
+#. <CLT 03>『塔和グループ会長の網膜』<CLT>だけだ。
+msgctxt "0030 | HAIJI TOUWA"
+msgid "No, the only thing that can release the lock\n"
+"is the <CLT 03>eyes of Towa Group's chairman<CLT>."
+msgstr ""
+
+#. 会長って…灰慈さんのお父さん？
+#. 確か行方不明って…
+msgctxt "0031 | KOMARU NAEGI"
+msgid "The chairman? Your father? You said...\n"
+"He was missing."
+msgstr ""
+
+#. 行方不明…って言ったのは、
+#. オレ自身がそれを認めたくなかっただけだ。
+msgctxt "0032 | HAIJI TOUWA"
+msgid "Missing, right... I only said that because...\n"
+"I didn't want to admit it..."
+msgstr ""
+
+#. 実際は…親父はもう殺されちまってる。
+#. あのガキ共にな…
+msgctxt "0033 | HAIJI TOUWA"
+msgid "...The old man is dead. The kids killed him."
+msgstr ""
+
+#. …えっ！？
+msgctxt "0034 | KOMARU NAEGI"
+msgid "What!?"
+msgstr ""
+
+#. 殺されてたら…網膜認証なんてもう無理じゃない！
+msgctxt "0035 | TOUKO FUKAWA"
+msgid "Wait a minute, if he was killed, then retinal\n"
+"scanning isn't even gonna work anymore!"
+msgstr ""
+
+#. いや…網膜認証は親父の目があればなんとかなる…
+msgctxt "0036 | HAIJI TOUWA"
+msgid "No, as long as we have his eyes,\n"
+"the scanner should still work."
+msgstr ""
+
+#. だから…親父の死体をここに持って来ればいいだけだ。
+msgctxt "0037 | HAIJI TOUWA"
+msgid "So... All we gotta do is bring the old man's\n"
+"body back here."
+msgstr ""
+
+#. …し、死体をっ！？
+msgctxt "0038 | KOMARU NAEGI"
+msgid "...H-His body!?"
+msgstr ""
+
+#. おそらく、ここにロックを掛けたヤツも、
+#. オレにそれをさせたかったんだろうな…
+msgctxt "0039 | HAIJI TOUWA"
+msgid "Yeah. I think that's what whoever locked\n"
+"this door wanted me to do."
+msgstr ""
+
+#. ちょうど…親父の死体もこの階にある事だしな…
+msgctxt "0040 | HAIJI TOUWA"
+msgid "After all... His body is on this floor."
+msgstr ""
+
+#. え？　この階に…？
+msgctxt "0041 | KOMARU NAEGI"
+msgid "On this floor?"
+msgstr ""
+
+#. あぁ、間違いねーぜ…
+#. このオレの目の前で殺されたんだからな。
+msgctxt "0042 | HAIJI TOUWA"
+msgid "Yeah, on this floor for sure. He was killed\n"
+"right before my eyes."
+msgstr ""
+
+#. 親父はこの階にある<CLT 03>“会長室”<CLT>で殺されたんだ…
+#. モノクマ共に首を引き千切られてな…
+msgctxt "0043 | HAIJI TOUWA"
+msgid "The old man was killed in the <CLT 03>Chairman's Office<CLT>\n"
+"on this floor. Throat torn out by Monokumas..."
+msgstr ""
+
+#. オレは…慌てて逃げ出しちまったが…
+#. 親父の死体は、今もあの会長室にあるはずだ。
+msgctxt "0044 | HAIJI TOUWA"
+msgid "I... I ran away, but... I'm sure his body\n"
+"is still in the office."
+msgstr ""
+
+#. 会長室はあっちの壁沿いを進んだ先だ。
+#. ま、それを使うかどうかはお前ら次第だけどな。
+msgctxt "0045 | HAIJI TOUWA"
+msgid "The Chairman's Office should be at the end of\n"
+"the hall over there. I'll leave the rest to you."
+msgstr ""
+
+#. あんたは…行かないの？
+msgctxt "0046 | TOUKO FUKAWA"
+msgid "You're...not coming with us?"
+msgstr ""
+
+#. <CLT 03>“あいつ”<CLT>の悪趣味に付き合うくらいなら…
+#. モノクマを操る装置なんて諦めた方がマシだ。
+msgctxt "0047 | HAIJI TOUWA"
+msgid "If I have to go along with <CLT 03>her<CLT> sick little\n"
+"games... I'd rather give up entirely."
+msgstr ""
+
+#. いっそ…ビッグバンモノクマで、
+#. この建物ごとぶっ壊しちまった方がはえーかもな。
+msgctxt "0048 | HAIJI TOUWA"
+msgid "Besides, it might be faster to just destroy this\n"
+"whole building with Big Bang Monokuma."
+msgstr ""
+
+#. な、何言ってんのよ！　そんな事したら、
+#. あたし達も白夜様も巻き添えじゃない！
+msgctxt "0049 | TOUKO FUKAWA"
+msgid "Wh-What're you talking about!? We're still\n"
+"*in* this building!"
+msgstr ""
+
+#. わかってるさ…冗談だ。
+msgctxt "0050 | HAIJI TOUWA"
+msgid "I know, I know. I'm just kidding."
+msgstr ""
+
+#. 灰慈さん…なんか様子が変だったね。
+#. それに…<CLT 03>“あいつ”<CLT>って誰の事かな？
+msgctxt "0051 | KOMARU NAEGI"
+msgid "Haiji... He's acting different now for some\n"
+"reason. And who's the <CLT 03>\"her\"<CLT> he mentioned?"
+msgstr ""
+
+#. ………………
+msgctxt "0052 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+

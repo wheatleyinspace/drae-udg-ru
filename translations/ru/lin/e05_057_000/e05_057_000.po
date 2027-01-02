@@ -1,0 +1,87 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:56\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e05_057_000/e05_057_000.po\n"
+"X-Crowdin-File-ID: 1997\n"
+
+#. きゃー！　やめてー！
+#. こっち来ないでくださーい！
+msgctxt "0001 | KOTOKO UTSUGI"
+msgid "Kyaaa! Stop! Don't come near me!"
+msgstr ""
+
+#. あの子…何やってんの！？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "That girl... What is she doing!?"
+msgstr ""
+
+#. あっ！　お姉さん方！
+#. 後生でーす！　助けてくださーい！
+msgctxt "0003 | KOTOKO UTSUGI"
+msgid "Ah! You two! Please, help me!"
+msgstr ""
+
+#. このままだと、エッチなクマ型ロボットに
+#. よってたかって凌辱されてしまいまーす！
+msgctxt "0004 | KOTOKO UTSUGI"
+msgid "These perverted bear robots are gonna\n"
+"gang up on me!"
+msgstr ""
+
+#. …無視よ、無視。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "...Ignore her."
+msgstr ""
+
+#. そういう訳にいかないよ！
+msgctxt "0006 | KOMARU NAEGI"
+msgid "There's no way I can do that!"
+msgstr ""
+
+#. あんた…お人好し過ぎるわよ。
+#. あいつはあんたの初モノを奪った変態少女なのよ？
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Y-You're too trusting! She's that perverted\n"
+"girl who took away your virginity!"
+msgstr ""
+
+#. だから奪われてないって！
+msgctxt "0008 | KOMARU NAEGI"
+msgid "What!? No she didn't!"
+msgstr ""
+
+#. この部屋のどこかに…こいつらを操ってる
+#. モノクマキッズが隠れてるはずですから…
+msgctxt "0009 | KOTOKO UTSUGI"
+msgid "A Monokuma Kid is somewhere in this room,\n"
+"controlling them!"
+msgstr ""
+
+#. 見つけて…ぶっ殺しちゃってくださーい！
+msgctxt "0010 | KOTOKO UTSUGI"
+msgid "Find that kid and friggin' kill 'em!"
+msgstr ""
+
+#. …殺せですって。
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "...You heard her."
+msgstr ""
+
+#. …殺さないよ！　止めればいいだけでしょ！
+msgctxt "0012 | KOMARU NAEGI"
+msgid "I'm not going to kill them!"
+msgstr ""
+

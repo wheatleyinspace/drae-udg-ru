@@ -1,0 +1,82 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:00\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e58_000_002/e58_000_002.po\n"
+"X-Crowdin-File-ID: 2361\n"
+
+#. こんなん出ましたぁ！
+msgctxt "0001 | SHIROKUMA"
+msgid "Something came out!"
+msgstr ""
+
+#. こんなん出ましたぁ！
+msgctxt "0002 | SHIROKUMA"
+msgid "Something came out!"
+msgstr ""
+
+#. こんなん出ちゃったぁ！
+msgctxt "0003 | SHIROKUMA"
+msgid "Something came out!"
+msgstr ""
+
+#. な、何やってんのよぉ！
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Wh-What're you doing!?"
+msgstr ""
+
+#. 臭いし暗いわね…
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "It's dark and smelly..."
+msgstr ""
+
+#. …って、あたしの事じゃないわよ！
+#. 誰よ、そんな酷い事言ったの！
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "...I wasn't talking about me! Who would\n"
+"say something so cruel!?"
+msgstr ""
+
+#. ………………
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. うわぁ！　ここにもモノクマがいるよぉ！
+msgctxt "0008 | SHIROKUMA"
+msgid "Whoa! There are Monokumas here too!"
+msgstr ""
+
+#. そうね、あんたもいるしね。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "Of course there are. You're here."
+msgstr ""
+
+#. この人達にも…家族はいたんだよね。
+msgctxt "0010 | SHIROKUMA"
+msgid "These people... They had a family, right?"
+msgstr ""
+
+#. おまるっ、吹き飛ばして落とすのよ！
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "Omaru, knock them back and drop 'em!"
+msgstr ""
+
+#. おーい、こまるちゃーん！
+#. 秘密基地はそっちじゃないよー！
+msgctxt "0012 | SHIROKUMA"
+msgid "Heeey, Komaru! The secret base isn't that way!"
+msgstr ""
+

@@ -1,0 +1,187 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e17_019_000/e17_019_000.po\n"
+"X-Crowdin-File-ID: 2237\n"
+
+#. …あたしって面倒くさい女よね？
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "...I'm an annoying woman, aren't I?"
+msgstr ""
+
+#. ど、どうしたの？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Wh-Where did this come from?"
+msgstr ""
+
+#. いいから答えなさいよ！
+#. あたしは面倒くさいわよね！？
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Just be honest! I'm annoying, right!?"
+msgstr ""
+
+#. えー、そう…かな…？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Uh... Maybe?"
+msgstr ""
+
+#. そうよ…あたしは面倒くさい女よ。
+#. だから怖いの…白夜様に嫌われるんじゃないかって。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "That's right, I knew it. I'm an annoying woman.\n"
+"I'm scared that...Master might hate me."
+msgstr ""
+
+#. それなら大丈夫だよ！
+msgctxt "0006 | KOMARU NAEGI"
+msgid "No, it'll be alright!"
+msgstr ""
+
+#. 面倒くさい女だと思われない為には、
+#. ３つの<CLT 03>『ない』<CLT>を意識すればいいだけだから！
+msgctxt "0007 | KOMARU NAEGI"
+msgid "If you don't want to be seen as annoying, all you\n"
+"have to do is remember the 3 <CLT 03>don'ts<CLT>."
+msgstr ""
+
+#. ３つの<CLT 03>『ない』<CLT>？
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "The 3 <CLT 03>don'ts<CLT>?"
+msgstr ""
+
+#. うん、３つの<CLT 03>『ない』<CLT>を意識するだけで、
+#. 決して男の子に面倒くさいと思われなくなるんだよ。
+msgctxt "0009 | KOMARU NAEGI"
+msgid "That's right, just keep the 3 <CLT 03>don'ts<CLT> in mind,\n"
+"and he'll never think you're annoying."
+msgstr ""
+
+#. そ、そんな魔法のような事が！？
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "Wh-What is this magic you speak of!?"
+msgstr ""
+
+#. その３つっていうのはなんなのよ！
+#. とっとと教えなさい！
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "What are the 3 things!? Tell me, woman!"
+msgstr ""
+
+#. １つ目は<CLT 03>『求めない』<CLT>
+msgctxt "0012 | KOMARU NAEGI"
+msgid "The 1st one is: <CLT 03>don't want<CLT>."
+msgstr ""
+
+#. アレをして欲しいコレをして欲しいじゃ、
+#. 男の人は引いちゃうからね。
+msgctxt "0013 | KOMARU NAEGI"
+msgid "If you say you \"want\" this or that, boys\n"
+"will think you're demanding."
+msgstr ""
+
+#. 何かをして欲しいなら、
+#. 何かをしてあげたいと思わせる女にならなきゃ！
+msgctxt "0014 | KOMARU NAEGI"
+msgid "If you want them to do something for you, first\n"
+"you must be a woman *worth* doing something for!"
+msgstr ""
+
+#. ………………
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. ２つ目は<CLT 03>『欲張らない』<CLT>
+msgctxt "0016 | KOMARU NAEGI"
+msgid "The 2nd is: <CLT 03>don't be greedy<CLT>."
+msgstr ""
+
+#. 何か１つを手に入れると、
+#. もっと欲しくなっちゃうのが女の性だけど…
+msgctxt "0017 | KOMARU NAEGI"
+msgid "It's true, it is a woman's nature to\n"
+"never be satisfied and always want more..."
+msgstr ""
+
+#. そこはグッと抑えて、大和撫子にならなきゃ。
+msgctxt "0018 | KOMARU NAEGI"
+msgid "But you have to fight those urges\n"
+"to be the ideal Japanese woman."
+msgstr ""
+
+#. ………………
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. ３つ目は<CLT 03>『儚い』<CLT>
+msgctxt "0020 | KOMARU NAEGI"
+msgid "And the 3rd is: <CLT 03>don't last long<CLT>."
+msgstr ""
+
+#. 俺が側にいないとどこかに消えてしまいそう、
+#. そんな儚い雰囲気を漂わせるんだよ。
+msgctxt "0021 | KOMARU NAEGI"
+msgid "You have to give off an aura that makes boys think\n"
+"they have to take you quick or you'll disappear."
+msgstr ""
+
+#. そしたら、こっちが求めなくても、
+#. 男の子の方から気にかけてくれるようになるからさ。
+msgctxt "0022 | KOMARU NAEGI"
+msgid "And if you have that attitude, guys will start\n"
+"paying attention to you all the time."
+msgstr ""
+
+#. 確かにそれっぽいけど…
+#. なんであんたが、そんなマメ知識を知ってるのよ…
+msgctxt "0023 | TOUKO FUKAWA"
+msgid "Sounds simple enough... But how do you\n"
+"know this stuff?"
+msgstr ""
+
+#. 知ってるっていうか、
+#. ３つの<CLT 03>『ない』<CLT>は、わたしが考えたんだ。
+msgctxt "0024 | KOMARU NAEGI"
+msgid "Well, to be honest, I just came up\n"
+"with the 3 <CLT 03>don'ts<CLT> myself."
+msgstr ""
+
+#. 前からこういうのを考えるのが好きで、
+#. ネットで恋愛相談を受けたりもしてたんだよ？
+msgctxt "0025 | KOMARU NAEGI"
+msgid "I used to give love advice on the internet\n"
+"all the time."
+msgstr ""
+
+#. あ、あんた…処女のクセに、
+#. なんて恥ずかしい事をしてるのよっ！
+msgctxt "0026 | TOUKO FUKAWA"
+msgid "Y-You... You're a virgin! How are you\n"
+"gonna give advice like that!"
+msgstr ""
+
+#. そういう経験とか、今は関係ないでしょ！
+msgctxt "0027 | KOMARU NAEGI"
+msgid "I thought you said that kind of\n"
+"experience doesn't matter! Chastity is a virtue!"
+msgstr ""
+
+#. 今回に限っては大アリよ！
+msgctxt "0028 | TOUKO FUKAWA"
+msgid "Not right now it isn't!"
+msgstr ""
+

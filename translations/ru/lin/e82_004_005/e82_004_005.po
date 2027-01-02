@@ -1,0 +1,47 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:02\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e82_004_005/e82_004_005.po\n"
+"X-Crowdin-File-ID: 2541\n"
+
+#. 壊れたモノクマに…入れ歯！？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "An artificial tooth on a broken Monokuma!?"
+msgstr ""
+
+#. これは一体…どういう事かしらね…？
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "What the hell is going on here!?"
+msgstr ""
+
+#. 気を付けて！　厄介なヤツが出て来たわよっ！
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Careful! The tricky one came out!"
+msgstr ""
+
+#. あのモノクマ…誰か捜してるみたいだったよ…
+msgctxt "0004 | KOMARU NAEGI"
+msgid "That Monokuma looks like he's...looking\n"
+"for someone."
+msgstr ""
+
+#. なんでわかるのよ…いつの間にモノクマと
+#. 心を通わせられるようになったの？
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "How do you know? When did you get the ability\n"
+"to read the minds of homicidal bears?"
+msgstr ""
+

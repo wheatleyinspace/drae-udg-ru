@@ -1,0 +1,47 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:02\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e84_001_005/e84_001_005.po\n"
+"X-Crowdin-File-ID: 2553\n"
+
+#. いいのか、そのクイズを解いたら、
+#. もうオレ様のナイスな名言が聞けなくなっちまうぞ！
+msgctxt "0001 | KUROKUMA"
+msgid "Are you sure? If you solve this quiz, you won't\n"
+"get to hear all the bitchin' lines I worked on!"
+msgstr ""
+
+#. そんなにマジになって考えてねーで、
+#. オレ様とエロい合体技でも考えよーぜ！
+msgctxt "0002 | KUROKUMA"
+msgid "C'mon, stop taking this so seriously and help me\n"
+"come up with ways we can \"combine\" together! Ha!"
+msgstr ""
+
+#. あー、ちくしょう！
+#. いいメロディーがどんどん浮かんできちまう！
+msgctxt "0003 | KUROKUMA"
+msgid "Dammit! I can't get these copyrighted songs\n"
+"outta my head! I'm buggin' out!"
+msgstr ""
+
+#. カリスマが不在のこんな時代だから、
+#. オレ様への負担も自然とデカくなっちまうんだな…
+msgctxt "0004 | KUROKUMA"
+msgid "The title of \"voice of a generation\" hasn't been\n"
+"taken yet, so I think *I'll* take it, thank you!"
+msgstr ""
+

@@ -1,0 +1,184 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:00\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e59_000_002/e59_000_002.po\n"
+"X-Crowdin-File-ID: 2373\n"
+
+#. 葉隠さんに『殺すリスト』を渡そうか？
+msgctxt "0001 | SYSTEM/CHOICE"
+msgid "Should I give the \"Hit List\" to Miss Hagakure?"
+msgstr ""
+
+#. 渡す
+msgctxt "0002 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. 渡さない
+msgctxt "0003 | SYSTEM/CHOICE"
+msgid "Don't Hand Over"
+msgstr ""
+
+#. “タカアキックス”を渡します
+msgctxt "0004 | SYSTEM/CHOICE"
+msgid "Hand Over \"Takaakix\""
+msgstr ""
+
+#. 渡す
+msgctxt "0005 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “ゴンタケルス”を渡します
+msgctxt "0006 | SYSTEM/CHOICE"
+msgid "Hand Over \"Gontakerus\""
+msgstr ""
+
+#. 渡す
+msgctxt "0007 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “カノンドス”を渡します
+msgctxt "0008 | SYSTEM/CHOICE"
+msgid "Hand Over \"Kanondosu\""
+msgstr ""
+
+#. 渡す
+msgctxt "0009 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “ユータックス”を渡します
+msgctxt "0010 | SYSTEM/CHOICE"
+msgid "Hand Over \"Yutax\""
+msgstr ""
+
+#. 渡す
+msgctxt "0011 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “ヒロノザウルス”を渡します
+msgctxt "0012 | SYSTEM/CHOICE"
+msgid "Hand Over \"Hironosaurus\""
+msgstr ""
+
+#. 渡す
+msgctxt "0013 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “アヤカネゴン”を渡します
+msgctxt "0014 | SYSTEM/CHOICE"
+msgid "Hand Over \"Ayakanegon\""
+msgstr ""
+
+#. 渡す
+msgctxt "0015 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “タイチンチン”を渡します
+msgctxt "0016 | SYSTEM/CHOICE"
+msgid "Hand Over \"Taichinchin\""
+msgstr ""
+
+#. 渡す
+msgctxt "0017 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “タイチンチン”を渡します
+msgctxt "0018 | SYSTEM/CHOICE"
+msgid "Hand Over \"Taichinchin\""
+msgstr ""
+
+#. 渡す
+msgctxt "0019 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “ネコネコマル”を渡します
+msgctxt "0020 | SYSTEM/CHOICE"
+msgid "Hand Over \"Nekonekomaru\""
+msgstr ""
+
+#. 渡す
+msgctxt "0021 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “マダフジルス”を渡します
+msgctxt "0022 | SYSTEM/CHOICE"
+msgid "Hand Over \"Madafujirus\""
+msgstr ""
+
+#. 渡す
+msgctxt "0023 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “キモシツジックス”を渡します
+msgctxt "0024 | SYSTEM/CHOICE"
+msgid "Hand Over \"Gross Butlerix\""
+msgstr ""
+
+#. 渡す
+msgctxt "0025 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “ドンコマル”を渡します
+msgctxt "0026 | SYSTEM/CHOICE"
+msgid "Hand Over \"Slowpokemaru\""
+msgstr ""
+
+#. 渡す
+msgctxt "0027 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “ギリヒトティン”を渡します
+msgctxt "0028 | SYSTEM/CHOICE"
+msgid "Hand Over \"Kirihitotein\""
+msgstr ""
+
+#. 渡す
+msgctxt "0029 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “ケンイチロウックス”を渡します
+msgctxt "0030 | SYSTEM/CHOICE"
+msgid "Hand Over \"Kenshirox\""
+msgstr ""
+
+#. 渡す
+msgctxt "0031 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+
+#. “カメコックス”を渡します
+msgctxt "0032 | SYSTEM/CHOICE"
+msgid "Hand Over \"Kamekox\""
+msgstr ""
+
+#. 渡す
+msgctxt "0033 | SYSTEM/CHOICE"
+msgid "Hand Over"
+msgstr ""
+

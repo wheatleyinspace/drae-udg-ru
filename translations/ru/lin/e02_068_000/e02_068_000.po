@@ -1,0 +1,56 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:53\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e02_068_000/e02_068_000.po\n"
+"X-Crowdin-File-ID: 1709\n"
+
+#. ここって観光スポットだったのかしら？
+#. 観光でタワーに来るのって…大体イナカ者よね。
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "Was this place a sightseeing spot? It's usually\n"
+"the country bumpkins who visit towers like this."
+msgstr ""
+
+#. …大勢を一気に敵に回しそうな発言だね。
+msgctxt "0002 | KOMARU NAEGI"
+msgid "...That's the kind of remark that will\n"
+"make you a lot of enemies, fast."
+msgstr ""
+
+#. えっと…妨害電波の影響を受けない為には、
+#. 高い場所から通信しないといけないんだよね？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Anyway, we gotta try to communicate from a high\n"
+"place to get above the jamming waves, right?"
+msgstr ""
+
+#. だったら、一気にてっぺんまで行ってみようか。
+msgctxt "0004 | KOMARU NAEGI"
+msgid "So let's try going all the way to the top."
+msgstr ""
+
+#. ほら、あのエレベーターを使えば、
+#. てっぺんなんてあっという間なんじゃない？
+msgctxt "0005 | KOMARU NAEGI"
+msgid "See, if we use that elevator, we should be\n"
+"able to make it to the top in no time, right?"
+msgstr ""
+
+#. ………………
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+

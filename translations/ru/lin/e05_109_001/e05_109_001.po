@@ -1,0 +1,318 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:56\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e05_109_001/e05_109_001.po\n"
+"X-Crowdin-File-ID: 2061\n"
+
+#. な、なんなの…？　また死体…？
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "What...? More bodies again?"
+msgstr ""
+
+#. そんな物、見せられなくても…
+#. あんたらの悪趣味はとっくにわかってるわよ…
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "You don't have to show them, y'know... I'm\n"
+"already well aware how terrible you are."
+msgstr ""
+
+#. この期に及んで…まだオトナを殺した自慢か？
+#. どこまで狂ってやがんだ…！
+msgctxt "0003 | HAIJI TOUWA"
+msgid "After all this, you're still showing off,\n"
+"killing adults!? How crazy are you!?"
+msgstr ""
+
+#. ………………
+msgctxt "0004 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. …こまる？
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "...Komaru?"
+msgstr ""
+
+#. ………………
+msgctxt "0006 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. きっと、最後の力で床にメッセージを書いたんだけど、
+#. 力尽きて倒れた時にスカートの下敷きになって…
+msgctxt "0007 | MONACA"
+msgid "She probably wrote the message on the floor,\n"
+"with her dying breath."
+msgstr ""
+
+#. その時に、床の文字がスカートに
+#. 写っちゃったんだろうね。
+msgctxt "0008 | MONACA"
+msgid "But when she collapsed, the blood stuck. That's\n"
+"how those letters ended up on her skirt."
+msgstr ""
+
+#. こまる…？　まこと…？
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Komaru...? Makoto...?"
+msgstr ""
+
+#. うぷぷぷぷぷ…気付いちゃった？
+msgctxt "0010 | MONACA"
+msgid "Puhuhuhu... Didja notice?"
+msgstr ""
+
+#. 死に際に、自分の子供の名前を残すなんて健気だねー。
+#. 素敵な親で羨ましいよー。
+msgctxt "0011 | MONACA"
+msgid "She wrote the names of her children before she\n"
+"died. You have such loving parents, I'm jealous."
+msgstr ""
+
+#. いいなー、家族愛かー。
+#. モナカ、そういうのとは無縁だったからなー。
+msgctxt "0012 | MONACA"
+msgid "Family love... It sounds so nice. Something\n"
+"I've never felt my whole life."
+msgstr ""
+
+#. ………………
+msgctxt "0013 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. ………………
+msgctxt "0014 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. 嘘…だ…
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Lies..."
+msgstr ""
+
+#. 嘘に…決まってるよ…
+msgctxt "0016 | KOMARU NAEGI"
+msgid "It's just a lie..."
+msgstr ""
+
+#. も、もしかして…さっきの死体って！
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "Th-Those bodies?"
+msgstr ""
+
+#. ち、違う！　そんな訳ないわよっ！
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "No, it couldn't be! There's no way!"
+msgstr ""
+
+#. だって…普通ダイイングメッセージって言うのは、
+#. 犯人の名前とかを書くもので…
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "Normally a dying message is something like...\n"
+"Writing the killer's name..."
+msgstr ""
+
+#. うーん、説得力に欠けるなぁ。
+#. それじゃあ、モナカの主張はロンパできないよ。
+msgctxt "0020 | MONACA"
+msgid "Oh, that's not a very convincing argument at\n"
+"all... You can't refute me like that."
+msgstr ""
+
+#. 憎い？　憎いでしょ？
+#. そりゃあ憎いに決まってるよね？
+msgctxt "0021 | MONACA"
+msgid "You hate me, don't you? You hate me, right?"
+msgstr ""
+
+#. あんな風に、大切な人の死体を弄ばれたら、
+#. ぶっ殺してやりたいくらい憎くて当然だよね。
+msgctxt "0022 | MONACA"
+msgid "I played with the bodies of your family like toys,\n"
+"and now you want to kill me, right!?"
+msgstr ""
+
+#. ………………
+msgctxt "0023 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. ま、待ってください！　違います！
+#. それこそ…そいつのハッタリです！
+msgctxt "0024 | KOTOKO UTSUGI"
+msgid "N-No, wait! *That's* a lie."
+msgstr ""
+
+#. いいや…そいつはどうだろうな。
+msgctxt "0025 | HAIJI TOUWA"
+msgid "Well... I'm not so sure about that..."
+msgstr ""
+
+#. お前…両親が行方不明だって言ってたな？
+msgctxt "0026 | HAIJI TOUWA"
+msgid "You said your parents *are* missing...right?"
+msgstr ""
+
+#. ちょ、ちょっとあんた何を…！
+msgctxt "0027 | TOUKO FUKAWA"
+msgid "H-Hey, what are you--"
+msgstr ""
+
+#. この場面であいつが見せたって事は…
+#. 間違いなく、そういう事だぞ。
+msgctxt "0028 | HAIJI TOUWA"
+msgid "Showing it to you right now like this? That\n"
+"means it's gotta be true, without a doubt."
+msgstr ""
+
+#. 自分の親を足蹴にされたまま放っておくのか！
+#. そんなんじゃあ、死んだ両親が浮かばれねーぞ！
+msgctxt "0029 | HAIJI TOUWA"
+msgid "Now are you gonna just forget the fact that this\n"
+"bitch murdered your own parents!? Shame on you!"
+msgstr ""
+
+#. ずるいよ…さっきまでずっと…
+#. ハッタリだって言ってたクセに…！
+msgctxt "0030 | KOTOKO UTSUGI"
+msgid "That's not fair! You said she\n"
+"was bluffing a minute ago!"
+msgstr ""
+
+#. あいつらを人間と思うな！
+#. こんな事をするあいつらの方こそ<CLT 03>“魔物”<CLT>なんだ！
+msgctxt "0031 | HAIJI TOUWA"
+msgid "You can't think of them as children, they're\n"
+"not anymore! They're the ones who are <CLT 03>Demons<CLT>!"
+msgstr ""
+
+#. そのコントローラーを壊して悪夢を終わらせろッ！
+#. 狂ったガキ共を皆殺しにしてやれッ！
+msgctxt "0032 | HAIJI TOUWA"
+msgid "Destroy that controller and finish it!\n"
+"Kill them all!"
+msgstr ""
+
+#. お前の為だけじゃねー！　殺されたみんなの為だッ！
+msgctxt "0033 | HAIJI TOUWA"
+msgid "Not just for your sake, or your parents' sake,\n"
+"but for everyone who was murdered!"
+msgstr ""
+
+#. ま、待ちなさいよ…そんな事したら…
+msgctxt "0034 | TOUKO FUKAWA"
+msgid "H-Hold on, w-we can't just do something\n"
+"like that..."
+msgstr ""
+
+#. もう…いいよ…
+msgctxt "0035 | KOMARU NAEGI"
+msgid "I-It's...fine..."
+msgstr ""
+
+#. こ、こまる…？
+msgctxt "0036 | TOUKO FUKAWA"
+msgid "K-Komaru?"
+msgstr ""
+
+#. そんなに壊して欲しければ…壊してやる！
+msgctxt "0037 | KOMARU NAEGI"
+msgid "If you want me to destroy it that much,\n"
+"I'll do it!"
+msgstr ""
+
+#. ま、待ちなさいって！
+#. 落ち着いてよく考え…
+msgctxt "0038 | TOUKO FUKAWA"
+msgid "I-I said hold on! Calm down and think\n"
+"carefully, Ko--"
+msgstr ""
+
+#. うるさいっ！！
+msgctxt "0039 | KOMARU NAEGI"
+msgid "Shut up!"
+msgstr ""
+
+#. …ッ！？
+msgctxt "0040 | TOUKO FUKAWA"
+msgid "...Ah!"
+msgstr ""
+
+#. もう…どうだっていいんだよ…
+msgctxt "0041 | KOMARU NAEGI"
+msgid "Who...cares anymore...?"
+msgstr ""
+
+#. オトナがどうなろうと、
+#. コドモがどうなろうと…
+msgctxt "0042 | KOMARU NAEGI"
+msgid "No matter what happens to adults...\n"
+"No matter what happens to children..."
+msgstr ""
+
+#. この街がどうなろうと、
+#. 世界がどうなろうと…
+msgctxt "0043 | KOMARU NAEGI"
+msgid "No matter what happens to this town,\n"
+"no matter what happens to the world..."
+msgstr ""
+
+#. もうどうだっていい！　どうなったって知るかッ！
+msgctxt "0044 | KOMARU NAEGI"
+msgid "I don't give a damn anymore! I don't give a damn!"
+msgstr ""
+
+#. こ、こまる…！
+msgctxt "0045 | TOUKO FUKAWA"
+msgid "K-Komaru!"
+msgstr ""
+
+#. 腐川さん…ごめんね。
+#. わたしには…無理だったよ…
+msgctxt "0046 | KOMARU NAEGI"
+msgid "Toko... I'm sorry, I... It's impossible..."
+msgstr ""
+
+#. わたしは…お兄ちゃんみたいにはなれないよ…！
+msgctxt "0047 | KOMARU NAEGI"
+msgid "I... I can't become like Makoto..."
+msgstr ""
+
+#. ………………
+msgctxt "0048 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. …こうなる事は、最初から決まってたんだよ。
+msgctxt "0049 | MONACA"
+msgid "...This was all determined from the very start."
+msgstr ""
+
+#. だって、あなたが抱いた希望は、
+#. 最初から絶望する為のものだったんだもん。
+msgctxt "0050 | MONACA"
+msgid "The hope you felt was just for the sake of\n"
+"making you feel the worst kind of despair."
+msgstr ""
+
+#. そう、最初から決まってたんだよ…
+#. あなたは絶対絶望するってね。
+msgctxt "0051 | MONACA"
+msgid "I knew from the beginning that you\n"
+"would fall into despair."
+msgstr ""
+

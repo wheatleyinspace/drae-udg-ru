@@ -1,0 +1,59 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:55\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e04_162_000/e04_162_000.po\n"
+"X-Crowdin-File-ID: 1897\n"
+
+#. どうするのよ…
+#. あれじゃあ…エレベーターを動かせないじゃない。
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "What should we do? We can't move the\n"
+"elevator like this..."
+msgstr ""
+
+#. 心配すんな…管理室でパスワードを入力すれば、
+#. あの厄介なサーチライトは止まるはずだ。
+msgctxt "0002 | HAIJI TOUWA"
+msgid "Don't worry, if you input the password in the\n"
+"Management Room, the lasers will shut off."
+msgstr ""
+
+#. 管理室はあのコンベアの奥だ。
+#. まずは、あそこに行くぞ。
+msgctxt "0003 | HAIJI TOUWA"
+msgid "The Management Room is at the back of the\n"
+"conveyor. We should go there first."
+msgstr ""
+
+#. 後もう少しだ…あのエレベーターに乗れば、
+#. 最深部に行けるんだ…
+msgctxt "0004 | HAIJI TOUWA"
+msgid "Just a bit more... If we can get to that elevator,\n"
+"we can get to the deepest area."
+msgstr ""
+
+#. そうすりゃあ…<CLT 03>“奥の手”<CLT>はもうオレ達のモンだ。
+msgctxt "0005 | HAIJI TOUWA"
+msgid "Once we're there...the <CLT 03>trump card<CLT> is ours."
+msgstr ""
+
+#. …ったく、面倒ね。
+#. 本気で引き返したくなってきた…
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "Jeez, this sucks. I'm starting to wish I\n"
+"just left..."
+msgstr ""
+

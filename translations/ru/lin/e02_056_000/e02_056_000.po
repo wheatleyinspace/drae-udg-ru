@@ -1,0 +1,637 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:53\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e02_056_000/e02_056_000.po\n"
+"X-Crowdin-File-ID: 1693\n"
+
+#. あ、あたし…腐川冬子って言いまーす。
+#. よろしくお願いしまーす。
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "I-I'm Toko Fukawa. I hope we get along well..."
+msgstr ""
+
+#. 苗木こまる…です。
+msgctxt "0002 | KOMARU NAEGI"
+msgid "I'm...Komaru Naegi."
+msgstr ""
+
+#. あ、あのぉ…塔和灰慈さんは、
+#. 洗ってない女子と洗った女子のどっちが…
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "U-Um, so, a girl who's filthy and a girl who's\n"
+"clean, which one do you pref--"
+msgstr ""
+
+#. あの…苗字が<CLT 03>『塔和』<CLT>って事は、
+#. あなたってもしかして…
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Um, if your last name is <CLT 03>Towa<CLT>, does that\n"
+"mean that you're...?"
+msgstr ""
+
+#. あぁ…オレは<CLT 03>『塔和』<CLT>の人間だ。
+msgctxt "0005 | HAIJI TOUWA"
+msgid "Yeah... I'm from the <CLT 03>Towa<CLT> family."
+msgstr ""
+
+#. あのね、灰慈クンのお父さんは
+#. <CLT 03>『塔和グループ』<CLT>の会長さんなんだよ。
+msgctxt "0006 | SHIROKUMA"
+msgid "Haiji's father is a chairman of\n"
+"<CLT 03>Towa Group<CLT>."
+msgstr ""
+
+#. じゃあ…御曹子って事！？
+#. しかも<CLT 03>『塔和グループ』<CLT>って言ったら相当の…
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Then... You're a son of a distinguished family!?\n"
+"And the <CLT 03>Towa Group<CLT>, too... You must be very..."
+msgstr ""
+
+#. あふっ…なんか興奮したら熱くなっちゃったわ。
+#. フーフーして冷ましてくれても…
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "Ah, I'm getting a little hot from all this\n"
+"excitement. I don't mind if you help me cool--"
+msgstr ""
+
+#. わかった！　ボクの冷却装置に任せて！
+msgctxt "0009 | SHIROKUMA"
+msgid "Got it! Leave it to my special cooling device!"
+msgstr ""
+
+#. あ、あんたじゃなぁぁい！
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "I-I didn't ask you!"
+msgstr ""
+
+#. ま…今のオレには、地位も金も何もねーけどな。
+#. 全部あのガキ共に奪われちまったよ…
+msgctxt "0011 | HAIJI TOUWA"
+msgid "Well... I'll tell ya right now, I don't have\n"
+"status or money or anything. Those kids took it."
+msgstr ""
+
+#. あいつらのせいでオレはすべて失ったんだ。
+#. 塔和グループも…塔和シティーもだ…！
+msgctxt "0012 | HAIJI TOUWA"
+msgid "Thanks to them, I lost everything. Towa Group,\n"
+"and even the whole damn Towa City..."
+msgstr ""
+
+#. ………………
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. あ…ちなみになんですけどぉ…
+#. 灰慈さんって、首謀者の子供達の事はご存じなんですか？
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "Ah, by the wayyy... Do you happen to know who's\n"
+"leading the children?"
+msgstr ""
+
+#. …さぁな。
+msgctxt "0015 | HAIJI TOUWA"
+msgid "...Who knows?"
+msgstr ""
+
+#. じゃあ…どうして塔和シティーが狙われたのかとか…
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "Then... Do you maybe know why Towa City\n"
+"became a target?"
+msgstr ""
+
+#. 悪いが…オレも塔和の事情はよく知らねーんだ。
+#. ロクに仕事も手伝ってなかったしな。
+msgctxt "0017 | HAIJI TOUWA"
+msgid "Sorry, but I don't really know much about Towa's\n"
+"situation. Didn't really do anything there."
+msgstr ""
+
+#. それをよく知る親父も…
+#. あの暴動で行方不明になったままだ。
+msgctxt "0018 | HAIJI TOUWA"
+msgid "And the one who would have all the answers, my\n"
+"dad... He's been missing since the riots."
+msgstr ""
+
+#. 行方不明…
+msgctxt "0019 | KOMARU NAEGI"
+msgid "Missing..."
+msgstr ""
+
+#. わたしも…そうなんです。
+#. お父さんもお母さんも…ずっと行方がわからないままで…
+msgctxt "0020 | KOMARU NAEGI"
+msgid "I... I'm the same. I don't know where my\n"
+"parents are, either."
+msgstr ""
+
+#. だから、わたし…どうしても帰りたいんです！
+#. お願いです！　この街から出る方法を教えてください！
+msgctxt "0021 | KOMARU NAEGI"
+msgid "So I... I want to go home no matter what! Please,\n"
+"tell me how to get out of this city!"
+msgstr ""
+
+#. ………………
+msgctxt "0022 | HAIJI TOUWA"
+msgid "..."
+msgstr ""
+
+#. 逃げる方法があるなら…オレが教えて欲しいくらいだ。
+msgctxt "0023 | HAIJI TOUWA"
+msgid "If there *is* a way to escape... I'd love\n"
+"to know."
+msgstr ""
+
+#. …えっ？
+msgctxt "0024 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. 街の外に繋がるルートは、
+#. どこも完全に封鎖されちまってる。
+msgctxt "0025 | HAIJI TOUWA"
+msgid "All the roads that connect to the outside are\n"
+"blocked completely."
+msgstr ""
+
+#. それに…お前の腕輪ってガキ共に付けられたヤツだろ？
+#. それがある限りは、どっちにしろ脱出は不可能だぞ。
+msgctxt "0026 | HAIJI TOUWA"
+msgid "And it wouldn't matter anyway. That wristband...\n"
+"Those kids put it on you, right?"
+msgstr ""
+
+#. じゃあ、この腕輪を外す方法とか…外せる人とか…
+#. なんでもいいから…何か知りませんか？
+msgctxt "0027 | KOMARU NAEGI"
+msgid "I know, it will explode if I try to leave, but...\n"
+"Does anyone know how to take it off, or something?"
+msgstr ""
+
+#. ………………
+msgctxt "0028 | HAIJI TOUWA"
+msgid "..."
+msgstr ""
+
+#. そ、そんな…
+msgctxt "0029 | KOMARU NAEGI"
+msgid "N-No?"
+msgstr ""
+
+#. ボクもできる事なら力になってあげたいんだけど…
+#. ゴメンね、ちょっと無理そうだよ。
+msgctxt "0030 | SHIROKUMA"
+msgid "I *want* to help, but...I'm sorry, it's\n"
+"just not possible."
+msgstr ""
+
+#. けど…そこまで悲観的になる事もねーぞ。
+msgctxt "0031 | HAIJI TOUWA"
+msgid "However... No need to get too down about that."
+msgstr ""
+
+#. 少なくとも、この場所は安全なんだ。
+#. ここの事はまだガキ共にはバレてねーからな。
+msgctxt "0032 | HAIJI TOUWA"
+msgid "At least this place is safe. Those brats don't\n"
+"even know this place exists."
+msgstr ""
+
+#. こ、ここに…隠れてろって事ですか？
+msgctxt "0033 | KOMARU NAEGI"
+msgid "Y-You're telling us just to hide here?"
+msgstr ""
+
+#. どうせ、どこにも逃げられねーんだ。
+#. だったら、今は大人しくしておいた方が賢明だろ。
+msgctxt "0034 | HAIJI TOUWA"
+msgid "It's not like you can escape anyway. Staying\n"
+"put and keeping quiet is the best move right now."
+msgstr ""
+
+#. ………………
+msgctxt "0035 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. そう…ですよね…
+msgctxt "0036 | KOMARU NAEGI"
+msgid "You're... You're right..."
+msgstr ""
+
+#. 少なくとも…ここにいる限りは…
+#. 襲われる心配はないんですもんね…
+msgctxt "0037 | KOMARU NAEGI"
+msgid "At least, as long as I'm here... There's no\n"
+"need to worry..."
+msgstr ""
+
+#. …どうして戦わないのよ。
+msgctxt "0038 | TOUKO FUKAWA"
+msgid "...Why don't you fight?"
+msgstr ""
+
+#. …ん？
+msgctxt "0039 | HAIJI TOUWA"
+msgid "...Hm?"
+msgstr ""
+
+#. ここって、レジスタンスなんでしょ？
+#. 狂った子供達に対抗する為の組織なんでしょ？
+msgctxt "0040 | TOUKO FUKAWA"
+msgid "Isn't this a resistance? An organization created\n"
+"to fight these little brats, right?"
+msgstr ""
+
+#. だったら…戦えばいいじゃない。
+msgctxt "0041 | TOUKO FUKAWA"
+msgid "Then why don't you just *fight*?"
+msgstr ""
+
+#. 無茶言うなよ…オレらは丸腰なんだぞ。
+msgctxt "0042 | HAIJI TOUWA"
+msgid "Fight? That'd be suicide. We have no guns."
+msgstr ""
+
+#. 見ろよ、この腕…
+msgctxt "0043 | HAIJI TOUWA"
+msgid "See this arm?"
+msgstr ""
+
+#. それ…モノクマに？
+msgctxt "0044 | KOMARU NAEGI"
+msgid "Your arm... Did a Monokuma do it...?"
+msgstr ""
+
+#. あぁ、スナック菓子を潰すみたいにクシャッとな。
+#. あっという間だったぜ。
+msgctxt "0045 | HAIJI TOUWA"
+msgid "Yeah. Got crushed, crumpled up like paper.\n"
+"The whole thing only took a split second."
+msgstr ""
+
+#. しかも、ガキ共は血だまりでのた打ち回るオレを見て、
+#. 心底、楽しそうに笑ってやがった…
+msgctxt "0046 | HAIJI TOUWA"
+msgid "Those brats were...laughing. Like it was\n"
+"fun to them. While I was screaming, bleeding..."
+msgstr ""
+
+#. あいつらはコドモなんかじゃねぇ…！
+#. あれは…悪魔だ！
+msgctxt "0047 | HAIJI TOUWA"
+msgid "They're not kids... Not anymore. They're devils!"
+msgstr ""
+
+#. 悪魔…？
+msgctxt "0048 | KOMARU NAEGI"
+msgid "Devils...?"
+msgstr ""
+
+#. ま、幸いっつーかなんつーか…
+#. 神経までやられちまってるから痛みはねーんだけどな…
+msgctxt "0049 | HAIJI TOUWA"
+msgid "Well, the bright side is, even my nerve endings\n"
+"were crushed, so I don't even feel the pain."
+msgstr ""
+
+#. ただ、それってつまり…
+#. 治る見込みがねーって事でもあるんだけどな。
+msgctxt "0050 | HAIJI TOUWA"
+msgid "Of course that just means it'll\n"
+"never fully heal."
+msgstr ""
+
+#. で…あんたはその腕と一緒に、
+#. 心まで折られたって訳ね。
+msgctxt "0051 | TOUKO FUKAWA"
+msgid "So basically, your will got shattered along\n"
+"with that arm of yours, right?"
+msgstr ""
+
+#. …あ？
+msgctxt "0052 | HAIJI TOUWA"
+msgid "...Huh?"
+msgstr ""
+
+#. だから…こんな辛気臭い場所で、
+#. そんな辛気臭い顔をしてるんでしょ？
+msgctxt "0053 | TOUKO FUKAWA"
+msgid "And that's why you're sitting here, moping and\n"
+"pitying yourself, right?"
+msgstr ""
+
+#. なんだお前…急にトゲトゲしくなったな。
+msgctxt "0054 | HAIJI TOUWA"
+msgid "What the...? You sure got harsh..."
+msgstr ""
+
+#. さ、さっきまでのは…サービスよ！
+#. 色仕掛けで…情報を引き出す作戦だったのよ！
+msgctxt "0055 | TOUKO FUKAWA"
+msgid "Th-That nice girl act was just for your benefit!\n"
+"I got information now, using my womanly charm!"
+msgstr ""
+
+#. えっ？　演技だったの？
+msgctxt "0056 | KOMARU NAEGI"
+msgid "Huh? An...act?"
+msgstr ""
+
+#. あ、当たり前じゃない！
+#. あたしは…オールウェイズ白夜様オンリーよっ！
+msgctxt "0057 | TOUKO FUKAWA"
+msgid "O-Of course! I belong to Master Byakuya *only*!"
+msgstr ""
+
+#. こんな…地下にずっと隠れてるだけのモグラ男に、
+#. 簡単に心を許す訳ないじゃない！
+msgctxt "0058 | TOUKO FUKAWA"
+msgid "There's no way I'd give my heart to some mole\n"
+"of a man, hiding underground like a coward!"
+msgstr ""
+
+#. ずっと隠れてるなんて言ってねーだろ。
+#. 今は…様子を窺ってるだけだ。
+msgctxt "0059 | HAIJI TOUWA"
+msgid "It's not like I'm going to hide forever! I'm just\n"
+"waiting...for the right opportunity to strike!"
+msgstr ""
+
+#. そんな言い訳…公園の鳩にでもしてれば？
+msgctxt "0060 | TOUKO FUKAWA"
+msgid "Excuses. Save 'em for your psychiatrist."
+msgstr ""
+
+#. 殺されるってわかってんのに立ち向かってどうなる！
+#. 死んだら意味ねーんだぞ！
+msgctxt "0061 | HAIJI TOUWA"
+msgid "What's the point of fighting back, knowing that\n"
+"you'd die!? It's all for nothing if you're dead!"
+msgstr ""
+
+#. 今のあんたらなんて…死体よりも意味ないわよ。
+msgctxt "0062 | TOUKO FUKAWA"
+msgid "The way you are now... You might as well be."
+msgstr ""
+
+#. 腐川さん、ちょっと言い過ぎだって！
+msgctxt "0063 | KOMARU NAEGI"
+msgid "Toko! That's too far!"
+msgstr ""
+
+#. あたしは…あんたにも言ってるのよ。
+msgctxt "0064 | TOUKO FUKAWA"
+msgid "I'm saying it to you, too."
+msgstr ""
+
+#. …えっ？
+msgctxt "0065 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. あんた…あのガキ共に立ち向かうんじゃなかったの？
+#. こんな連中に共感してどうすんのよ…！
+msgctxt "0066 | TOUKO FUKAWA"
+msgid "Weren't you going to fight against those brats?\n"
+"What are you doing sympathizing with these people!?"
+msgstr ""
+
+#. 確かに、あんたは特別な才能もない
+#. 平均に平凡を重ねただけの凡キャラよ！
+msgctxt "0067 | TOUKO FUKAWA"
+msgid "Yeah, okay, maybe you are just an average, common,\n"
+"ordinary character with no special talents!"
+msgstr ""
+
+#. 常識外の運動能力とも事件を解決する推理力とも無縁の
+#. 存在感の薄い地味キャラよ！
+msgctxt "0068 | TOUKO FUKAWA"
+msgid "A drab girl who lacks presence and charm, with\n"
+"no athletic or intellectual skills!"
+msgstr ""
+
+#. けど…それがどうしたのよ？
+msgctxt "0069 | TOUKO FUKAWA"
+msgid "...But what's wrong with that!?"
+msgstr ""
+
+#. そんな言い訳ばっかりで、
+#. いつまでたっても立ち向かおうともしないあんたも…
+msgctxt "0070 | TOUKO FUKAWA"
+msgid "Someone who just keeps making excuses and doesn't\n"
+"even try to fight back..."
+msgstr ""
+
+#. 死体以下の…意味なしよっ！
+msgctxt "0071 | TOUKO FUKAWA"
+msgid "You're worse than dead. Totally worthless."
+msgstr ""
+
+#. な、なんで…そんなに酷い事言うの？
+msgctxt "0072 | KOMARU NAEGI"
+msgid "Wh-Why are you being so cruel!?"
+msgstr ""
+
+#. ま、まぁまぁ！
+#. 腐川さんも悪気があって言ってる訳じゃ…
+msgctxt "0073 | SHIROKUMA"
+msgid "H-Hey now! I'm sure Toko didn't mean it\n"
+"like that..."
+msgstr ""
+
+#. あって言ってるのよっ！
+msgctxt "0074 | TOUKO FUKAWA"
+msgid "Oh, yes I did."
+msgstr ""
+
+#. あんたを見てると…イライラするのよ。
+#. 昔の自分を見てるみたいで…
+msgctxt "0075 | TOUKO FUKAWA"
+msgid "Just looking at you frustrates me. You...\n"
+"remind me of myself, in the past."
+msgstr ""
+
+#. …えっ？
+msgctxt "0076 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. いくら異常で絶望的な状況だからって…
+#. 目を背けてるだけじゃ…何も変わらないわよ。
+msgctxt "0077 | TOUKO FUKAWA"
+msgid "No matter how much pain or despair you feel,\n"
+"nothing will change if you keep denying it."
+msgstr ""
+
+#. どうして…自分で変えようと思わないの？
+msgctxt "0078 | TOUKO FUKAWA"
+msgid "So why don't you just try to change it yourself?"
+msgstr ""
+
+#. <CLT 03>“あいつ”<CLT>は…どんなに辛くても怖くても…
+#. ちゃんと前を向いて…進んでたわよ…
+msgctxt "0079 | TOUKO FUKAWA"
+msgid "No matter how scary the situation was, <CLT 03>he<CLT>\n"
+"faced it head-on, and moved forward..."
+msgstr ""
+
+#. そのお陰で…あたしはこうして今も
+#. 生きていられるんだし…
+msgctxt "0080 | TOUKO FUKAWA"
+msgid "Thanks to that, I'm alive today."
+msgstr ""
+
+#. …な、なんの話？
+msgctxt "0081 | KOMARU NAEGI"
+msgid "...Wh-What are you talking about?"
+msgstr ""
+
+#. けど、望みもなしに突っ走るのは勇気とはちげーぞ。
+#. ただのバカだ。
+msgctxt "0082 | HAIJI TOUWA"
+msgid "Rushing forward at full speed with no hope of\n"
+"success isn't courage, it's stupidity."
+msgstr ""
+
+#. だ、誰がバカよ…！
+msgctxt "0083 | TOUKO FUKAWA"
+msgid "Wh-Who's stupid!?"
+msgstr ""
+
+#. だったら、お前には策があるのかよ？
+msgctxt "0084 | HAIJI TOUWA"
+msgid "Well? Do *you* have a plan?"
+msgstr ""
+
+#. この街から出る方法を知ってんのか？
+#. そいつの腕輪を外す方法を知ってんのかよ？
+msgctxt "0085 | HAIJI TOUWA"
+msgid "Do you know of some way to get out of here? Do\n"
+"you know how to remove a wristband?"
+msgstr ""
+
+#. し、知ってるわよ！　その程度の腕輪なんて楽勝よっ！
+#. それこそ…未来機関の技術力を使えば一発だもの！
+msgctxt "0086 | TOUKO FUKAWA"
+msgid "Y-Yeah, of course! I-I'm sure Future Foundation\n"
+"technology can get it off easily!"
+msgstr ""
+
+#. …えっ？
+msgctxt "0087 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. あ…！　た、たとえばの話よ。
+#. 本当に未来機関を呼べるかどうかは別として…
+msgctxt "0088 | TOUKO FUKAWA"
+msgid "Ah, I was just saying... It's not like we can\n"
+"contact Future Foundation anyway."
+msgstr ""
+
+#. …待てよ、未来機関がどうしたって？
+msgctxt "0089 | HAIJI TOUWA"
+msgid "Wait, hold on. What did you just say\n"
+"about Future Foundation?"
+msgstr ""
+
+#. まさか…あいつらに頼るつもりじゃねーだろうな？
+msgctxt "0090 | HAIJI TOUWA"
+msgid "Don't tell me you're just gonna\n"
+"leave it up to *those* guys."
+msgstr ""
+
+#. な、何それ…どういう意味？
+msgctxt "0091 | TOUKO FUKAWA"
+msgid "Wh-What do you mean...?"
+msgstr ""
+
+#. あ、あの…頼るも何も、
+#. 腐川さんは未来機関の人なんですよ？
+msgctxt "0092 | KOMARU NAEGI"
+msgid "U-Um... Toko is a member of Future Foundation."
+msgstr ""
+
+#. なん…だって？
+msgctxt "0093 | HAIJI TOUWA"
+msgid "What...? What did you say?"
+msgstr ""
+
+#. …灰慈クン？
+msgctxt "0094 | SHIROKUMA"
+msgid "...Haiji?"
+msgstr ""
+
+#. そういう事なら、話は終わりだ…
+msgctxt "0095 | HAIJI TOUWA"
+msgid "If that's the case, then I'm sorry, but..."
+msgstr ""
+
+#. ここから出てってくれ。
+#. お前らに協力できる事は何もねー。
+msgctxt "0096 | HAIJI TOUWA"
+msgid "Get the fuck out of here. I refuse to\n"
+"cooperate with you."
+msgstr ""
+
+#. あっ！　ちょ、ちょっと！？
+msgctxt "0097 | KOMARU NAEGI"
+msgid "Ah! H-Hey!"
+msgstr ""
+
+#. どうしたのかな…
+#. なんで…急に怒り出したんだろ…
+msgctxt "0098 | KOMARU NAEGI"
+msgid "What happened? Why'd he get angry all of\n"
+"a sudden?"
+msgstr ""
+
+#. ………………
+msgctxt "0099 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. …行くわよ。
+msgctxt "0100 | TOUKO FUKAWA"
+msgid "...Let's go."
+msgstr ""
+
+#. えっ、でも…
+msgctxt "0101 | KOMARU NAEGI"
+msgid "Huh? But..."
+msgstr ""
+
+#. 出てけって言われたんだから…
+#. もう…ここに残る訳にいかないじゃない。
+msgctxt "0102 | TOUKO FUKAWA"
+msgid "He told us to get out. We can't stay here."
+msgstr ""
+
+#. そ、そうだけど…
+msgctxt "0103 | KOMARU NAEGI"
+msgid "Y-You're right but..."
+msgstr ""
+
+#. ………………
+msgctxt "0104 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+

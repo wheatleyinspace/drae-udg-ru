@@ -1,0 +1,131 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:51\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e01_054_003/e01_054_003.po\n"
+"X-Crowdin-File-ID: 1541\n"
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>Tutorial time!<CLT>"
+msgstr ""
+
+#. <CLT 06>以前のゲーム機部屋では、<CLT>
+#. <CLT 06>敵に見つからずに進む事が<CLT><CLT 03>『攻略条件』<CLT><CLT 06>でしたが…<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "<CLT 06>That last room's<CLT> <CLT 03>clear requirement<CLT>\n"
+"<CLT 06>was to get past without getting caught.<CLT>"
+msgstr ""
+
+#. <CLT 06>ここから先の全てのゲーム機部屋では、<CLT>
+#. <CLT 06>全ての敵を倒す事が<CLT><CLT 03>『攻略条件』<CLT><CLT 06>となっております。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 06>But from now on, arcade machine room<CLT> \n"
+"<CLT 03>clear requirements<CLT> <CLT 06>will be: kill all enemies.<CLT>"
+msgstr ""
+
+#. <CLT 06>全ての敵を倒しますと、道を塞ぐ壁が消え、
+#. <CLT 06>先に進むことができるようになるという段取りです。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "<CLT 06>After destroying all the enemies, the wall in<CLT> \n"
+"<CLT 06>your way will disappear, so you can move on.<CLT>"
+msgstr ""
+
+#. <CLT 06>全てのゲーム機部屋には、敵に見つからずに、<CLT>
+#. <CLT 06>効率的に敵を全滅させる<CLT><CLT 03>『攻略法』<CLT><CLT 06>が存在します。<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "<CLT 06>All arcade machine rooms have<CLT> <CLT 03>strategies<CLT> \n"
+"<CLT 06>that can destroy all the enemies at once.<CLT>"
+msgstr ""
+
+#. <CLT 06>今回の部屋では、ボンバーモノクマを適切な場所で倒すと、<CLT>
+#. <CLT 06>少ない弾で他の敵もろとも一掃できるようになっております。<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "<CLT 06>This one is made to clear in 1 shot by sniping<CLT> \n"
+"<CLT 06>Bomber Monokuma at the right spot.<CLT>"
+msgstr ""
+
+#. <CLT 06>もちろん、ジェノサイダーで敵を一掃しても、<CLT>
+#. <CLT 06>扉を塞ぐ壁は消えますが…<CLT>
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "<CLT 06>Of course, you could just clear them all<CLT> \n"
+"<CLT 06>with Genocide Jack, but...<CLT>"
+msgstr ""
+
+#. <CLT 06>あまりスマートではない故に、<CLT>
+#. <CLT 06>多用しますと<CLT><CLT 03>“あの方”<CLT><CLT 06>の評価に響くかもしれません…<CLT>
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "<CLT 06>If you use it too much, it might affect how<CLT> \n"
+"<CLT 03>that being<CLT> <CLT 06>judges you...<CLT>"
+msgstr ""
+
+#. <CLT 06>画面左上に表示されていますのは、<CLT>
+#. <CLT 06>その部屋をスマートに攻略するヒントでございます。<CLT>
+msgctxt "0009 | EMPTY SPEAKER"
+msgid "<CLT 06>At the top left of the screen is a<CLT>\n"
+"<CLT 06>hint for clearing the room.<CLT>"
+msgstr ""
+
+#. <CLT 06>画面右上に見えますのは、それらのみを使って攻略すると、<CLT>
+#. <CLT 03>“あの方”<CLT><CLT 06>から高評価が貰えるコトダマです。<CLT>
+msgctxt "0010 | EMPTY SPEAKER"
+msgid "<CLT 06>Only use the ammo at the top right of the screen,<CLT>\n"
+"<CLT 06>and<CLT> <CLT 03>that being<CLT> <CLT 06>will be impressed.<CLT>"
+msgstr ""
+
+#. <CLT 06>え、<CLT><CLT 03>“あの方”<CLT><CLT 06>とは？　ですか？<CLT>
+#. <CLT 06>あなた様の愛してやまない<CLT><CLT 03>“あの方”<CLT><CLT 06>でございますよ。<CLT>
+msgctxt "0011 | EMPTY SPEAKER"
+msgid "<CLT 06>Huh? Who is<CLT> <CLT 03>\"that being\"<CLT> <CLT 06>you say? It's<CLT> \n"
+"<CLT 03>\"that being\"<CLT> <CLT 06>who loves you deeply...<CLT>"
+msgstr ""
+
+#. <CLT 06>まあ、とにもかくにも…<CLT>
+msgctxt "0012 | EMPTY SPEAKER"
+msgid "<CLT 06>Well, anyways...<CLT>"
+msgstr ""
+
+#. <CLT 06>まずは<CLT><CLT 03>『攻略法』<CLT><CLT 06>を模索するのが、<CLT>
+#. <CLT 06>あなた様にも、あなた様の脳年齢にも最善かと…<CLT>
+msgctxt "0013 | EMPTY SPEAKER"
+msgid "<CLT 06>I believe looking for the<CLT> <CLT 03>strategy<CLT> \n"
+"<CLT 06>is the best thing for you smart people to try.<CLT>"
+msgstr ""
+
+#. <CLT 06>………………<CLT>
+msgctxt "0014 | EMPTY SPEAKER"
+msgid "<CLT 06>...<CLT>"
+msgstr ""
+
+#. <CLT 06>あぁ、そうでございます。<CLT>
+#. <CLT 06>もし何かがあって手詰まりを感じましたら…<CLT>
+msgctxt "0015 | EMPTY SPEAKER"
+msgid "<CLT 06>Oh, I almost forgot! If something happens,<CLT>\n"
+"<CLT 06>and you feel like you're stuck...<CLT>"
+msgstr ""
+
+#. <CLT 03>『メニュー』<CLT><CLT 06>から、<CLT>
+#. <CLT 03>『リトライ』<CLT><CLT 06>を<CLT><CLT 06>選んで下さいませ。<CLT>
+msgctxt "0016 | EMPTY SPEAKER"
+msgid "<CLT 06>Please choose<CLT> <CLT 03>Retry<CLT> <CLT 06>from the<CLT> <CLT 03>Menu<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>ただ、<CLT><CLT 03>『リトライ』<CLT><CLT 06>を使いますと、<CLT>
+#. <CLT 03>“あの方”<CLT><CLT 06>の評価に響きますので、くれぐれもご注意を…<CLT>
+msgctxt "0017 | EMPTY SPEAKER"
+msgid "<CLT 06>But, using<CLT> <CLT 03>Retry<CLT> <CLT 06>affects<CLT> \n"
+"<CLT 03>that being<CLT><CLT 06>'s review, so play wisely...<CLT>"
+msgstr ""
+

@@ -1,0 +1,62 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:51\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e01_085_000/e01_085_000.po\n"
+"X-Crowdin-File-ID: 1567\n"
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>Another tutorial for you!<CLT>"
+msgstr ""
+
+#. <CLT 06>今手に入れた<CLT><CLT 03>「オドレ」<CLT><CLT 06>を使うと、<CLT>
+#. <CLT 03>モノクマを踊らせる<CLT><CLT 06>ことができます。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "<CLT 06>If you use the<CLT> <CLT 03>Dance<CLT> <CLT 06>ammo that you just<CLT>\n"
+"<CLT 06>obtained, you can make<CLT> <CLT 03>Monokuma dance<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>他のコトダマをあてるまで<CLT><CLT 06>踊り続けます。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 06>It will keep dancing<CLT> <CLT 03>until you shoot it<CLT>\n"
+"<CLT 03>with another Truth Bullet<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>更に、<CLT><CLT 03>「オドレ」<CLT><CLT 06>を<CLT>
+#. <CLT 03>偵察モノクマ<CLT><CLT 06>にあてると、<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "<CLT 06>Also, if you shoot<CLT> <CLT 03>Dance<CLT> <CLT 06>at the<CLT> \n"
+"<CLT 03>Siren Monokuma<CLT><CLT 06>...<CLT>"
+msgstr ""
+
+#. <CLT 03>サイレンを鳴らして踊りだす<CLT><CLT 06>ので…、<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "<CLT 06>It will<CLT> <CLT 03>dance while ringing its siren<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>他のモノクマ<CLT><CLT 06>を<CLT><CLT 03>偵察モノクマの近く<CLT><CLT 06>に、<CLT>
+#. <CLT 03>呼び寄せる<CLT><CLT 06>ことができます。<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "<CLT 06>Which will<CLT> <CLT 03>round up the other Monokumas<CLT><CLT 06>!<CLT>"
+msgstr ""
+
+#. <CLT 06>この効果を使って、<CLT>
+#. <CLT 06>駐車場をうまく切り抜けましょう！<CLT>
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "<CLT 06>Use this effect to skillfully weave your way<CLT>\n"
+"<CLT 06>through the parking lot!<CLT>"
+msgstr ""
+

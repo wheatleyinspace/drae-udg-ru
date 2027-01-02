@@ -1,0 +1,63 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:03\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_book/file_book-[0013]/file_book-[0013].po\n"
+"X-Crowdin-File-ID: 2631\n"
+
+#. あの子の中の爆弾３
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "The Bomb Inside Her 3"
+msgstr ""
+
+#. 『あの子の中の爆弾３』
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "\"The Bomb Inside Her 3\""
+msgstr ""
+
+#. 恋をすると子宮の中の爆弾が
+#. 爆発してしまう女子高生・火薬田ゆみ。
+#. 彼女が選んだのは…小さな恋だった。
+#. 　
+#. ――わたしは焼太君のことを好きになりたい。
+#. 　　　　焼太君のことをもっと好きになれるなら、
+#. 　　　　この身が焼け飛んだって構わない。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "Yumi Kayakuda, the girl with a bomb in her\n"
+"womb, cannot love. And yet, she has chosen...\n\n"
+"I want to fall in love with Shota.\n"
+"If I can just fall deeper in love with him,\n"
+"I don't mind if this body of mine burns away."
+msgstr ""
+
+#. しかし、ゆみに想いを寄せる新キャラ・
+#. 二階堂元元が現れて…
+#. 「お前の命は、お前だけのモンじゃないんだぞ！」
+#. 「わたしの恋はわたしだけのものだよっ！」
+#. 恋の焼死体か、生きる人形か――
+#. ゆみの辿る運命とは！？
+#. 　
+#. ちょっとエッチなハラハララブストーリー、
+#. 混沌と加速の第３巻！
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "However, a new character who has feelings for\n"
+"Yumi appears: Motomoto Nikaido.\n"
+"\"Your life isn't only yours!\"\n"
+"\"My love is only mine!\"\n"
+"A charred body of love, or a living doll...\n"
+"Which fate will Yumi choose!?\n"
+"The 3rd volume of the fiery love story!"
+msgstr ""
+

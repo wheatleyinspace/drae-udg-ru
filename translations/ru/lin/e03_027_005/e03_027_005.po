@@ -1,0 +1,81 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:54\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e03_027_005/e03_027_005.po\n"
+"X-Crowdin-File-ID: 1795\n"
+
+#. よぉ、こまるっちと腐川っち。
+#. あんたら、外に出てたんだってな？
+msgctxt "0001 | HIROKO HAGAKURE"
+msgid "Yo, Koko and Fufu. Heard you went outside."
+msgstr ""
+
+#. ま、そうだろうと思ったよ。
+msgctxt "0002 | HIROKO HAGAKURE"
+msgid "Well, I figured you would."
+msgstr ""
+
+#. あんたらはなんて言うか…
+#. ここの連中とは決定的に何かが違うしね。
+msgctxt "0003 | HIROKO HAGAKURE"
+msgid "How should I put it...? There's something\n"
+"different about you two, compared to these people."
+msgstr ""
+
+#. 何かって…なんですか？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "What do you mean?"
+msgstr ""
+
+#. 持ってる雰囲気っつーか空気っつーか…
+#. なんだかんだで、あんたらは前向きだよね。
+msgctxt "0005 | HIROKO HAGAKURE"
+msgid "How can I say it...? The air around you, it's\n"
+"different. You two are always facing forward."
+msgstr ""
+
+#. けど、ここは日に日に雰囲気が悪くなってきてる。
+#. みんな精神的に参っちまってんだ。
+msgctxt "0006 | HIROKO HAGAKURE"
+msgid "But in here, the air is getting heavier and\n"
+"heavier. Everyone's stressed."
+msgstr ""
+
+#. ま、こんな薄暗くてカビ臭い場所にいたら、
+#. 当然かもしれないけどね…
+msgctxt "0007 | HIROKO HAGAKURE"
+msgid "Stuck in a dark and moldy place like this,\n"
+"how could you not be...?"
+msgstr ""
+
+#. ………………
+msgctxt "0008 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. それはそうと…
+#. 外に出てたんなら聞かせてくれない？
+msgctxt "0009 | HIROKO HAGAKURE"
+msgid "Anyway... You went outside...\n"
+"Can you tell me about it?"
+msgstr ""
+
+#. 例の<CLT 03>“腕輪の連中”<CLT>の手掛かり…何か掴めた？
+msgctxt "0010 | HIROKO HAGAKURE"
+msgid "Did you get some kind of clue about\n"
+"<CLT 03>people with wristbands<CLT>?"
+msgstr ""
+

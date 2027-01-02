@@ -1,0 +1,305 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:56\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e05_109_000/e05_109_000.po\n"
+"X-Crowdin-File-ID: 2059\n"
+
+#. む、無理だよ…わたしには壊せないよ…
+#. だって…そんな事したら…
+msgctxt "0001 | KOMARU NAEGI"
+msgid "N-No, no it's impossible... I... I can't break it..."
+msgstr ""
+
+#. ううん、お姉ちゃんはそのコントローラーを壊すよ。
+#. モナカにはわかるんだー。
+msgctxt "0002 | MONACA"
+msgid "No, you're gonna break it all right. Monaca knows."
+msgstr ""
+
+#. …えっ？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. これからお姉ちゃんがコントローラーを壊すでしょー、
+#. でー、コドモの頭が吹っ飛ぶでしょー。
+msgctxt "0004 | MONACA"
+msgid "You're gonna destroy the controller, and then\n"
+"the children's heads are gonna explode."
+msgstr ""
+
+#. そして、戦争が始まってー…
+msgctxt "0005 | MONACA"
+msgid "And that's when the war begins..."
+msgstr ""
+
+#. 新しい絶望の象徴にふさわしい<CLT 03>“２代目”<CLT>が、
+#. 華々しく誕生するんだよー。
+msgctxt "0006 | MONACA"
+msgid "And <CLT 03>The Successor<CLT>, a new splendid symbol of\n"
+"despair, will be born!"
+msgstr ""
+
+#. な、何よそれっ！　適当な事言わないでっ！
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Y-You don't know that!"
+msgstr ""
+
+#. だ、大体…あんたが<CLT 03>“２代目”<CLT>なんて、
+#. 私は絶対に認めませんよ。
+msgctxt "0008 | KOTOKO UTSUGI"
+msgid "And like, there's no way I'd ever accept\n"
+"*you* as a <CLT 03>successor<CLT> in the first place!"
+msgstr ""
+
+#. あんたなんか、ジュンコお姉ちゃんの<CLT 03>“２代目”<CLT>なんて
+#. 器じゃありませんっ！
+msgctxt "0009 | KOTOKO UTSUGI"
+msgid "There's no way you can be a vessel of\n"
+"Big Sis Junko!"
+msgstr ""
+
+#. ねぇ、言子ちゃん…
+#. いつ<CLT 03>『モナカが２代目になる』<CLT>って言ったっけ？
+msgctxt "0010 | MONACA"
+msgid "Kotoko... When did I ever say that\n"
+"<CLT 03>Monaca wanted to be The Successor<CLT>?"
+msgstr ""
+
+#. …は？
+msgctxt "0011 | KOTOKO UTSUGI"
+msgid "...Huh?"
+msgstr ""
+
+#. <CLT 03>“２代目江ノ島盾子”<CLT>になるのは、
+#. モナカじゃなくて…
+msgctxt "0012 | MONACA"
+msgid "Monaca's not the one who's going\n"
+"to be <CLT 03>The Successor<CLT>."
+msgstr ""
+
+#. …苗木こまるさんだよー。
+msgctxt "0013 | MONACA"
+msgid "It's gonna be Miss Komaru Naegi."
+msgstr ""
+
+#. …え？
+msgctxt "0014 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. だって、<CLT 03>『世界を絶望に染め上げたい』<CLT>って言うのが、
+#. ジュンコお姉ちゃんの口ぐせなんだよ？
+msgctxt "0015 | MONACA"
+msgid "<CLT 03>\"Paint the world with despair\"<CLT>... That's what\n"
+"Big Sis Junko always used to say, y'know?"
+msgstr ""
+
+#. だったら、モナカよりも、
+#. 苗木誠の妹が<CLT 03>“２代目”<CLT>になった方が絶望的でしょ？
+msgctxt "0016 | MONACA"
+msgid "And what could be more despair-inducing than\n"
+"having Makoto Naegi's sister be <CLT 03>The Successor<CLT>?"
+msgstr ""
+
+#. だからねー、コドモ達を大量殺戮するのは、
+#. お姉ちゃん自身じゃないとダメなんだよー。
+msgctxt "0017 | MONACA"
+msgid "Sooo, the one who's gonna murder all these\n"
+"kids has to be Miss Komaru herself."
+msgstr ""
+
+#. な、何言ってんの…？
+msgctxt "0018 | KOMARU NAEGI"
+msgid "Wh-What are you saying?"
+msgstr ""
+
+#. 心配しないで。難しくないから。
+#. お姉ちゃんはただコントローラーを壊すだけだから。
+msgctxt "0019 | MONACA"
+msgid "Oh, don't worry, it's not hard. All you hafta\n"
+"do is destroy the controller."
+msgstr ""
+
+#. そうしたら、その瞬間はちゃーんと録画されて、
+#. 未来機関に映像が送られる手はずになってるんだ。
+msgctxt "0020 | MONACA"
+msgid "I've already prepared cameras so that the moment\n"
+"is recorded and sent to Future Foundation."
+msgstr ""
+
+#. モナカのビデオメッセージをおまけにね。
+msgctxt "0021 | MONACA"
+msgid "With Monaca's video message as a bonus set!"
+msgstr ""
+
+#. 苗木こまるさんが<CLT 03>“２代目江ノ島盾子”<CLT>を襲名するって
+#. 前もってモナカが宣言しておいたのだー！
+msgctxt "0022 | MONACA"
+msgid "Monaca already declared that Miss Komaru Naegi\n"
+"will succeed the legacy of <CLT 03>Big Sis Junko<CLT>."
+msgstr ""
+
+#. な、何それ…？
+#. なんで…わたしがそんな…
+msgctxt "0023 | KOMARU NAEGI"
+msgid "Wh-What do you mean? Why would I...?"
+msgstr ""
+
+#. だから、そいつの口車に乗るなって！
+#. コントローラーを壊されないようにしてるだけなんだ！
+msgctxt "0024 | HAIJI TOUWA"
+msgid "Like I said, don't listen to her! She's just\n"
+"trying to keep you from destroying it!"
+msgstr ""
+
+#. うぷぷぷ…お兄ちゃんさっきから同じ事言ってるよ。
+#. オトナって進歩も進化もしないよねー。
+msgctxt "0025 | MONACA"
+msgid "Puuuhuhuhu... Big Brother, you've just been saying\n"
+"that over and over... Adults don't like change."
+msgstr ""
+
+#. この…クソガキが…！
+msgctxt "0026 | HAIJI TOUWA"
+msgid "You shitty little brat!"
+msgstr ""
+
+#. もういい…そのコントローラーをオレに渡せ。
+#. オレの手でぶっ壊してやる…！
+msgctxt "0027 | HAIJI TOUWA"
+msgid "Enough! Give me the controller! I'll\n"
+"destroy it myself!"
+msgstr ""
+
+#. だから…そんな事したら、
+#. 子供達が死んじゃうって…！
+msgctxt "0028 | KOMARU NAEGI"
+msgid "But if we do that, the children will die!"
+msgstr ""
+
+#. だったら、オレらはどうすりゃあいいんだ！
+#. この虐殺はどうすりゃ止まる！
+msgctxt "0029 | HAIJI TOUWA"
+msgid "What else are we supposed to do!? We\n"
+"have to end this massacre!"
+msgstr ""
+
+#. 殺された連中の無念はどうなるっ！？
+#. オレらは誰に復讐すりゃあいいんだッ！？
+msgctxt "0030 | HAIJI TOUWA"
+msgid "What about all the adults who died? Are we\n"
+"just going to forget about them!?"
+msgstr ""
+
+#. か、勝手にあんたらの復讐に巻き込まないでよ！
+#. こまるは…関係ないじゃない！
+msgctxt "0031 | TOUKO FUKAWA"
+msgid "D-Don't go dragging us into your revenge!\n"
+"Komaru has nothing to do with this!"
+msgstr ""
+
+#. そうですよ！　殺す必要はありません！
+#. お姉さんがそんな復讐に手を貸す理由はないんです！
+msgctxt "0032 | KOTOKO UTSUGI"
+msgid "That's right! There's no reason to kill them!\n"
+"You don't have to be a part of this one bit!"
+msgstr ""
+
+#. 必要ない…理由ない……関係ない。
+msgctxt "0033 | MONACA"
+msgid "No need, no reason... No relation."
+msgstr ""
+
+#. それがコントローラーを壊したがってるお兄ちゃんと
+#. 渋ってるこまるさんの差だよね。
+msgctxt "0034 | MONACA"
+msgid "That's the difference between Big Brother and\n"
+"Miss Komaru. This isn't personal for her."
+msgstr ""
+
+#. もちろん、そんなのわかってるよ。
+#. だから、モナカからちゃーんと頼んでおいたよ。
+msgctxt "0035 | MONACA"
+msgid "But I knew that might be a problem. So\n"
+"Monaca made sure to make a special request."
+msgstr ""
+
+#. こまるさんの<CLT 03>“復讐”<CLT>の為に協力してって…
+#. お母さんとお父さんにね。
+msgctxt "0036 | MONACA"
+msgid "To get Miss Komaru to want <CLT 03>revenge<CLT>...\n"
+"I needed help from her parents."
+msgstr ""
+
+#. …は？
+msgctxt "0037 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. ねぇ、こっちに来て、
+#. モナカと一緒に地獄の蓋を開けようよ。
+msgctxt "0038 | MONACA"
+msgid "Now come on over here. Let's open the gates\n"
+"of Hell with Monaca..."
+msgstr ""
+
+#. ほら、お母さんもお父さんもさ。
+msgctxt "0039 | MONACA"
+msgid "You too, Mom and Dad."
+msgstr ""
+
+#. すぐに…クライマックスが始まるよ。
+msgctxt "0040 | MONACA"
+msgid "The climax is gonna start soon..."
+msgstr ""
+
+#. あなた達のコドモが<CLT 03>“２代目江ノ島盾子”<CLT>として
+#. 孵化するクライマックスがね。
+msgctxt "0041 | MONACA"
+msgid "Your child will be born again as <CLT 03>The Successor<CLT>\n"
+"to Junko Enoshima."
+msgstr ""
+
+#. あは…あはははははははっ。
+msgctxt "0042 | MONACA"
+msgid "Aha...ahahaha."
+msgstr ""
+
+#. な、何…？　わたしの復讐って…？
+msgctxt "0043 | KOMARU NAEGI"
+msgid "Wh-What do you mean, \"revenge\"...?"
+msgstr ""
+
+#. ねぇ、おしっこはすませた？
+#. モナカに浴びせる呪いの言葉は用意した？
+msgctxt "0044 | MONACA"
+msgid "Are you ready for this? Take a potty break? Get\n"
+"a list of insults ready for Monaca?"
+msgstr ""
+
+#. 復讐に狂って破壊衝動を抑えられずに、
+#. 自暴自棄になる心の準備もできたかな？
+msgctxt "0045 | MONACA"
+msgid "Have you mentally prepared yourself to surrender\n"
+"to despair, unable to suppress the urge to kill?"
+msgstr ""
+
+#. だったら、見せちゃるぞー！
+msgctxt "0046 | MONACA"
+msgid "Then I'll show you!"
+msgstr ""
+

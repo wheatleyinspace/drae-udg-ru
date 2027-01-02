@@ -1,0 +1,107 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:57\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e13_008_000/e13_008_000.po\n"
+"X-Crowdin-File-ID: 2135\n"
+
+#. 暗殺拳を操るって…このゲームのターゲットって、
+#. なんでもありなの？
+msgctxt "0001 | HIROKO HAGAKURE"
+msgid "Assassin fist? Are the Captives really allowed\n"
+"to do that kind of B.S. in this game?"
+msgstr ""
+
+#. 子供が適当に書いてるだけじゃないですか？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Isn't this just something some kid wrote?\n"
+"They're probably just making it up."
+msgstr ""
+
+#. いや、おそらくこれは真実よ…
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "No, my guess is, this is the truth."
+msgstr ""
+
+#. だってあたしは、
+#. こいつに負けず劣らずの化け物を知ってるもの。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "I know a monster just as powerful as this guy."
+msgstr ""
+
+#. …化け物？
+msgctxt "0005 | HIROKO HAGAKURE"
+msgid "...A monster?"
+msgstr ""
+
+#. えぇ、<CLT 03>『オーガ』<CLT>とか<CLT 03>『地上最強の生物』<CLT>なんて
+#. 呼ばれてたわね。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "Yeah. She was called <CLT 03>\"Ogre\"<CLT> and the\n"
+"<CLT 03>strongest person in the world<CLT>."
+msgstr ""
+
+#. もちろん、冗談交じりのあだ名じゃないわ。
+#. 本当にそんな呼び方がしっくりくる化け物だったのよ。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "And those nicknames were no exaggeration. She\n"
+"really was a monster."
+msgstr ""
+
+#. あんな化け物が存在するんだから、
+#. 暗殺拳の使い手だっているんじゃない？
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "And if she can exist, I'm sure that\n"
+"something like assassin fist exists."
+msgstr ""
+
+#. じゃあ、余命が短いっていうのも本当なのかな？
+#. 暗殺拳の使い手で余命が短いって、マンガみたいだけど。
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Then is it true that his days are numbered?\n"
+"Sounds like a plot from a manga..."
+msgstr ""
+
+#. よくある話なのは確かよね。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "It is a familiar story..."
+msgstr ""
+
+#. 女スパイが恋に落ちるのと同じくらいの確率で、
+#. 暗殺拳の使い手は余命が短いものよ。
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "Assassins always have short lives, just like how\n"
+"female spies always somehow fall in love."
+msgstr ""
+
+#. 女スパイの比喩はイマイチわからないけど、
+#. こっからはアタシの領分だね。
+msgctxt "0012 | HIROKO HAGAKURE"
+msgid "...Well even though I don't really get that\n"
+"reference...you can leave this to me."
+msgstr ""
+
+#. 暗殺拳が使えようが、余命が短かろうが、
+#. アタシが責任を持って助けるよ。
+msgctxt "0013 | HIROKO HAGAKURE"
+msgid "Assassin fist or no, I'll take the responsibility\n"
+"of saving him."
+msgstr ""
+
+#. ま、実際に行くのはアタシじゃないけどさ。
+msgctxt "0014 | HIROKO HAGAKURE"
+msgid "Of course, I'm not personally going..."
+msgstr ""
+

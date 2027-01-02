@@ -1,0 +1,124 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:53\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e02_058_002/e02_058_002.po\n"
+"X-Crowdin-File-ID: 1701\n"
+
+#. …朝だね。
+msgctxt "0001 | SHIROKUMA"
+msgid "...It's morning."
+msgstr ""
+
+#. うん、朝だね。
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Yeah, sure is."
+msgstr ""
+
+#. こんな地下で…朝も何もないじゃない。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Of course, there's no real way to tell\n"
+"underground..."
+msgstr ""
+
+#. けど、気分的にはすっきりしたよ。
+#. グッスリ寝たお陰かな。
+msgctxt "0004 | KOMARU NAEGI"
+msgid "But still, I feel refreshed. I was able\n"
+"to get a really good night's sleep."
+msgstr ""
+
+#. グッスリしてたのはあんただけよ…
+#. よく無神経に寝られるわね…感心するわ。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "You're the only one who slept well! How can you\n"
+"just fall asleep so fast like that?"
+msgstr ""
+
+#. じゃあ、さっそく塔和タワーへの行き方を教えるね。
+msgctxt "0006 | SHIROKUMA"
+msgid "Okay then, now I'll tell you how to get to\n"
+"Towa Tower."
+msgstr ""
+
+#. まずハシゴを下りたら、来たのとは逆方向に進んで。
+#. そうすれば、すぐに地上に出られるから。
+msgctxt "0007 | SHIROKUMA"
+msgid "After you climb the ladder, go the opposite way\n"
+"you came from. That will take you above ground."
+msgstr ""
+
+#. その少し先に川があるから、
+#. 後は、その川沿いに進めば塔和タワーが見えてくるよ。
+msgctxt "0008 | SHIROKUMA"
+msgid "A little bit past that, there will be a river.\n"
+"Follow the river, and you'll find the tower."
+msgstr ""
+
+#. うん…そんなに遠くなさそうだね。
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Doesn't sound like it's too far away."
+msgstr ""
+
+#. も、問題は距離じゃなくて…
+#. 地上をウヨウヨしているモノクマの方よ。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "Th-The problem isn't the distance, it's the\n"
+"Monokumas between here and there."
+msgstr ""
+
+#. ま、大丈夫だよ！
+#. きっと、なんとかなるって！
+msgctxt "0011 | KOMARU NAEGI"
+msgid "Well, it's gonna be alright! I'm sure of it!"
+msgstr ""
+
+#. 急に何言ってんのよ…
+#. なんの根拠もないクセに…
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "Why do you say that? You have no reason to\n"
+"think that whatsoever."
+msgstr ""
+
+#. 根拠は腐川さんだよ！
+msgctxt "0013 | KOMARU NAEGI"
+msgid "You're the reason, Toko!"
+msgstr ""
+
+#. 腐川さんは色々と心配かもしれないけど、
+#. 腐川さんがいれば、そんな心配いらないって！
+msgctxt "0014 | KOMARU NAEGI"
+msgid "You might be worried for whatever reason, but\n"
+"with you around, there's no need to worry!"
+msgstr ""
+
+#. な、何それ…訳わかんないわよ…
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Wh-What? That doesn't even make sense!"
+msgstr ""
+
+#. 待っててね！　絶対に通信を成功させて、
+#. 未来機関に助けに来て貰うからさ！
+msgctxt "0016 | KOMARU NAEGI"
+msgid "Just leave it to us! We'll definitely get\n"
+"a message off to Future Foundation!"
+msgstr ""
+
+#. うん、２人とも気を付けてね！
+#. いってらっしゃーい！
+msgctxt "0017 | SHIROKUMA"
+msgid "You two be careful! Have a safe trip!"
+msgstr ""
+

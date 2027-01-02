@@ -1,0 +1,204 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e17_018_000/e17_018_000.po\n"
+"X-Crowdin-File-ID: 2235\n"
+
+#. JAPANESE LINE NOT FOUND
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "[EMPTY_LINE]"
+msgstr ""
+
+#. えっ！？　これも腐川さんの本なの！？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Huh!? Is this another one of your books!?"
+msgstr ""
+
+#. わかり切った事を聞くんじゃないわよ。
+#. <CLT 03>『腐川冬子の最新作』<CLT>って書いてあったじゃない。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "It says <CLT 03>\"Toko Fukawa's latest work\"<CLT> right\n"
+"there, genius."
+msgstr ""
+
+#. あのさ…腐川さんって何冊本を出してるの？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Um, how many books have you written, Toko?"
+msgstr ""
+
+#. 数えた事はないけど、そうね…
+#. 単行本だと、ざっと８０強ってとこかしら。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Never really counted before... Let me think. If\n"
+"we're talking about novels, I'd say more than 80."
+msgstr ""
+
+#. は、８０ッ！？
+msgctxt "0006 | KOMARU NAEGI"
+msgid "80!?"
+msgstr ""
+
+#. そんなに驚く事じゃないわよ。
+#. 毎日書いてたら、それだけの量になっただけだから。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "It's not so surprising. I wrote every single day,\n"
+"after all."
+msgstr ""
+
+#. それに、大切なのは量じゃなくて質だもの。
+#. 量を誇ってる内は、どこの業界でも３流よ。
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "And it's not the quantity that matters, it's the\n"
+"quality. Only 3rd-rate companies value quantity."
+msgstr ""
+
+#. さ、さすが超高校級だね…！
+msgctxt "0009 | KOMARU NAEGI"
+msgid "A-As expected of an Ultimate!"
+msgstr ""
+
+#. でも、毎日書いてたんなら、
+#. ここ最近の小説を書けない日々はストレスじゃない？
+msgctxt "0010 | KOMARU NAEGI"
+msgid "But are you getting antsy lately, since you\n"
+"haven't been able to write?"
+msgstr ""
+
+#. えぇ…溢れ出るこの情念を、
+#. とっとと原稿用紙にぶつけたくて仕方ないわ。
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "Oh yeah. I'm aching to get all these raging\n"
+"emotions onto a manuscript."
+msgstr ""
+
+#. 子宮の中に書きたい物語が溜まって、
+#. いつか爆発するんじゃないかって心配なくらいよ。
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "I'm worried if I don't get these babies out,\n"
+"my creative womb is going to explode."
+msgstr ""
+
+#. た、大変そうだね…
+msgctxt "0013 | KOMARU NAEGI"
+msgid "...Y-Yeah that sounds bad..."
+msgstr ""
+
+#. そういうあんたはどうなの？
+#. ここを出たらしたい事とか…１つや２つはあるでしょ？
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "What about you? What do you want to do\n"
+"when you get out of here?"
+msgstr ""
+
+#. １つや２つどころじゃないよ…
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Well, lots of stuff really..."
+msgstr ""
+
+#. 学校にも行きたいし、お母さんの料理も食べたいし、
+#. 読みたいマンガも見たい映画も沢山あるし…
+msgctxt "0016 | KOMARU NAEGI"
+msgid "I want to go to school, and eat my mom's cooking,\n"
+"and there's a lot of manga to read..."
+msgstr ""
+
+#. それに、腐川さんとピクニックに行きたいな！
+msgctxt "0017 | KOMARU NAEGI"
+msgid "And also, I wanna go on a picnic with you!"
+msgstr ""
+
+#. ピクニックって…童貞の喜びそうなチョイスね。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "A picnic...? A virgin dude's date of choice?"
+msgstr ""
+
+#. ほら、思わない？
+#. 最近青い空を見てないなぁって。
+msgctxt "0019 | KOMARU NAEGI"
+msgid "It's just that, I haven't really seen a nice,\n"
+"peaceful blue sky lately."
+msgstr ""
+
+#. だから、この街の外に出れたら、
+#. 腐川さんとピクニックに行きたいんだ。
+msgctxt "0020 | KOMARU NAEGI"
+msgid "So when I get out of this place, I want to\n"
+"go on a picnic with you."
+msgstr ""
+
+#. スカン！　と晴れた真っ青な空の下でさ、
+#. ベタにサンドイッチとかおにぎりを持って。
+msgctxt "0021 | KOMARU NAEGI"
+msgid "Under a clear, sunny, blue sky... I want to do all\n"
+"the cliché things, like eat sandwiches."
+msgstr ""
+
+#. フン、あんたはそんな願望まで普通なのね。
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "Hmph, even when you're fantasizing you're normal."
+msgstr ""
+
+#. まぁ、白夜様との結納の予定が入ってなかったら
+#. 考えてやってもいいわ。
+msgctxt "0023 | TOUKO FUKAWA"
+msgid "Well... If I don't have any engagement ceremonies\n"
+"with Master planned that day, I'll think about it."
+msgstr ""
+
+#. あ、今行くって言ったね！　約束だよ！
+msgctxt "0024 | KOMARU NAEGI"
+msgid "Ah, you said you'd go! It's a promise, then!"
+msgstr ""
+
+#. か、考えるって言っただけじゃない！
+#. 大体…この街から出られた気になるのは早いわよ！
+msgctxt "0025 | TOUKO FUKAWA"
+msgid "I-I said I'd think about it! It's too early to\n"
+"think about that kinda stuff until we escape."
+msgstr ""
+
+#. そうじゃなくて…絶対出ようって思ってるだけだよ。
+#. 腐川さんだってそうでしょ？
+msgctxt "0026 | KOMARU NAEGI"
+msgid "Well, the way I see it... I'm definitely going to\n"
+"escape. You think the same way, don't you?"
+msgstr ""
+
+#. そ、そりゃそうだけど、
+#. よくも短期間でここまで変わるものだと驚いてるのよ。
+msgctxt "0027 | TOUKO FUKAWA"
+msgid "Th-That's true but... I guess I'm just surprised\n"
+"by how much you've changed in this short time."
+msgstr ""
+
+#. えへへ、人は変わるものなのです。
+msgctxt "0028 | KOMARU NAEGI"
+msgid "Hehe, people change."
+msgstr ""
+
+#. な、なんかイラつくわね…あんたの家のドアノブに、
+#. サラダ油を塗るのを日課にするわよ…！
+msgctxt "0029 | TOUKO FUKAWA"
+msgid "Cut the attitude... I should make a daily routine\n"
+"of lubing up your doorknob with salad dressing!"
+msgstr ""
+
+#. や、やめてっ！
+#. 家に帰るのが嫌になっちゃうよ！
+msgctxt "0030 | KOMARU NAEGI"
+msgid "E-Ew! Please don't! I'd never want to go home!"
+msgstr ""
+

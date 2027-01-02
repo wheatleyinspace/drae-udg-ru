@@ -1,0 +1,55 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:00\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e61_001_002/e61_001_002.po\n"
+"X-Crowdin-File-ID: 2387\n"
+
+#. 天井が水槽になってるわよ！
+#. 凄いわ、お魚さんもたくさん泳いでいる！
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "The ceiling is a fish tank? Amazing... Look\n"
+"at all the fish swimming around!"
+msgstr ""
+
+#. 腐川さん…魚が好きなんだね。
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Toko... You like fish?"
+msgstr ""
+
+#. やっぱり…引き返した方がいいんじゃない？
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Maybe it's better if we turn back..."
+msgstr ""
+
+#. モノクマのマネキン…？
+#. あれも子供のイタズラかな？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Mannequins of Monokumas? Did the children\n"
+"do this, too?"
+msgstr ""
+
+#. 酷い有様だ…絶望的な光景だよ。
+msgctxt "0005 | ???"
+msgid "What a horrible fate... It really makes\n"
+"you feel the despair..."
+msgstr ""
+
+#. 凄い銃だね…そんな機械は初めて見たよ。
+msgctxt "0006 | ???"
+msgid "That's an amazing gun... I've never seen\n"
+"technology like that before."
+msgstr ""
+

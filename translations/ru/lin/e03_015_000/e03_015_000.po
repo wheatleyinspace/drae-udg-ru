@@ -1,0 +1,105 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:53\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e03_015_000/e03_015_000.po\n"
+"X-Crowdin-File-ID: 1771\n"
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>It's time for a tutorial once again!<CLT>"
+msgstr ""
+
+#. <CLT 06>こちらは、たくさんのビーストモノクマがうろつく、<CLT>
+#. <CLT 06>非常にデンジャラスな部屋となっております。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "<CLT 06>Now this is a really dangerous room, with<CLT>\n"
+"<CLT 06>lots of Beast Monokumas lurking around.<CLT>"
+msgstr ""
+
+#. <CLT 06>どうやら、ビーストモノクマは、<CLT>
+#. <CLT 06>子供の歌で操られているようです…困りましたね。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 06>It appears the Beast Monokumas are controlled<CLT>\n"
+"<CLT 06>by the children's song... That's troubling.<CLT>"
+msgstr ""
+
+#. <CLT 06>しかし！　ここで逆転の発想！<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "<CLT 06>But don't be afraid!<CLT>"
+msgstr ""
+
+#. <CLT 06>歌っている子供さえ見つけ出せば、<CLT>
+#. <CLT 06>すべてのビーストモノクマを無力化できるのです！<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "<CLT 06>As long as you can find the singing child,<CLT>\n"
+"<CLT 06>you can disable all the Beast Monokumas.<CLT>"
+msgstr ""
+
+#. <CLT 06>モノクマを模したアイアンメイデン…<CLT>
+#. <CLT 06>その名もモノクマメイデンの中に、子供は隠れています。<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "<CLT 06>The Iron Maiden shaped like a Monokuma, AKA<CLT>\n"
+"<CLT 06>Monokuma Maiden, is where the child is hiding.<CLT>"
+msgstr ""
+
+#. <CLT 06>しかし、子供が入っている正解は１つだけ…<CLT>
+#. <CLT 06>それ以外を開けると、ビーストモノクマが飛び出してきます！<CLT>
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "<CLT 06>However, choose the wrong one...<CLT>\n"
+"<CLT 06>And you'll get jumped by a Beast Monokuma!<CLT>"
+msgstr ""
+
+#. <CLT 06>部屋を徘徊するビーストモノクマに見つからないよう、<CLT>
+#. <CLT 06>正解のメイデンをお探し下さい。<CLT>
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "<CLT 06>So look for the correct Maiden while you try<CLT>\n"
+"<CLT 06>to avoid the roaming Beast Monokumas.<CLT>"
+msgstr ""
+
+#. <CLT 06>ビーストモノクマは一定の法則で移動していますので、<CLT>
+#. <CLT 06>例のゲーム機で、動きを見極めるのが得策かと…<CLT>
+msgctxt "0009 | EMPTY SPEAKER"
+msgid "<CLT 06>Beast Monokumas move in a specific pattern,<CLT>\n"
+"<CLT 06>so it would be a good idea to figure that out.<CLT>"
+msgstr ""
+
+#. <CLT 06>また、正解のメイデンの探索には、<CLT>
+#. <CLT 06>子供の歌声を頼りにするとよいでしょう。<CLT>
+msgctxt "0010 | EMPTY SPEAKER"
+msgid "<CLT 06>Also, when you're looking for the right one,<CLT>\n"
+"<CLT 06>you should trust the kid's singing voice.<CLT>"
+msgstr ""
+
+#. <CLT 06>歌声を視覚化したガイドもございますので、<CLT>
+#. <CLT 06>音声が出せない際にご活用下さい。<CLT>
+msgctxt "0011 | EMPTY SPEAKER"
+msgid "<CLT 06>There's also a visual guide that will give<CLT>\n"
+"<CLT 06>you a good idea of where the singer is.<CLT>"
+msgstr ""
+
+#. 隠れてる子供を見つければ、
+#. あの凶暴なモノクマと戦わずに済むみたいだよ。
+msgctxt "0012 | KOMARU NAEGI"
+msgid "So you don't have to fight against those Beast\n"
+"Monokumas if you find the singing kid."
+msgstr ""
+
+#. 面倒だけど…あいつらと戦うよりはマシね。
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "It's a pain in the ass, but it's better\n"
+"than fighting against them."
+msgstr ""
+

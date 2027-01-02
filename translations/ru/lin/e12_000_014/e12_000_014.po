@@ -1,0 +1,73 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:57\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e12_000_014/e12_000_014.po\n"
+"X-Crowdin-File-ID: 2107\n"
+
+#. …えーっと。
+msgctxt "0001 | KOMARU NAEGI"
+msgid "...Um?"
+msgstr ""
+
+#. チンタラしてないで、
+#. 持ってるならとっとと出しなさいよ。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Enough dilly-dallying. Hurry up and show her."
+msgstr ""
+
+#. いつもは普通普通言い訳ばっかりしてるくせに、
+#. いざとなったら普通の事もできないのね。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "You always say \"normal\" this and \"normal\" that,\n"
+"but *now* you're freezing up?"
+msgstr ""
+
+#. …ちょっと、何それ。
+msgctxt "0004 | KOMARU NAEGI"
+msgid "...What do you mean?"
+msgstr ""
+
+#. 別に、それこそ<CLT 03>『普通』<CLT>の事を言っただけよ。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Nothing. I was just saying something <CLT 03>normal<CLT>,\n"
+"to use your favorite word."
+msgstr ""
+
+#. ………………
+msgctxt "0006 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. ………………
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. おいおい、２人共どうしちゃったのさ。
+msgctxt "0008 | HIROKO HAGAKURE"
+msgid "Um... What's up with you two?"
+msgstr ""
+
+#. ………………
+msgctxt "0009 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. ………………
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+

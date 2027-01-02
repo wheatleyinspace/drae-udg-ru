@@ -1,0 +1,41 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:01\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e75_000_004/e75_000_004.po\n"
+"X-Crowdin-File-ID: 2481\n"
+
+#. ううっ…薄暗くて嫌な場所ね。
+#. あんたは下水道系女子だからいいかもしれないけど…
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "Ugh, this darkness is killing me... I'm sure\n"
+"you're fine with it, being a sewer girl..."
+msgstr ""
+
+#. …初めて聞くジャンルだよ。
+msgctxt "0002 | KOMARU NAEGI"
+msgid "...Now that's an insult I haven't heard before."
+msgstr ""
+
+#. 子供達が集まってる…何が起きてるの？
+msgctxt "0003 | SYSTEM/CHOICE"
+msgid "The children are gathering... What's going on?"
+msgstr ""
+
+#. 嫌な予感がするわね…急ぐわよ。
+msgctxt "0004 | KOMARU NAEGI"
+msgid "I have a bad feeling about this..."
+msgstr ""
+

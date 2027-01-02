@@ -1,0 +1,71 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:05\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/profile/profile-[0001]/profile-[0001].po\n"
+"X-Crowdin-File-ID: 2817\n"
+
+#. ３月３日
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "March-3"
+msgstr ""
+
+#. Ｏ型
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Blood Type O"
+msgstr ""
+
+#. １６４ｃｍ
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "5'3\""
+msgstr ""
+
+#. ４７ｋｇ
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "104 lbs"
+msgstr ""
+
+#. ７９ｃｍ
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "31\""
+msgstr ""
+
+#. 十神白夜
+#. 純文学小説
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "Byakuya Togami\n"
+"Romance novels"
+msgstr ""
+
+#. ライトノベル
+#. マンガ
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "Light novels\n"
+"Manga"
+msgstr ""
+
+#. 元・希望ヶ峰学園の生徒で、若手女流小
+#. 説家として名を馳せた“超高校級の文学
+#. 少女”。現在は研究生として未来機関に
+#. 所属。元同級生で現同僚の十神白夜に恋
+#. 心を抱いている。
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "Former student of Hope's Peak Academy\n"
+"and the \"Ultimate Writing Prodigy,\"\n"
+"famous as a young novelist. Currently\n"
+"a Future Foundation intern. In love\n"
+"with co-worker Byakuya Togami."
+msgstr ""
+

@@ -1,0 +1,181 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:53\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e03_019_001/e03_019_001.po\n"
+"X-Crowdin-File-ID: 1777\n"
+
+#. ………………
+msgctxt "0001 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. ちょっと…どこ行くのよ？
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Hey... Where are you going?"
+msgstr ""
+
+#. 腐川さんには…関係ないよ。
+msgctxt "0003 | KOMARU NAEGI"
+msgid "...It has nothing to do with you."
+msgstr ""
+
+#. 関係ないなんて…よく言えたわね。
+#. 散々人に甘えてばっかりで…何もしてなかった分際で。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Nothing to do with me? You've got some nerve,\n"
+"saying that while doing nothing on your own!"
+msgstr ""
+
+#. 何も…してなかったって…
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Nothing? You think I've done nothing?"
+msgstr ""
+
+#. そりゃあ、腐川さんにはたくさん助けて貰ったけど、
+#. わたしだって頑張ってたんだよ？
+msgctxt "0006 | KOMARU NAEGI"
+msgid "It's true that you've saved me a lot, but\n"
+"I've been working hard too, y'know!?"
+msgstr ""
+
+#. それなのに…何もしてないなんて、
+#. そんなのあんまりだよっ！
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Saying that I haven't done anything,\n"
+"that's too far!"
+msgstr ""
+
+#. フン…あたしに褒めて貰いたいの？
+#. お礼でも言って貰いたいの？
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "Hmph, what do you want? You want me to praise\n"
+"you? You want me to say \"thank you\"?"
+msgstr ""
+
+#. 残念ね…あたしは生まれてこの方、
+#. 人を褒めたりお礼を言った事なんてないのよ…
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "Too bad. I've never praised or thanked\n"
+"anyone my whole life."
+msgstr ""
+
+#. そんなんだから、腐川さんには友達がいないんだよ！
+msgctxt "0010 | KOMARU NAEGI"
+msgid "And that's why you don't have any friends!"
+msgstr ""
+
+#. …なッ！？
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "...What?"
+msgstr ""
+
+#. ………………
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. ほ、放っておいてよ…
+#. あたしは…１人が好きなのよ…
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "L-Leave me alone... I... I like being by myself."
+msgstr ""
+
+#. あ、あんたみたいなヤツと付き合うくらいなら、
+#. 孤独死した方がよっぽどマシだもの…
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "R-Rather than tagging along with someone like you,\n"
+"I'd be better off dying a solitary death..."
+msgstr ""
+
+#. わたしみたいなって…何？
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Someone like me? Meaning what?"
+msgstr ""
+
+#. 言い訳ばっかりの…弱虫よ。
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "Someone who always has an excuse. A coward."
+msgstr ""
+
+#. 自分が<CLT 03>“普通”<CLT>って事を言い訳にして、
+#. いっつも助けて貰う事ばっかり考えて…
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "Using that word <CLT 03>\"normal\"<CLT> as an excuse,\n"
+"always getting help from others..."
+msgstr ""
+
+#. どうせ…困ってる人間を見ても、
+#. <CLT 03>『自分は何もできない』<CLT>って言い訳で逃げるんでしょ？
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "You're the type of person who always says,\n"
+"<CLT 03>\"There's nothing I can do about it,\"<CLT> right?"
+msgstr ""
+
+#. フン、あんたの兄さんとは大違いね。
+#. まぁ…別にあいつを認めた訳じゃないけど…
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "You're nothing like your brother. Well, it's\n"
+"not like I really acknowledged him either..."
+msgstr ""
+
+#. ………………
+msgctxt "0020 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. もう…いい…
+msgctxt "0021 | KOMARU NAEGI"
+msgid "Fine."
+msgstr ""
+
+#. だ、だから…どこに行くのよ！？
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "Wh-Where are you going!?"
+msgstr ""
+
+#. …シロクマの所だよ。
+msgctxt "0023 | KOMARU NAEGI"
+msgid "...To find Shirokuma."
+msgstr ""
+
+#. あんな掃き溜めに戻った所で…なんの意味もないわよ。
+msgctxt "0024 | TOUKO FUKAWA"
+msgid "You can go back to that dump if you want, it\n"
+"won't make any difference."
+msgstr ""
+
+#. …ここにいるよりはマシだよ。
+msgctxt "0025 | KOMARU NAEGI"
+msgid "...Better than being here."
+msgstr ""
+
+#. …別に、来ないでもいいよ。
+msgctxt "0026 | KOMARU NAEGI"
+msgid "...You don't have to come with me."
+msgstr ""
+
+#. そういう訳にはいかないのよ…
+#. 色々と…事情があるのよ…
+msgctxt "0027 | TOUKO FUKAWA"
+msgid "Unfortunately, I can't do that.\n"
+"I have my reasons..."
+msgstr ""
+
+#. …意味わかんないよ。
+msgctxt "0028 | KOMARU NAEGI"
+msgid "...That doesn't make any sense at all..."
+msgstr ""
+

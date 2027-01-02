@@ -1,0 +1,183 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:54\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e04_000_001/e04_000_001.po\n"
+"X-Crowdin-File-ID: 1833\n"
+
+#. …えっ？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. これで…お前はもう自由だ。
+msgctxt "0002 | NAGISA SHINGETSU"
+msgid "And now...you are free."
+msgstr ""
+
+#. し、新月くん…そんな事したら、
+#. モナカちゃんを悲しませちゃいますよ！
+msgctxt "0003 | KOTOKO UTSUGI"
+msgid "N-Nagisa! If you do this, you're gonna make\n"
+"Monaca super sad!"
+msgstr ""
+
+#. わかってるよ！　でも、こうするべきなんだ！
+msgctxt "0004 | NAGISA SHINGETSU"
+msgid "I know that! But it has to be done!"
+msgstr ""
+
+#. モナカちゃんは僕に期待してくれてる！
+#. だから、モナカちゃんもわかってくれるはずだ！
+msgctxt "0005 | NAGISA SHINGETSU"
+msgid "Monaca has high expectations of me! I'm sure\n"
+"she'll understand!"
+msgstr ""
+
+#. ………………
+msgctxt "0006 | KOTOKO UTSUGI"
+msgid "..."
+msgstr ""
+
+#. これから、お前を<CLT 03>『秘密の抜け道』<CLT>に連れていく。
+#. この街の外と繋がってる唯一のルートだ。
+msgctxt "0007 | NAGISA SHINGETSU"
+msgid "I'll take you to the <CLT 03>secret passageway<CLT>. It's\n"
+"the only way to get out of town."
+msgstr ""
+
+#. もちろん、そこまでの安全も保障する。
+#. 僕がいればモノクマは襲って来ないからな。
+msgctxt "0008 | NAGISA SHINGETSU"
+msgid "I can guarantee your safety until you reach it.\n"
+"The Monokumas won't attack with me here."
+msgstr ""
+
+#. …さぁ、一緒に行こう。
+msgctxt "0009 | NAGISA SHINGETSU"
+msgid "...C'mon. Let's go."
+msgstr ""
+
+#. ちょ、ちょっと…待ちなさいって！
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "H-Hey! I told you to wait!"
+msgstr ""
+
+#. …なんだよ？　まだ何かあるのか？
+msgctxt "0011 | NAGISA SHINGETSU"
+msgid "...What? Do you have another objection?"
+msgstr ""
+
+#. な、何かって言うか…えっと…
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "D-Do I...? Um..."
+msgstr ""
+
+#. お、おまる！
+#. あんたは…それでいいの！？
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "O-Omaru! Are you really okay with this!?"
+msgstr ""
+
+#. …えっ？
+msgctxt "0014 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. いいに決まってるだろ…
+#. こいつは、ずっと逃げたがってたんだぞ？
+msgctxt "0015 | NAGISA SHINGETSU"
+msgid "Of course she is, this is what she wanted\n"
+"all this time."
+msgstr ""
+
+#. あ、あんたには聞いてない！
+#. あたしは…おまるに聞いてるのよっ！
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "I-I wasn't talking to you! I'm asking Omaru!"
+msgstr ""
+
+#. ………………
+msgctxt "0017 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. どうして、こいつが街の外に出るのを
+#. ジャマしようとするんだよ…
+msgctxt "0018 | NAGISA SHINGETSU"
+msgid "She wants to leave this town, why are you\n"
+"getting in her way?"
+msgstr ""
+
+#. お前らは仲間なんだろ？
+#. だったら、仲間の気持ちを尊重してやれよ。
+msgctxt "0019 | NAGISA SHINGETSU"
+msgid "You're on the same side, right? Then you\n"
+"should respect her feelings."
+msgstr ""
+
+#. 仲間の気持ちを…？
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "Her feelings...?"
+msgstr ""
+
+#. う、うるさいわよ…
+#. あんたなんかに…言われたくない。
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "Sh-Shut up, you have no right to say that..."
+msgstr ""
+
+#. 大丈夫だ、何も心配するな。
+#. 僕が責任を持って<CLT 03>『秘密の抜け道』<CLT>まで案内する。
+msgctxt "0022 | NAGISA SHINGETSU"
+msgid "It's going to be alright. I will personally guide\n"
+"you to the <CLT 03>secret passageway<CLT>. No need to worry."
+msgstr ""
+
+#. ………………
+msgctxt "0023 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. …行くぞ。
+msgctxt "0024 | NAGISA SHINGETSU"
+msgid "...Let's go."
+msgstr ""
+
+#. 新月くん…！
+msgctxt "0025 | KOTOKO UTSUGI"
+msgid "Nagisa!"
+msgstr ""
+
+#. …お前は付いて来るな。
+msgctxt "0026 | NAGISA SHINGETSU"
+msgid "...Don't follow us."
+msgstr ""
+
+#. で、でも…
+msgctxt "0027 | KOTOKO UTSUGI"
+msgid "B-But..."
+msgstr ""
+
+#. …モナカちゃんに嫌われたくないだろ？
+msgctxt "0028 | NAGISA SHINGETSU"
+msgid "...You don't want Monaca to hate you, do you?"
+msgstr ""
+
+#. ………………
+msgctxt "0029 | KOTOKO UTSUGI"
+msgid "..."
+msgstr ""
+

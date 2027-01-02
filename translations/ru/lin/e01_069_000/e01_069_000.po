@@ -1,0 +1,112 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:51\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e01_069_000/e01_069_000.po\n"
+"X-Crowdin-File-ID: 1553\n"
+
+#. ウソだろ…なんだよこれ…
+#. 橋が崩れちまってるじゃねーか…
+msgctxt "0001 | YUUTA ASAHINA"
+msgid "Are you kidding me...? What's goin' on here!?\n"
+"The bridge collapsed!"
+msgstr ""
+
+#. そ、そんな…！　どうにかなんないの…？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "N-No! Isn't there something we can do?"
+msgstr ""
+
+#. どうにもなんねーよ…！
+#. もう無理だ…これじゃあ橋は渡れねー…
+msgctxt "0003 | YUUTA ASAHINA"
+msgid "There's nothing we can do... It's impossible\n"
+"to get over the bridge now!"
+msgstr ""
+
+#. 後少しだってのにふざけんなよ！
+#. なんなんだよ、これっ！
+msgctxt "0004 | YUUTA ASAHINA"
+msgid "Dammit! We were almost there... Stop screwing\n"
+"with us! What the hell is this!?"
+msgstr ""
+
+#. フン…情けないわね…
+#. ちょっと上手くいかないくらいで…すぐに諦めて。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Hmph, how pathetic... Giving up right away\n"
+"just because things got a little screwed up."
+msgstr ""
+
+#. そうやって喚いてる元気があるなら…
+#. まずは、体を動かしたらどうなの？
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "If you have the energy to shout and scream like\n"
+"that, use it to move your weak ass instead!"
+msgstr ""
+
+#. は？　体を動かすって…どうすんだよ？
+msgctxt "0007 | YUUTA ASAHINA"
+msgid "Huh? M-Move...?"
+msgstr ""
+
+#. 引き返すのよ…
+#. ここも…いつ崩れるかわからないじゃない…
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "Just go back to the city. This part of the\n"
+"bridge might be unstable as well."
+msgstr ""
+
+#. 引き返すって…
+#. また、あの街に戻らないといけないの？
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Go back!? You want us to actually go back there!?"
+msgstr ""
+
+#. それしか…ないでしょ…
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "Yes. That's the only way..."
+msgstr ""
+
+#. 生き残る為には…楽な道ばっかり選べないのよ…
+#. 辛い道だって…選ばなくちゃならなくて…
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "If you wanna live, you can't always take the easy\n"
+"path. Sometimes, you gotta take the painful ones."
+msgstr ""
+
+#. そうやって…苦しんでのた打ち回りながら…
+#. やっと…生き残ってくんじゃないの…
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "On that path you might suffer and writhe in pain,\n"
+"but at least you'll survive."
+msgstr ""
+
+#. まるで…体験談みたいに言うんだな。
+msgctxt "0013 | YUUTA ASAHINA"
+msgid "...You say that as if you've experienced\n"
+"it before."
+msgstr ""
+
+#. …フン。
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "...Hmph."
+msgstr ""
+
+#. な、何っ…！？
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Wh-What?"
+msgstr ""
+

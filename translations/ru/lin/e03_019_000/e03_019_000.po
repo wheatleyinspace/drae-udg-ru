@@ -1,0 +1,488 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:53\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e03_019_000/e03_019_000.po\n"
+"X-Crowdin-File-ID: 1775\n"
+
+#. …でな、ジミヘンがオレ様のライブに来たんだ！
+#. しかも３回も！　ま、夢の中でだけどな！
+msgctxt "0001 | KUROKUMA"
+msgid "...And then, Hendrix himself came to my live\n"
+"concert three times! In my dreams, anyway."
+msgstr ""
+
+#. つーか、まだ喋ってると思ったか？
+#. そうだよ、まーだ喋ってんだよ！
+msgctxt "0002 | KUROKUMA"
+msgid "What, you didn't think I'd still be talkin'? \n"
+"Well guess what? I'm stiiill talkin'!"
+msgstr ""
+
+#. ところで、その肉林パーティーＩＮ血の池地獄は、
+#. いつから始まるんだい？
+msgctxt "0003 | KUROKUMA"
+msgid "Hey by the way, when is that meat party with the\n"
+"pool of blood in Hell gonna start?"
+msgstr ""
+
+#. こいつは世紀末なイベントになりそうだなぁ！
+#. 嫁を質に入れてでも行かねーとなぁ！
+msgctxt "0004 | KUROKUMA"
+msgid "This is gonna be a once in a century event! I'd go\n"
+"even if I had to pawn off my wife for a ticket!"
+msgstr ""
+
+#. ギャッハー！　皆殺しバンザーイ！！
+msgctxt "0005 | KUROKUMA"
+msgid "Hahaha! Massacre! Banzaaai!"
+msgstr ""
+
+#. ミ・ナ・ゴ・ロ・シ！　３・７・５・６・４！
+msgctxt "0006 | KUROKUMA"
+msgid "M to the A to the motherfuckin' \"ssacre\"!"
+msgstr ""
+
+#. くぎゅう！　やっぱ最高のフレーズだな！
+#. 神に祝福された魔法のフレーズだぜ！
+msgctxt "0007 | KUROKUMA"
+msgid "Oh yeah! Massacre, what an awesome word! It's\n"
+"downright magical!"
+msgstr ""
+
+#. ナカトミノカマタリくらいグレートな響きで、
+#. コノムネノタカマリが止まらねーぜ！
+msgctxt "0008 | KUROKUMA"
+msgid "It has a great ring to it, a beat to it, the\n"
+"beatbox beating of my heart!"
+msgstr ""
+
+#. ギャーッハッハハッハ！
+msgctxt "0009 | KUROKUMA"
+msgid "Hahahaha!"
+msgstr ""
+
+#. でな、ジミヘンが…
+msgctxt "0010 | KUROKUMA"
+msgid "So yeah anyway, Hendrix was like--"
+msgstr ""
+
+#. …おい、いつまで喋ってるんだよ。
+msgctxt "0011 | NAGISA SHINGETSU"
+msgid "Hey, how much longer are you gonna talk?"
+msgstr ""
+
+#. 止めんな！　殺すぞ！
+#. オレ様のファンがテメーを殺すぞ！
+msgctxt "0012 | KUROKUMA"
+msgid "Hey, you can't stop me! I'd kill you!\n"
+"My *fans* would kill you!"
+msgstr ""
+
+#. それとも、オレ様の事を大好きにしてやろーか！？
+#. 横断歩道で立ち往生する老婆を救う所を見せんぞ！
+msgctxt "0013 | KUROKUMA"
+msgid "Or maybe I just have to win you over. Should I go\n"
+"help a granny cross the street or somethin'!?"
+msgstr ""
+
+#. まったく、オレ様の軽妙なトークをジャマするなんて、
+#. ＯＢなヤローだぜ！
+msgctxt "0014 | KUROKUMA"
+msgid "Jeez, interjectin' into my witty banter!? You\n"
+"HI bastard!"
+msgstr ""
+
+#. <CLT 03>恐ろしい（Ｏ）バカ（Ｂ）<CLT>な！
+#. ギャーッハッハハッハ！
+msgctxt "0015 | KUROKUMA"
+msgid "<CLT 03>Horrific (H) Idiot (I)<CLT>! Hahahaha!"
+msgstr ""
+
+#. やっぱ、黙っててー。
+msgctxt "0016 | MONACA"
+msgid "...Never mind, just be quiet."
+msgstr ""
+
+#. ………………………………………………………………
+msgctxt "0017 | KUROKUMA"
+msgid "..."
+msgstr ""
+
+#. うーん、たまには相談してあげようと思ったけど、
+#. 失敗だったかー。
+msgctxt "0018 | MONACA"
+msgid "I figured it would be a good idea to ask for\n"
+"advice every once in a while, but I guess not."
+msgstr ""
+
+#. いくら<CLT 03>“相談役”<CLT>と言え、毎回このレベルの騒音を
+#. まき散らされたんじゃ堪らないな…
+msgctxt "0019 | NAGISA SHINGETSU"
+msgid "He may be our <CLT 03>Advisor<CLT>, but I really cannot stand\n"
+"all the noise every single time..."
+msgstr ""
+
+#. オトナを痛め付けるアイデアなら散々貰いましたし、
+#. そろそろ破棄処分でも良いかもしれませんね。
+msgctxt "0020 | KOTOKO UTSUGI"
+msgid "We already have great ideas for hurting the\n"
+"adults, so we can get rid of him if we want..."
+msgstr ""
+
+#. でもさー、ただでさえ仲間が減っちゃったんだし、
+#. こうやってマナーモードにしておけば平気だよー？
+msgctxt "0021 | MONACA"
+msgid "But we've already lost so many of our friends.\n"
+"Let's just keep him in silent mode, hm?"
+msgstr ""
+
+#. ………………………………………………………………
+msgctxt "0022 | KUROKUMA"
+msgid "..."
+msgstr ""
+
+#. うふふっ、モナカちゃんは優しいですね。
+#. それなら私も異議なしでーす。
+msgctxt "0023 | KOTOKO UTSUGI"
+msgid "Ufufu, you're so nice, Monaca! In that case,\n"
+"I have no objections!"
+msgstr ""
+
+#. モナカちゃんがいいなら…僕はいいけど。
+msgctxt "0024 | NAGISA SHINGETSU"
+msgid "If Monaca is fine with it...so am I."
+msgstr ""
+
+#. それより、新月くんの作戦を聞かせてよ。
+#. どうやって、レジスタンスを全滅させるのー？
+msgctxt "0025 | MONACA"
+msgid "Now, let's hear about this plan of yours, Nagisa.\n"
+"How are we gonna annihilate the Resistance?"
+msgstr ""
+
+#. …簡単な話さ。
+#. あいつらの秘密基地を叩くんだよ。
+msgctxt "0026 | NAGISA SHINGETSU"
+msgid "Simple, really. We crush their secret base."
+msgstr ""
+
+#. えっ？　秘密基地の場所がわかったんですか？
+msgctxt "0027 | KOTOKO UTSUGI"
+msgid "Huh? Did you find out where it is?"
+msgstr ""
+
+#. あぁ、安全だと思っていた秘密基地が襲われれば、
+#. あいつら慌てて巣穴から飛び出してくるぞ。
+msgctxt "0028 | NAGISA SHINGETSU"
+msgid "Yes. If we ambush the place they believed to be\n"
+"safe, they will panic and be flushed out."
+msgstr ""
+
+#. そして、巣を失ったアリは、
+#. 次の巣を作るまで地上をさまようしかない…
+msgctxt "0029 | NAGISA SHINGETSU"
+msgid "Like ants who've lost their nest, they will\n"
+"wander aimlessly above ground."
+msgstr ""
+
+#. その隙に、魔物共を１匹残らずぶっ潰すんだ。
+#. そうすればレジスタンスは全滅だ。
+msgctxt "0030 | NAGISA SHINGETSU"
+msgid "And in that weakened state, we crush every last\n"
+"one of them. The Resistance dies with them."
+msgstr ""
+
+#. きゃーん！　新月くんったらエゲツないでーす！
+#. 仲間じゃなかったらお漏らしモノですよ！
+msgctxt "0031 | KOTOKO UTSUGI"
+msgid "Oooh, Nagisa! How vulgar! If you weren't on our\n"
+"side, I'd totally pee my pants in fear!"
+msgstr ""
+
+#. 当然だ…僕達には魔物を殺す権利があるんだ。
+#. あいつらは僕達にそれだけの事をやったんだ…
+msgctxt "0032 | NAGISA SHINGETSU"
+msgid "Of course, we have every right to kill them.\n"
+"They've quite earned their fate."
+msgstr ""
+
+#. うんうん、権利かー。
+#. さすがは新リーダー、いい事言うにゃー。
+msgctxt "0033 | MONACA"
+msgid "Yep, yep, right! As expected of our new leader,\n"
+"you sure have a good plan, meow!"
+msgstr ""
+
+#. でもさ、権利だけじゃなくて義務もじゃない？
+msgctxt "0034 | MONACA"
+msgid "But, instead of \"right to kill them\"...\n"
+"Isn't it more like \"duty\"?"
+msgstr ""
+
+#. <CLT 03>“希望の戦士”<CLT>は絶対に魔物を全滅させるって、
+#. ジュンコお姉ちゃんとも約束したでしょ？
+msgctxt "0035 | MONACA"
+msgid "We promised Big Sis Junko that the\n"
+"<CLT 03>Warriors of Hope<CLT> will annihilate the Demons."
+msgstr ""
+
+#. ひゅーひゅー！　新月くんもモナカちゃんも、
+#. エゲツなくてカッコイイでーす！
+msgctxt "0036 | KOTOKO UTSUGI"
+msgid "Wooo wooo, Nagisa and Monaca are so\n"
+"vulgar! So cool!"
+msgstr ""
+
+#. これは私も負けていられませんね。
+#. 頑張って、魔物を狩って狩って狩りまくらないと。
+msgctxt "0037 | KOTOKO UTSUGI"
+msgid "There's no way I can lose now! I gotta work\n"
+"hard and hunt, hunt, hunt down those Demons!"
+msgstr ""
+
+#. うふふっ、仲間は少なくなっちゃったけど、
+#. 盛り上がってきたねー。
+msgctxt "0038 | MONACA"
+msgid "Ufufu, even though our team is missing a few\n"
+"members, we're really getting pumped up!"
+msgstr ""
+
+#. …ね？　みんなもそう思うでしょ？
+msgctxt "0039 | MONACA"
+msgid "...Right? You guys think so too, yeah?"
+msgstr ""
+
+#. あぁ、まったくだぜ！
+#. 相槌がヘドバンになっちまうレベルで同意だ！
+msgctxt "0040 | KUROKUMA"
+msgid "Oh fosho! I agree so hard my nodding\n"
+"looks like headbanging!"
+msgstr ""
+
+#. でもよー、<CLT 03>“相談役”<CLT>のオレ様抜きで
+#. こんなナイスな作戦を思い付くなんてテメーらも成長…
+msgctxt "0041 | KUROKUMA"
+msgid "Comin' up with that bitchin' plan, all without\n"
+"your <CLT 03>Advisor<CLT>? You sure have grown!"
+msgstr ""
+
+#. おおーっと！　オトナになりたくねーテメーらに
+#. <CLT 03>『成長した』<CLT>なんて言っても嬉しくねーよな！
+msgctxt "0042 | KUROKUMA"
+msgid "Whoops! I didn't mean like, <CLT 03>grown<CLT> like...in\n"
+"the adult way! You guys wouldn't like that!"
+msgstr ""
+
+#. 忍者に向かって<CLT 03>『存在感ありますね』<CLT>って、
+#. 褒めちまうようなモンだったな！
+msgctxt "0043 | KUROKUMA"
+msgid "It's like complimentin' a ninja for\n"
+"<CLT 03>standing out so much<CLT>!"
+msgstr ""
+
+#. くぎゅうー！　あっぶねー、あっぶねー！
+msgctxt "0044 | KUROKUMA"
+msgid "Phew! That was a close one! Daaamn close!"
+msgstr ""
+
+#. おい、なんで喋ってるんだよ…
+#. まだモナカちゃんのお許しは出てないだろ。
+msgctxt "0045 | NAGISA SHINGETSU"
+msgid "Hey, why are you talking? Monaca didn't\n"
+"give you permission."
+msgstr ""
+
+#. 勘弁してくれよ、新月ボーイ！
+#. 話を振ってくれたのはモナカちゃんだぜー？
+msgctxt "0046 | KUROKUMA"
+msgid "Aw, be easy on me, Naggy-sa! Monaca brought it up!"
+msgstr ""
+
+#. <CLT 03>『みんなもそう思うでしょ？』<CLT>って言ったろ？
+#. 当然、オレ様もそこに含まれてんじゃねーかよ。
+msgctxt "0047 | KUROKUMA"
+msgid "Didn't you hear her say, <CLT 03>\"you guys think so\"<CLT>?\n"
+"Obviouslyyy I'm included in there!"
+msgstr ""
+
+#. なぁー？　モナカちゃーん？
+msgctxt "0048 | KUROKUMA"
+msgid "Riiight Monaca!?"
+msgstr ""
+
+#. …ん？　そんなつもりなかったけど。
+msgctxt "0049 | MONACA"
+msgid "...Hm? I didn't mean that at all."
+msgstr ""
+
+#. ポンポポポポーン！！
+msgctxt "0050 | KUROKUMA"
+msgid "Dun dun duuun!"
+msgstr ""
+
+#. ま、待ってくれ！
+#. 確かに今までは喋り過ぎたかもしれねーけど…
+msgctxt "0051 | KUROKUMA"
+msgid "Hooold up! It's true that I maaay have chatted\n"
+"just a little too much..."
+msgstr ""
+
+#. オレ様は喋る事だけが生き甲斐なんだ！
+#. これ以上黙ってろって言われたら死んじまうぜ！
+msgctxt "0052 | KUROKUMA"
+msgid "But talkin' is like, my whole purpose in life!\n"
+"If you tell me to shut up again, I'll die!"
+msgstr ""
+
+#. ギャー！　死ぬ死ぬー！
+#. 多分絶対マジで死んじまーーーーう！！
+msgctxt "0053 | KUROKUMA"
+msgid "Dieee I tell ya! Probably, definitely, no,\n"
+"seriously gonna die!"
+msgstr ""
+
+#. もー、しょうがないなぁ…
+#. じゃあ、ちょっとだけだよー？
+msgctxt "0054 | MONACA"
+msgid "Jeez, you're hopeless... Fine, just keep\n"
+"it down, okay?"
+msgstr ""
+
+#. ぶふふ、<CLT 03>『ありがとう』<CLT>は言わないぜ。
+msgctxt "0055 | KUROKUMA"
+msgid "Hahaha, I ain't gonna say <CLT 03>\"thank you.\"<CLT>"
+msgstr ""
+
+#. テメーらの中に、心を読む特殊能力を持つヤツがいたら、
+#. その言葉がウソだってバレちまうからな。
+msgctxt "0056 | KUROKUMA"
+msgid "Aw gee, I sure hope there's no one in your\n"
+"group that can read minds..."
+msgstr ""
+
+#. オレ様…バレるウソはつきたくねーんだよ。
+msgctxt "0057 | KUROKUMA"
+msgid "Don't wanna say a lie that's gonna get\n"
+"sniffed right out!"
+msgstr ""
+
+#. ギャハハハハハッ！　ギャーッハハハハハハハ！
+msgctxt "0058 | KUROKUMA"
+msgid "Hahahaha! Oh, yeah..."
+msgstr ""
+
+#. はぁ、まったく…
+msgctxt "0059 | NAGISA SHINGETSU"
+msgid "*sigh* Seriously..."
+msgstr ""
+
+#. みんなー！　またまた遅れてゴメンねー！
+msgctxt "0060 | SERVANT"
+msgid "Hellooo! I apologize for being\n"
+"late again, everyone."
+msgstr ""
+
+#. おいおーい、テメーはどこ行ってたんだ！
+#. せっかくのオレ様のトークを聞き逃しちまったぞ！？
+msgctxt "0061 | KUROKUMA"
+msgid "Hey, hey, hey! Where the hell've *you* been!?\n"
+"You totally missed my hilarious dialogue!"
+msgstr ""
+
+#. ちょっと<CLT 03>“戦士”<CLT>さんにお使いを頼まれてたんだ。
+#. いやー、甘栗なんて見つけるの苦労したよ…
+msgctxt "0062 | SERVANT"
+msgid "I was running an errand for our Miss <CLT 03>Fighter<CLT>.\n"
+"It sure was difficult finding sweet chestnuts!"
+msgstr ""
+
+#. …ちゃんと剥いた甘栗ですか？
+msgctxt "0063 | KOTOKO UTSUGI"
+msgid "...Are these chestnuts properly peeled?"
+msgstr ""
+
+#. …え？　剥いてないけど？
+msgctxt "0064 | SERVANT"
+msgid "...I'm sorry? No, why?"
+msgstr ""
+
+#. びーっくり、くりっくり～♪
+msgctxt "0065 | KOTOKO UTSUGI"
+msgid "What are you, nuts!?"
+msgstr ""
+
+#. …って、本当にびっくりですよ！
+msgctxt "0066 | KOTOKO UTSUGI"
+msgid "This is downright nuts!"
+msgstr ""
+
+#. 私が頼んだのは<CLT 03>“剥いてある栗”<CLT>ですよ。
+#. <CLT 03>“剥いてない栗”<CLT>なんて、もはや別の食べ物です。
+msgctxt "0067 | KOTOKO UTSUGI"
+msgid "I asked for <CLT 03>peeled nuts<CLT>! <CLT 03>Unpeeled nuts<CLT> are\n"
+"like, a completely different food."
+msgstr ""
+
+#. うーん、さすがは大女優さん…
+#. 注文が細かいね。
+msgctxt "0068 | SERVANT"
+msgid "Ah, as expected of the great Miss Actress, your\n"
+"orders are quite detailed."
+msgstr ""
+
+#. ねぇ…そんな古い話題に触れてると、
+#. いくら<CLT 03>“召使い”<CLT>でも…殺しますよ？
+msgctxt "0069 | KOTOKO UTSUGI"
+msgid "Hey, even if you're our <CLT 03>servant<CLT>... You keep\n"
+"bringing up ancient history and I'll kill you."
+msgstr ""
+
+#. ごめんごめん…栗ならボクが剥くから許してよ。
+msgctxt "0070 | SERVANT"
+msgid "Sorry, sorry. I'll peel the nuts for\n"
+"you, forgive me."
+msgstr ""
+
+#. 仕方ないですね、許し…
+msgctxt "0071 | KOTOKO UTSUGI"
+msgid "...Guess I have no choice. I'll forgive you."
+msgstr ""
+
+#. …ませーん！！
+msgctxt "0072 | KOTOKO UTSUGI"
+msgid "Nooot!"
+msgstr ""
+
+#. えーい、えーい！　役立たずの召使いなんて、
+#. こんな目に遭わせちゃうんですからねーだ！
+msgctxt "0073 | KOTOKO UTSUGI"
+msgid "Take this! Take this! Useless servants deserve\n"
+"to end up like this!"
+msgstr ""
+
+#. ギャッハッハッハー！
+#. いいぞ、いいぞ！　やっちまえー！
+msgctxt "0074 | KUROKUMA"
+msgid "Hahaha! Good, good! Go for it!"
+msgstr ""
+
+#. あはは、参ったなぁ…
+#. 甘い物はあんまり得意じゃないんだけど。
+msgctxt "0075 | SERVANT"
+msgid "Ah, this is troubling... I prefer salty things\n"
+"to sweet ones..."
+msgstr ""
+

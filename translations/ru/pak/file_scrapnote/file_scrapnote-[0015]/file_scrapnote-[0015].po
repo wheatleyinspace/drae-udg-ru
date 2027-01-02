@@ -1,0 +1,85 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:03\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0015]/file_scrapnote-[0015].po\n"
+"X-Crowdin-File-ID: 2681\n"
+
+#. 煙蛇太郎の手記
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Memoirs of Jataro Kemuri"
+msgstr ""
+
+#. えへへっ！　えへへへへへへへへへへ！
+#. 　
+#. ボクちんに狩られる時の魔物の顔ったら、
+#. 本当にいつも最高だなぁ。
+#. 温めた牛乳の表面はいつもダラダラだなぁ。
+#. 追いつめられた魔物は奥歯をぎゅっと噛むか、
+#. だらしなく口をぽかぁんと開けるかどっちかだけど、
+#. 最後には両方とも、
+#. 少ぉしだけ奥歯を浮かせてガタガタ震わせるんだよね。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Ehehe! Ehehehehehehe!\n"
+"The faces the Demons make when I'm hunting them\n"
+"is seriously always the best. The very top of\n"
+"warmed milk is always gooey. When a Demon is up\n"
+"against a wall they always clench their teeth\n"
+"or open their lips slowly. But in the end, when\n"
+"I kill them, they always open their lips\n"
+"and shudder like crazy."
+msgstr ""
+
+#. それにしても、コンビニに入る時のベルの音って、
+#. どこのも個性的でカワイイよね。
+#. あれを作ってる人は、きっと性格が悪いに違いないよ。
+#. きれいなモノやカワイイモノを作る人は、
+#. 決まって性格が悪いからね。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "Anyways, the sound of the bell that rings when\n"
+"you enter a store is so cute sounding, right?\n"
+"People who make those things must have a\n"
+"bad personality. People who make pretty or\n"
+"cute things have bad attitudes."
+msgstr ""
+
+#. その点、ボクはあんなおぞましいジオラマを
+#. 作っているくせに、性格も顔も悪くって…
+#. あはは！　ボクちんったら異端過ぎるよ！
+#. 炊飯器から漂うお米の匂いって、
+#. 時々気持ち悪くなるよね。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "On the other hand, I don't make pretty things,\n"
+"I make horrible dioramas, but my face and my\n"
+"personality is horrible too! Am I the only\n"
+"one whose tummy hurts when they smell\n"
+"rice from a rice cooker?"
+msgstr ""
+
+#. やっぱり、魔物を狩るときは挟み撃ちが最高だよ。
+#. 右を向いても左を向いても、
+#. 前を向いても後ろを向いても殺される…
+#. 最後には絶望して目を閉じちゃうのが、
+#. 本当に素敵なんだよなぁ。
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "I always knew it, it's always the best to attack\n"
+"from both sides when hunting Demons. That way,\n"
+"even if they go left or right or go back, they\n"
+"always end up getting killed.\n"
+"The moment just when they fall into despair\n"
+"and know they are going to die is really,\n"
+"always, splendid."
+msgstr ""
+

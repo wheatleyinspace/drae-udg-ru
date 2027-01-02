@@ -1,0 +1,91 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:54\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e03_029_001/e03_029_001.po\n"
+"X-Crowdin-File-ID: 1801\n"
+
+#. ど、どうして…ここにモノクマが？
+msgctxt "0001 | ADULT M"
+msgid "Wh-Why are there Monokumas here...?"
+msgstr ""
+
+#. この秘密基地は、
+#. ガキ共に知られてないはずじゃなかったのかよ！？
+msgctxt "0002 | ADULT P"
+msgid "How did the children find out about\n"
+"this place!?"
+msgstr ""
+
+#. バカ野郎！　今は逃げるほうが先だ！
+msgctxt "0003 | HAIJI TOUWA"
+msgid "That's not important right now! Just run!"
+msgstr ""
+
+#. あ、あたし達も…逃げた方が良さそうね。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "M-Maybe we should run, too..."
+msgstr ""
+
+#. …待って！
+msgctxt "0005 | SHIROKUMA"
+msgid "...Wait!"
+msgstr ""
+
+#. お願いだよ…みんなを守って！
+msgctxt "0006 | SHIROKUMA"
+msgid "Please...protect everyone!"
+msgstr ""
+
+#. …ま、守る？
+msgctxt "0007 | KOMARU NAEGI"
+msgid "P-Protect?"
+msgstr ""
+
+#. このままだと、みんなが殺されちゃうよ！
+#. せめて時間稼ぎだけでいいから…
+msgctxt "0008 | SHIROKUMA"
+msgid "If this keeps up, everyone will be killed!\n"
+"If you can at least buy us some time..."
+msgstr ""
+
+#. お願いだよっ！
+#. キミ達の力を貸して欲しいんだ！
+msgctxt "0009 | SHIROKUMA"
+msgid "I beg you, please! We need you!"
+msgstr ""
+
+#. 四の五の言ってる場合じゃないわよ。
+#. やらなきゃ…こっちの命だって危ないんだし…
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "...Now's not the time to argue. If we don't\n"
+"fight, our lives are in danger too."
+msgstr ""
+
+#. ………………
+msgctxt "0011 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. わ、わかったよ…
+msgctxt "0012 | KOMARU NAEGI"
+msgid "F-Fine."
+msgstr ""
+
+#. ………………
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+

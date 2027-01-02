@@ -1,0 +1,52 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:01\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e81_008_005/e81_008_005.po\n"
+"X-Crowdin-File-ID: 2533\n"
+
+#. なんか…他の部屋と違う雰囲気だね。
+#. 戦うっていうか…謎解き？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "This room feels different than the others... It's\n"
+"less of a fighting stage and more like a riddle."
+msgstr ""
+
+#. 3048
+msgctxt "0002 | KOMARU NAEGI"
+msgid "3048"
+msgstr ""
+
+#. あっちにあった肖像画は見た？
+#. あの並べられてる順番が怪しいと思うんだけど…
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Did you see the portraits over there? I thought\n"
+"they looked suspicious..."
+msgstr ""
+
+#. ひょっとして…モノクマを操るとか？
+#. その上で…何かを肖像画の順番に並び換えるとか…
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Maybe...you control the Monokumas? And that\n"
+"gives you a clue for the password?"
+msgstr ""
+
+#. 鏡は…わたし自身だから…
+#. 『わたし自身の目で見た数字』って事でいいんだよね？
+msgctxt "0005 | KOMARU NAEGI"
+msgid "The mirror is me...so then the number I\n"
+"saw in my own eyes must be..."
+msgstr ""
+

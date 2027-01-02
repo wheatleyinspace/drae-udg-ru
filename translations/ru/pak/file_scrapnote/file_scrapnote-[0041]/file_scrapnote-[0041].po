@@ -1,0 +1,40 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:04\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0041]/file_scrapnote-[0041].po\n"
+"X-Crowdin-File-ID: 2733\n"
+
+#. 塔和グループの規模
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Towa Group's Scale"
+msgstr ""
+
+#. 国内最大手の家電メーカー『ＫＡＮＴＯ』は今月未明、
+#. 来月付で塔和グループの傘下に入る旨を表明した。
+#. 現在、塔和グループの傘下企業の総数は
+#. ８０００にも上る。
+#. 同グループが統治する塔和シティと合わせて、
+#. 今後の動向が注目されている。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "It was declared early this month that the largest\n"
+"household electric appliance manufacturing\n"
+"company, \"Kanto,\" has been acquired by Towa\n"
+"Group. This brings the number of subsidiaries\n"
+"owned by Towa Group up to 8,000. Towa Group, and\n"
+"by extension Towa City, has been receiving\n"
+"a lot of attention as of late."
+msgstr ""
+

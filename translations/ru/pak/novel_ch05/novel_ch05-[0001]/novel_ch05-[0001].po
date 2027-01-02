@@ -1,0 +1,824 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:05\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/novel_ch05/novel_ch05-[0001]/novel_ch05-[0001].po\n"
+"X-Crowdin-File-ID: 2811\n"
+
+#. 【葉隠康比呂】
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "【Yasuhiro Hagakure】"
+msgstr ""
+
+#. ０から１００の超加速――
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "The superpowered acceleration from 0 to 60--"
+msgstr ""
+
+#. 腰の脇の部位から目一杯の蒸気を噴射して、ロボットが
+#. こちらへと駆けて来る。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "Jetting steam from the waist, the robot\n"
+"soars straight at us."
+msgstr ""
+
+#. 占いではなく実感としてわかる。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "In a few seconds, we're goners."
+msgstr ""
+
+#. 数秒後には、俺達は命を落としている。
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "I don't need fortune telling to see that happening."
+msgstr ""
+
+#. 大斧でそれぞれ２つに割られて、スイカの残飯のように
+#. なる。
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "We're gonna be split in two with that axe like\n"
+"sliced watermelon."
+msgstr ""
+
+#. だって、もう、何も――
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "After all..."
+msgstr ""
+
+#. 成す術はねぇ。
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "We're out of options."
+msgstr ""
+
+#. 花音っちは足を負傷していて、女子小学生と肉弾戦をや
+#. り合うことはできねぇし、せっかくのハッキング銃はタ
+#. マが切れちまってる。
+msgctxt "0009 | EMPTY SPEAKER"
+msgid "Kanon's leg is injured, so we can't run, we can't\n"
+"fight, and the Hacking Gun is out of ammo."
+msgstr ""
+
+#. 「…………」
+msgctxt "0010 | EMPTY SPEAKER"
+msgid "\"...\""
+msgstr ""
+
+#. 俺は何をやってんだ…
+msgctxt "0011 | EMPTY SPEAKER"
+msgid "What am I doing...?"
+msgstr ""
+
+#. いつまでもギャグ要員でいられないと、俺は未来機関だ
+#. からと、正義面で突き進んだ結果がコレだ。
+msgctxt "0012 | EMPTY SPEAKER"
+msgid "This is what I get for trying to be a hero instead\n"
+"of the comic relief guy."
+msgstr ""
+
+#. 何も解決できてねぇ。
+msgctxt "0013 | EMPTY SPEAKER"
+msgid "I didn't solve anything."
+msgstr ""
+
+#. 潰される命がひとつ増えただけだ。
+msgctxt "0014 | EMPTY SPEAKER"
+msgid "I just added myself to the list of casualties."
+msgstr ""
+
+#. やっぱり、らしくないことなんかするもんじゃねぇ…
+msgctxt "0015 | EMPTY SPEAKER"
+msgid "I really should stop trying stuff that's\n"
+"just not like me..."
+msgstr ""
+
+#. 成長なんてクソ喰らえだ…
+msgctxt "0016 | EMPTY SPEAKER"
+msgid "Screw all that \"personal growth\" stuff..."
+msgstr ""
+
+#. 「…終わった」
+msgctxt "0017 | EMPTY SPEAKER"
+msgid "\"...Game over.\""
+msgstr ""
+
+#. 肩から力が抜ける。
+msgctxt "0018 | EMPTY SPEAKER"
+msgid "My shoulders go limp."
+msgstr ""
+
+#. その場に花音っちを落としちまう。
+msgctxt "0019 | EMPTY SPEAKER"
+msgid "I'm about to drop Kanon right there."
+msgstr ""
+
+#. 俺もその場に膝を折っちまう。
+msgctxt "0020 | EMPTY SPEAKER"
+msgid "My legs weaken, and I fall on my knees."
+msgstr ""
+
+#. ポケットから占い道具やら携帯やらが零れ落ちる。
+msgctxt "0021 | EMPTY SPEAKER"
+msgid "My fortune telling tools and cell phone\n"
+"drop out of my pocket."
+msgstr ""
+
+#. 空気を削るようなホバー音と共に、ロボットが俺らへの
+#. 距離を詰め切る。
+msgctxt "0022 | EMPTY SPEAKER"
+msgid "The sound of the robot's jets burning away the\n"
+"air in the tunnel gets closer and closer."
+msgstr ""
+
+#. 頭上に構えた大斧を、俺らの真上から振り下ろす。
+msgctxt "0023 | EMPTY SPEAKER"
+msgid "It readies its axe above its head, prepared to\n"
+"swing it down in an arc."
+msgstr ""
+
+#. 来たる死に備えて目をつむる。
+msgctxt "0024 | EMPTY SPEAKER"
+msgid "Preparing myself for death, I close my eyes."
+msgstr ""
+
+#. ………………
+msgctxt "0025 | EMPTY SPEAKER"
+msgid "..."
+msgstr ""
+
+#. ………………
+msgctxt "0026 | EMPTY SPEAKER"
+msgid "..."
+msgstr ""
+
+#. ………………
+msgctxt "0027 | EMPTY SPEAKER"
+msgid "..."
+msgstr ""
+
+#. ………………
+msgctxt "0028 | EMPTY SPEAKER"
+msgid "..."
+msgstr ""
+
+#. ………………
+msgctxt "0029 | EMPTY SPEAKER"
+msgid "..."
+msgstr ""
+
+#. ………………
+msgctxt "0030 | EMPTY SPEAKER"
+msgid "..."
+msgstr ""
+
+#. ………………
+msgctxt "0031 | EMPTY SPEAKER"
+msgid "..."
+msgstr ""
+
+#. 「…あり？」
+msgctxt "0032 | EMPTY SPEAKER"
+msgid "\"...Huh?\""
+msgstr ""
+
+#. いつまで経っても、俺の頭蓋骨は割られない。
+msgctxt "0033 | EMPTY SPEAKER"
+msgid "I'm waiting here...but my skull isn't splitting."
+msgstr ""
+
+#. 【仲島花音】
+msgctxt "0034 | EMPTY SPEAKER"
+msgid "【Kanon Nakajima】"
+msgstr ""
+
+#. その年、初めての雪が降ったとある日――
+msgctxt "0035 | EMPTY SPEAKER"
+msgid "On the day the snow first fell--"
+msgstr ""
+
+#. 白く染まった高校のグラウンドで、レオンお兄ちゃんか
+#. ら秘密のレッスンを受けた。
+msgctxt "0036 | EMPTY SPEAKER"
+msgid "I was getting a secret lesson from Leon at the\n"
+"high school, covered in the white snow."
+msgstr ""
+
+#. そんな風に表現すると、なんだかロマンチックに感じら
+#. れるけど、なんてことはない。
+msgctxt "0037 | EMPTY SPEAKER"
+msgid "Heh, when I put it that way, it kinda sounds\n"
+"romantic. But trust me, it wasn't."
+msgstr ""
+
+#. その年初めての雪というのは１月１日、つまりはお正月
+#. だからで、前日も前々日も薄らと雪は降っていた。
+msgctxt "0038 | EMPTY SPEAKER"
+msgid "It was January 1st. The snow was falling lightly."
+msgstr ""
+
+#. 秘密のレッスンというのはとどのつまり、野球のピッチ
+#. ング練習だ。
+msgctxt "0039 | EMPTY SPEAKER"
+msgid "And the \"secret lesson\" was just pitching\n"
+"practice."
+msgstr ""
+
+#. いつまで経っても上達の兆しの見えない私のために、お
+#. 兄ちゃんがコツを教えてくれることになったのだ。
+msgctxt "0040 | EMPTY SPEAKER"
+msgid "No matter how much time I spent or effort I put in,\n"
+"I showed no sign of improvement. Leon gave me hints."
+msgstr ""
+
+#. そんなしょうもないシチュエーションでも、少しの表現
+#. でキラキラ感を演出したくてしょうがない私の乙女心に
+#. 幸あれ。
+msgctxt "0041 | EMPTY SPEAKER"
+msgid "Even in a helpless situation like that, I couldn't\n"
+"help but get excited, wishing myself luck."
+msgstr ""
+
+#. 正月休みということで、グラウンドに私達以外の人影は
+#. ない。
+msgctxt "0042 | EMPTY SPEAKER"
+msgid "Because it's New Year's Day, there's no one\n"
+"else on the field."
+msgstr ""
+
+#. 「じゃ、まずはこれが手本な」
+msgctxt "0043 | EMPTY SPEAKER"
+msgid "\"Okay, let's start with the basics.\""
+msgstr ""
+
+#. グローブもはめずに、逆にお洒落手袋をはめたまま、お
+#. 兄ちゃんは私の渡した硬球を、ネットに向けてズバンと
+#. 投げた。
+msgctxt "0044 | EMPTY SPEAKER"
+msgid "Still wearing his warm gloves, Leon threw the\n"
+"ball I handed him straight at the net."
+msgstr ""
+
+#. お兄ちゃんの豪速球を受けたネットは、しばらくの間、
+#. まるで突風に吹かれ続けているかのように、重力に抗い
+#. 続けた。
+msgctxt "0045 | EMPTY SPEAKER"
+msgid "The net blew back taut for a few seconds after\n"
+"Leon's pitch hit it, defying gravity."
+msgstr ""
+
+#. 「へへっ、結構すげぇだろ？」
+msgctxt "0046 | EMPTY SPEAKER"
+msgid "\"Heheh, amazing, right?\""
+msgstr ""
+
+#. お兄ちゃんが笑いかけてくると同時、お兄ちゃんの投げ
+#. た硬球はやっと回転を止め、重力に則ってぽてんと地面
+#. に落下した。
+msgctxt "0047 | EMPTY SPEAKER"
+msgid "As Big Brother Leon grinned at me, the ball he threw\n"
+"finally stopped spinning and dropped to the ground."
+msgstr ""
+
+#. それと同時に理解した。
+msgctxt "0048 | EMPTY SPEAKER"
+msgid "That's when I truly understood."
+msgstr ""
+
+#. 私は一生を掛けても、１６０なんか投げれるようになれ
+#. ない。
+msgctxt "0049 | EMPTY SPEAKER"
+msgid "Even if I practice my whole freakin' life, I will\n"
+"never be able to pitch like that."
+msgstr ""
+
+#. 今までも試合やら甲子園のテレビ放送なんかで、お兄ちゃ
+#. んのピッチングを見たことはあったけど、やはり間近で
+#. 見ると全く持って別物だ。
+msgctxt "0050 | EMPTY SPEAKER"
+msgid "I've seen his pitching in games and on TV, but it's\n"
+"completely different watching close up."
+msgstr ""
+
+#. 「ってお前、何泣いてんだよ！？」
+msgctxt "0051 | EMPTY SPEAKER"
+msgid "\"Whoa, hey! Why the heck are you cryin'!?\""
+msgstr ""
+
+#. 「え？」
+msgctxt "0052 | EMPTY SPEAKER"
+msgid "\"Huh?\""
+msgstr ""
+
+#. 本当だ。
+msgctxt "0053 | EMPTY SPEAKER"
+msgid "He was right."
+msgstr ""
+
+#. 意識してみて初めて気づく。
+msgctxt "0054 | EMPTY SPEAKER"
+msgid "I didn't even realize it."
+msgstr ""
+
+#. 私は涙を流している。
+msgctxt "0055 | EMPTY SPEAKER"
+msgid "Tears were coming down my cheeks."
+msgstr ""
+
+#. 「ちょ、ごめん、自分でもなんで泣いてるかわかんなく
+#. て…」
+msgctxt "0056 | EMPTY SPEAKER"
+msgid "\"Oh, sorry, I... I dunno...\""
+msgstr ""
+
+#. そんな風にごまかしたけど、嘘だ。
+msgctxt "0057 | EMPTY SPEAKER"
+msgid "I tried to lie."
+msgstr ""
+
+#. 本当はわかっていた。
+msgctxt "0058 | EMPTY SPEAKER"
+msgid "But I knew the truth."
+msgstr ""
+
+#. お兄ちゃんとの賭けに、一生勝てないと気づいたから――
+msgctxt "0059 | EMPTY SPEAKER"
+msgid "I will never, ever, ever win the bet that\n"
+"I made with Big Brother Leon."
+msgstr ""
+
+#. ではない。
+msgctxt "0060 | EMPTY SPEAKER"
+msgid "Or maybe I'm crying because..."
+msgstr ""
+
+#. 感動したのだ。
+msgctxt "0061 | EMPTY SPEAKER"
+msgid "I'm so impressed."
+msgstr ""
+
+#. お兄ちゃんのピッチングが、あまりにも素晴らしくて――
+msgctxt "0062 | EMPTY SPEAKER"
+msgid "His pitching was so amazing..."
+msgstr ""
+
+#. あまりにも遠くて――
+msgctxt "0063 | EMPTY SPEAKER"
+msgid "So close..."
+msgstr ""
+
+#. 何よりも、あまりにも美しくて――
+msgctxt "0064 | EMPTY SPEAKER"
+msgid "So beautiful..."
+msgstr ""
+
+#. 私はその様に感涙しているのだ。
+msgctxt "0065 | EMPTY SPEAKER"
+msgid "It moved me to tears."
+msgstr ""
+
+#. 「なんかよくわかんねぇけど悪かったって、ほら泣くな
+#. よ」
+msgctxt "0066 | EMPTY SPEAKER"
+msgid "\"Hey, now, c'mon... I'm sorry. C'mon,\n"
+"stop crying.\""
+msgstr ""
+
+#. お兄ちゃんは何も悪くないのに、謝りながら私の頭を撫
+#. でてくれた。
+msgctxt "0067 | EMPTY SPEAKER"
+msgid "Even though Leon didn't do anything wrong,\n"
+"he patted my head and apologized."
+msgstr ""
+
+#. あんな素敵なものを見せてくれてありがとうと、こっち
+#. が御礼を言いたいくらいだったけど――
+msgctxt "0068 | EMPTY SPEAKER"
+msgid "Even though I'm the one who wants to thank him\n"
+"for showing me such an amazing throw."
+msgstr ""
+
+#. 久しぶりのお兄ちゃんの手で嬉しくて、私は涙の理由を
+#. 告げることはしなかった。
+msgctxt "0069 | EMPTY SPEAKER"
+msgid "It's been so long since he's touched me.\n"
+"His hand... I never told him why I was crying."
+msgstr ""
+
+#. 泣き止んだ私にお兄ちゃんは言った。
+msgctxt "0070 | EMPTY SPEAKER"
+msgid "When I stopped, Leon spoke to me softly."
+msgstr ""
+
+#. 「やっぱ今日はもう帰るか？」
+msgctxt "0071 | EMPTY SPEAKER"
+msgid "\"Do you wanna go home for today...?\""
+msgstr ""
+
+#. 「ううん、教えて。１６０の投げ方」
+msgctxt "0072 | EMPTY SPEAKER"
+msgid "\"No, teach me. Teach me how to throw like you.\""
+msgstr ""
+
+#. １６０なんて私に投げれっこないとは理解しつつも、レ
+#. オンお兄ちゃんのレッスンを受けたかった。
+msgctxt "0073 | EMPTY SPEAKER"
+msgid "Even though I knew there was no way I could throw\n"
+"100 mph, I just wanted Leon to teach me."
+msgstr ""
+
+#. １秒でも長くお兄ちゃんと一緒にいたかったのもそうだ
+#. し、どうすればあんなに美しい剛速球が投げられるのか、
+#. 純粋な興味関心が湧いたのだ。
+msgctxt "0074 | EMPTY SPEAKER"
+msgid "I wanted to be with him as much as I could. Even\n"
+"if it was just for a second, for something trivial."
+msgstr ""
+
+#. しかし、お兄ちゃんのレッスンは、１ミリたりとも要領
+#. を得なかった。
+msgctxt "0075 | EMPTY SPEAKER"
+msgid "Of course, I couldn't get the hang of anything\n"
+"from this lesson. Not even one bit."
+msgstr ""
+
+#. 「なんつーのかな、こう、グリンと肩を回して、ズバ
+#. ン！　って感じで腕を振り抜くんだって」
+msgctxt "0076 | EMPTY SPEAKER"
+msgid "\"So you gotta like, spin your shoulder around good,\n"
+"and then you swing your arm like bam!\""
+msgstr ""
+
+#. 「…全然わかんないよ」
+msgctxt "0077 | EMPTY SPEAKER"
+msgid "\"...I don't get it.\""
+msgstr ""
+
+#. 結局少しも上達しないまま、その日のレッスンは終わっ
+#. た。
+msgctxt "0078 | EMPTY SPEAKER"
+msgid "So at the end of the day, I didn't learn\n"
+"a single thing."
+msgstr ""
+
+#. その日のレッスンが、お兄ちゃんと私の最後の邂逅となっ
+#. た。
+msgctxt "0079 | EMPTY SPEAKER"
+msgid "That day was the last time I ever saw\n"
+"Big Brother Leon."
+msgstr ""
+
+#. お正月休みが終わって、お兄ちゃんが希望ヶ峰学園の寮
+#. に戻って――
+msgctxt "0080 | EMPTY SPEAKER"
+msgid "The New Year's break ended, and Leon returned\n"
+"to the dorms."
+msgstr ""
+
+#. しばらくして“あの事件”が始まって――
+msgctxt "0081 | EMPTY SPEAKER"
+msgid "And after that, \"the Tragedy\" began..."
+msgstr ""
+
+#. 世界はどんどん変わってしまって――
+msgctxt "0082 | EMPTY SPEAKER"
+msgid "And the world changed..."
+msgstr ""
+
+#. 私の野球の腕前だけが変わらなくて――
+msgctxt "0083 | EMPTY SPEAKER"
+msgid "I never got any better at baseball..."
+msgstr ""
+
+#. お兄ちゃんはどうだっただろう――
+msgctxt "0084 | EMPTY SPEAKER"
+msgid "I wonder what happened to Leon..."
+msgstr ""
+
+#. お兄ちゃんの気持ちは、どうだっただろう――
+msgctxt "0085 | EMPTY SPEAKER"
+msgid "I wonder how he felt about me..."
+msgstr ""
+
+#. 走馬灯というヤツだろうか――
+msgctxt "0086 | EMPTY SPEAKER"
+msgid "Always changing, like a kaleidoscope..."
+msgstr ""
+
+#. お兄ちゃんとの今までが、私の脳裏を駆け巡った。
+msgctxt "0087 | EMPTY SPEAKER"
+msgid "All the memories I shared with Big Brother Leon\n"
+"float around in my head."
+msgstr ""
+
+#. 気づくと私は、葉隠が落としたのだろう水晶玉を拾い上
+#. げ――
+msgctxt "0088 | EMPTY SPEAKER"
+msgid "Before I realize it, I pick up the crystal ball\n"
+"Yasuhiro dropped, and.."
+msgstr ""
+
+#. ロボットの肩に腰掛ける言子ちゃんに、投げつけていた。
+msgctxt "0089 | EMPTY SPEAKER"
+msgid "I threw it with all my strength at Kotoko,\n"
+"sitting on top of the robot's shoulder."
+msgstr ""
+
+#. グリンと肩を回してズバンと腕を振り抜く。
+msgctxt "0090 | EMPTY SPEAKER"
+msgid "Spin your shoulder...swing your arm..."
+msgstr ""
+
+#. やっぱりお兄ちゃんのレッスンは、１ミリたりとも要領
+#. を得ない。
+msgctxt "0091 | EMPTY SPEAKER"
+msgid "...Turns out, I really didn't learn anything\n"
+"from those lessons. Not one bit."
+msgstr ""
+
+#. しかし――
+msgctxt "0092 | EMPTY SPEAKER"
+msgid "But..."
+msgstr ""
+
+#. 私の投げた水晶玉は、理想通りの軌道を描く。
+msgctxt "0093 | EMPTY SPEAKER"
+msgid "The crystal ball I threw sails just how\n"
+"I wanted."
+msgstr ""
+
+#. 言子ちゃんの鼻っ柱に向けて突き進む。
+msgctxt "0094 | EMPTY SPEAKER"
+msgid "The heavy ball slams right onto Kotoko's nose."
+msgstr ""
+
+#. わかる。
+msgctxt "0095 | EMPTY SPEAKER"
+msgid "Somehow, I knew it..."
+msgstr ""
+
+#. 直撃する。
+msgctxt "0096 | EMPTY SPEAKER"
+msgid "I knew I would throw a strike."
+msgstr ""
+
+#. 「はうあっ！」
+msgctxt "0097 | EMPTY SPEAKER"
+msgid "\"Waaah!\""
+msgstr ""
+
+#. まるで葉隠の占いのように、私の予想通りの未来が到来
+#. した。
+msgctxt "0098 | EMPTY SPEAKER"
+msgid "Just like Yasu's fortune telling, the future\n"
+"I predicted came true."
+msgstr ""
+
+#. 顔面に水晶玉を喰らった言子ちゃんの手から、ロボット
+#. のコントローラーがこぼれ落ちる。
+msgctxt "0099 | EMPTY SPEAKER"
+msgid "Kotoko took the crystal ball to the face and\n"
+"immediately dropped the controller."
+msgstr ""
+
+#. 私達を赤い染みにするはずだったロボットが、すんでの
+#. ところで停止する。
+msgctxt "0100 | EMPTY SPEAKER"
+msgid "The robot that was about to turn us into chopped\n"
+"meat comes to a full stop."
+msgstr ""
+
+#. 私達の頭上で、黒板サイズの大斧が固まっている。
+msgctxt "0101 | EMPTY SPEAKER"
+msgid "The axe the size of a blackboard stops just\n"
+"inches away from our heads."
+msgstr ""
+
+#. …初めてだ。
+msgctxt "0102 | EMPTY SPEAKER"
+msgid "...Hey...that was a first."
+msgstr ""
+
+#. 初めて、思い通りに投げることができた。
+msgctxt "0103 | EMPTY SPEAKER"
+msgid "For the first time, I could throw just how\n"
+"I wanted."
+msgstr ""
+
+#. 当然１６０なんて速度は出ていないけど、お兄ちゃんの
+#. 芸術的なそれと比べると、へなちょこもいいところだけ
+#. ど――
+msgctxt "0104 | EMPTY SPEAKER"
+msgid "Obviously it didn't go 100 mph, and compared to\n"
+"how Leon threw, it was pretty lame..."
+msgstr ""
+
+#. どうしてだろう。
+msgctxt "0105 | EMPTY SPEAKER"
+msgid "But still, I wonder why..."
+msgstr ""
+
+#. お兄ちゃんとの賭けの内容は、私が１６０を投げられる
+#. かどうかで、全然そんなの達成できていないのに――
+msgctxt "0106 | EMPTY SPEAKER"
+msgid "The bet with Leon was to throw 100 mph. I\n"
+"didn't get anywhere near that."
+msgstr ""
+
+#. そもそもお兄ちゃんは死んでいて、賭けもクソもないの
+#. に――
+msgctxt "0107 | EMPTY SPEAKER"
+msgid "He's dead. The bet doesn't mean shit anymore."
+msgstr ""
+
+#. 嬉しいのはなんでだろう。
+msgctxt "0108 | EMPTY SPEAKER"
+msgid "But still, why do I feel happy?"
+msgstr ""
+
+#. なんで泣き出しそうになっているのだろう。
+msgctxt "0109 | EMPTY SPEAKER"
+msgid "Why do I feel like I'm about to cry?"
+msgstr ""
+
+#. そんなセンチメンタルに浸っていると、
+msgctxt "0110 | EMPTY SPEAKER"
+msgid "As sentimental feelings come over me,\n"
+"Yasuhiro shouts."
+msgstr ""
+
+#. 「い、今のうちだべ！」
+msgctxt "0111 | EMPTY SPEAKER"
+msgid "\"N-Now's our chance!\""
+msgstr ""
+
+#. 言子ちゃんの落としたコントローラー目がけて、葉隠が
+#. 走り出す。
+msgctxt "0112 | EMPTY SPEAKER"
+msgid "Yasuhiro sprints for the controller Kotoko\n"
+"dropped."
+msgstr ""
+
+#. 【葉隠康比呂】
+msgctxt "0113 | EMPTY SPEAKER"
+msgid "【Yasuhiro Hagakure】"
+msgstr ""
+
+#. 「さ、させないのですっ！　まだ開発は終了してない
+#. のですっ！」
+msgctxt "0114 | EMPTY SPEAKER"
+msgid "\"I-I won't let you! You haven't finished\n"
+"your motivation yet!\""
+msgstr ""
+
+#. 鼻の先を真っ赤に腫らした女子小学生が、コントロー
+#. ラーを拾い上げようとロボットを飛び降りる。
+msgctxt "0115 | EMPTY SPEAKER"
+msgid "The grade schooler with the swollen nose jumps off\n"
+"the robot and grabs for the controller."
+msgstr ""
+
+#. 「させるかっ！」
+msgctxt "0116 | EMPTY SPEAKER"
+msgid "\"I won't let you!\""
+msgstr ""
+
+#. せっかく花音っちがロボットを止めてくれたんだ！
+msgctxt "0117 | EMPTY SPEAKER"
+msgid "Kanon used the last of her strength to\n"
+"stop the robot!"
+msgstr ""
+
+#. このチャンスを棒に振る訳にはいかねぇ！
+msgctxt "0118 | EMPTY SPEAKER"
+msgid "I can't waste this chance!"
+msgstr ""
+
+#. 幸い、コントローラーまでの距離は俺の方が分がある。
+msgctxt "0119 | EMPTY SPEAKER"
+msgid "Fortunately, I had the advantage in distance\n"
+"and speed over this little brat."
+msgstr ""
+
+#. しかし――
+msgctxt "0120 | EMPTY SPEAKER"
+msgid "But..."
+msgstr ""
+
+#. 「お前らの相手はオレっちだって言っただろーっ！」
+msgctxt "0121 | EMPTY SPEAKER"
+msgid "\"Didn't I tell ya you guys would be facin' off\n"
+"against me next time!?\""
+msgstr ""
+
+#. 最悪な声が聞こえて足を止める。
+msgctxt "0122 | EMPTY SPEAKER"
+msgid "I hear the last voice I want to hear right now\n"
+"and stop."
+msgstr ""
+
+#. 横転した電車の脇から、全力で駆けてくる白いロボッ
+#. トが見える。
+msgctxt "0123 | EMPTY SPEAKER"
+msgid "The white robot is coming at us at full speed\n"
+"from the other side of the derailed train."
+msgstr ""
+
+#. 「っだあああああああああっもおおおっ！」
+msgctxt "0124 | EMPTY SPEAKER"
+msgid "\"Argh! Dammit!\""
+msgstr ""
+
+#. 次から次へとなんなんだべ！
+msgctxt "0125 | EMPTY SPEAKER"
+msgid "One after the other!? Come on!"
+msgstr ""
+
+#. このまま走れば、俺はあのロボットのドリルの餌食になっ
+#. ちまう。
+msgctxt "0126 | EMPTY SPEAKER"
+msgid "If I keep running, I'll end up right underneath\n"
+"that robot's drills."
+msgstr ""
+
+#. コントローラーは諦めて、花音っちの元へと戻る。
+msgctxt "0127 | EMPTY SPEAKER"
+msgid "I give up on the controller and run back\n"
+"to Kanon."
+msgstr ""
+
+#. 瀕死の花音っちを担いで、トンネルの奥へと走る。
+msgctxt "0128 | EMPTY SPEAKER"
+msgid "I grab Kanon, lift her into my arms, and\n"
+"run like hell."
+msgstr ""
+
+#. 「だからオレっちは言っただろ！？　あの魔物共はオレ
+#. っちが狩るんだーいっ！」
+msgctxt "0129 | EMPTY SPEAKER"
+msgid "\"I told ya, I wanted to hunt down those\n"
+"damn Demons!\""
+msgstr ""
+
+#. 「でもでもでもでも！　でもですよっ！　せめてあのメ
+#. ス魔物は私に譲って下さいな！」
+msgctxt "0130 | EMPTY SPEAKER"
+msgid "\"But, but, but! At least let me have the\n"
+"girl Demon!\""
+msgstr ""
+
+#. 「おっ！　さては夏休みの宿題みたく、標本にでもする
+#. つもりだなーっ！」
+msgctxt "0131 | EMPTY SPEAKER"
+msgid "\"Oh don't tell me, ya wanna make her into\n"
+"your science project!?\""
+msgstr ""
+
+#. 「じゃなくて、時計仕掛けみたいに抜き差ししまくって、
+#. 抜き差しならない身体にしてやるのですよ！」
+msgctxt "0132 | EMPTY SPEAKER"
+msgid "\"No! I wanna stab her and pull her parts out\n"
+"until she ends up with a wrecked body!\""
+msgstr ""
+
+#. 「抜き…？」
+msgctxt "0133 | EMPTY SPEAKER"
+msgid "\"Stab...her parts?\""
+msgstr ""
+
+#. 「うふふふふ、大門くんにはまだ早かったですかね」
+msgctxt "0134 | EMPTY SPEAKER"
+msgid "\"Ufufu, sorry Masaru, you'll understand\n"
+"what I mean when you're older.\""
+msgstr ""
+
+#. 「なっ！　バカにすんじゃねーよっ！　リーダーのオレ
+#. っちにわからないことがある訳ねえだろーっ！　俺はあ
+#. のタワシ頭に、抜いて挿してしてやるんだーいっ！」
+msgctxt "0135 | EMPTY SPEAKER"
+msgid "\"What!? Don't make fun of me! I'm the leader! I'll\n"
+"be the one to...stab her parts!\""
+msgstr ""
+
+#. 「となったら、早速とっちめてやりましょう！」
+msgctxt "0136 | EMPTY SPEAKER"
+msgid "\"Oooh, then let's both teach her a lesson\n"
+"right now!\""
+msgstr ""
+
+#. 「おうよっ！　希望の戦士の力を見せつけてやるんだー
+#. いっ！」
+msgctxt "0137 | EMPTY SPEAKER"
+msgid "\"Hell yeah! Let's show 'em the power of the\n"
+"Warriors of Hope!\""
+msgstr ""
+

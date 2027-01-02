@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:04\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0035]/file_scrapnote-[0035].po\n"
+"X-Crowdin-File-ID: 2721\n"
+
+#. レジスタンスの大人の手記
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Memoirs of an Adult in the Resistance"
+msgstr ""
+
+#. やはり、灰慈さんは間違っていなかった。
+#. 勇気があるのと、命知らずなのは違う。
+#. 右足を折られた。仲間を殺された。
+#. 俺はただの、命知らずの無能だった。
+#. ガキ共に戦争を仕掛ける事はおろか、
+#. 偵察に出かけただけでこの様だ。
+#. 憎い。ガキが憎い。
+#. 心の底から殺してやりたい。ぶっ殺してやりたい。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Just as I thought, Haiji was right. There's a\n"
+"difference between courage and recklessness. My\n"
+"right leg got broken, my friends got killed. I\n"
+"was just a reckless, incompetent person. I wasn't\n"
+"even sent to start a fight, but just to go\n"
+"scouting. I hate them. I hate those brats. From\n"
+"the bottom of my heart, I want to kill them. I\n"
+"want to fucking kill them all."
+msgstr ""
+
+#. あいつらの小さな心臓を握り潰せるのなら、
+#. いくら金を積んだって構わない。
+#. あいつらの頭蓋を砕けるのなら、
+#. 寿命が半分に縮んでも構わない。
+#. 憎い。憎い憎い憎い憎い。
+#. 殺してやりたい。殺してやりたい。
+#. 殺した過ぎて涙が出る。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "I would seriously fucking pay to see them die.\n"
+"I want to crush their little, beating hearts\n"
+"with my bare hands. I want to pulverize their\n"
+"skulls into dust, even if takes years off my life.\n"
+"I hate them, I hate them, I hate them. I want to\n"
+"kill them. I want to kill them. I want to kill\n"
+"them so badly all I can do is just sit here\n"
+"and cry."
+msgstr ""
+

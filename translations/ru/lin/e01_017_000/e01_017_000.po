@@ -1,0 +1,62 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:51\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e01_017_000/e01_017_000.po\n"
+"X-Crowdin-File-ID: 1515\n"
+
+#. これって…あの子からのプレゼント？
+#. わたし達を助けてくれたの？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Is that kid...giving this to us?\n"
+"Why help us like this?"
+msgstr ""
+
+#. けど、あいつの意思っていうよりは…
+#. 誰かの<CLT 03>“お使い”<CLT>って感じだったわね。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "M-My guess is...they're carrying out\n"
+"someone's <CLT 03>order<CLT>."
+msgstr ""
+
+#. え？　お使いって…？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Huh? Order?"
+msgstr ""
+
+#. べ、別になんでもいいじゃない…
+#. 頭のおかしいガキのする事を気にしても仕方ないわよ。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Wh-Who cares, anyway...? No point wasting our\n"
+"time worrying about mentally damaged kids..."
+msgstr ""
+
+#. それは…そうかもしれないけど…
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Well, that might be true, but..."
+msgstr ""
+
+#. いいから…亀みたいにノコノコしてないで、
+#. さっさと行くわよ。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "It's fine! Jeez, you're slow, hurry up\n"
+"already!"
+msgstr ""
+
+#. う、うん…
+msgctxt "0007 | KOMARU NAEGI"
+msgid "O-Okay..."
+msgstr ""
+

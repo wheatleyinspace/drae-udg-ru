@@ -1,0 +1,173 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:52\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e02_008_000/e02_008_000.po\n"
+"X-Crowdin-File-ID: 1631\n"
+
+#. あっぶねー！　ギリだったー！　超ギリだったー！
+msgctxt "0001 | GENOCIDER SHOU"
+msgid "Phew! Boy, was that dangerous! That was crazy!"
+msgstr ""
+
+#. うふふっ！　ギリギリガールズねっ！
+msgctxt "0002 | GENOCIDER SHOU"
+msgid "Ufufu! Boy crazy!"
+msgstr ""
+
+#. ど、どうして…人格が変わったの？
+#. スタンガン…撃ってないのに…
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Wh-Why? Why did your personality change? You\n"
+"didn't even shoot yourself with the stun gun!"
+msgstr ""
+
+#. あれー、言ってなかったっけー？
+#. アタシって、気を失うと人格が変わっちゃうのよねー。
+msgctxt "0004 | GENOCIDER SHOU"
+msgid "Huuuh, I didn't tell ya? My personality switches\n"
+"when I go unconscious, too!"
+msgstr ""
+
+#. しかも…次に気を失うまでずーっと。
+msgctxt "0005 | GENOCIDER SHOU"
+msgid "And I'll stay this way until I go\n"
+"unconscious again!"
+msgstr ""
+
+#. ず、ずっと！？
+msgctxt "0006 | KOMARU NAEGI"
+msgid "What!?"
+msgstr ""
+
+#. て言うか、クシャミでも一緒。
+#. いっそ清々しいくらいに人格交代しちゃうわよん。
+msgctxt "0007 | GENOCIDER SHOU"
+msgid "Sneezing is the same way. My personality totally\n"
+"changes! It's downright refreshing!"
+msgstr ""
+
+#. クシャミでも…変わるの？
+msgctxt "0008 | KOMARU NAEGI"
+msgid "You...also change by sneezing?"
+msgstr ""
+
+#. これまたギリギリよねー。
+#. まるでモーニングだかディナーだかランチみたいな…
+msgctxt "0009 | GENOCIDER SHOU"
+msgid "That's right! If I have a little pepper in my\n"
+"breakfast or lunch--"
+msgstr ""
+
+#. …ハーックション！
+msgctxt "0010 | GENOCIDER SHOU"
+msgid "A-A-Aaachoo!"
+msgstr ""
+
+#. …あ、あれ？
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "...H-Huh?"
+msgstr ""
+
+#. ホントに変わった！
+msgctxt "0012 | KOMARU NAEGI"
+msgid "She really did change!"
+msgstr ""
+
+#. な、何があったかわからないけど…
+#. まぁ…大体察しはつくわ…
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "I-I don't know what happened, but... I can\n"
+"take a guess."
+msgstr ""
+
+#. それにしても…本当に踏んだり蹴ったりね。
+#. あんた、どこまで不運なのよ。
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "Jeez, this is one tough break after another.\n"
+"How unlucky *are* you?"
+msgstr ""
+
+#. こんなの…おかしいよ…
+#. 絶対に…おかしいって…
+msgctxt "0015 | KOMARU NAEGI"
+msgid "This is...wrong...\n"
+"Definitely wrong."
+msgstr ""
+
+#. わたしは街の外に出たいだけなのに…
+#. どうして、それができないの？
+msgctxt "0016 | KOMARU NAEGI"
+msgid "I just want to get out of this place. Why...?\n"
+"Why can't I do it?"
+msgstr ""
+
+#. やっぱり…もう無理なのかな？
+#. わたし…この街から逃げられないのかな？
+msgctxt "0017 | KOMARU NAEGI"
+msgid "Was I right...? Is it really impossible? I'll\n"
+"never escape?"
+msgstr ""
+
+#. …そうかもね。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "...That might be the case."
+msgstr ""
+
+#. …えっ？
+msgctxt "0019 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. けど…たとえ逃げられなくても、
+#. 助かる方法はあるわよ。
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "But even if you can't escape, you can\n"
+"still survive."
+msgstr ""
+
+#. 立ち向かえばいいのよ。
+#. あいつらと…戦うのよ。
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "All you need to do is face them. Fight them."
+msgstr ""
+
+#. た、戦うって…
+msgctxt "0022 | KOMARU NAEGI"
+msgid "F-Fight...?"
+msgstr ""
+
+#. 腐川さん、ちゃんと考えてから言ってよ！
+#. わたしなんかが戦える訳ないでしょ！
+msgctxt "0023 | KOMARU NAEGI"
+msgid "Toko, what are you saying? There's no way\n"
+"I can fight!"
+msgstr ""
+
+#. 自信満々にビビってんじゃないわよ！
+msgctxt "0024 | TOUKO FUKAWA"
+msgid "Don't be so sure!"
+msgstr ""
+
+#. ちょっと待って…あそこ！
+msgctxt "0025 | TOUKO FUKAWA"
+msgid "Wait...hold on. Over there!"
+msgstr ""
+
+#. …えっ？
+msgctxt "0026 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+

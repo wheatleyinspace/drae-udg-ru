@@ -1,0 +1,117 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:52\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e02_011_000/e02_011_000.po\n"
+"X-Crowdin-File-ID: 1643\n"
+
+#. クスクス…
+msgctxt "0001 | MONOKUMA KID"
+msgid "Tee hee..."
+msgstr ""
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "<CLT 06>It's tutorial time!<CLT>"
+msgstr ""
+
+#. <CLT 03>『フキトベ』<CLT><CLT 06>を手に入れたようでございますね。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 06>Looks like you have obtained<CLT> <CLT 03>Knockback<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>『フキトベ』<CLT><CLT 06>は文字通り、<CLT>
+#. <CLT 06>モノクマを吹き飛ばす事のできるコトダマです。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "<CLT 06>As you might have guessed,<CLT> <CLT 03>Knockback<CLT> \n"
+"<CLT 06>can knock back Monokumas.<CLT>"
+msgstr ""
+
+#. <CLT 06>射程距離は短く、威力も決して高いとは言えませんが…<CLT>
+#. <CLT 06>それを補って余るほどの特殊効果がございます。<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "<CLT 06>It's short range and doesn't do damage, but<CLT>\n"
+"<CLT 06>its effect more than makes up for that.<CLT>"
+msgstr ""
+
+#. <CLT 06>邪魔くさいガードモノクマの盾を引っぺがしたり…<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "<CLT 06>Like removing the shields of the<CLT>\n"
+"<CLT 06>Guard Monokumas...<CLT>"
+msgstr ""
+
+#. <CLT 06>ボンバーモノクマの背負う爆弾を本体ごと吹き飛ばし、<CLT>
+#. <CLT 06>落下地点で自爆させる事ができるのでございます。<CLT>
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "<CLT 06>Or knocking back a Bomber Monokuma to make him<CLT>\n"
+"<CLT 06>self-destruct where he lands.<CLT>"
+msgstr ""
+
+#. <CLT 06>あなた様の工夫次第で、<CLT>
+#. <CLT 06>強力な効果を発揮するコトダマとなっております。<CLT>
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "<CLT 06>If you use it right, this Truth Bullet<CLT>\n"
+"<CLT 06>can have some really powerful effects.<CLT>"
+msgstr ""
+
+#. <CLT 06>様々なモノクマに使い、その効果を実感ください。<CLT>
+msgctxt "0009 | EMPTY SPEAKER"
+msgid "<CLT 06>Use it on the various Monokumas to learn more<CLT>\n"
+"<CLT 06>about its effects firsthand.<CLT>"
+msgstr ""
+
+#. …キャハハハハ。
+msgctxt "0010 | MONOKUMA KID"
+msgid "Kyahahaha!"
+msgstr ""
+
+#. それって…新しいプログラムの弾？
+#. なかなか役に立ちそうじゃない。
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "Is that...a new kind of bullet? This looks\n"
+"pretty useful."
+msgstr ""
+
+#. でもさ、この銃って未来機関の機械なんだよね？
+#. その弾をどうして子供達がくれるのかな？
+msgctxt "0012 | KOMARU NAEGI"
+msgid "But this gun belongs to Future Foundation, right?\n"
+"So why are the *kids* giving me bullets?"
+msgstr ""
+
+#. お、おそらく…ガキ共の中に
+#. あたしらをサポートしたいヤツがいるんでしょうね。
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "I-I guess, maybe... There might be some kids\n"
+"in the group who want to support us."
+msgstr ""
+
+#. え？　サポート？
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Huh? Support us?"
+msgstr ""
+
+#. けど…今はそんな事どうだっていいのよ。
+#. それより…さっさと出口を探すわよ。
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "But who cares about that right now? Let's\n"
+"just look for the exit."
+msgstr ""
+
+#. …う、うん。
+msgctxt "0016 | KOMARU NAEGI"
+msgid "...Y-Yeah."
+msgstr ""
+

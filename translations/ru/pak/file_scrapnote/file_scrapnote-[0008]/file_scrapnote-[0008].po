@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:03\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0008]/file_scrapnote-[0008].po\n"
+"X-Crowdin-File-ID: 2667\n"
+
+#. 塔和グループの技術力の威光
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Towa Group's Technical Triumphs"
+msgstr ""
+
+#. “人類史上最大最悪の絶望的事件”は、
+#. 世界をくまなく絶望に陥れたが、
+#. しかし塔和シティはその範疇ではない。
+#. “あの事件”が影を潜めるまで、
+#. 塔和シティは大きな被害を受ける事はなかった。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Though \"The biggest, most awful, most tragic\n"
+"event in human history\" entrapped the entire\n"
+"world in despair, Towa City stood strong."
+msgstr ""
+
+#. 塔和グループの誇る世界きっての技術力が、
+#. 抑止力として機能したのではと考えられている。
+#. 塔和シティを陥落させるのは容易ではないと、
+#. 首謀者は二の足を踏んだのだろう。
+#. 塔和グループの技術力の波及は、
+#. 戦争紛争等の抑止に大いに役立つであろうと、
+#. 専門家は述べる。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "It is often argued that the technical strength\n"
+"Towa Group prides itself on was a huge deterrent\n"
+"to the spread of despair. The Mastermind behind\n"
+"the incident must have assumed that Towa City's\n"
+"technological superiority would be too much\n"
+"to defeat. Experts say that the influence\n"
+"of Towa Group is now so strong, it could even\n"
+"be a deterrent against global warfare."
+msgstr ""
+

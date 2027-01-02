@@ -1,0 +1,176 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:57\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e13_004_000/e13_004_000.po\n"
+"X-Crowdin-File-ID: 2119\n"
+
+#. も、もしかしてこれって…
+#. うん、そうだよね！
+msgctxt "0001 | KOMARU NAEGI"
+msgid "C-Could it be...? Yeah, it totally is!"
+msgstr ""
+
+#. それしか考えられないもん！
+#. 間違いないよ！
+msgctxt "0002 | KOMARU NAEGI"
+msgid "There's no mistaking it, this has to be her!"
+msgstr ""
+
+#. な、何よ…いきなりどうしたのよ…？
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Wh-What are you talking about?"
+msgstr ""
+
+#. 羽山あやかって…アヤカスの事だよ！
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Ayaka Haneyama... It's Ayakasu!"
+msgstr ""
+
+#. アヤカス？　こまるっちの知り合いなの？
+msgctxt "0005 | HIROKO HAGAKURE"
+msgid "Ayakasu? You know her, Koko?"
+msgstr ""
+
+#. じゃなくて！　国民的アイドルグループの、
+#. 鉄の守護神と呼ばれてるアヤカスですよ！
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Not personally... She's Ayakasu, the iron\n"
+"guardian deity from that national idol group!"
+msgstr ""
+
+#. 知らないんですか！？
+#. <CLT 03>『カスじゃないです、アヤカスです！』<CLT>でお馴染みの！
+msgctxt "0007 | KOMARU NAEGI"
+msgid "You don't recognize her? Her catchphrase is,\n"
+"<CLT 03>\"Rock you like Ayakasu!\"<CLT>"
+msgstr ""
+
+#. あぁ、そう言えばテレビで見た事があったっけね。
+#. あれでしょ…舞園って子がセンターやってるグループの。
+msgctxt "0008 | HIROKO HAGAKURE"
+msgid "Ah, I remember! I saw her on T.V. before. That\n"
+"idol group with Sayaka at the center..."
+msgstr ""
+
+#. あぁ、そう…あいつの…
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "Right...her group..."
+msgstr ""
+
+#. こまるみたいなバカから小銭を撒きあげるだなんて、
+#. ずいぶんコスい商売をしてたのね。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "Bringing in cash from gullible idiots like Komaru,\n"
+"she can't be *that* talented."
+msgstr ""
+
+#. あ！　腐川さん今、
+#. さやかちゃんの事をバカにしたでしょ！
+msgctxt "0011 | KOMARU NAEGI"
+msgid "Hey! Did you just make fun of Sayaka!?"
+msgstr ""
+
+#. あんたの事をバカにしたのよ…！
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "I was making fun of *you*!"
+msgstr ""
+
+#. わたしの事はいくらでもバカにしていいけど、
+#. さやかちゃんをバカにするのは許されないんだよ！
+msgctxt "0013 | KOMARU NAEGI"
+msgid "Pick on me as much as you want, but don't you\n"
+"dare pick on my favorite idol!"
+msgstr ""
+
+#. あ、あんたはあいつのなんなのよ…
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "Y-Your...favorite?"
+msgstr ""
+
+#. 何者でもないけど、強いて言うなら…
+#. サヤカーだよ。
+msgctxt "0015 | KOMARU NAEGI"
+msgid "If you must know... I'm a Sayaker."
+msgstr ""
+
+#. …サヤカー？
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "...Sayaker?"
+msgstr ""
+
+#. 潜在的予備軍を含めると１億人はいると言われてる、
+#. 舞園ちゃんフォロアーの事をそう呼ぶんだよ。
+msgctxt "0017 | KOMARU NAEGI"
+msgid "Sayaka has over 100 million fans! That's\n"
+"what we call ourselves, Sayakers."
+msgstr ""
+
+#. 最も敵に回しちゃいけない人種だと言っても、
+#. 大げさじゃないよ！
+msgctxt "0018 | KOMARU NAEGI"
+msgid "I shouldn't have to tell you that\n"
+"you do *not* want to make enemies of us!"
+msgstr ""
+
+#. それで、そのサヤカーっていうのは、
+#. 一体何をする集団なの？
+msgctxt "0019 | HIROKO HAGAKURE"
+msgid "So...what kind of things do these\n"
+"\"Sayakers\" do, anyway?"
+msgstr ""
+
+#. 特にこれっていうのはなくて、
+#. 舞園ちゃんが好きで応援する人達の事ですね。
+msgctxt "0020 | KOMARU NAEGI"
+msgid "Well, nothing specific... We're just people\n"
+"who like Sayaka and cheer for her."
+msgstr ""
+
+#. わたし個人に関して言えば、
+#. 毎月のお小遣いからＣＤやグッズを買ったり…
+msgctxt "0021 | KOMARU NAEGI"
+msgid "In my case, I buy CDs and merch with\n"
+"my monthly allowance..."
+msgstr ""
+
+#. しかも、さやかちゃんって、
+#. お兄ちゃんと同じ中学校だったんだって！　凄くない？
+msgctxt "0022 | KOMARU NAEGI"
+msgid "And guess what! Sayaka and Makoto went to\n"
+"the same middle school! Isn't that amazing?"
+msgstr ""
+
+#. そ、そうね…それは凄いわね…
+msgctxt "0023 | TOUKO FUKAWA"
+msgid "Y-Yeah... That's pretty amazing..."
+msgstr ""
+
+#. それにしても、アヤカスがこんな事に…
+msgctxt "0024 | KOMARU NAEGI"
+msgid "But anyway, why is Ayakasu in a place like this?"
+msgstr ""
+
+#. 葉隠さん！　いつにも増してよろしく頼みますね！
+msgctxt "0025 | KOMARU NAEGI"
+msgid "Miss Hagakure! I put my faith in you! For\n"
+"Sayakers everywhere!"
+msgstr ""
+
+#. …いや、いつも通り頼まれるよ。
+msgctxt "0026 | HIROKO HAGAKURE"
+msgid "...Well, I'll do my best..."
+msgstr ""
+

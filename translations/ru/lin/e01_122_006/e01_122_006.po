@@ -1,0 +1,82 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:52\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e01_122_006/e01_122_006.po\n"
+"X-Crowdin-File-ID: 1603\n"
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>Another tutorial for you.<CLT>"
+msgstr ""
+
+#. <CLT 03>『カンサツ』<CLT><CLT 06>を手に入れたようでございますね。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "<CLT 06>Looks like you picked up<CLT> <CLT 03>Detect<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>『カンサツ』<CLT><CLT 06>は肉眼では見えない物を照らし出す、<CLT>
+#. <CLT 06>今までのコトダマとは趣旨の違った１品です。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 03>Detect<CLT> <CLT 06>is a type of Truth Bullet that<CLT>\n"
+"<CLT 06>reveals things invisible to the naked eye.<CLT>"
+msgstr ""
+
+#. <CLT 06>肉眼で見えない物と言っても、<CLT>
+#. <CLT 06>愛や勇気や友達が見える訳ではございません。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "<CLT 06>But not stuff like love or inner demons...<CLT>\n"
+"<CLT 06>That's not what it's for.<CLT>"
+msgstr ""
+
+#. <CLT 06>たとえば、子供が特殊なペンキで書いた落書き。<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "<CLT 06>Anyway, check out the graffiti art<CLT>\n"
+"<CLT 06>the kids made with the special type of paint.<CLT>"
+msgstr ""
+
+#. <CLT 06>普段は見えないそれも、<CLT><CLT 03>『カンサツ』<CLT><CLT 06>を<CLT>
+#. <CLT 06>照射することで視認できるようになるのでございます。<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "<CLT 06>Things hitherto unseen can be viewed with<CLT>\n"
+"<CLT 06>your own eyes using<CLT> <CLT 03>Detect<CLT><CLT 06>!<CLT>"
+msgstr ""
+
+#. <CLT 06>嘘だペテンだと石を投げる前に、<CLT>
+#. <CLT 06>肖像画に、<CLT><CLT 03>『カンサツ』<CLT><CLT 06>を照射してみて下さいませ。<CLT>
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "<CLT 06>Now before you get all angry and call me a<CLT>\n"
+"<CLT 06>liar, shine<CLT> <CLT 03>Detect<CLT> <CLT 06>onto the portrait.<CLT>"
+msgstr ""
+
+#. <CLT 06>本物の落書きを見せてあげますよ。<CLT>
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "<CLT 06>Now this is what real graffiti art is about.<CLT>"
+msgstr ""
+
+#. <CLT 06>ちなみに、子供達の落書きがある場所には、<CLT>
+#. <CLT 06>ペンキの缶が転がっております。<CLT>
+msgctxt "0009 | EMPTY SPEAKER"
+msgid "<CLT 06>By the way, paint cans are seen in places<CLT>\n"
+"<CLT 06>where the kids have made graffiti.<CLT>"
+msgstr ""
+
+#. <CLT 06>影あるところに光あり。<CLT>
+#. <CLT 06>ペンキの缶あるところに落書きありなのでございます。<CLT>
+msgctxt "0010 | EMPTY SPEAKER"
+msgid "<CLT 06>Where there is shadow, there is light.<CLT>\n"
+"<CLT 06>Where there are paint cans, there is graffiti.<CLT>"
+msgstr ""
+

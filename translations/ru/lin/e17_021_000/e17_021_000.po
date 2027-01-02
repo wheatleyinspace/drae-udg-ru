@@ -1,0 +1,237 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e17_021_000/e17_021_000.po\n"
+"X-Crowdin-File-ID: 2241\n"
+
+#. そう言えば…大事な事を聞き忘れてたわね。
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "Which reminds me... I need to ask you\n"
+"something important."
+msgstr ""
+
+#. 大事な事？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Something important?"
+msgstr ""
+
+#. あたし達って、その…と、友達じゃない？
+#. 友達って…進路とか将来の夢なんか相談し合うのよね？
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "We are...you know, f-friends...right? And friends\n"
+"discuss things like hopes and dreams, right?"
+msgstr ""
+
+#. う、うん。そうだね？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Y-Yeah...?"
+msgstr ""
+
+#. な、なんで疑問形なのよっ！
+#. あたしの知識が間違ってるとでも言うのっ！？
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Wh-Why don't you sound sure!? Am I wrong?"
+msgstr ""
+
+#. えーっと、友達には色んな形があるから、
+#. そんなに肩肘を張らなくていいっていうか…
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Well, there are different forms of\n"
+"friendship, after all..."
+msgstr ""
+
+#. とにかく…あたしは気付いたの。
+#. あんたの夢を知らないって。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Anyway, I realize that I don't know\n"
+"your dream."
+msgstr ""
+
+#. だからとっとと教えなさい！
+#. あんたの恥ずかしい将来の夢を！
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "So tell me! What's your embarrassing\n"
+"dream for the future?"
+msgstr ""
+
+#. えー、でも…ほら、あれだよね？
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Um, well..."
+msgstr ""
+
+#. この街の外も平和な訳じゃないらしいし、
+#. 夢とか将来とか言ってる場合じゃないっていうか…
+msgctxt "0010 | KOMARU NAEGI"
+msgid "It's not like outside of this town is peaceful,\n"
+"so it might not really matter what my dream is..."
+msgstr ""
+
+#. 何？　もしかしてあんた、恥ずかしがってるの？
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "What, are you embarrassed or something?"
+msgstr ""
+
+#. そ、そりゃ恥ずかしいよ！
+#. 夢って、抱いている事自体が恥ずかしいものでしょ？
+msgctxt "0012 | KOMARU NAEGI"
+msgid "W-Well a little! Aren't all dreams\n"
+"a little bit embarrassing?"
+msgstr ""
+
+#. と言うよりも、わたしの夢が欲張り過ぎで、
+#. 身の丈以上で恥ずかしいっていうか…
+msgctxt "0013 | KOMARU NAEGI"
+msgid "My dream for the future is...greedy. It's\n"
+"embarrassing for me to think that far..."
+msgstr ""
+
+#. いいから言いなさいよ。バカにしたりしないから。
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "Oh just say it already. I won't laugh."
+msgstr ""
+
+#. やだよ…腐川さんは絶対にバカにするもん。
+msgctxt "0015 | KOMARU NAEGI"
+msgid "No... You're definitely gonna laugh."
+msgstr ""
+
+#. なんでよ！　しないって言ったらしないわ！
+#. いいから、とっとと言いなさいって！
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "What? I said I won't, so I won't! So\n"
+"just say it already!"
+msgstr ""
+
+#. …本当にバカにしない？
+msgctxt "0017 | KOMARU NAEGI"
+msgid "...Promise you won't make fun of me?"
+msgstr ""
+
+#. しないって言ってるじゃない！　しつこいわね！
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "Jeez, you're persistent. I promise."
+msgstr ""
+
+#. じゃあ、言うけど…
+#. 中学校１年生くらいの時からぼんやりと…
+msgctxt "0019 | KOMARU NAEGI"
+msgid "Okay.. I've been thinking about it on and off\n"
+"since middle school..."
+msgstr ""
+
+#. その…マンガ家になりたいんだ…
+msgctxt "0020 | KOMARU NAEGI"
+msgid "Um... I want to be a manga artist..."
+msgstr ""
+
+#. なりたいっていうか、
+#. なれたら素敵だなぁって思ってるっていうか…
+msgctxt "0021 | KOMARU NAEGI"
+msgid "Or, I think that like... It might be\n"
+"nice to be one..."
+msgstr ""
+
+#. ふぅん、なんだかあんたらしいわね…
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "I see. That is very \"you\"..."
+msgstr ""
+
+#. ………………
+msgctxt "0023 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. …な、なんで黙るのよ！
+msgctxt "0024 | TOUKO FUKAWA"
+msgid "...Wh-Why'd you get quiet?"
+msgstr ""
+
+#. だって！　今ので終わり！？
+#. わたしの事をバカにしないの！？
+msgctxt "0025 | KOMARU NAEGI"
+msgid "Y-You're really not going to make fun of\n"
+"me for that!?"
+msgstr ""
+
+#. そりゃマンガなんて低俗だと思うのは変わらないけど、
+#. バカにしないって言ったらしないわよ。
+msgctxt "0026 | TOUKO FUKAWA"
+msgid "Well, you won't change my opinion that manga\n"
+"is trash, but I told you I won't make fun of you."
+msgstr ""
+
+#. それに、何かになりたいって想いそのものは、
+#. バカにするような物じゃないじゃない。
+msgctxt "0027 | TOUKO FUKAWA"
+msgid "And besides, the desire to *be* something is\n"
+"admirable. I would never make fun of that."
+msgstr ""
+
+#. …腐川さん。
+msgctxt "0028 | KOMARU NAEGI"
+msgid "...Toko..."
+msgstr ""
+
+#. な、何よ急に改まって…気持ち悪いわね…
+msgctxt "0029 | TOUKO FUKAWA"
+msgid "Wh-What? You're creeping me out..."
+msgstr ""
+
+#. ううん、別に！
+#. 腐川さんと友達になれてよかったなぁって。
+msgctxt "0030 | KOMARU NAEGI"
+msgid "It's nothing, I'm just glad\n"
+"that you're my friend."
+msgstr ""
+
+#. もしもわたしがマンガを描いたら、
+#. 腐川さんに１番最初に読んで欲しいな。
+msgctxt "0031 | KOMARU NAEGI"
+msgid "If I ever draw manga, I want you to be the\n"
+"first one to read it!"
+msgstr ""
+
+#. ま、まさか、あたしがマンガを読む日が来るとはね…
+#. 考えてもみなかったわ。
+msgctxt "0032 | TOUKO FUKAWA"
+msgid "I-I can't imagine the day would come that I\n"
+"actually read a manga..."
+msgstr ""
+
+#. え？　それって…
+msgctxt "0033 | KOMARU NAEGI"
+msgid "Huh, do you mean...?"
+msgstr ""
+
+#. とにかくよ！　マンガも小説も、
+#. この街を出ない事には始まらないわ！
+msgctxt "0034 | TOUKO FUKAWA"
+msgid "Anyway! Manga or novels, none of that is going\n"
+"to get done unless we get out of this town!"
+msgstr ""
+
+#. ちゃっちゃと全部終わらせるわよ！
+msgctxt "0035 | TOUKO FUKAWA"
+msgid "So let's hurry up and finish this!"
+msgstr ""
+
+#. うん！　腐川さんとわたしなら、
+#. 絶対大丈夫だよ！
+msgctxt "0036 | KOMARU NAEGI"
+msgid "Yeah! As long as we're together, \n"
+"everything will turn out right!"
+msgstr ""
+

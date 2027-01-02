@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:03\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0002]/file_scrapnote-[0002].po\n"
+"X-Crowdin-File-ID: 2655\n"
+
+#. 魔物の殺し方、寄り抜き傑作選①
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "How to Kill Demons Masterpiece no. 1"
+msgstr ""
+
+#. かたいのでたたいてグチャグチャにして、
+#. にがいピーマンにつめて、きらいな犬にあげて殺す。
+#. あなにうめて、はなだけ出させて、
+#. 何日で死ぬか自由けんきゅうしながら殺す。
+#. じゅんばんに手や足をブチッと取って、
+#. 先に死なせた方が負けのゲームにつかって殺す。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Since they're hard hit them to mush them up and\n"
+"then fill the insides with green peppers, and\n"
+"then feed them to your dog. Bury them in a hole\n"
+"so that only there nose sticks out and measure\n"
+"how long it takes for them to die. Make a game\n"
+"with a friend where you snap off their arms and\n"
+"legs and whoever keeps theirs alive longest\n"
+"wins."
+msgstr ""
+
+#. チュウシャで血をいっぱいとって、それをネコに入れて
+#. スーパーネコネコ人げんをつくって殺す。
+#. 魔物のおしりをたくさんつなげて、
+#. どらむせっとにして、
+#. いんすと初のみりおんをめざして殺す。
+#. 生きた魔物の口を虫かごにして、そこでかっこいい虫を
+#. いっぱいふやして殺す。
+#. ふつうに殺す。しんぷるいずべすとっ！　ほっ！
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "Get their blood with a needle and put it in a\n"
+"cat and then make a super cat demon and then\n"
+"kill it. Get a bunch of Demon butts and then\n"
+"make a drum set with them and make a song haha.\n"
+"Use a Demons mouth as a cage for bugs and find\n"
+"a buncha bugs and save them and then kill the\n"
+"Demon. Or kill them regular, simple is\n"
+"besto yes!"
+msgstr ""
+

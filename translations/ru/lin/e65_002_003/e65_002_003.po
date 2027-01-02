@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:00\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e65_002_003/e65_002_003.po\n"
+"X-Crowdin-File-ID: 2409\n"
+
+#. あそこにあるのって…電源盤じゃない！？
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "What's that over there? A power panel, right!?"
+msgstr ""
+
+#. 『闇の中に光あり』って事は…
+#. 明かりと関係する謎解きなんだろうね。
+msgctxt "0002 | KOMARU NAEGI"
+msgid "\"The light in the darkness\"... It's probably a\n"
+"riddle that has to do with light."
+msgstr ""
+
+#. ところで…隣の部屋は関係ないの？
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Obviously... But does the room next door have\n"
+"something to do with it?"
+msgstr ""
+
+#. あの６ケタの数字を４ケタにするのかな？
+#. どうすればいいんだろ…
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Do I have to make those six digit numbers four\n"
+"digits? What do I have to do...?"
+msgstr ""
+
+#. そういう時は…まずは周りを『観察』してみたら？
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Okay, I'm sorry, but how many times am I going to\n"
+"have to tell you to use the damn Detect?"
+msgstr ""
+
+#. 2197
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "2197"
+msgstr ""
+
+#. うーん…もう１度考え直さないとダメだね…
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Hm... Better think this\n"
+"over one more time..."
+msgstr ""
+
+#. やっぱ違うか…適当にやってもダメだね。
+msgctxt "0008 | KOMARU NAEGI"
+msgid "I knew it was wrong... Probably shouldn't\n"
+"have just made something up, heh."
+msgstr ""
+
+#. あ、あのロッカー…なんか怪しいわね。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "Ah, that locker... It looks suspicious."
+msgstr ""
+

@@ -1,0 +1,92 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:56\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e05_067_000/e05_067_000.po\n"
+"X-Crowdin-File-ID: 2009\n"
+
+#. いる…！　白夜様が近くに…っ！
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "He's here! Master Byakuya is nearby!"
+msgstr ""
+
+#. え…どうしてわかるの？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Huh? How do you know?"
+msgstr ""
+
+#. 匂うのよ…白夜様の香ばしくも芳しいフレグランスが
+#. 強くなってきたわ…！
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "I can smell him... His aromatic, sweet fragrance\n"
+"is getting stronger..."
+msgstr ""
+
+#. 体臭がキツくなったって事？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "...You mean his B.O. is getting stronger?"
+msgstr ""
+
+#. 変な言い方しないで！
+#. まるで白夜様が臭いみたいじゃない！
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Don't say it like that! It makes it sound\n"
+"like he smells bad!"
+msgstr ""
+
+#. あ、待って…臭い白夜様ってのもいいわね。
+#. それはそれで我々にはご褒美よ。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "But then again, a smelly Master is good\n"
+"too... That itself is a reward for us..."
+msgstr ""
+
+#. 我々って…誰？
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Us...? You're including me in this?"
+msgstr ""
+
+#. とにかく…近いのは間違いないわ。
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "Anyway, there's no mistaking it. He's close."
+msgstr ""
+
+#. だけど…まずは鍵を手に入れないとね。
+msgctxt "0009 | KOMARU NAEGI"
+msgid "But first, we have to get the key."
+msgstr ""
+
+#. わ、わかってるわよ…！
+#. 屋上のヘリにいる…モナカってガキでしょ？
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "I-I know! That brat called Monaca\n"
+"has it, right?"
+msgstr ""
+
+#. けど、行く前に…ちょっと栄養補給よ。
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "But before we go, let me nourish myself..."
+msgstr ""
+
+#. …すぅー、はー！　すぅー、はー！
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "Ahhh.... Hahhh... Ahhh... Hahhh..."
+msgstr ""
+
+#. ………………
+msgctxt "0013 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+

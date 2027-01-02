@@ -1,0 +1,71 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:05\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/profile/profile-[0017]/profile-[0017].po\n"
+"X-Crowdin-File-ID: 2849\n"
+
+#. ５月５日
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "May-5"
+msgstr ""
+
+#. Ｂ型
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Blood Type B"
+msgstr ""
+
+#. １８５ｃｍ
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "6'1\""
+msgstr ""
+
+#. ６８ｋｇ
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "150 lbs"
+msgstr ""
+
+#. ８１ｃｍ
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "32\""
+msgstr ""
+
+#. コーヒー
+#. フレンチ
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "Coffee\n"
+"French"
+msgstr ""
+
+#. 凡人
+#. 即席食品
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "Plebeians\n"
+"Microwave meals"
+msgstr ""
+
+#. 元・希望ヶ峰学園の生徒で、世界屈指の
+#. 巨大財閥・十神グループの跡取り。
+#. 苗木誠や腐川冬子と共に“コロシアイ学
+#. 園生活”を生き延び、現在は未来機関に
+#. 所属している。
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "Former student of Hope's Peak Academy\n"
+"and successor to Togami Group.\n"
+"Survived the school killing incident\n"
+"along with Makoto Naegi and Toko\n"
+"Fukawa."
+msgstr ""
+

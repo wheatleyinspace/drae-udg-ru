@@ -1,0 +1,71 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:05\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/profile/profile-[0003]/profile-[0003].po\n"
+"X-Crowdin-File-ID: 2821\n"
+
+#. ５月７日
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "May-7"
+msgstr ""
+
+#. Ａ型
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Blood Type A"
+msgstr ""
+
+#. １３１ｃｍ
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "4'3\""
+msgstr ""
+
+#. ３５ｋｇ
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "77 lbs"
+msgstr ""
+
+#. ６０ｃｍ
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "24\""
+msgstr ""
+
+#. サッカー
+#. 跳び箱
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "Soccer\n"
+"Vaulting"
+msgstr ""
+
+#. 算数
+#. タバコ
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "Math\n"
+"Cigarettes"
+msgstr ""
+
+#. 希望の戦士で勇者とリーダーを担当して
+#. いる。運動全般が大得意の“超小学生級
+#. の体育の時間”。ことある事に自分がリ
+#. ーダーである事をアピールするが、希望
+#. の戦士には軽くあしらわれている。
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "Hero and \"leader\" of the Warriors of\n"
+"Hope. The \"Li'l Ultimate P.E.\" Super\n"
+"skilled at physical activities and\n"
+"sports. Though he is boastful, the\n"
+"others rarely take him seriously."
+msgstr ""
+

@@ -1,0 +1,68 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:03\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0016]/file_scrapnote-[0016].po\n"
+"X-Crowdin-File-ID: 2683\n"
+
+#. コドモの楽園、鉄の掟１億箇条　前文
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Children's Paradise Preamble"
+msgstr ""
+
+#. なにも難しい事は言わない。
+#. ボク達コドモだけで幸せになろうって、それだけだ。
+#. なんで魔物がいらないかって事だけど、
+#. だってあいつらありえないだろ。
+#. 自分勝手だしコドモの人生は自分の物だと
+#. 信じて疑わないし、コドモには心がないと思っている。
+#. 想像力が足らなすぎる。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "We won't try to fool you with fancy words or\n"
+"say something you don't understand. Let's\n"
+"just be happy as kids. That's it.\n"
+"The Demons aren't needed because they're\n"
+"selfish and treat children like they own us, like\n"
+"we're just things to them. They think we do\n"
+"not have feelings. They lack imagination."
+msgstr ""
+
+#. あんなヤツらはいらない。
+#. だからあいつらは殺す。
+#. ボク達の目指す楽園はいい。
+#. 家庭もなけりゃ学校もない。
+#. 手伝いもなけりゃ宿題もない。
+#. そりゃみんなが笑って暮らせるように、
+#. 細々としたルールは用意するけど、
+#. 簡単に言えばこれだけだ。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "We don't need them, so we're going to kill them.\n"
+"The paradise we build will be awesome. No\n"
+"parents. No chores. No school. No homework.\n"
+"There will be a few rules, but that's it."
+msgstr ""
+
+#. 互いが互いのことを尊重しよう。
+#. コドモの考える『いい子』を模範としよう。
+#. マモノになる予兆を感じたら、黙って自ら命を断とう。
+#. これだけを守って、ボクらだけの楽園へと邁進しよう。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "Respect one another. Be so good that you\n"
+"will become a role model for others. When you feel\n"
+"that you are becoming a Demon, kill yourself.\n"
+"Follow the rules and help build a paradise\n"
+"of only children."
+msgstr ""
+

@@ -1,0 +1,49 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:03\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_book/file_book-[0016]/file_book-[0016].po\n"
+"X-Crowdin-File-ID: 2637\n"
+
+#. “あの事件”とはなんだったのか
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "What Was \"The Incident\" All About?"
+msgstr ""
+
+#. 『“あの事件”とはなんだったのか』
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "\"What was \"the incident\" all about?\""
+msgstr ""
+
+#. 世界を絶望に染め上げた
+#. “人類史上最大最悪の絶望的事件”は、
+#. 首謀者の死を機に沈静化の兆しを見せたが、
+#. 未だ完全に収束したとは言えない。
+#. しかし、そんな今だからこそ、
+#. “あの事件”を過去として振り返り、
+#. 再発防止に備えるべきではないだろうか。
+#. 私達はどこから間違えていたのか。
+#. “人類史上最大最悪の絶望的事件”を徹底検証。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "Though \"The Tragedy\" that painted the world with\n"
+"despair showed signs of calming after the death of\n"
+"the ringleader, it has not completely settled.\n"
+"However, in light of current events, shouldn't we\n"
+"look back at what \"The Tragedy\" can teach us, and\n"
+"prepare for preventive measures? A thorough\n"
+"investigation to the \"The Worst, Most Despair\n"
+"Inducing Incident in the History of Mankind.\""
+msgstr ""
+

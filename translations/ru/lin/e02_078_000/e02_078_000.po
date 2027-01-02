@@ -1,0 +1,318 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:53\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e02_078_000/e02_078_000.po\n"
+"X-Crowdin-File-ID: 1721\n"
+
+#. あっ！　僕は怪しい者じゃないんだ！
+#. 約束するよ、君達に危害を加えたりはしない！
+msgctxt "0001 | ???"
+msgid "Ah! Don't shoot! I swear I won't hurt you guys!"
+msgstr ""
+
+#. あ、怪しくないなら…
+#. こんな場所で…何やってたのよ…？
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Then why are you in a place like this?\n"
+"It's suspicious..."
+msgstr ""
+
+#. …隠れてたんだよ。
+#. ここなら子供達に見つからないと思ってね。
+msgctxt "0003 | ???"
+msgid "I was hiding! I figured the kids wouldn't\n"
+"find me here."
+msgstr ""
+
+#. …そのノートパソコンは？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "...And what's with the laptop?"
+msgstr ""
+
+#. あぁ、これは街の電気屋で拾ったんだ。
+msgctxt "0005 | ???"
+msgid "Oh, this? I picked it up at the city's\n"
+"electronics store."
+msgstr ""
+
+#. これを使えば、腕輪を外せるんじゃないかと思って、
+#. 独自プログラムを構築して色々試してたんだけど…
+msgctxt "0006 | ???"
+msgid "I thought I might be able to remove the wristband\n"
+"using this, so I was trying to program something."
+msgstr ""
+
+#. ま、待ってください！　腕輪って！？
+msgctxt "0007 | KOMARU NAEGI"
+msgid "W-Wait! Did you say \"wristband\"!?"
+msgstr ""
+
+#. えっ？　これだけど？
+msgctxt "0008 | ???"
+msgid "Huh? Yeah, this."
+msgstr ""
+
+#. 怪しい５人組の子供に捕まっちゃって、
+#. この腕輪を付けられたんだ…
+msgctxt "0009 | ???"
+msgid "I got captured by this weird-looking group of\n"
+"five kids, and they put this on me..."
+msgstr ""
+
+#. なんとか外そうと思ってやってみたんだけど、
+#. なかなか上手くいかなくてね…
+msgctxt "0010 | ???"
+msgid "I tried to remove it, but as you can see,\n"
+"that didn't work too well."
+msgstr ""
+
+#. やっぱり、そうだったんですね！
+#. わたしもなんです、ほらっ！
+msgctxt "0011 | KOMARU NAEGI"
+msgid "I knew it! I'm the same, see!?"
+msgstr ""
+
+#. あっ、その腕輪っ！
+msgctxt "0012 | ???"
+msgid "Ah, that wristband!"
+msgstr ""
+
+#. じゃあ…君もあの残酷なゲームに
+#. 巻き込まれてしまったのかい？
+msgctxt "0013 | ???"
+msgid "Then... You were also put into this cruel game?"
+msgstr ""
+
+#. そっか…可哀想に…
+msgctxt "0014 | ???"
+msgid "I see... I'm sorry..."
+msgstr ""
+
+#. 同情してる場合…？
+#. あんただって…そうなんでしょ？
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "Is now really the time for that? You're in the\n"
+"same boat, right?"
+msgstr ""
+
+#. だけど…僕がこのパソコンで腕輪を外す事ができたら、
+#. 君を助けてやれたのにって思うと…
+msgctxt "0016 | ???"
+msgid "But if I had just figured out how to get this\n"
+"off, I could have helped you, too..."
+msgstr ""
+
+#. 知ってるかい？　この腕輪がある限り、
+#. 僕らはこの街から出られないんだよ。
+msgctxt "0017 | ???"
+msgid "Did you know? With this wristband on,\n"
+"you can't leave the city."
+msgstr ""
+
+#. つまり…この腕輪を外せない以上は、
+#. 僕らが助かる見込みは…
+msgctxt "0018 | ???"
+msgid "So as long as we can't remove this wristband,\n"
+"we can't be saved..."
+msgstr ""
+
+#. 大丈夫です！　助かりますよっ！
+msgctxt "0019 | KOMARU NAEGI"
+msgid "It's going to be alright! We'll be saved!"
+msgstr ""
+
+#. …えっ？
+msgctxt "0020 | ???"
+msgid "...Wh-What makes you say that?"
+msgstr ""
+
+#. 未来機関に頼んで、腕輪を外して貰うんですよ。
+#. わたし達は、その為に塔和タワーまで来たんです。
+msgctxt "0021 | KOMARU NAEGI"
+msgid "We're going to ask Future Foundation for help\n"
+"removing the bands. We came here to call them."
+msgstr ""
+
+#. え、えっと…どういう事？
+msgctxt "0022 | ???"
+msgid "U-Um... What do you mean?"
+msgstr ""
+
+#. あ、詳しく説明するとですね…
+msgctxt "0023 | KOMARU NAEGI"
+msgid "O-Oh, you want the details?"
+msgstr ""
+
+#. ジャミロなんとかで…特別な電波が出て…
+#. 無線機を使えば…タワーのてっぺんだったら…
+msgctxt "0024 | KOMARU NAEGI"
+msgid "Um, there's a special radio all over the city,\n"
+"that's raspberry, and we use this...thing..."
+msgstr ""
+
+#. …下手過ぎよ。
+msgctxt "0025 | TOUKO FUKAWA"
+msgid "...Wow, you suck."
+msgstr ""
+
+#. 確かに、このタワーの高さがあれば、
+#. ジャミングの影響を受けずに通信できそうだね。
+msgctxt "0026 | ???"
+msgid "Oh! The jammer? If we get to the top of this\n"
+"tower, we might be able to get through!"
+msgstr ""
+
+#. …伝わったのかよ！
+msgctxt "0027 | TOUKO FUKAWA"
+msgid "...You actually understood that!?"
+msgstr ""
+
+#. でも、さすがに階段で上まで行くのは
+#. 無理があるんじゃないかな？
+msgctxt "0028 | ???"
+msgid "But, all the way up the stairs...\n"
+"That's impossible..."
+msgstr ""
+
+#. それはわかってますけど…
+#. でも、カードがないからエレベーターは動かせないし…
+msgctxt "0029 | KOMARU NAEGI"
+msgid "I know, but the elevator won't move. We don't\n"
+"have a card..."
+msgstr ""
+
+#. カードって…
+#. エレベーターのセキュリティカードの事かい？
+msgctxt "0030 | ???"
+msgid "A card? The elevator security card?"
+msgstr ""
+
+#. もしかして持ってるとか！？
+msgctxt "0031 | KOMARU NAEGI"
+msgid "Do you have it!?"
+msgstr ""
+
+#. あ、ごめん…そうじゃないんだけど、
+#. ただ…
+msgctxt "0032 | ???"
+msgid "Ah, sorry... It's not that..."
+msgstr ""
+
+#. いや…うかつな事は言えないし…
+#. もしかしたら、ってレベルの話でしかないんだけど…
+msgctxt "0033 | ???"
+msgid "No I... I can't really speak freely, uh...\n"
+"Well, maybe..."
+msgstr ""
+
+#. な、何よっ！？　ハッキリしなさいって！
+msgctxt "0034 | TOUKO FUKAWA"
+msgid "Wh-What!? Talk sense, dammit!"
+msgstr ""
+
+#. いや…エレベーターを動かすだけなら、
+#. 僕にもできるかもしれない…って思ってさ。
+msgctxt "0035 | ???"
+msgid "If you want to move the elevator... I...\n"
+"Well, I might be able to do it..."
+msgstr ""
+
+#. …ホ、ホントにっ！？
+msgctxt "0036 | KOMARU NAEGI"
+msgid "R-Really?"
+msgstr ""
+
+#. 前にセキュリティ関係の仕事をやってた事があって、
+#. その時の経験をいかせばなんとかなるかも…
+msgctxt "0037 | ???"
+msgid "I've worked security before, so I figured I might\n"
+"be able to get around that card reader..."
+msgstr ""
+
+#. …なんて、会ったばっかりの僕の言う事なんか、
+#. 信じられる訳ないよね。
+msgctxt "0038 | ???"
+msgid "But... There's no way you'd believe\n"
+"someone you just met."
+msgstr ""
+
+#. それに…偉そうな事を言ってる割に、
+#. 子供達の腕輪すら外せないようじゃ…
+msgctxt "0039 | ???"
+msgid "I mean, I'm saying all this, but I can't even\n"
+"figure out how to get this stupid band off..."
+msgstr ""
+
+#. そんな事ありません！　力を貸してください！
+#. お願いします、おじさんの助けが必要なんです！！
+msgctxt "0040 | KOMARU NAEGI"
+msgid "That's not true! Please, we need your help!\n"
+"I beg you, please, help us, Mister!"
+msgstr ""
+
+#. …え？
+msgctxt "0041 | ???"
+msgid "...Huh?"
+msgstr ""
+
+#. う、うん…わかった。
+#. やってみるよ。
+msgctxt "0042 | ???"
+msgid "W-Well...okay. I'll try."
+msgstr ""
+
+#. はいっ！　ありがとうございます！
+msgctxt "0043 | KOMARU NAEGI"
+msgid "Yes! Thank you so much!"
+msgstr ""
+
+#. ホント…人に頼るのは上手ね…
+msgctxt "0044 | TOUKO FUKAWA"
+msgid "Seriously... You're really quick to rely\n"
+"on people..."
+msgstr ""
+
+#. けど…どうするの？
+#. エレベーターを動かすって事は…また１階まで戻るの？
+msgctxt "0045 | TOUKO FUKAWA"
+msgid "But what are you gonna do? If we're gonna move\n"
+"the elevator, don't you have to go back down?"
+msgstr ""
+
+#. このまま階段で上まで行くよりはマシでしょ？
+#. 頑張ろうよ。ね？
+msgctxt "0046 | KOMARU NAEGI"
+msgid "Well, it's better than needlessly climbing up\n"
+"more stairs, right? Let's do our best, okay?"
+msgstr ""
+
+#. う、うるさいわね…
+#. あんたなんかに励まされたくないわよ…
+msgctxt "0047 | TOUKO FUKAWA"
+msgid "Sh-Shut up... I don't want *you* cheering\n"
+"me up..."
+msgstr ""
+
+#. ははっ…君達は仲がいいんだね。
+msgctxt "0048 | ???"
+msgid "Haha... You guys get along well."
+msgstr ""
+
+#. …ど、どこがよっ！
+msgctxt "0049 | TOUKO FUKAWA"
+msgid "Exactly *why* do you think that!?"
+msgstr ""
+

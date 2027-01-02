@@ -1,0 +1,132 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e17_002_000/e17_002_000.po\n"
+"X-Crowdin-File-ID: 2203\n"
+
+#. 止まらないって、わたしには無理だなぁ。
+#. 今も結構ヘトヘトだし…
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Unstoppable... There's no way I'll be\n"
+"able to do it. I'm getting pretty tired..."
+msgstr ""
+
+#. あんたがヘトヘトだったら、
+#. あたしはこの疲れをなんて表現したらいいのよ。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "You think *you're* tired? If you're tired,\n"
+"I don't even have a word for how tired I am."
+msgstr ""
+
+#. ギノギノ？　ボモボモ？
+#. 新しいオノマトペが生まれちゃうわ。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "I need a new onomatopoeia to express\n"
+"the sheer tiredness..."
+msgstr ""
+
+#. 腐川さんも疲れてるの？
+#. そんな風には見えないけど…
+msgctxt "0004 | KOMARU NAEGI"
+msgid "You're tired? You don't really look like it, Toko."
+msgstr ""
+
+#. あたしは根っからの文科系だもの。
+#. 体力なんて微塵も持ち合わせちゃいないわ。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "I'm liberal arts to the core. No energy...at all."
+msgstr ""
+
+#. それに、あんたはあたしより若いでしょ！
+#. 簡単に疲れたとか言うんじゃないわよ！
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "Aren't you younger than me!? Telling me\n"
+"you're tired already..."
+msgstr ""
+
+#. 若くたって、疲れるのは疲れるよ…
+msgctxt "0007 | KOMARU NAEGI"
+msgid "My age doesn't affect how tired I am..."
+msgstr ""
+
+#. あ、そう言えば、腐川さんって今何歳なの？
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Oh, hey... How old are you?"
+msgstr ""
+
+#. そ、そうはいかないわよ！
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "Y-Your tricks won't work on me!"
+msgstr ""
+
+#. …へ？
+msgctxt "0010 | KOMARU NAEGI"
+msgid "...What?"
+msgstr ""
+
+#. あたしと年齢を比べる事で、
+#. 自分の若さを際立たせようとしてるんでしょっ！
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "You're trying to show how young you are by\n"
+"comparing yourself to my age, aren't you!?"
+msgstr ""
+
+#. ネクラだ体臭だって蔑まれてるあたしに、
+#. ババアって設定まで乗せようって言うのね！
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "Trying to add \"old hag\" onto the usual insults\n"
+"of ugly and gloomy and smelly!"
+msgstr ""
+
+#. ち、違うってば！　ただの興味だよ！
+msgctxt "0013 | KOMARU NAEGI"
+msgid "Th-That's not true at all! I was just curious!"
+msgstr ""
+
+#. …どうだか。まぁ、なんにしろ教えないわよ。
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "Doesn't matter... I won't tell you."
+msgstr ""
+
+#. そこまで隠されると、
+#. 余計に気になっちゃうんだけど。
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Your hiding it makes me want to know\n"
+"even more, Toko."
+msgstr ""
+
+#. わたしの想像以上に上なのかなぁとか…
+msgctxt "0016 | KOMARU NAEGI"
+msgid "Makes me think that maybe you're even\n"
+"older than I imagined..."
+msgstr ""
+
+#. あんたより５個も６個も、
+#. 上だったり下だったりはしないわよ。
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "No *way* I'm 5 or 6 years older than you."
+msgstr ""
+
+#. …下はないでしょ。
+msgctxt "0018 | KOMARU NAEGI"
+msgid "...No way you're younger than that either..."
+msgstr ""
+
+#. 下かもしれないじゃないのよぉっ！
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "I very well could be!"
+msgstr ""
+

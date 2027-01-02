@@ -1,0 +1,229 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e17_003_000/e17_003_000.po\n"
+"X-Crowdin-File-ID: 2205\n"
+
+#. こ、こここ、これはっ！
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Th-Th-Th-This is it!"
+msgstr ""
+
+#. ど、どうしたのよ…！
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Wh-What!?"
+msgstr ""
+
+#. <CLT 03>『あの子の中の爆弾』<CLT>！　このマンガ！
+#. すっごく懐かしい！　大好きだったんだ！
+msgctxt "0003 | KOMARU NAEGI"
+msgid "<CLT 03>The Bomb Inside Her<CLT>! This manga... Oh it's\n"
+"been ages since I read this! I love it!"
+msgstr ""
+
+#. マンガ如きで大げさよ…
+#. それに、こんな目ん玉のでっかいの、どこがいいのよ…
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "It's just a manga... Why'd they draw\n"
+"her eyes so big?"
+msgstr ""
+
+#. 人間らしい造形をしてる分だけ、
+#. まだあたしの方がマシってもんだわ。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Jeez, at least I still look remotely human."
+msgstr ""
+
+#. 目の大きさは、様式美だからいいんだよ！
+msgctxt "0006 | KOMARU NAEGI"
+msgid "The size of the eye is a sign of beauty! A\n"
+"sophisticated process and form!"
+msgstr ""
+
+#. 目の小さい少女漫画なんて、
+#. メンマの入ってないラーメンみたいな物だよ！
+msgctxt "0007 | KOMARU NAEGI"
+msgid "A manga with small eyes is like ramen\n"
+"with no bamboo shoots!"
+msgstr ""
+
+#. …あんなふやけた割り箸みたいなの、
+#. なくてもちっとも困らないわよ。
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "...Sounds like some pretty good ramen."
+msgstr ""
+
+#. て言うか、腐川さんは読んだ事ないの！？
+#. <CLT 03>『あの子の中の爆弾』<CLT>、女子高生の必読書だよ！？
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Oh have you even read it!? <CLT 03>The Bomb Inside Her<CLT>\n"
+"is like, required reading for high school girls!"
+msgstr ""
+
+#. マンガなんて低俗なモノ、
+#. あたしは１ページたりとも読まないのよ！
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "There's no way I'd read even a single page\n"
+"of that manga dreck!"
+msgstr ""
+
+#. それに、あんた今<CLT 03>『女子高生の』<CLT>って言ったけど、
+#. あんたって女子高生だったの？
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "And what do you mean, <CLT 03>\"high school girls\"<CLT>?\n"
+"Were you even in high school?"
+msgstr ""
+
+#. うん、年齢的には…そうかな。
+msgctxt "0012 | KOMARU NAEGI"
+msgid "Well age-wise, I am..."
+msgstr ""
+
+#. 年齢的？　もしかしてあんた、
+#. 中学の時に監禁されて、それっきりって事？
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "Age-wise? You've been...imprisoned since\n"
+"middle school?"
+msgstr ""
+
+#. だったら、それも中学の制服？
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "Is that your middle school uniform?"
+msgstr ""
+
+#. ううん、これは高校の制服だよ。
+msgctxt "0015 | KOMARU NAEGI"
+msgid "No, this is a high school uniform."
+msgstr ""
+
+#. 監禁されてる最中に、
+#. ご飯と一緒にドアの小窓から差し入れられたんだ。
+msgctxt "0016 | KOMARU NAEGI"
+msgid "While I was imprisoned, it was delivered to me\n"
+"one day along with the food."
+msgstr ""
+
+#. それまでずっと中学校の制服を着てたから、
+#. 犯人も不憫に思ってくれたんじゃないかな。
+msgctxt "0017 | KOMARU NAEGI"
+msgid "Until then I had been wearing my middle school\n"
+"uniform... The culprit probably felt sorry for me."
+msgstr ""
+
+#. 犯人と言えども、ナイス判断ね。
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "Well, for criminals, that was a pretty\n"
+"nice gesture."
+msgstr ""
+
+#. 卒業しても毎日中学の制服を着てる女とか、
+#. 近所にいたら完全に通報モノだもの。
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "A grown woman in a middle school uniform... People\n"
+"would have called the cops."
+msgstr ""
+
+#. 高校生じゃないのに制服を着てる腐川さんも、
+#. 人の事は言えないんじゃないかな…
+msgctxt "0020 | KOMARU NAEGI"
+msgid "Well you're one to talk, wearing a high\n"
+"school uniform after you've graduated..."
+msgstr ""
+
+#. でも、貰えて本当によかったよ。
+msgctxt "0021 | KOMARU NAEGI"
+msgid "But... I'm really glad they gave me one."
+msgstr ""
+
+#. なんたってこれは、国内でも１、２を争うお譲さま学校
+#. <CLT 03>『聖・公亜女学院』<CLT>の制服なんだもん！
+msgctxt "0022 | KOMARU NAEGI"
+msgid "This is the <CLT 03>St. Koa Girls Academy<CLT> uniform. It's\n"
+"a famous rich-girl school!"
+msgstr ""
+
+#. …公亜？　聞いた事がないわね。
+msgctxt "0023 | TOUKO FUKAWA"
+msgid "Koa? I've never heard of it."
+msgstr ""
+
+#. 設立３００年の歴史を持つ公亜女学院は、
+#. 文化部運動部ともに活動が盛んで…
+msgctxt "0024 | KOMARU NAEGI"
+msgid "Koa Academy has a 300-year history of culture,\n"
+"activities, and sports."
+msgstr ""
+
+#. 部活のユニフォームもすごく可愛くて、
+#. それに袖を通す為に公亜を目指す子も後を絶たなくて…
+msgctxt "0025 | KOMARU NAEGI"
+msgid "The club uniforms are also super cute. There are\n"
+"tons of girls who want a chance to wear one."
+msgstr ""
+
+#. 学食はビュッフェ形式で、
+#. テレビでも取り上げられちゃって…
+msgctxt "0026 | KOMARU NAEGI"
+msgid "The school cafeteria is buffet style, and you\n"
+"hear about it on television all the time..."
+msgstr ""
+
+#. ………………
+msgctxt "0027 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. …うぅっ！
+msgctxt "0028 | KOMARU NAEGI"
+msgid "...Ugh."
+msgstr ""
+
+#. ど、どうしたのよ…！
+msgctxt "0029 | TOUKO FUKAWA"
+msgid "Wh-What!?"
+msgstr ""
+
+#. ここまで詳細に妄想した自分が、
+#. 虚しく思えてきちゃって…
+msgctxt "0030 | KOMARU NAEGI"
+msgid "I'm feeling... It's just silly of me to fantasize\n"
+"about all those details now, isn't it?"
+msgstr ""
+
+#. 出来すぎた高校だとは思ったけど、
+#. 本当に妄想だったのね…
+msgctxt "0031 | TOUKO FUKAWA"
+msgid "Well it sounded too good to be true, but you're\n"
+"telling me you made up the whole thing!?"
+msgstr ""
+
+#. そんな高校生活を送りたかったよぉ！
+msgctxt "0032 | KOMARU NAEGI"
+msgid "I wanted a high school life like that!"
+msgstr ""
+
+#. たとえ監禁されてなかったとしても、
+#. あんたじゃ名門高校なんて入れないでしょうけど。
+msgctxt "0033 | TOUKO FUKAWA"
+msgid "Even if you weren't imprisoned, I don't think\n"
+"that school life was in your future."
+msgstr ""
+
+#. ほ、本当の事を言わないでよぉっ…！
+msgctxt "0034 | KOMARU NAEGI"
+msgid "Y-You don't have to be so blunt about it!"
+msgstr ""
+

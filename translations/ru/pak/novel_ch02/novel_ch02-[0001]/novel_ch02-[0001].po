@@ -1,0 +1,745 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:04\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/novel_ch02/novel_ch02-[0001]/novel_ch02-[0001].po\n"
+"X-Crowdin-File-ID: 2797\n"
+
+#. 【仲島花音】
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "【Kanon Nakajima】"
+msgstr ""
+
+#. 私はずっと、レオンお兄ちゃんを追いかけていた。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "My whole life, I was chasing after\n"
+"Big Brother Leon."
+msgstr ""
+
+#. 小中高と、２年遅れでお兄ちゃんと同じ学校を選んだの
+#. もそうだし――
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "Elementary school, middle school, high school.\n"
+"I always chose the same schools as him..."
+msgstr ""
+
+#. お兄ちゃんの試合を近くで見るためだけに、野球部マネ
+#. ージャーになったのもそうだし――
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "And to watch Leon's baseball games up close, I\n"
+"became the manager of the baseball team..."
+msgstr ""
+
+#. そういう比喩的な意味じゃなくて実質的にも、私はお兄
+#. ちゃんを追いかけていた。
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "I continued to chase Leon. Metaphorically\n"
+"and literally."
+msgstr ""
+
+#. 帰りのホームルームを終えたら速攻で、校門の見える木
+#. の影で、お兄ちゃんが出てくるのを待ち伏せて――
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "The moment final period ends, I dive into the\n"
+"bushes to wait for him in the shadows..."
+msgstr ""
+
+#. お兄ちゃんは自他ともに認める遊び人だから、大体が女
+#. の人と一緒で――
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "Leon's a player, even he admits it. He's usually\n"
+"got another girl on his arm every few days..."
+msgstr ""
+
+#. 私は２人のデートを追いかけた。
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "I saw them. I chased behind them on their date."
+msgstr ""
+
+#. もちろん、初めから上手くいった訳ではなかった。
+msgctxt "0009 | EMPTY SPEAKER"
+msgid "Of course, I wasn't really any good at it."
+msgstr ""
+
+#. 簡単に尾行とは言っても、なかなかどうして難しい。
+msgctxt "0010 | EMPTY SPEAKER"
+msgid "This \"tailing\" stuff is actually pretty hard."
+msgstr ""
+
+#. もっと近くで見ようと近づこうとするも、お兄ちゃんに
+#. バレてしまうのではとビビって躊躇してしまい――
+msgctxt "0011 | EMPTY SPEAKER"
+msgid "Every time I try to move closer to get a better\n"
+"look, I think Leon sees me and I freak out."
+msgstr ""
+
+#. その結果、距離を広げ過ぎて２人を見失ってしまう。
+msgctxt "0012 | EMPTY SPEAKER"
+msgid "Because of that, they get too much distance\n"
+"on me, and I lose sight of them."
+msgstr ""
+
+#. そんな失態を何度も繰り返した。
+msgctxt "0013 | EMPTY SPEAKER"
+msgid "I've made this mistake tons of times."
+msgstr ""
+
+#. 「このままではダメだ…！」
+msgctxt "0014 | EMPTY SPEAKER"
+msgid "\"At this rate, I'm done for!\""
+msgstr ""
+
+#. 私は完璧な尾行マシンとなるべく、厳しいトレーニング
+#. を自分に強いた。
+msgctxt "0015 | EMPTY SPEAKER"
+msgid "To become a better snoop, I created a strict\n"
+"training regimen for myself."
+msgstr ""
+
+#. 走り込み、スクワット、シャドーボクシング、イメージ
+#. トレーニング…
+msgctxt "0016 | EMPTY SPEAKER"
+msgid "Running, squats, shadow boxing, planning\n"
+"everything out in my head..."
+msgstr ""
+
+#. 半年ほどのトレーニング期間を経て、私は自己改造に成
+#. 功した。
+msgctxt "0017 | EMPTY SPEAKER"
+msgid "It was about half a year after I began that I\n"
+"was successfully able to truly blend in."
+msgstr ""
+
+#. そんじょそこらの野犬なら、素手で倒せるフィジカルと
+#. タフネスを手に入れた。
+msgctxt "0018 | EMPTY SPEAKER"
+msgid "I had obtained physical toughness, tougher\n"
+"than feral dogs."
+msgstr ""
+
+#. それらをフルに活用して、お兄ちゃんを尾行した。
+msgctxt "0019 | EMPTY SPEAKER"
+msgid "And I put my toughness to good use and\n"
+"tailed Leon once again."
+msgstr ""
+
+#. お兄ちゃんが女の人と手を繋ぐのも、女の人とご飯を食
+#. べるのも、えとせとらえとせとら…
+msgctxt "0020 | EMPTY SPEAKER"
+msgid "Leon holding hands with a girl, eating with\n"
+"her, et cetera, et cetera."
+msgstr ""
+
+#. すべてバレずに監視した。
+msgctxt "0021 | EMPTY SPEAKER"
+msgid "I saw it all, and without getting caught."
+msgstr ""
+
+#. ちょっと泣いた。
+msgctxt "0022 | EMPTY SPEAKER"
+msgid "...It made me cry a little."
+msgstr ""
+
+#. よっぽど制裁を加えてやろうと思ったけど、別にお兄ち
+#. ゃんは１ミリも悪くないし、トレーニングで身に付けた
+#. 能力は、あくまでも尾行のためのみに使用した。
+msgctxt "0023 | EMPTY SPEAKER"
+msgid "I wanted to punish them, but I guess none of\n"
+"this was really Big Brother Leon's fault..."
+msgstr ""
+
+#. 声をかけたり、デートを妨害したりはしなかった。
+msgctxt "0024 | EMPTY SPEAKER"
+msgid "I didn't call out to him, I didn't\n"
+"interrupt him..."
+msgstr ""
+
+#. 嫌われたくなかったのだ。
+msgctxt "0025 | EMPTY SPEAKER"
+msgid "I didn't want him to hate me."
+msgstr ""
+
+#. だから、私は涙目でお兄ちゃんと知らない女の人をひた
+#. すら尾行して、２人の幸せそうなオーラに当てられて涙
+#. を流して――
+msgctxt "0026 | EMPTY SPEAKER"
+msgid "So with teary eyes, I tailed Leon and his girl,\n"
+"feeling sorry for myself."
+msgstr ""
+
+#. ああ、羨ましい私もお兄ちゃんとあんな風に手を繋いで
+#. デートしたいよおおおおおおおおお！
+msgctxt "0027 | EMPTY SPEAKER"
+msgid "It's not fair! I wanna hold hands with Big Brother\n"
+"Leon! I wanna go on a date with Big Brother Leon!"
+msgstr ""
+
+#. …と、勝手にひとり身もだえていた。
+msgctxt "0028 | EMPTY SPEAKER"
+msgid "And so I endured the agony, all alone."
+msgstr ""
+
+#. ――はずなのに。
+msgctxt "0029 | EMPTY SPEAKER"
+msgid "...Or so I thought."
+msgstr ""
+
+#. 私が高校１年生の夏。
+msgctxt "0030 | EMPTY SPEAKER"
+msgid "Summer, my freshman year of high school."
+msgstr ""
+
+#. 私の家に来ていたお兄ちゃんが言った。
+msgctxt "0031 | EMPTY SPEAKER"
+msgid "Leon, who was staying over at my house,\n"
+"says something to me."
+msgstr ""
+
+#. 「お前、俺のことつけてんだろ？」
+msgctxt "0032 | EMPTY SPEAKER"
+msgid "\"You've been tailing me, haven't you?\""
+msgstr ""
+
+#. 口から心臓が飛び出すかと思った。
+msgctxt "0033 | EMPTY SPEAKER"
+msgid "I thought my heart would leap out\n"
+"of my mouth."
+msgstr ""
+
+#. 平常心を装ってウソを塗った。
+msgctxt "0034 | EMPTY SPEAKER"
+msgid "I lied, trying to play it cool."
+msgstr ""
+
+#. 「…やだなぁ、お兄ちゃんってば何言ってんのー？」
+msgctxt "0035 | EMPTY SPEAKER"
+msgid "\"No way, what are you talking about?\""
+msgstr ""
+
+#. 「何って本当のことだろ。しらばっくれんなよな」
+msgctxt "0036 | EMPTY SPEAKER"
+msgid "\"You know what I'm talking about. Don't\n"
+"act like you don't.\""
+msgstr ""
+
+#. 「…………」
+msgctxt "0037 | EMPTY SPEAKER"
+msgid "\"...\""
+msgstr ""
+
+#. ――終わった。
+msgctxt "0038 | EMPTY SPEAKER"
+msgid "...I'm finished."
+msgstr ""
+
+#. お兄ちゃんに嫌われてしまった。
+msgctxt "0039 | EMPTY SPEAKER"
+msgid "He hates me."
+msgstr ""
+
+#. 尾行とか言ってマジで気持ち悪い。
+msgctxt "0040 | EMPTY SPEAKER"
+msgid "I'm stalking him, it's so wrong, so gross..."
+msgstr ""
+
+#. それこそ、悪趣味なライトノベルのメンヘラヒロインだ
+#. と思われてしまった。
+msgctxt "0041 | EMPTY SPEAKER"
+msgid "And on top of that, he already thinks I'm some\n"
+"psycho with a brother complex."
+msgstr ""
+
+#. そんな現実を認識すると、じわりと目頭に涙が溜まった。
+msgctxt "0042 | EMPTY SPEAKER"
+msgid "Thinking about all of this makes me cry."
+msgstr ""
+
+#. 「モテてる気がして悪い気はしねぇし、俺は別にいいけ
+#. どよ。普通に辛くね？」
+msgctxt "0043 | EMPTY SPEAKER"
+msgid "\"I know I'm popular... I don't really mind you\n"
+"doing it. But doesn't it hurt you?\""
+msgstr ""
+
+#. 「…は？」
+msgctxt "0044 | EMPTY SPEAKER"
+msgid "\"...What?\""
+msgstr ""
+
+#. 「だから辛くねぇの？　俺がデートしてんの見んの」
+msgctxt "0045 | EMPTY SPEAKER"
+msgid "\"Doesn't it hurt you? Watching me go on dates.\""
+msgstr ""
+
+#. 「…………」
+msgctxt "0046 | EMPTY SPEAKER"
+msgid "\"...\""
+msgstr ""
+
+#. およよよよ…？
+msgctxt "0047 | EMPTY SPEAKER"
+msgid "Wh-Wh-Wh-Wh-Wh-Wh-What!?"
+msgstr ""
+
+#. どうやら、お兄ちゃんは私のことを気持ち悪いと思って
+#. ないっぽい。
+msgctxt "0048 | EMPTY SPEAKER"
+msgid "Big Brother Leon doesn't think I'm gross...?"
+msgstr ""
+
+#. 私の恋は終わってないっぽい。
+msgctxt "0049 | EMPTY SPEAKER"
+msgid "It seems my love has not yet run its course."
+msgstr ""
+
+#. つか「辛くねぇの？」とか言って、私のことを心配して
+#. くれてるっぽい。
+msgctxt "0050 | EMPTY SPEAKER"
+msgid "It sounds like he's downright concerned for me."
+msgstr ""
+
+#. カエルが水面に飛び込むみたいに、お兄ちゃんに抱きつ
+#. きたくなる。しかしグッと抑える。
+msgctxt "0051 | EMPTY SPEAKER"
+msgid "I want to leap into Leon's arms like a frog leaps\n"
+"into water, but I hold myself back."
+msgstr ""
+
+#. せっかくお兄ちゃんが私のことを心配してくれているの
+#. に、ラブコメっぽい展開で素敵なシーンを終えてしまう
+#. のは勿体ない。
+msgctxt "0052 | EMPTY SPEAKER"
+msgid "Big Brother Leon cares about me, but I can't ruin\n"
+"the moment with a romcom cliche like that."
+msgstr ""
+
+#. 私は自分で自分を演出するみたいに、照れ隠しの意味も
+#. 込めてこんな返答。
+msgctxt "0053 | EMPTY SPEAKER"
+msgid "I try to act cool in an attempt to hide my\n"
+"own embarrassment."
+msgstr ""
+
+#. 「そ、そんなの辛いに決まってるじゃん！　でも嫌われ
+#. たくないから、尾行だけに留めてるんだし！」
+msgctxt "0054 | EMPTY SPEAKER"
+msgid "\"O-Obviously it does! But I don't want you to hate\n"
+"me, so I'm stopping at just tailing you...\""
+msgstr ""
+
+#. お兄ちゃんは私の演技には便乗せずに、今までのテン
+#. ションでぼりぼりと坊主頭をかいた。
+msgctxt "0055 | EMPTY SPEAKER"
+msgid "Leon picks up on my act and scratches\n"
+"his shaved head."
+msgstr ""
+
+#. 「あー、それはオレ的にもよろしくねぇんだよなぁ…」
+msgctxt "0056 | EMPTY SPEAKER"
+msgid "\"Ah, that's not good for me, either...\""
+msgstr ""
+
+#. 「尾行くらい我慢してよね！」
+msgctxt "0057 | EMPTY SPEAKER"
+msgid "\"You can at least put up with the tailing!\""
+msgstr ""
+
+#. 「じゃなくてよ。お前が辛いのがよくねぇって話。
+msgctxt "0058 | EMPTY SPEAKER"
+msgid "\"No, that's not what I meant. The fact that\n"
+"it hurts you isn't good for me."
+msgstr ""
+
+#. あ、ヤバ、ちょっとオレ優しすぎ？」
+msgctxt "0059 | EMPTY SPEAKER"
+msgid "Crap, am I being a little too nice, here?\""
+msgstr ""
+
+#. 「…………」
+msgctxt "0060 | EMPTY SPEAKER"
+msgid "\"...\""
+msgstr ""
+
+#. もう、これ…
+msgctxt "0061 | EMPTY SPEAKER"
+msgid "Jeez, this is..."
+msgstr ""
+
+#. なんの切っ掛けがあったかはわからないけど…
+msgctxt "0062 | EMPTY SPEAKER"
+msgid "I don't know what triggered it, but..."
+msgstr ""
+
+#. お兄ちゃん、私のことを好きになったんじゃん？
+msgctxt "0063 | EMPTY SPEAKER"
+msgid "Maybe Big Brother Leon likes me."
+msgstr ""
+
+#. 私の気持ちが届いたっぽいんじゃん？
+msgctxt "0064 | EMPTY SPEAKER"
+msgid "Maybe my feelings have finally reached him."
+msgstr ""
+
+#. もしかして、このままの勢いで告白されちゃうんじゃん？
+msgctxt "0065 | EMPTY SPEAKER"
+msgid "Could it be? Is this the conversation where he\n"
+"finally confesses his feelings to me?"
+msgstr ""
+
+#. ドクドクと心臓が加速。
+msgctxt "0066 | EMPTY SPEAKER"
+msgid "My heart is pounding in my chest."
+msgstr ""
+
+#. 来いよロマンチック。
+msgctxt "0067 | EMPTY SPEAKER"
+msgid "Come on over here, Mr. Romantic..."
+msgstr ""
+
+#. しかし、お兄ちゃんからはこんなセリフ。
+msgctxt "0068 | EMPTY SPEAKER"
+msgid "But Leon says something that catches me off guard."
+msgstr ""
+
+#. 「賭けでもすっかー」
+msgctxt "0069 | EMPTY SPEAKER"
+msgid "\"Let's make a bet.\""
+msgstr ""
+
+#. 「…賭け？」
+msgctxt "0070 | EMPTY SPEAKER"
+msgid "\"A bet...?\""
+msgstr ""
+
+#. なんだよ告白じゃないのかよ…
+msgctxt "0071 | EMPTY SPEAKER"
+msgid "What the heck? This isn't a confession of love..."
+msgstr ""
+
+#. 私は細く息を吐いたけど、しかしお兄ちゃんが頑なに断る
+#. 以外の反応を見せたのは、これが初めてだった。
+msgctxt "0072 | EMPTY SPEAKER"
+msgid "I'm a little disappointed, but this is the first\n"
+"time Leon has actually responded to me..."
+msgstr ""
+
+#. 私達の関係性が前進しているのは、確かな事実だ。
+msgctxt "0073 | EMPTY SPEAKER"
+msgid "At the very least, that's a positive step\n"
+"forward in the relationship."
+msgstr ""
+
+#. 「もしもお前が賭けに勝ったら、お前を恋愛対象として
+#. 考えてやっからよ」
+msgctxt "0074 | EMPTY SPEAKER"
+msgid "\"If you win the bet, I promise I'll start\n"
+"thinking of you more...romantically.\""
+msgstr ""
+
+#. 「本当！？」
+msgctxt "0075 | EMPTY SPEAKER"
+msgid "\"Really!?\""
+msgstr ""
+
+#. 「あぁ、お前が勝ったらな」
+msgctxt "0076 | EMPTY SPEAKER"
+msgid "\"Yeah. If you win.\""
+msgstr ""
+
+#. 「その賭けって！？」
+msgctxt "0077 | EMPTY SPEAKER"
+msgid "\"What's the bet!? What's the bet!?\""
+msgstr ""
+
+#. 「お前が１６０キロの球を投げれるかどうか」
+msgctxt "0078 | EMPTY SPEAKER"
+msgid "\"Whether or not you can throw a 100 mph fastball.\""
+msgstr ""
+
+#. …は？
+msgctxt "0079 | EMPTY SPEAKER"
+msgid "...Is he serious?"
+msgstr ""
+
+#. 「お前がオレレベルの豪速球を投げれるようになったら、
+#. お前を恋愛対象として考えてやんよ」
+msgctxt "0080 | EMPTY SPEAKER"
+msgid "\"If you can throw a pitch as good as me, I'll\n"
+"start lookin' at you in a different light.\""
+msgstr ""
+
+#. 「…投げれなかったら？」
+msgctxt "0081 | EMPTY SPEAKER"
+msgid "\"Throw a pitch...?\""
+msgstr ""
+
+#. 「投げれなかったらっつーか…投げれるようになるまで、
+#. 俺に話しかけんの禁止な」
+msgctxt "0082 | EMPTY SPEAKER"
+msgid "\"And I forbid you to even talk to me until you\n"
+"can do it.\""
+msgstr ""
+
+#. 「…………」
+msgctxt "0083 | EMPTY SPEAKER"
+msgid "\"...\""
+msgstr ""
+
+#. １６０とか普通に無理だろ…
+msgctxt "0084 | EMPTY SPEAKER"
+msgid "100? That's like, impossible..."
+msgstr ""
+
+#. もちろん、そんな気持ちもなくはなかったけど…
+msgctxt "0085 | EMPTY SPEAKER"
+msgid "Of course, despite me knowing this..."
+msgstr ""
+
+#. 「うん、わかった！」
+msgctxt "0086 | EMPTY SPEAKER"
+msgid "\"Deal! I'll do it!\""
+msgstr ""
+
+#. 私はお兄ちゃんの賭けに乗った。
+msgctxt "0087 | EMPTY SPEAKER"
+msgid "I took the bet."
+msgstr ""
+
+#. なんていうか、当時の私は愛に不可能はないと信じてい
+#. たのだ。
+msgctxt "0088 | EMPTY SPEAKER"
+msgid "I guess I thought that, with love, anything\n"
+"was possible."
+msgstr ""
+
+#. ＬＯＶＥ　ＩＳ　ＡＬＬ．
+msgctxt "0089 | EMPTY SPEAKER"
+msgid "LOVE IS ALL."
+msgstr ""
+
+#. 私はこれだけお兄ちゃんのことを愛しているんだし、私
+#. には天才野球マンのお兄ちゃんと同じ血が流れているし、
+#. きっと無理なことはないだろう。
+msgctxt "0090 | EMPTY SPEAKER"
+msgid "I love Big Brother Leon. If we have the same genes,\n"
+"maybe this baseball test won't be impossible."
+msgstr ""
+
+#. そんな風に野球を舐めていたのだ。
+msgctxt "0091 | EMPTY SPEAKER"
+msgid "That's how I saw it at first."
+msgstr ""
+
+#. 実際に硬球を投げてみて、自分の認識の甘さを知った。
+msgctxt "0092 | EMPTY SPEAKER"
+msgid "But when I tried to actually throw a fastball,\n"
+"I realized how silly I was being."
+msgstr ""
+
+#. １００キロも出ないのはもちろんのこと、ストライク
+#. ゾーンにすら入らない。
+msgctxt "0093 | EMPTY SPEAKER"
+msgid "Not only can I not break 60 mph, I can't get\n"
+"it anywhere near the strike zone."
+msgstr ""
+
+#. やっと気づいた。
+msgctxt "0094 | EMPTY SPEAKER"
+msgid "And that's when it dawned on me."
+msgstr ""
+
+#. …ハメられた。
+msgctxt "0095 | EMPTY SPEAKER"
+msgid "He set me up."
+msgstr ""
+
+#. やっぱり、お兄ちゃんは私のことをキモいウザいと思っ
+#. ていたのだ。
+msgctxt "0096 | EMPTY SPEAKER"
+msgid "It's just like I thought. He really does think\n"
+"I'm gross and annoying."
+msgstr ""
+
+#. いとこでストーカーとかマジかよ死ねよと、引いていた
+#. のだ。
+msgctxt "0097 | EMPTY SPEAKER"
+msgid "He was sick of me, his cousin-turned-stalker."
+msgstr ""
+
+#. だから、お兄ちゃんは私との関係性をぶった切るために、
+#. さもそれっぽく無理難題を投げてきたのだ。
+msgctxt "0098 | EMPTY SPEAKER"
+msgid "So he gave me an impossible task, just to\n"
+"watch me struggle and keep me busy."
+msgstr ""
+
+#. 一休さんのあれだ。
+msgctxt "0099 | EMPTY SPEAKER"
+msgid "It's like the story of that one monk, Ikkyu."
+msgstr ""
+
+#. 「この屏風から虎を出してみなさい」
+msgctxt "0100 | EMPTY SPEAKER"
+msgid "A man challenged him to \"catch\" a tiger,\n"
+"one that was painted on a folding paper screen."
+msgstr ""
+
+#. そりゃ一休さんは、あの無理難題を持ち前のトンチでや
+#. り過ごしたけど、現実はライトノベルでもなければ日本
+#. 昔話でもない。
+msgctxt "0101 | EMPTY SPEAKER"
+msgid "Ikkyu said that he will \"catch\" it if someone makes\n"
+"it come out, first. That's the legend, anyway."
+msgstr ""
+
+#. 「それでは、女子供が投げても１６０の出る硬球を出し
+#. て下さい。さすれば、１６０の豪速球を投げてみせましょ
+#. う」
+msgctxt "0102 | EMPTY SPEAKER"
+msgid "\"Give me a special baseball that even I can throw\n"
+"100 mph, and then I will throw you your fastball.\""
+msgstr ""
+
+#. そんなそれっぽいトンチで、お兄ちゃんがドヒャーとひっ
+#. くり返ってくれるはずがないのだ。
+msgctxt "0103 | EMPTY SPEAKER"
+msgid "There's no way Leon would be impressed by that\n"
+"attempt at \"wit.\""
+msgstr ""
+
+#. そういう世界観じゃない。
+msgctxt "0104 | EMPTY SPEAKER"
+msgid "He doesn't have that kind of sensibility."
+msgstr ""
+
+#. こんな賭けなんて成立するはずないじゃん！
+msgctxt "0105 | EMPTY SPEAKER"
+msgid "I hate this bet!"
+msgstr ""
+
+#. そんな風に申し立てをすることも考えたけど、しかし実
+#. 行しなかった。
+msgctxt "0106 | EMPTY SPEAKER"
+msgid "I want to confront Leon, but I don't."
+msgstr ""
+
+#. こんなイヤミみたいなことをしてまで、私との関係性を
+#. 切りたいと考えているお兄ちゃんの気持ちが、胸にキリ
+#. リと傷を付けたからだ。
+msgctxt "0107 | EMPTY SPEAKER"
+msgid "Even if he really is doing this just to be mean,\n"
+"I can't help my feelings for him..."
+msgstr ""
+
+#. ここまでお兄ちゃんに嫌われてしまった自分のことが、
+#. 自分でも嫌いになってしまったからだ。
+msgctxt "0108 | EMPTY SPEAKER"
+msgid "If Big Brother Leon really does hate me this\n"
+"much... It makes me start to hate myself, too."
+msgstr ""
+
+#. しかし、私はそれでも諦めなかった。
+msgctxt "0109 | EMPTY SPEAKER"
+msgid "But I don't give up."
+msgstr ""
+
+#. 投げてやろうじゃん１６０！
+msgctxt "0110 | EMPTY SPEAKER"
+msgid "I'll throw your damn fastball!"
+msgstr ""
+
+#. そもそも、あんなに私を拒否ってるお兄ちゃんと結ばれ
+#. る未来自体が、奇跡みたいなものなのだ！
+msgctxt "0111 | EMPTY SPEAKER"
+msgid "It was already a long shot to get Leon to\n"
+"marry me! It would take a miracle!"
+msgstr ""
+
+#. そのために余計な奇跡を起こすのだって、やぶさかじゃ
+#. ないよ！
+msgctxt "0112 | EMPTY SPEAKER"
+msgid "So all I need is another miracle!"
+msgstr ""
+
+#. 「いよっしゃ！」
+msgctxt "0113 | EMPTY SPEAKER"
+msgid "\"Alright!\""
+msgstr ""
+
+#. 無理だと気づきつつも、知りつつも、毎日毎日ピッチン
+#. グ練習を行った。
+msgctxt "0114 | EMPTY SPEAKER"
+msgid "Even though a part of me realizes it's impossible,\n"
+"I practice my pitching every day."
+msgstr ""
+
+#. 一向に上達しなかった。
+msgctxt "0115 | EMPTY SPEAKER"
+msgid "...But it didn't improve one bit."
+msgstr ""
+
+#. 真っすぐ投げようとすると左にズレて、その分角度をつ
+#. けて右に投げると、今度はさらに右にズレる。
+msgctxt "0116 | EMPTY SPEAKER"
+msgid "When I try to throw straight, it swerves right,\n"
+"and when I try to throw right, it goes left."
+msgstr ""
+
+#. 根本的にセンスがない。
+msgctxt "0117 | EMPTY SPEAKER"
+msgid "Basically, I have no coordination at all."
+msgstr ""
+
+#. きっと桑田家の野球の才能は、すべてレオンお兄ちゃん
+#. に流れてしまったのだ。
+msgctxt "0118 | EMPTY SPEAKER"
+msgid "I'm positive that all the baseball talent in\n"
+"the entire Kuwata family went into Leon."
+msgstr ""
+
+#. お兄ちゃんが天才的に野球がうまいのは、私が絶望的に
+#. 野球が下手だからなのだ。
+msgctxt "0119 | EMPTY SPEAKER"
+msgid "The reason why Leon is so good at baseball is\n"
+"because I'm so despair-inducingly awful at it."
+msgstr ""
+
+#. それでも毎日練習した。
+msgctxt "0120 | EMPTY SPEAKER"
+msgid "But even still, I practiced every single day."
+msgstr ""
+
+#. 雨の日も風の日も練習した。
+msgctxt "0121 | EMPTY SPEAKER"
+msgid "I practiced in the rain, in the wind."
+msgstr ""
+
+#. 野球部マネージャーなのに練習した。
+msgctxt "0122 | EMPTY SPEAKER"
+msgid "Even though I was just a manager,\n"
+"I practiced."
+msgstr ""
+
+#. クラスメートから変なあだ名を付けられても練習した。
+msgctxt "0123 | EMPTY SPEAKER"
+msgid "Even when my classmates gave me a mean\n"
+"nickname, I practiced."
+msgstr ""
+
+#. しかしそれでも一向に、１ミリも上達しなかった。
+msgctxt "0124 | EMPTY SPEAKER"
+msgid "...But I still didn't improve one bit. Not one bit."
+msgstr ""
+

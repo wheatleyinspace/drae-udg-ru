@@ -1,0 +1,153 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:59\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e54_000_001/e54_000_001.po\n"
+"X-Crowdin-File-ID: 2337\n"
+
+#. くらぇー！
+#. 超回転ドリルパーンチ！
+msgctxt "0001 | MASARU DAIMON"
+msgid "Take this! Super Piercing Drill Puuunch!"
+msgstr ""
+
+#. 死ねぇ！
+#. 魔物は死ねぇ！
+msgctxt "0002 | MASARU DAIMON"
+msgid "Diiie! Demons must die!"
+msgstr ""
+
+#. 必殺！メガドライブドリル！！
+msgctxt "0003 | MASARU DAIMON"
+msgid "Special move! Mega Drive Drill!"
+msgstr ""
+
+#. こいつで決まりだーーい！！
+msgctxt "0004 | MASARU DAIMON"
+msgid "You're finished!"
+msgstr ""
+
+#. オ、オレっちは勇者なんだ！
+#. 勇者は…絶対に負けないんだゾ！
+msgctxt "0005 | MASARU DAIMON"
+msgid "I-I'm the Hero... Heroes never lose!"
+msgstr ""
+
+#. もー、怒ったゾ！
+#. こっからは本気だーい！！
+msgctxt "0006 | MASARU DAIMON"
+msgid "Grrr, now I'm angry! Time to get serious!"
+msgstr ""
+
+#. お前らを殺して高得点ゲットすれば、
+#. オレっちが『デモンズハンティング』の覇者だ！
+msgctxt "0007 | MASARU DAIMON"
+msgid "Once I kill you and get the high score, I'm\n"
+"gonna be the \"Demon Hunting\" champ!"
+msgstr ""
+
+#. そうなりゃ…楽園もモナカちゃんも、
+#. 勇者様の総取りだーい！
+msgctxt "0008 | MASARU DAIMON"
+msgid "And then, paradise, Monaca... It all\n"
+"belongs to the Hero!"
+msgstr ""
+
+#. わたし…こんな所で死にたくないよ！
+msgctxt "0009 | KOMARU NAEGI"
+msgid "I... I don't want to die!"
+msgstr ""
+
+#. だったら…やるしかないわよ。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "Then we don't have a choice but to fight."
+msgstr ""
+
+#. な、なんだよその銃！
+#. なんで…そんな武器持ってんだよ！
+msgctxt "0011 | MASARU DAIMON"
+msgid "Wh-What's with that gun!? Where did\n"
+"you get that!?"
+msgstr ""
+
+#. 胸のモノクマが弱点みたいね…
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "Looks like the chest piece with the Monokuma\n"
+"on it is the weak spot..."
+msgstr ""
+
+#. あそこを狙えばいいんだねっ！
+msgctxt "0013 | KOMARU NAEGI"
+msgid "So I gotta aim there!"
+msgstr ""
+
+#. 大事そうな部分が丸見えになったわね。
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "The weak spot's open!"
+msgstr ""
+
+#. な、なんだよその銃！
+#. なんで…そんな武器持ってんだよ！
+msgctxt "0015 | MASARU DAIMON"
+msgid "Wh-What's with that gun!? Where did\n"
+"you get that!?"
+msgstr ""
+
+#. オラオラァ！
+msgctxt "0016 | MASARU DAIMON"
+msgid "Ora, ora!"
+msgstr ""
+
+#. 魔物はお仕置きだ！
+msgctxt "0017 | MASARU DAIMON"
+msgid "Demons need punishment!"
+msgstr ""
+
+#. いけぇ！
+msgctxt "0018 | MASARU DAIMON"
+msgid "Gooo!"
+msgstr ""
+
+#. バーカバーカ！
+msgctxt "0019 | MASARU DAIMON"
+msgid "You dumbass!"
+msgstr ""
+
+#. ウ、ウソだろっ！？
+msgctxt "0020 | MASARU DAIMON"
+msgid "Y-You kiddin' me!?"
+msgstr ""
+
+#. 何すんだよ！
+msgctxt "0021 | MASARU DAIMON"
+msgid "What'd you do that for!?"
+msgstr ""
+
+#. 効いてるみたいね…さすが白夜様の銃だわ。
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "Looks like it's pretty effective. As\n"
+"expected of a gift from Master!"
+msgstr ""
+
+#. やめろって！
+msgctxt "0023 | MASARU DAIMON"
+msgid "Stoppit!"
+msgstr ""
+
+#. クソォッ！
+msgctxt "0024 | MASARU DAIMON"
+msgid "Dammit!"
+msgstr ""
+

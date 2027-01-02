@@ -1,0 +1,76 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:00\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e60_004_002/e60_004_002.po\n"
+"X-Crowdin-File-ID: 2383\n"
+
+#. あ、あのガキ…後で絶対にとっちめてやる！
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "Th-That brat... I'll teach that brat a lesson!"
+msgstr ""
+
+#. その前に…このモノクマ達をなんとかしようよぉ！
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Well, before you do, let's do something\n"
+"about these Monokumas first!"
+msgstr ""
+
+#. き、気を抜いてんじゃないわよっ！
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "D-Don't let your guard down!"
+msgstr ""
+
+#. こ、こんな所で…死にたくないよっ！
+msgctxt "0004 | KOMARU NAEGI"
+msgid "I-I don't want to die here!"
+msgstr ""
+
+#. き、気を抜いてんじゃないわよっ！
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "D-Don't let your guard down!"
+msgstr ""
+
+#. 腐川さん…大丈夫！？
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Toko... Are you okay!?"
+msgstr ""
+
+#. ど、どうかしら…？
+#. いつの間にか死んでたりしないわよね…
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Wh-Who knows? We better not be dead\n"
+"without realizing it or something."
+msgstr ""
+
+#. ううっ、あっちこっちモノクマだらけで…
+#. モノクマのゲシュタルト崩壊が起きそうよ…
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "Ugh, Monokumas everywhere... Time to break\n"
+"their gestalt wide open."
+msgstr ""
+
+#. お父さんとお母さんとお兄ちゃんに会うまでは…
+#. まだ死にたくないっ！
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Until I see my parents and Makoto... I\n"
+"can't die yet!"
+msgstr ""
+
+#. 後…もう少しよっ！
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "Just a little more!"
+msgstr ""
+

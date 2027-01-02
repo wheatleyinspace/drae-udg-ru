@@ -1,0 +1,132 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:01\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e71_001_004/e71_001_004.po\n"
+"X-Crowdin-File-ID: 2453\n"
+
+#. …こっちだぞ。
+msgctxt "0001 | NAGISA SHINGETSU"
+msgid "...This way."
+msgstr ""
+
+#. 本気であんなヤツを信じてるの？
+#. どうせ…裏切るに決まってるわよ。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "You're seriously trusting a guy like that? I'm\n"
+"sure he's planning to betray you..."
+msgstr ""
+
+#. そ、そうなのかな…。
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Y-You think so...?"
+msgstr ""
+
+#. ダメだ…やっぱり放って置けないよっ！
+msgctxt "0004 | KOMARU NAEGI"
+msgid "No... I can't just leave him!"
+msgstr ""
+
+#. ダメだ…やっぱり放って置けないよっ！
+msgctxt "0005 | KOMARU NAEGI"
+msgid "No... I can't just leave him!"
+msgstr ""
+
+#. ダメだ…やっぱり放って置けないよっ！
+msgctxt "0006 | KOMARU NAEGI"
+msgid "No... I can't just leave him!"
+msgstr ""
+
+#. …行くぞ。『秘密の抜け道』はこっちだ。
+msgctxt "0007 | NAGISA SHINGETSU"
+msgid "...Let's go. The <CLT 03>secret passageway<CLT> is this way."
+msgstr ""
+
+#. こっちに来るなー！！
+msgctxt "0008 | NAGISA SHINGETSU"
+msgid "Don't come near me!"
+msgstr ""
+
+#. た、助けてっ！
+msgctxt "0009 | NAGISA SHINGETSU"
+msgid "Help me!"
+msgstr ""
+
+#. う…うぅ…！
+msgctxt "0010 | NAGISA SHINGETSU"
+msgid "Ugh... Ugh!"
+msgstr ""
+
+#. もう…やめてよぉ…！
+msgctxt "0011 | NAGISA SHINGETSU"
+msgid "Just...stop it already!"
+msgstr ""
+
+#. 地下鉄を目指すのも飽きたわね。
+#. 前も同じ事やらなかった？
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "I'm fed up with going to the subway. Didn't\n"
+"we already go there before?"
+msgstr ""
+
+#. もっと別の所を目指したいわね…女の幸せとか。
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "We should be going for something more\n"
+"like...a woman's ultimate happiness."
+msgstr ""
+
+#. それは…追々って事にしない？
+msgctxt "0014 | KOMARU NAEGI"
+msgid "...You can think about your marriage to\n"
+"Byakuya later."
+msgstr ""
+
+#. もしかして…あのアルファベットって、
+#. それが書いてある“道”と関係してるんじゃない？
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Could it be that...the letters have something\n"
+"to do with the paths drawn here?"
+msgstr ""
+
+#. …すっかりやる気満々ね。
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "You look really pumped for this..."
+msgstr ""
+
+#. わああっ！　間違えた！
+msgctxt "0017 | KOMARU NAEGI"
+msgid "Waaah! I messed up!"
+msgstr ""
+
+#. わあぁっ！　また間違えちゃった！
+msgctxt "0018 | KOMARU NAEGI"
+msgid "Waaah! I messed up again!"
+msgstr ""
+
+#. もう、諦めなさいって！
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "Just give it up already!"
+msgstr ""
+
+#. わああっ！　間違えた！
+msgctxt "0020 | KOMARU NAEGI"
+msgid "Waaah! I messed up!"
+msgstr ""
+
+#. あ、あんた何やってんのよぉ！！
+msgctxt "0021 | TOUKO FUKAWA"
+msgid "Wh-What the heck are you doing!?"
+msgstr ""
+

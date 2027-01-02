@@ -1,0 +1,64 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:02\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_book/file_book-[0006]/file_book-[0006].po\n"
+"X-Crowdin-File-ID: 2617\n"
+
+#. 落ち込む技術
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Mastering Disappointment"
+msgstr ""
+
+#. 『落ち込む技術』
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "\"Mastering Disappointment\""
+msgstr ""
+
+#. 仕事の失敗、人間関係の不和、
+#. 人生にはあらゆる後悔が付きものです。
+#. あの時こうしていれば…あの日に戻れれば…
+#. あなたは過去を振り返ってばかりいませんか？
+#. そんなあなたに必要なのは『落ち込む技術』なのです。
+#. きちんと“落ち込み切る”ことができていないから、
+#. いつまでも過去を振り返ってしまう。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "Various regrets accompany life. Messing up at\n"
+"work, rocky relationships... If only I had done\n"
+"things differently... If only I could go back\n"
+"to that day... Have you been looking to the past\n"
+"lately? What you need is to master disappointment.\n"
+"Because you haven't been able to properly attain\n"
+"\"ultimate disappointment,\" you will forever be\n"
+"stuck in the past."
+msgstr ""
+
+#. 『落ち込む技術』を身につけて、
+#. あなたも明日という未来へと歩き出しましょう。
+#. 齢１０まで薬局で暮らした人生経験豊かな著者が記す
+#. 明日を照らす人生の指南書。
+#. 　
+#. ――落ち込む事の何が悪い。
+#. ――明日を明日のために使うために。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "Acquire the \"skill of disappointment\" so that you\n"
+"may finally begin looking towards the future. \n"
+"A guidebook to life that shines upon tomorrow,\n"
+"written by an author who has seen so much of the\n"
+"world, living in a pharmacy until the age of 10.\n"
+"...What's wrong with being disappointed?\n"
+"Tomorrow for tomorrow's sake."
+msgstr ""
+

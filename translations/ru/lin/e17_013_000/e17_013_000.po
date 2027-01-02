@@ -1,0 +1,126 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e17_013_000/e17_013_000.po\n"
+"X-Crowdin-File-ID: 2225\n"
+
+#. ねぇねぇ！　腐川さんってネタバレとか大丈夫な人？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Hey, are you the type who's okay with spoilers?"
+msgstr ""
+
+#. ど、どうしたのよ急に…
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Wh-What brought this on?"
+msgstr ""
+
+#. <CLT 03>『あのばく』<CLT>の３巻って、すんごく泣けるんだよ！
+#. その話をしたいんだけど、ネタバレとかイヤじゃない？
+msgctxt "0003 | KOMARU NAEGI"
+msgid "The 3rd volume of <CLT 03>\"The Bomb\"<CLT> is so good, I gotta\n"
+"talk about it! But are you okay with spoilers?"
+msgstr ""
+
+#. 何回言ったらわかるのよ…
+#. あたしはマンガなんて興味ないって言ってるじゃない。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Okay, how many times do I have to tell you? I\n"
+"have no interest in manga at all."
+msgstr ""
+
+#. 自暴自棄になったゆみちゃんを、
+#. ２巻で出てきた溶子ちゃんが止めるんだけど。
+msgctxt "0005 | KOMARU NAEGI"
+msgid "So Yoko, the girl from the 2nd volume, tries to\n"
+"stop Yume from giving in to despair."
+msgstr ""
+
+#. その時のセリフがね…すごくよくて…
+msgctxt "0006 | KOMARU NAEGI"
+msgid "And she says this... Oh, it's so beautiful..."
+msgstr ""
+
+#. うぅっ…
+#. 思い出しただけで、泣けてきちゃったよ…
+msgctxt "0007 | KOMARU NAEGI"
+msgid "I'm tearing up just remembering it..."
+msgstr ""
+
+#. ゆみちゃん、溶子ちゃん…
+#. 本当によかったね…
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Oh Yumi, Yoko... I'm so happy for you..."
+msgstr ""
+
+#. こまる、現実に帰って来なさい！
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "Hey, Komaru! Come back to reality!"
+msgstr ""
+
+#. あれ？　いつの間にかわたしの事、
+#. <CLT 03>“おまる”<CLT>って呼ばなくなってない？
+msgctxt "0010 | KOMARU NAEGI"
+msgid "Huh? Did you...? You stopped calling\n"
+"me <CLT 03>\"Omaru\"<CLT>?"
+msgstr ""
+
+#. そ、そう…？
+#. あ、あああ、あんたの勘違いじゃないの？
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "O-Oh, did I? Y-You're probably just mistaken."
+msgstr ""
+
+#. ううん、絶対にそうだよ！
+msgctxt "0012 | KOMARU NAEGI"
+msgid "No, I heard right!"
+msgstr ""
+
+#. わたしが冬子ちゃんって呼ぼうとしたみたいに、
+#. 意識して変えてくれてるんでしょ？
+msgctxt "0013 | KOMARU NAEGI"
+msgid "I tried to call you Toki, and you knew that and\n"
+"tried to call me by my name, right?"
+msgstr ""
+
+#. だ、だったら何よ…陰キャラの分際で、
+#. 萌えキャラみたいな自意識を持つなって？
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "Wh-What, you got a problem with that? You think\n"
+"I'm too gloomy to have a character arc!?"
+msgstr ""
+
+#. そうじゃなくって、嬉しいなぁって思って。
+#. ありがとうね、冬子ちゃん。
+msgctxt "0015 | KOMARU NAEGI"
+msgid "No, it's not that at all... It just makes\n"
+"me really happy. Thanks, Toki."
+msgstr ""
+
+#. うぐっ…うぐぅぅぅぅぅぅ…っ！
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "Ughhhhhh!"
+msgstr ""
+
+#. ご、ごめん！　つい！
+msgctxt "0017 | KOMARU NAEGI"
+msgid "S-Sorry! That slipped out on accident!"
+msgstr ""
+
+#. …あんた、わざとやってんじゃないの？
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "You're doing it on purpose, aren't you!?"
+msgstr ""
+

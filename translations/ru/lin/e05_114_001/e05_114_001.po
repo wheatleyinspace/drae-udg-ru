@@ -1,0 +1,170 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:57\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e05_114_001/e05_114_001.po\n"
+"X-Crowdin-File-ID: 2069\n"
+
+#. きゃー！　壊れるー、落ちるー！
+msgctxt "0001 | KOTOKO UTSUGI"
+msgid "Kyaaah! It's gonna fall! We're gonna faaall!"
+msgstr ""
+
+#. は、早く…逃げないと…っ！
+msgctxt "0002 | KOTOKO UTSUGI"
+msgid "I-I gotta get out of here!"
+msgstr ""
+
+#. ………………
+msgctxt "0003 | KOTOKO UTSUGI"
+msgid "..."
+msgstr ""
+
+#. ねぇ…言子ちゃん…
+msgctxt "0004 | MONACA"
+msgid "Hey, Kotoko...?"
+msgstr ""
+
+#. 気に食わないオチだからって、
+#. 命乞いなんてやめてくださいね。
+msgctxt "0005 | KOTOKO UTSUGI"
+msgid "I better not hear you beg for your life\n"
+"just because your plan didn't work."
+msgstr ""
+
+#. …え？
+msgctxt "0006 | MONACA"
+msgid "...Huh?"
+msgstr ""
+
+#. もちろん、モナカちゃんは気付いてましたよね？
+#. さっきまでの私は演技していただけです。
+msgctxt "0007 | KOTOKO UTSUGI"
+msgid "You must have noticed by now. I was\n"
+"acting this whole time."
+msgstr ""
+
+#. だから、私は今もモナカちゃんが大好きですよ。
+#. 裏切られた程度で、気持ちが揺らいだりはしません。
+msgctxt "0008 | KOTOKO UTSUGI"
+msgid "...But even now, I love you lots. Even though\n"
+"you betrayed me, my feelings haven't changed."
+msgstr ""
+
+#. だから…モナカちゃんは最後の最後まで、
+#. カッコ良く、可愛らしく、死んでくださいね。
+msgctxt "0009 | KOTOKO UTSUGI"
+msgid "So... It'd be great if you could die in a\n"
+"totally adorbs death!"
+msgstr ""
+
+#. …それでは、永遠にさようなら。
+msgctxt "0010 | KOTOKO UTSUGI"
+msgid "Bye bye forever!"
+msgstr ""
+
+#. ………………
+msgctxt "0011 | MONACA"
+msgid "..."
+msgstr ""
+
+#. お、お兄ちゃん…！
+msgctxt "0012 | MONACA"
+msgid "B-Big Brother?"
+msgstr ""
+
+#. ねぇ、モナカに復讐したくない！？
+#. お兄ちゃんの手でモナカを殺したくない！？
+msgctxt "0013 | MONACA"
+msgid "Don't you want to take your revenge on Monaca?\n"
+"Don't you want to kill Monaca!?"
+msgstr ""
+
+#. ………………
+msgctxt "0014 | HAIJI TOUWA"
+msgid "..."
+msgstr ""
+
+#. こ、こんな終わり方なんて…納得できないでしょ？
+#. せめて…モナカを殺したいよね？
+msgctxt "0015 | MONACA"
+msgid "You aren't satisfied with this, right? You\n"
+"aren't just gonna walk away..."
+msgstr ""
+
+#. だから…お願いだよぉ！
+#. モナカ、こんな終わりなんて嫌だよぉ！
+msgctxt "0016 | MONACA"
+msgid "I don't want it to end like this, either!"
+msgstr ""
+
+#. だって…希望も絶望もできなかったなんて、
+#. ジュンコお姉ちゃんに嫌われちゃうよぉ！
+msgctxt "0017 | MONACA"
+msgid "Big Sis Junko would hate me if I let it\n"
+"end like this!"
+msgstr ""
+
+#. ………………
+msgctxt "0018 | HAIJI TOUWA"
+msgid "..."
+msgstr ""
+
+#. 希望…？
+msgctxt "0019 | HAIJI TOUWA"
+msgid "Hope...?"
+msgstr ""
+
+#. 絶望…？
+msgctxt "0020 | HAIJI TOUWA"
+msgid "Despair...?"
+msgstr ""
+
+#. そんなもん…どこにあるんだよ…
+msgctxt "0021 | HAIJI TOUWA"
+msgid "...I don't care anymore."
+msgstr ""
+
+#. ………………
+msgctxt "0022 | MONACA"
+msgid "..."
+msgstr ""
+
+#. ………………
+msgctxt "0023 | MONACA"
+msgid "..."
+msgstr ""
+
+#. あは…あはは…
+msgctxt "0024 | MONACA"
+msgid "Aha... Ahahaha..."
+msgstr ""
+
+#. あぁ、そっか…
+#. これが１番絶望的なんだね。
+msgctxt "0025 | MONACA"
+msgid "So this is what despair feels like..."
+msgstr ""
+
+#. あははははは…
+msgctxt "0026 | MONACA"
+msgid "Ahahahahaha..."
+msgstr ""
+
+#. あはははははははははははははははははははははは…
+msgctxt "0027 | MONACA"
+msgid "Ahahahahahahahahahahaha..."
+msgstr ""
+

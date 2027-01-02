@@ -1,0 +1,68 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:02\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e90_005_000/e90_005_000.po\n"
+"X-Crowdin-File-ID: 2563\n"
+
+#. <CLT 06>チュートリアルのお時間です。
+#. #. <CLT>
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>Tutorial time!\n"
+"<CLT>"
+msgstr ""
+
+#. <CLT 03>Ｌ２ボタン<CLT><CLT 06>を押すと、<CLT><CLT 03>ハッキング銃を構えます<CLT><CLT 06>。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "<CLT 06>Press the<CLT> <CLT 03>L2 button<CLT> <CLT 06>to<CLT> <CLT 03>ready the Hacking Gun<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>ＬＴボタン<CLT><CLT 06>を押すと、<CLT><CLT 03>ハッキング銃を構えます<CLT><CLT 06>。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 06>Press the<CLT> <CLT 03>LT button<CLT> <CLT 06>to<CLT> <CLT 03>ready the Hacking Gun<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 03>マウス右ボタン<CLT><CLT 06>を押すと、<CLT><CLT 03>ハッキング銃を構えます<CLT><CLT 06>。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "<CLT 06>If you press the<CLT> <CLT 03>Right mouse button<CLT><CLT 06>, you ready<CLT>\n"
+"<CLT 06>the Hacking Gun.<CLT>"
+msgstr ""
+
+#. <CLT 06>構えた状態で<CLT><CLT 03>Ｒ２ボタン<CLT><CLT 06>を押すと、<CLT>
+#. <CLT 03>コトダマを発射<CLT><CLT 06>します。<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "<CLT 06>Press the<CLT> <CLT 03>R2 button while the gun is readied<CLT>\n"
+"<CLT 06>to<CLT> <CLT 03>shoot Truth Bullets<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>構えた状態で<CLT><CLT 03>ＲＴボタン<CLT><CLT 06>を押すと、<CLT>
+#. <CLT 03>コトダマを発射<CLT><CLT 06>します。<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "<CLT 06>Press the<CLT> <CLT 03>RT button while the gun is readied<CLT>\n"
+"<CLT 06>to<CLT> <CLT 03>shoot Truth Bullets<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>構えた状態で<CLT><CLT 03>マウス左ボタン<CLT><CLT 06>を押すと、<CLT>
+#. <CLT 03>コトダマを発射<CLT><CLT 06>します。<CLT>
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "<CLT 06>If you press the<CLT> <CLT 03>Left mouse button<CLT> <CLT 06>with the gun<CLT>\n"
+"<CLT 06>out, you fire the Truth Bullet.<CLT>"
+msgstr ""
+
+#. <CLT 03>電源盤<CLT><CLT 06>に<CLT><CLT 03>「ウゴケ」<CLT><CLT 06>を当ててみましょう。<CLT>
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "<CLT 06>Try shooting the<CLT> <CLT 03>power panel<CLT> <CLT 06>with<CLT> <CLT 03>Move<CLT><CLT 06>.<CLT>"
+msgstr ""
+

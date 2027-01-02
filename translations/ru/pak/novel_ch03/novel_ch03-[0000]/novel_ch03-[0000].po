@@ -1,0 +1,419 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:04\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/novel_ch03/novel_ch03-[0000]/novel_ch03-[0000].po\n"
+"X-Crowdin-File-ID: 2799\n"
+
+#. ――３章――
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Chapter 3"
+msgstr ""
+
+#. 【葉隠康比呂】
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "【Yasuhiro Hagakure】"
+msgstr ""
+
+#. ショッピングモールに宿泊した次の日の内に、街の外へ
+#. と続く橋に到着することは叶わなかった。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "The day after we spent the night in the shopping\n"
+"mall, we couldn't make it to the bridge."
+msgstr ""
+
+#. 昨日よりも、子供によるテロが激しさを増していたのだ。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "The violence and chaos spread by the children\n"
+"was more intense than yesterday."
+msgstr ""
+
+#. 街をうろつくモノクマの数が増えていたのだ。
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "The number of Monokumas lurking around\n"
+"increased, too. That slowed us down a bunch."
+msgstr ""
+
+#. その増加分を補っても余りあるほど、コツを掴んだ花音
+#. っちはハッキング銃さばきの腕をあげていたが、しかし
+#. ハッキング銃の弾は無限じゃねぇ。
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "It did allow Kanon to practice her shooting.\n"
+"However, the gun doesn't have infinite ammo."
+msgstr ""
+
+#. 同僚の落としたものか、あるいはどこぞのどいつが意図
+#. 的に配置したものか――
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "Maybe my comrades have dropped some, or\n"
+"maybe someone is placing them around on purpose..."
+msgstr ""
+
+#. 街中に落ちるハッキング銃の弾を、効率的に回収しなが
+#. ら進む必要があった。
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "But we pick up as many bullets as we\n"
+"can as we make our way through town."
+msgstr ""
+
+#. それらの要因が重なってスムーズな進行は困難となり、
+#. 俺らは今晩もまた、２人で夜を越すことになった。
+msgctxt "0009 | EMPTY SPEAKER"
+msgid "Because of all that stuff, our progress got\n"
+"pretty slow. We had to stop for the night."
+msgstr ""
+
+#. 宿に選んだビデオＣＤレンタルショップへ入ると、まる
+#. で待ち伏せしていたかのように、３体のモノクマが同時
+#. に襲いかかってきた。
+msgctxt "0010 | EMPTY SPEAKER"
+msgid "We found a video rental store and decided to take\n"
+"shelter there, but 3 Monokumas ambushed us."
+msgstr ""
+
+#. 「ぬわあああああぁぁぁぁあああああああっっ！」
+msgctxt "0011 | EMPTY SPEAKER"
+msgid "\"Whoaaa!\""
+msgstr ""
+
+#. 俺は口から心臓が出るんじゃないかってほどテンパった
+#. が、花音っちはそれらを一瞬でバラしてみせた。
+msgctxt "0012 | EMPTY SPEAKER"
+msgid "I panicked so hard I thought my heart would\n"
+"burst, but Kanon broke them to pieces in seconds."
+msgstr ""
+
+#. 「ふん、ザコが」
+msgctxt "0013 | EMPTY SPEAKER"
+msgid "\"Hmph, small fries.\""
+msgstr ""
+
+#. ふざけ半分に銃口に息をふっと吹きかけて、かっこいい
+#. ったらありゃしねぇ。
+msgctxt "0014 | EMPTY SPEAKER"
+msgid "She jokingly blows imaginary smoke from the tip\n"
+"of the Hacking Gun. Damn, she's cool."
+msgstr ""
+
+#. 「花音っちはモノクマに驚かないのか？」
+msgctxt "0015 | EMPTY SPEAKER"
+msgid "\"You weren't surprised by those Monokumas?\""
+msgstr ""
+
+#. 「ううん、驚く。超驚くよ。余裕ぶってるけど内心バビ
+#. りまくってるし、モノクマとか言ってマジでちょべりば
+#. だから」
+msgctxt "0016 | EMPTY SPEAKER"
+msgid "\"No, I was. I might look calm, but I'm freaking\n"
+"out on the inside. Also, calling them that is wack.\""
+msgstr ""
+
+#. まただ。
+msgctxt "0017 | EMPTY SPEAKER"
+msgid "This again."
+msgstr ""
+
+#. ちょべりば。
+msgctxt "0018 | EMPTY SPEAKER"
+msgid "Wack."
+msgstr ""
+
+#. 今度は地雷を踏まないようにするべ。
+msgctxt "0019 | EMPTY SPEAKER"
+msgid "This time around, I think I'll dodge\n"
+"the land mine."
+msgstr ""
+
+#. 「えーと、確かにモノクマとか言って――」
+msgctxt "0020 | EMPTY SPEAKER"
+msgid "\"Yeah, you're right. Calling them Monokumas...\""
+msgstr ""
+
+#. 「あれ？」
+msgctxt "0021 | EMPTY SPEAKER"
+msgid "\"Huh?\""
+msgstr ""
+
+#. 花音っちが首を傾げる。
+msgctxt "0022 | EMPTY SPEAKER"
+msgid "Kanon tilts her head."
+msgstr ""
+
+#. 「つっこんでこないの？　時代錯誤のギャル用語」
+msgctxt "0023 | EMPTY SPEAKER"
+msgid "\"You're not gonna comment on my lingo from\n"
+"a few generations ago?\""
+msgstr ""
+
+#. 「…また泣かれたら困るから、気を使ってスルーしてる
+#. んだべ」
+msgctxt "0024 | EMPTY SPEAKER"
+msgid "\"...I don't want you to start crying again, so\n"
+"I'm trying to be considerate.\""
+msgstr ""
+
+#. 「ううん、全然いじってくれていいよ？　つかむしろ、
+#. いじって欲しいっていうか」
+msgctxt "0025 | EMPTY SPEAKER"
+msgid "\"Nah, it's fine if you make fun of it. Actually,\n"
+"I kinda want you to make fun of it.\""
+msgstr ""
+
+#. 「でもそしたら、花音っちはまた泣きだすだろ？」
+msgctxt "0026 | EMPTY SPEAKER"
+msgid "\"But...wouldn't you start crying?\""
+msgstr ""
+
+#. 「泣かない泣かない。ほら、かもーん。ガンガンいじっ
+#. てよ」
+msgctxt "0027 | EMPTY SPEAKER"
+msgid "\"I won't, no way. Come on, bring it on.\""
+msgstr ""
+
+#. 「…………」
+msgctxt "0028 | EMPTY SPEAKER"
+msgid "\"...\""
+msgstr ""
+
+#. なんでそんなに、自分の地雷を踏ませたがるのかは微塵
+#. もわからねぇが、これ以上不毛な押し問答をするのも疲
+#. れちまう。
+msgctxt "0029 | EMPTY SPEAKER"
+msgid "I don't know why she wants me to prod her so\n"
+"much, but it's pointless to argue."
+msgstr ""
+
+#. 花音っちの言われたい言葉を言ってやる。
+msgctxt "0030 | EMPTY SPEAKER"
+msgid "I tell her what she wants to hear."
+msgstr ""
+
+#. 「ちょべりばとか言って、時代錯誤にもほどがあるべ」
+msgctxt "0031 | EMPTY SPEAKER"
+msgid "\"Saying things like 'wack' hasn't been in style\n"
+"since like, two decades ago.\""
+msgstr ""
+
+#. 「…フン」
+msgctxt "0032 | EMPTY SPEAKER"
+msgid "\"Hmph.\""
+msgstr ""
+
+#. 花音っちが鼻で笑う。
+msgctxt "0033 | EMPTY SPEAKER"
+msgid "Kanon scoffs at me."
+msgstr ""
+
+#. もっともっとと促すように、手の平を上に向けた右手を
+#. くいくいと曲げる。それならと俺も加速する。
+msgctxt "0034 | EMPTY SPEAKER"
+msgid "She glares at me, turning up her palm, and then\n"
+"folds her fingers over it. She's egging me on."
+msgstr ""
+
+#. 「激ダサも激ダサ、遺伝子レベルでセンスを疑うぞ！
+#. もしも１周してカッコいいとか思ってるんだったら、１
+#. 周するって言葉について、８年は必死こいて考える必要
+#. があるべ！」
+msgctxt "0035 | EMPTY SPEAKER"
+msgid "\"It's so friggin' lame, you're lame right down\n"
+"to the bone! You need to rethink your lifestyle!\""
+msgstr ""
+
+#. 花音っちのリクエストに応えて、俺がそんな意地悪なこ
+#. とを言うと――
+msgctxt "0036 | EMPTY SPEAKER"
+msgid "I may have gone a bit overboard. I was being\n"
+"pretty mean. But..."
+msgstr ""
+
+#. 花音っちは弾丸のようなスピードで抱きついて来た。
+msgctxt "0037 | EMPTY SPEAKER"
+msgid "Kanon came jumping into my arms\n"
+"fast as a bullet!"
+msgstr ""
+
+#. ＪＫの！！！！
+msgctxt "0038 | EMPTY SPEAKER"
+msgid "High school girl!"
+msgstr ""
+
+#. 肉体が！！！！！
+msgctxt "0039 | EMPTY SPEAKER"
+msgid "Her body!"
+msgstr ""
+
+#. 俺の身体に！！！！
+msgctxt "0040 | EMPTY SPEAKER"
+msgid "Right!"
+msgstr ""
+
+#. 密着！！！！！！！！
+msgctxt "0041 | EMPTY SPEAKER"
+msgid "Up against!"
+msgstr ""
+
+#. する！！！！！！！！！
+msgctxt "0042 | EMPTY SPEAKER"
+msgid "Mine!"
+msgstr ""
+
+#. 街の雰囲気にのまれて気怠げになっていた気分が、完全
+#. 復活を果たす。
+msgctxt "0043 | EMPTY SPEAKER"
+msgid "Her embrace lifts me right out of all the bad\n"
+"vibes I had been feeling in this place."
+msgstr ""
+
+#. 「あ、ごめんごめん」と、花音っちが俺への包容を解除
+#. する。
+msgctxt "0044 | EMPTY SPEAKER"
+msgid "\"Ah, sorry, sorry!\" she says, releasing me\n"
+"from her hug."
+msgstr ""
+
+#. 「いや、むしろサンキューな！」
+msgctxt "0045 | EMPTY SPEAKER"
+msgid "\"No, thank you.\""
+msgstr ""
+
+#. 「うん？　何が？」
+msgctxt "0046 | EMPTY SPEAKER"
+msgid "\"Huh? What do you mean?\""
+msgstr ""
+
+#. 「男は女の肉でテンションが上がるもんだべ！」
+msgctxt "0047 | EMPTY SPEAKER"
+msgid "\"Any man would get excited from a woman's touch!\""
+msgstr ""
+
+#. 「肉とか言うなし…」
+msgctxt "0048 | EMPTY SPEAKER"
+msgid "\"Okay, like...ew.\""
+msgstr ""
+
+#. 確かに、今のはデリカシーに欠けたべ…
+msgctxt "0049 | EMPTY SPEAKER"
+msgid "Okay, maybe I crossed the line a bit there."
+msgstr ""
+
+#. 「でも、マジでなんなんだ？　なんで地雷を踏まれて抱
+#. きつくんだ？」
+msgctxt "0050 | EMPTY SPEAKER"
+msgid "\"But why...? Why did you hug me even though\n"
+"I was insulting the way you talk?\""
+msgstr ""
+
+#. 「べっつにー」
+msgctxt "0051 | EMPTY SPEAKER"
+msgid "\"No reason.\""
+msgstr ""
+
+#. ちょけて唇を尖らせる花音っちは、どこまでもご機嫌だ。
+msgctxt "0052 | EMPTY SPEAKER"
+msgid "She purses her lips teasingly, still\n"
+"in a playful mood."
+msgstr ""
+
+#. 「最近のギャルは、何も理由がなくても男にひっつくの
+#. か？」
+msgctxt "0053 | EMPTY SPEAKER"
+msgid "\"So do all the trendy girls cling to men for no\n"
+"reason these days? Damn, I missed my window...\""
+msgstr ""
+
+#. 「あはは、ギャルは股がルーユールーユーだからねー」
+msgctxt "0054 | EMPTY SPEAKER"
+msgid "\"Ahahaha, girls like me are ooselay in general!\""
+msgstr ""
+
+#. 明るい顔でそう言って、花音っちは白い歯を見せて笑っ
+#. た。
+msgctxt "0055 | EMPTY SPEAKER"
+msgid "She says that with such a bright face, smiling,\n"
+"showing off her white teeth."
+msgstr ""
+
+#. ――かと思うと、その一瞬後。
+msgctxt "0056 | EMPTY SPEAKER"
+msgid "But just then, the mood changes."
+msgstr ""
+
+#. 花音っちは顔に紗をかけた。
+msgctxt "0057 | EMPTY SPEAKER"
+msgid "Kanon tilts her head again."
+msgstr ""
+
+#. 「や、ごめん、でも葉隠は…」
+msgctxt "0058 | EMPTY SPEAKER"
+msgid "\"Oh, sorry, but you...\""
+msgstr ""
+
+#. 「うん？　今度はなんだべ？」
+msgctxt "0059 | EMPTY SPEAKER"
+msgid "\"Hm? What is it?\""
+msgstr ""
+
+#. 「…いや、なんか……しょせん葉隠は葉隠だし…」
+msgctxt "0060 | EMPTY SPEAKER"
+msgid "\"Well, in the end, you're just...Yasuhiro.\""
+msgstr ""
+
+#. 「失礼なことを言われたのはわかったぞ！」
+msgctxt "0061 | EMPTY SPEAKER"
+msgid "\"That was meant to be an insult, wasn't it!?\""
+msgstr ""
+
+#. 「あはは、冗談だって」
+msgctxt "0062 | EMPTY SPEAKER"
+msgid "\"Ahaha, I'm just kidding.\""
+msgstr ""
+
+#. その日もまた、店内に残留するモノクマを花音っちにバ
+#. ラしてもらってから、地べたに寝転んで夜を越した。
+msgctxt "0063 | EMPTY SPEAKER"
+msgid "We lie on the floor, wasting time, waiting\n"
+"for the night to pass."
+msgstr ""
+
+#. 寝付けずに真っ暗な天井を眺めていると、花音っちが
+#. 懐かしい名前を呼んだ。
+msgctxt "0064 | EMPTY SPEAKER"
+msgid "Unable to sleep, I stare at the ceiling. I hear\n"
+"Kanon call out a name I haven't heard in ages..."
+msgstr ""
+
+#. 「レオンお兄ちゃん…」
+msgctxt "0065 | EMPTY SPEAKER"
+msgid "\"Big Brother Leon...\""
+msgstr ""
+
+#. おそらく、花音っちは桑田っちの要救助民なのだろう。
+msgctxt "0066 | EMPTY SPEAKER"
+msgid "I guess that means Kanon is Kuwata's Captive."
+msgstr ""
+
+#. だから１年半もの間監禁されていたし、こうして懐かし
+#. い名前を呼んだのだ。
+msgctxt "0067 | EMPTY SPEAKER"
+msgid "That's why she was imprisoned here for a year\n"
+"and a half. That's why she called his name."
+msgstr ""
+
+#. でも、声が震えていたのはなんでだべ。
+msgctxt "0068 | EMPTY SPEAKER"
+msgid "But why was her voice shaking...?"
+msgstr ""
+

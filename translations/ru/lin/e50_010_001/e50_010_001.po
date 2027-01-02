@@ -1,0 +1,46 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:59\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e50_010_001/e50_010_001.po\n"
+"X-Crowdin-File-ID: 2305\n"
+
+#. チュートリアルも兼ねてるしー、
+#. こいつらをぶっ壊す方が先よー！
+msgctxt "0001 | GENOCIDER SHOU"
+msgid "Oooh, a tutorial! Let's focus on ripping\n"
+"these things to shreds!"
+msgstr ""
+
+#. モノクマちゃん、さようならー！
+msgctxt "0002 | GENOCIDER SHOU"
+msgid "Bye bye Monokuma!"
+msgstr ""
+
+#. 雑魚雑魚雑魚雑魚雑魚雑魚雑魚雑魚ッ！
+msgctxt "0003 | GENOCIDER SHOU"
+msgid "Chump! Chump! Chump! Chump! Chump! Chump!"
+msgstr ""
+
+#. もっと萌える男の子を切り刻みたいわねっ。
+msgctxt "0004 | GENOCIDER SHOU"
+msgid "I wanna slice up some pretty boys."
+msgstr ""
+
+#. もっと萌える男の子を切り刻みたいわねっ。
+msgctxt "0005 | GENOCIDER SHOU"
+msgid "I wanna slice up some pretty boys."
+msgstr ""
+

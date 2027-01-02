@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:52\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e02_052_000/e02_052_000.po\n"
+"X-Crowdin-File-ID: 1671\n"
+
+#. 随分若いヤツらが入って来たな…
+#. まさか、子供側の人間じゃないだろうな？
+msgctxt "0001 | ADULT A"
+msgid "Ones who just came in look pretty young...\n"
+"You better not be on the side of the kids."
+msgstr ""
+
+#. あ、当たり前じゃない…
+#. この豊満ボディのどこに子供っぽさがあるのよ…！
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "O-Of course not! Exactly what part of this\n"
+"voluptuous body is childish!?"
+msgstr ""
+
+#. まぁ、シロクマが連れて来たって事は心配いらない…と
+#. 信じたいところだな。
+msgctxt "0003 | ADULT A"
+msgid "Well, if Shirokuma brought you guys, we don't\n"
+"have to worry. We can trust him."
+msgstr ""
+
+#. あなたもシロクマに連れて来られたんですか？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Were you also brought here by Shirokuma?"
+msgstr ""
+
+#. …ここの連中はみんなそうだ。
+#. シロクマに助けて貰ったんだ。
+msgctxt "0005 | ADULT A"
+msgid "Yeah, all the people here were. We were all\n"
+"saved by Shirokuma."
+msgstr ""
+
+#. もういいだろ…悪いが気分じゃないんだ。
+#. 世間話がしたいなら他を当たってくれ。
+msgctxt "0006 | ADULT A"
+msgid "But hey, sorry to be rude but, I don't really\n"
+"feel like talking. You can chat with someone else."
+msgstr ""
+
+#. 機嫌…悪かったのかな。
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Was that guy in a bad mood or something...?"
+msgstr ""
+
+#. フン、無愛想とクールを履き違えている典型ね。
+#. 真のクールが何かまるでわかってない。
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "Hmph, he just doesn't understand, acting all\n"
+"aloof. He doesn't know *real* cool."
+msgstr ""
+
+#. 白夜様の爪の垢を煎じて飲ませてやり…
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "I want Master Byakuya to teach him a lesson..."
+msgstr ""
+
+#. …って、ダメよっ！
+#. そんなの…あたしが飲みたいものっ！
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "...Wait, no! I want Master Byakuya to\n"
+"teach *me* a lesson!"
+msgstr ""
+
+#. ………………
+msgctxt "0011 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+

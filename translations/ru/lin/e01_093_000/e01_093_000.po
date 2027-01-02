@@ -1,0 +1,87 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:51\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e01_093_000/e01_093_000.po\n"
+"X-Crowdin-File-ID: 1571\n"
+
+#. 駅員さんみたいだけど…
+#. この人もモノクマにやられちゃったのかな？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "He looks like a station attendant... Was he\n"
+"killed by those Monokumas too?"
+msgstr ""
+
+#. やらせてるのはガキ共だけどね…
+#. ホント、フィクションにしたって悪趣味過ぎよ。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "The Monokumas might have done the act, but it's\n"
+"the kids making them kill. It's...sickening."
+msgstr ""
+
+#. あれ…？　手に何か持ってるみたいだけど…
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Huh? It looks like he's holding something..."
+msgstr ""
+
+#. もしかして、この鍵って…
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Could this key be...?"
+msgstr ""
+
+#. …わっ！
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Wah!"
+msgstr ""
+
+#. ぶ、ぶつかっておいて謝罪もなしなんて、
+#. どんな教育されて…
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "R-Running into you and not even apologizing! Who\n"
+"raised that little brat?"
+msgstr ""
+
+#. た、大変だよ、腐川さん！
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Toko! This is bad!"
+msgstr ""
+
+#. …何よ？
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "What?"
+msgstr ""
+
+#. 鍵…盗まれちゃった…！
+msgctxt "0009 | KOMARU NAEGI"
+msgid "The key! The kid stole it!"
+msgstr ""
+
+#. …はぁ！？
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "Huh!?"
+msgstr ""
+
+#. 追っかけないと！
+#. あれがないと、地下鉄に入れないよっ！
+msgctxt "0011 | KOMARU NAEGI"
+msgid "We gotta go after that kid! If we don't have the\n"
+"key, we can't get into the subway!"
+msgstr ""
+
+#. あっ！　ちょ、ちょっと！
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "Ah! H-Hey!"
+msgstr ""
+

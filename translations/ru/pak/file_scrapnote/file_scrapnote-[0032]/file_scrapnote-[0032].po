@@ -1,0 +1,71 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:04\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0032]/file_scrapnote-[0032].po\n"
+"X-Crowdin-File-ID: 2715\n"
+
+#. 希望ヶ峰学園付属小学校とは
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "What Is Hope's Peak Elementary?"
+msgstr ""
+
+#. 希望ヶ峰学園付属小学校とは、その名の示す通り、
+#. 私立希望ヶ峰学園を上級教育機関とする、
+#. 付属小学校である。
+#. しかし一概に付属小学校とは言っても、
+#. 希望ヶ峰学園付属小学校への入学は、
+#. 希望ヶ峰学園への進学を約束するものではない。
+#. 希望ヶ峰学園への入学を許されるのは、
+#. いついかなる場合でも、
+#. 学園からスカウトを受けた者のみである。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Hope's Peak Elementary is, as the name suggests,\n"
+"an elementary school associated with the world-\n"
+"leading educational institution known as\n"
+"Hope's Peak Academy. However, acceptance at\n"
+"Hope's Peak Elementary does not guarantee a seat\n"
+"at the Academy. Only scouted students can attend."
+msgstr ""
+
+#. それでもなお希望ヶ峰学園付属小学校への
+#. 入学志願者が絶えないのは、
+#. 高水準の初等教育が行われている証左に他ならない。
+#. 希望ヶ峰学園付属小学校は一般的な私立小学校と同じく
+#. 試験と面接による入学試験を採用している。
+#. 難易度は難関大学の入試試験にも匹敵すると言われ、
+#. 卒業生の中には希望ヶ峰学園から、
+#. スカウトを受ける者も少なくない。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "But applications for Hope's Peak Elementary keep\n"
+"flooding in. Why? Because the Elementary is so\n"
+"dedicated to providing a high level of education.\n"
+"Like many private elementary schools, Hope's Peak\n"
+"Elementary uses an entrance exam with an interview\n"
+"segment to judge applicants. Because of this\n"
+"diligence, many of the Elementary's students are\n"
+"scouted for Hope's Peak Academy."
+msgstr ""
+
+#. また、希望ヶ峰学園付属小学校は
+#. “子供の才能”の育成と研究を行う研究機関でもある。
+#. 希望ヶ峰学園付属小学校の発表した論文によって、
+#. 全国の教育課程が見直されたのは記憶に新しい。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "Hope's Peak Elementary is also a research\n"
+"institution dedicated to raising the \"talent\n"
+"of the children.\""
+msgstr ""
+

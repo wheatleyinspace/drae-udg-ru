@@ -1,0 +1,71 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:05\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/profile/profile-[0016]/profile-[0016].po\n"
+"X-Crowdin-File-ID: 2847\n"
+
+#. ２月５日
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Feb-5"
+msgstr ""
+
+#. Ａ型
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Blood Type A"
+msgstr ""
+
+#. １６０ｃｍ
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "5'2\""
+msgstr ""
+
+#. ５２ｋｇ
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "115 lbs"
+msgstr ""
+
+#. ７５ｃｍ
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "30\""
+msgstr ""
+
+#. カレー
+#. トレンドもの
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "Curry\n"
+"Trendy things"
+msgstr ""
+
+#. くさや
+#. 湯葉
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "Dried mackerel\n"
+"Dried bean curd"
+msgstr ""
+
+#. 元・希望ヶ峰学園の生徒で、苗木こまる
+#. の兄。“コロシアイ学園生活”で“超高
+#. 校級の絶望”を打ち負かした事で、“超
+#. 高級の希望”と呼ばれている。
+#. 現在は未来機関に所属。
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "Former student of Hope's Peak Academy\n"
+"and older brother of Komaru Naegi. By\n"
+"defeating the \"Ultimate Despair\"\n"
+"during the school killing incident, he\n"
+"earned the title \"Ultimate Hope.\""
+msgstr ""
+

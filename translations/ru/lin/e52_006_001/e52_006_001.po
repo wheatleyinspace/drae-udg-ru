@@ -1,0 +1,43 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:59\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e52_006_001/e52_006_001.po\n"
+"X-Crowdin-File-ID: 2327\n"
+
+#. また…あのゲーム機よ。
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "It's that arcade machine again..."
+msgstr ""
+
+#. 上手くやれば…一網打尽にできそうね。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "If we get it right, we might be able to\n"
+"take them all out at once."
+msgstr ""
+
+#. ど、どこ行くのよ…？
+#. あのガキは…あっちに隠れてるはずよ。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Wh-Where are you going? That brat should\n"
+"be somewhere over there."
+msgstr ""
+
+#. …そうだね、まずは鍵を取り返さないと。
+msgctxt "0004 | KOMARU NAEGI"
+msgid "...You're right. We have to get\n"
+"the key back first."
+msgstr ""
+

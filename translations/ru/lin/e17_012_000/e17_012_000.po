@@ -1,0 +1,213 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e17_012_000/e17_012_000.po\n"
+"X-Crowdin-File-ID: 2223\n"
+
+#. 才能って言えば、
+#. 腐川さんも<CLT 03>希望ヶ峰学園<CLT>の生徒だったんだよね？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Hey, you were also a student at\n"
+"<CLT 03>Hope's Peak Academy<CLT>, right?"
+msgstr ""
+
+#. 腐川さんはどんな才能があるの？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "What's your special talent?"
+msgstr ""
+
+#. 言ってなかったかしら。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Didn't I tell you?"
+msgstr ""
+
+#. あたしの才能は小説を書く事。
+#. <CLT 03>“超高校級の文学少女”<CLT>なんて呼ばれてたわ。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "My talent is writing. They used to call me the\n"
+"<CLT 03>\"Ultimate Writing Prodigy\"<CLT>..."
+msgstr ""
+
+#. 凄い！　腐川さんって小説家さんだったんだね！
+#. 憧れちゃうよ！
+msgctxt "0005 | KOMARU NAEGI"
+msgid "Wow, that's so cool! A novelist! That's\n"
+"really admirable!"
+msgstr ""
+
+#. あ、あんたみたいな普通人間に憧れられたって、
+#. 微塵も嬉しくないわよ。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "I-It doesn't mean anything to me to be admired\n"
+"by a talentless girl like you."
+msgstr ""
+
+#. もうっ！　普通普通って言うけど、
+#. わたしにだって人と違う所はあるんだから！
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Hmph, you think I'm talentless, but really\n"
+"I'm super good at something!"
+msgstr ""
+
+#. どうせ人よりは少女マンガを読んでるとか、
+#. 普通の事を言うんでしょ？
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "You're gonna say you're super good at\n"
+"reading manga or something, right?"
+msgstr ""
+
+#. うっ…！
+msgctxt "0009 | KOMARU NAEGI"
+msgid "...Damn."
+msgstr ""
+
+#. まさか、本当にそんな普通の事を言うつもりだったの？
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "Wait, you were really going to say that?"
+msgstr ""
+
+#. ち、違うよ！　もっと特別な所があるもん！
+#. たとえば…えーと…
+msgctxt "0011 | KOMARU NAEGI"
+msgid "N-No! I'm special in tons of ways!"
+msgstr ""
+
+#. 下敷きをうちわ代わりに使ったりとか…
+msgctxt "0012 | KOMARU NAEGI"
+msgid "Like how I use a desk mat instead of a fan\n"
+"when it's hot..."
+msgstr ""
+
+#. わからない問題に限って、
+#. 先生に当てられたりとか…
+msgctxt "0013 | KOMARU NAEGI"
+msgid "Or how I only get called on in class when\n"
+"I *don't* know the answer..."
+msgstr ""
+
+#. …あんたに普通じゃない所があるとしたら、
+#. 頭の悪さくらいでしょうね。
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "...The only thing abnormal about you is\n"
+"your stupidity."
+msgstr ""
+
+#. …そこは普通でありたいよ。
+msgctxt "0015 | KOMARU NAEGI"
+msgid "...Kinda wish I was more normal in\n"
+"that area, then."
+msgstr ""
+
+#. …１回意識しちゃうと、
+#. そのリアクションさえも普通に思えてくるわね。
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "Now that I think about it, your reactions are\n"
+"all pretty normal, too."
+msgstr ""
+
+#. や、やめてよ！
+#. わたしをこれ以上普通扱いしないで！
+msgctxt "0017 | KOMARU NAEGI"
+msgid "N-No, stop! Don't treat me like a normal\n"
+"person anymore!"
+msgstr ""
+
+#. １００メートル走のタイムは？
+msgctxt "0018 | TOUKO FUKAWA"
+msgid "How fast do you run a 100 meter dash?"
+msgstr ""
+
+#. …１８秒くらい。
+msgctxt "0019 | KOMARU NAEGI"
+msgid "...I wanna say...18 seconds."
+msgstr ""
+
+#. 好きな音楽は？
+msgctxt "0020 | TOUKO FUKAWA"
+msgid "And what's your favorite music?"
+msgstr ""
+
+#. …その時その時の流行りのを。
+msgctxt "0021 | KOMARU NAEGI"
+msgid "...Top 40."
+msgstr ""
+
+#. …ここまで一貫してると、逆に恐ろしいわよ。
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "...Horrifying."
+msgstr ""
+
+#. …もうやめてよ、哀しくなるから。
+msgctxt "0023 | KOMARU NAEGI"
+msgid "Jeez, stop it already... You're making\n"
+"me sad."
+msgstr ""
+
+#. 好きな言葉は？
+msgctxt "0024 | TOUKO FUKAWA"
+msgid "What's your favorite saying?"
+msgstr ""
+
+#. …一日一善。
+msgctxt "0025 | KOMARU NAEGI"
+msgid "...All's well that ends well."
+msgstr ""
+
+#. 好きな食べ物は？
+msgctxt "0026 | TOUKO FUKAWA"
+msgid "And your favorite food?"
+msgstr ""
+
+#. …ツバメの巣とかマグロの目とか。
+msgctxt "0027 | KOMARU NAEGI"
+msgid "Um, it's...swallow's nest and tuna eyeballs."
+msgstr ""
+
+#. …は？
+msgctxt "0028 | TOUKO FUKAWA"
+msgid "...What?"
+msgstr ""
+
+#. うん？　何かおかしかった？
+msgctxt "0029 | KOMARU NAEGI"
+msgid "Hm? Something wrong?"
+msgstr ""
+
+#. いや、聞き間違いよね。
+#. あんたの好きな食べ物は？
+msgctxt "0030 | TOUKO FUKAWA"
+msgid "No, I must have...heard you wrong. What's\n"
+"your favorite food?"
+msgstr ""
+
+#. だから、ツバメの巣とかマグロの目とか。
+#. あとはカンガルーなんかも好きかな。
+msgctxt "0031 | KOMARU NAEGI"
+msgid "I told you, swallow's nest, tuna eyeballs...\n"
+"Oh, I also like kangaroo meat."
+msgstr ""
+
+#. ………………！
+msgctxt "0032 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. 聞かなかった事にしておくわ…！
+msgctxt "0033 | TOUKO FUKAWA"
+msgid "I'm going to pretend we never had\n"
+"this conversation!"
+msgstr ""
+

@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:52\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e02_022_000/e02_022_000.po\n"
+"X-Crowdin-File-ID: 1651\n"
+
+#. ダメだ…鍵が掛かってるよ。
+msgctxt "0001 | KOMARU NAEGI"
+msgid "It's no good. It's locked."
+msgstr ""
+
+#. 大丈夫！　ここはボクに任せてよ！
+msgctxt "0002 | SHIROKUMA"
+msgid "No problem! Leave it to me!"
+msgstr ""
+
+#. 任せるって…何を？
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Leave it to you...? What are you gonna do?"
+msgstr ""
+
+#. うわっ、入った！
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Wha--? It went inside!"
+msgstr ""
+
+#. そして、出て来たっ！
+msgctxt "0005 | KOMARU NAEGI"
+msgid "And it came out!"
+msgstr ""
+
+#. ほら、鍵が開いたよ！
+msgctxt "0006 | SHIROKUMA"
+msgid "Tadaaa! It's unlocked now!"
+msgstr ""
+
+#. 凄い！　都合がいい体なんだね！
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Amazing! That's a pretty convenient body!"
+msgstr ""
+
+#. 都合がいい体って…表現がおかしいわよ。
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "A \"convenient body\"? That's...a pretty strange\n"
+"way to put it."
+msgstr ""
+

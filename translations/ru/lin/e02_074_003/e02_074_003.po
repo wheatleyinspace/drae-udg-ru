@@ -1,0 +1,82 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:53\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e02_074_003/e02_074_003.po\n"
+"X-Crowdin-File-ID: 1717\n"
+
+#. <CLT 06>チュートリアルのお時間です。<CLT>
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "<CLT 06>It's time for a tutorial.<CLT>"
+msgstr ""
+
+#. <CLT 03>『フキトベ』<CLT><CLT 06>について、補足させていただきます。<CLT>
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "<CLT 06>So let me tell you a little more about<CLT>\n"
+"<CLT 03>Knockback<CLT>."
+msgstr ""
+
+#. <CLT 06>先ほど登場しましたボールモノクマにも、<CLT>
+#. <CLT 03>『フキトベ』<CLT><CLT 06>は大変有効でございます。<CLT>
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "<CLT 03>Knockback<CLT> <CLT 06>is also effective against<CLT>\n"
+"<CLT 06>the Ball Monokumas that appeared earlier.<CLT>"
+msgstr ""
+
+#. <CLT 06>吹き飛んだボールモノクマはコロコロコロコロ…<CLT>
+#. <CLT 06>爆破するまで転がり続けるのです。<CLT>
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "<CLT 06>Ball Monokumas that're knocked back roll,<CLT>\n"
+"<CLT 06>and they keep rollin' until they go boom!<CLT>"
+msgstr ""
+
+#. <CLT 06>更に！　転がるボールモノクマは、<CLT>
+#. <CLT 06>進路上のすべての敵を蹴散らしてくれます！<CLT>
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "<CLT 06>Also! Rolling Ball Monokumas can wipe out all<CLT>\n"
+"<CLT 06>enemies in their path!<CLT>"
+msgstr ""
+
+#. <CLT 06>しかし、そう上手い話ばかりではございません。<CLT>
+msgctxt "0006 | EMPTY SPEAKER"
+msgid "<CLT 06>However, life is not that easy.<CLT>"
+msgstr ""
+
+#. <CLT 06>ボールモノクマが手足を出している時は、<CLT>
+#. <CLT 06>踏ん張られてしまい<CLT><CLT 03>『フキトベ』<CLT><CLT 06>が効きません。<CLT>
+msgctxt "0007 | EMPTY SPEAKER"
+msgid "<CLT 06>While the Ball Monokumas have their limbs out,<CLT>\n"
+"<CLT 03>Knockback<CLT> <CLT 06>won't work.<CLT>"
+msgstr ""
+
+#. <CLT 06>困りましたね…<CLT>
+#. <CLT 06>そんな時は<CLT><CLT 03>『オドレ』<CLT><CLT 06>をご活用下さい。<CLT>
+msgctxt "0008 | EMPTY SPEAKER"
+msgid "<CLT 06>Doesn't that suck? In those circumstances, I'd<CLT>\n"
+"<CLT 06>use<CLT> <CLT 03>Dance<CLT><CLT 06>.<CLT>"
+msgstr ""
+
+#. <CLT 06>手足を引っ込めて踊っている最中に<CLT><CLT 03>『フキトベ』<CLT><CLT 06>を撃てば、<CLT>
+#. <CLT 06>踏ん張られることはありません。<CLT>
+msgctxt "0009 | EMPTY SPEAKER"
+msgid "<CLT 06>If you shoot<CLT> <CLT 03>Knockback<CLT> <CLT 06>while it's<CLT> \n"
+"<CLT 06>dancing, they'll get blown back for sure!<CLT>"
+msgstr ""
+
+#. <CLT 06>ぜひともお試し下さいませ。<CLT>
+msgctxt "0010 | EMPTY SPEAKER"
+msgid "<CLT 06>Try it out!<CLT>"
+msgstr ""
+

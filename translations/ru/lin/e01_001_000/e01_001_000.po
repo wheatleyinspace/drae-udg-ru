@@ -1,0 +1,155 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:50\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e01_001_000/e01_001_000.po\n"
+"X-Crowdin-File-ID: 1489\n"
+
+#. ふーん、あのモノクマって自動操縦型ロボットなんだ。
+#. なるほどねぇ…なるほどなるほど…
+msgctxt "0001 | ???"
+msgid "Ahh, so that Monokuma's some kind of\n"
+"automaton robot... I see, I see..."
+msgstr ""
+
+#. どーりで、前より雑魚いと思った！
+#. ま、今のテクノロジーじゃあんなモンか！
+msgctxt "0002 | ???"
+msgid "Ha! No wonder it sucks more than the other one!\n"
+"Well, that's modern technology for you!"
+msgstr ""
+
+#. だって、これってＳＦじゃないもんね。
+#. ギリでＳＦじゃないもんね。
+msgctxt "0003 | ???"
+msgid "I mean, it's not like this is sci-fi or something.\n"
+"It's borderline sci-fi at most."
+msgstr ""
+
+#. ゲラゲラゲラゲラゲラゲラゲラゲラ！！
+msgctxt "0004 | ???"
+msgid "Kyeeeahahaha!"
+msgstr ""
+
+#. あ、あの…
+msgctxt "0005 | KOMARU NAEGI"
+msgid "U-Um...?"
+msgstr ""
+
+#. …はい、ご用件はなんでしょう？
+msgctxt "0006 | ???"
+msgid "Yes, madame? What business do you have with me?"
+msgstr ""
+
+#. も、もしかして…助けてくれたんですか？
+msgctxt "0007 | KOMARU NAEGI"
+msgid "A-Are you...here to rescue me?"
+msgstr ""
+
+#. ッ！？
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Ah!"
+msgstr ""
+
+#. …おい、デコマルつったな？
+msgctxt "0009 | ???"
+msgid "...Hm, Dekomaru, was it?"
+msgstr ""
+
+#. こ、こまるです！　苗木こまるっ！
+msgctxt "0010 | KOMARU NAEGI"
+msgid "I-It's \"Komaru\"... Komaru Naegi!"
+msgstr ""
+
+#. ねぇ、白夜様はどこー？
+#. もちろん知ってるんでしょー？
+msgctxt "0011 | ???"
+msgid "And where's Master Byakuya? You know where\n"
+"he is, right?"
+msgstr ""
+
+#. …え？
+msgctxt "0012 | KOMARU NAEGI"
+msgid "H-Huh?"
+msgstr ""
+
+#. だってー、デコマルが持ってる銃からー、
+#. 白夜様の匂いがプンプンするもーん。
+msgctxt "0013 | ???"
+msgid "That gun you're holding. It's dripping with\n"
+"Master's scent..."
+msgstr ""
+
+#. に、匂い…するの？
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Y-You can...smell it?"
+msgstr ""
+
+#. おい、隠して、
+#. 無駄に生存率下げるような真似すんじゃねーぞ！
+msgctxt "0015 | ???"
+msgid "You got a death wish or somethin'!? Hiding\n"
+"Master from me will cut your life expectancy!"
+msgstr ""
+
+#. か、隠してなんか…
+msgctxt "0016 | KOMARU NAEGI"
+msgid "N-No, no, no, I'm, I'm not hiding hi--"
+msgstr ""
+
+#. １０、９、８、７…
+msgctxt "0017 | ???"
+msgid "Ten. Nine. Eight. Seven..."
+msgstr ""
+
+#. …な、何っ？
+msgctxt "0018 | KOMARU NAEGI"
+msgid "...Wh-What are you doing?"
+msgstr ""
+
+#. ０までに吐かなかったらブチブチブチブチって、
+#. モチみたいに千切って千切ってブチ殺すの。
+msgctxt "0019 | ???"
+msgid "If you don't give me my Master by the time I get to\n"
+"zero, I'm gonna cut you like wet mochi!"
+msgstr ""
+
+#. ４、３、２…
+msgctxt "0020 | ???"
+msgid "Four. Three. Two..."
+msgstr ""
+
+#. ちょ、ちょっと待って！
+#. わたし、ホントに知ら…
+msgctxt "0021 | KOMARU NAEGI"
+msgid "H-Hold on! I really don't know--"
+msgstr ""
+
+#. １………
+msgctxt "0022 | ???"
+msgid "One..."
+msgstr ""
+
+#. …い……ち………
+msgctxt "0023 | ???"
+msgid "..."
+msgstr ""
+
+#. …………………………………………………………………
+#. …………………………………………………………………
+msgctxt "0024 | ???"
+msgid "..."
+msgstr ""
+

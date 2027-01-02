@@ -1,0 +1,85 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:57\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e12_000_013/e12_000_013.po\n"
+"X-Crowdin-File-ID: 2105\n"
+
+#. これなんですけど…
+msgctxt "0001 | KOMARU NAEGI"
+msgid "About this..."
+msgstr ""
+
+#. これ、まさかとは思うけど…
+msgctxt "0002 | HIROKO HAGAKURE"
+msgid "Oh don't tell me..."
+msgstr ""
+
+#. えぇ、そのまさかよ。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Yeah, it's exactly what you think it is."
+msgstr ""
+
+#. これはあんた達ターゲットを効率よく殺す為に、
+#. ガキ共が作ったリストだわ。
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "A hit list made by those kids for\n"
+"hunting down targets."
+msgstr ""
+
+#. ここに来る途中で拾ったんですけど…
+#. きっと、子供達が落としたんだと思います。
+msgctxt "0005 | KOMARU NAEGI"
+msgid "I picked it up on my way here... One\n"
+"of the children must have dropped it."
+msgstr ""
+
+#. 大人を殺して回るかと思えば、
+#. こんな物騒な物を落とすだなんて…
+msgctxt "0006 | HIROKO HAGAKURE"
+msgid "One minute they're going around killing adults,\n"
+"the next they're dropping their homework..."
+msgstr ""
+
+#. そういう抜けた所は子供らしいんだね。
+msgctxt "0007 | HIROKO HAGAKURE"
+msgid "Pretty creepy...but definitely childlike."
+msgstr ""
+
+#. でも、可愛さなんかはちっとも感じられないわ。
+#. むしろサイコパスっぽくて不気味なだけよ。
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "It's beyond creepy. It's psychotic."
+msgstr ""
+
+#. わざわざ作ったケーキを写真に収めるだけ収めて、
+#. 自分では一口も食べないみたいな恐ろしさを感じるわ。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "It's like baking a delicious cake only to take\n"
+"pictures of it instead of eating it..."
+msgstr ""
+
+#. 確かにそれ…ちょっと怖いかも…
+msgctxt "0010 | KOMARU NAEGI"
+msgid "Yeah... That *is* pretty crazy..."
+msgstr ""
+
+#. えーっと、ケーキはともかくとして、
+#. さっそく、リストを確認してみようか。
+msgctxt "0011 | HIROKO HAGAKURE"
+msgid "Um, setting aside the cake for now, let's\n"
+"take a look at the list."
+msgstr ""
+

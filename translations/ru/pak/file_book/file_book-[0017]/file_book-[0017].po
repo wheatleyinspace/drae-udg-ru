@@ -1,0 +1,50 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:03\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_book/file_book-[0017]/file_book-[0017].po\n"
+"X-Crowdin-File-ID: 2639\n"
+
+#. 徹底解明「ジェノサイダー翔」
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "A Thorough Investigation of Genocide Jack"
+msgstr ""
+
+#. 『徹底解明「ジェノサイダー翔」』
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "\"A Thorough Investigation of Genocide Jack\""
+msgstr ""
+
+#. その芸術的とも言える殺人の手際で、
+#. 世間を賑わせた猟奇殺人犯・ジェノサイダー翔。
+#. 彼についての噂は星の数ほど飛び交い、
+#. ネット上では１つの都市伝説として語られているが…
+#. しかし、彼は実在する。
+#. 本書では無数に飛び交う彼の噂から、
+#. 信憑性の高いモノを抜粋し、殺人動機についての考察、
+#. 専門家によるプロファイリングを行う。
+#. ――ジェノサイダー翔は、生きている。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "With a mastery of killing that can even be called\n"
+"\"artistic,\" Genocide Jack changed the world.\n"
+"The rumors about him that flutter about are\n"
+"innumerous. Online, they talk about him as if he\n"
+"were a mere urban legend...\n"
+"However, he does really exist.\n"
+"In this book, we address the rumors, study the\n"
+"motives, and created the killer's profile.\n"
+"...Genocide Jack is alive."
+msgstr ""
+

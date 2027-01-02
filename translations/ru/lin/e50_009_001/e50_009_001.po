@@ -1,0 +1,68 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:59\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e50_009_001/e50_009_001.po\n"
+"X-Crowdin-File-ID: 2303\n"
+
+#. どこ行くのよ…まだ鍵は奪い返してないわよ。
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "Where are you going...? We don't have\n"
+"the key yet."
+msgstr ""
+
+#. 2413
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "2413"
+msgstr ""
+
+#. もっと、この部屋をちゃんと『観察』した方が
+#. 良さそうね…
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "We have to use Detect in this room\n"
+"more thoroughly."
+msgstr ""
+
+#. 『観察』かぁ…
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Detect, huh..."
+msgstr ""
+
+#. ねぇ、あの肖像画が怪しいんじゃない？
+#. ちゃんと『観察』してみなさいよ。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Hey, don't you think those portraits look\n"
+"suspicious? Maybe try using Detect on them."
+msgstr ""
+
+#. あの肖像画と金庫の落書きが怪しいわね…
+#. 何かを順番通りに並べるとか…？
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "The portraits and those drawings on the safe seem\n"
+"suspicious. Let's try putting something in order."
+msgstr ""
+
+#. あんたも同じ間違いばっかしてないで、
+#. その金魚並みの頭脳を働かせなさいよ。
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Stop making the same mistakes! Jeez, it's\n"
+"easier to train a goldfish!"
+msgstr ""
+
+#. ゴ、ゴメン…
+msgctxt "0008 | KOMARU NAEGI"
+msgid "S-Sorry..."
+msgstr ""
+

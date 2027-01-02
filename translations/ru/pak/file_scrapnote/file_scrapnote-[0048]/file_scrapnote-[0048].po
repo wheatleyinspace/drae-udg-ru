@@ -1,0 +1,81 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:04\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0048]/file_scrapnote-[0048].po\n"
+"X-Crowdin-File-ID: 2747\n"
+
+#. ボクちんの発明
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "My Invention"
+msgstr ""
+
+#. えへへへへへへへ！
+#. ボクちんってばひらめき王子だなあ。
+#. 地上最強の動物はカバで決定だよ。
+#. なんたって、皮膚の厚さが４センチもあるんだもん。
+#. ４センチって、玉子焼きと大体おんなじ厚さだよ。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Ehehehehehe!\n"
+"I'm the Prince of Inspiration!\n"
+"The strongest land animal is the hippo. It's\n"
+"decided. The skin is 4 centimeters thick. 4\n"
+"whole centimeters. That's about the thickness\n"
+"of an omelet."
+msgstr ""
+
+#. わかっちゃった！　ボクちんわかっちゃったんだ！
+#. 哀しいって気持ちは、
+#. 安心じゃないって気持ちだったんだよ。
+#. ママに嫌われて哀しいのは、
+#. 安心じゃないからだったんだよ。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "I got it! I totally got it!\n"
+"The sadness I felt was really just not\n"
+"having peace of mind. I'm sad that Mommy\n"
+"hates me because I am not at peace."
+msgstr ""
+
+#. えへへへへ！　それなら簡単な話なんだ。
+#. 哀しいのが嫌だったら、
+#. 安心の場所を変えちゃえばいいんだ。
+#. 嫌われてるのは安心だって思えばいいんだ。
+#. 　
+#. それができれば、ご飯を床に落とされたって、
+#. おはようの代わりに死ねって言われたって、
+#. ボクちんはずーっと安心なんだ。
+#. 『タイフウイッカ』は台風家族じゃなかったんだ。
+msgctxt "0004 | EMPTY SPEAKER"
+msgid "Ehehe! If that's the case, it's simple! If I\n"
+"don't want to be sad, all I have to do is\n"
+"change the peaceful place. I just have to believe\n"
+"that being hated makes me at peace. If I can do\n"
+"that, even when she tells me to die, I will\n"
+"alllllways be at peace! I've heard that there will\n"
+"be clear weather after a typhoon, but I don't\n"
+"think they were talking about families."
+msgstr ""
+
+#. ママが嫌ってくれれば嫌ってくれるほど、
+#. ボクちんはすんごーく安心な気持ちになれるんだよ。
+#. 　
+#. これからもママのそばで、
+#. 安心な気持ちでいられるんだよーん！
+msgctxt "0005 | EMPTY SPEAKER"
+msgid "The more Mommy hates me, the better it makes\n"
+"me feel. Now I can stay by Mommy's side\n"
+"forever! At peace!"
+msgstr ""
+

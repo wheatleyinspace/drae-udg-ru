@@ -1,0 +1,303 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:54\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e03_037_000/e03_037_000.po\n"
+"X-Crowdin-File-ID: 1825\n"
+
+#. お洋服は新調したので良いとしても…
+#. よくも、移動お戦士ハウスを台無しにしてくれましたね。
+msgctxt "0001 | KOTOKO UTSUGI"
+msgid "Thanks to you, I did manage to get myself a new\n"
+"outfit, but you wrecked the Moving Fighter Castle!"
+msgstr ""
+
+#. ハラワタが煮えくり返るような思いです。
+#. どうやら、本気で私を怒らせてしまったようですね。
+msgctxt "0002 | KOTOKO UTSUGI"
+msgid "I feel furiously angry. You have seriously\n"
+"made me mad."
+msgstr ""
+
+#. あんた…セリフと表情がまったく合ってないわよ。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "...Your face doesn't really match up\n"
+"with what you're saying..."
+msgstr ""
+
+#. これはお芝居ですからね。
+#. 心の中は、残念で残念で仕方がありません。
+msgctxt "0004 | KOTOKO UTSUGI"
+msgid "This is acting, after all. Inside my heart,\n"
+"I can't help but feel unlucky."
+msgstr ""
+
+#. 残念と言えば…お姉さんの<CLT 03>“開発”<CLT>もです。
+msgctxt "0005 | KOTOKO UTSUGI"
+msgid "Speaking of unlucky, you really should have\n"
+"let me <CLT 03>\"motivate\"<CLT> you a little more."
+msgstr ""
+
+#. もう少しで、頭がぶっ飛んで性格がねじ曲がるほど
+#. 気持ち良くなれましたのに…
+msgctxt "0006 | KOTOKO UTSUGI"
+msgid "You could have felt sooo good, your mind would\n"
+"have been blown! You'd become so twisted..."
+msgstr ""
+
+#. …なりたくないよっ！
+msgctxt "0007 | KOMARU NAEGI"
+msgid "I don't want that to happen!"
+msgstr ""
+
+#. あら？　キャワイイ事への責任を放棄するのですか？
+#. それはずるいですよ。
+msgctxt "0008 | KOTOKO UTSUGI"
+msgid "Oh? You're going to abandon the responsibility\n"
+"of being adorbs? That's not fair!"
+msgstr ""
+
+#. キャワイイんだったら、妬まれたり、石を投げられたり
+#. すれ違い様に<CLT 03>『ブス』<CLT>とか<CLT 03>『死ね』<CLT>とか言われないと。
+msgctxt "0009 | KOTOKO UTSUGI"
+msgid "Being adorbs means being an object of jealousy,\n"
+"being called <CLT 03>\"Ugly Bitch\"<CLT> or told to <CLT 03>die<CLT>."
+msgstr ""
+
+#. そうしないと…割に合わないじゃないですか。
+msgctxt "0010 | KOTOKO UTSUGI"
+msgid "If that doesn't happen...being adorbs\n"
+"just isn't worth it."
+msgstr ""
+
+#. そういうの…逆恨みって言うのよ…
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "I think what you're describing is\n"
+"called \"undue resentment\"..."
+msgstr ""
+
+#. それに…おまるは言うほど可愛くはないわよ。
+#. せいぜい中の上ってところね！
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "And another thing, Omaru is not as cute as you\n"
+"say she is! She's like, slightly above average!"
+msgstr ""
+
+#. う、うん…？　まぁ…
+msgctxt "0013 | KOMARU NAEGI"
+msgid "...I'll take that."
+msgstr ""
+
+#. 逆恨み…？
+#. いいえ、何もかもすべて魔物の責任ですよ。
+msgctxt "0014 | KOTOKO UTSUGI"
+msgid "Undue resentment? No, no, no, this is\n"
+"the work of Demons."
+msgstr ""
+
+#. だって、私はみんなと一緒で良かったんです。
+#. 目立たない普通のコドモで良かったんです。
+msgctxt "0015 | KOTOKO UTSUGI"
+msgid "All I wanted was to be the same as everyone else.\n"
+"A normal kid who didn't stand out."
+msgstr ""
+
+#. それなのに…コドモに自分の夢を背負わせて、
+#. 一緒に<CLT 03>“営業”<CLT>までさせて…
+msgctxt "0016 | KOTOKO UTSUGI"
+msgid "But she used me to get *her* dream, even if it\n"
+"meant going to <CLT 03>\"market\"<CLT> with me..."
+msgstr ""
+
+#. …ま、求める方も求める方ですけどね。
+msgctxt "0017 | KOTOKO UTSUGI"
+msgid "...Well, the guys who wanted that are\n"
+"to blame too..."
+msgstr ""
+
+#. どいつもこいつも、親子セットの営業がいいなんて、
+#. オトナはどこまで歪んでいるのですか？
+msgctxt "0018 | KOTOKO UTSUGI"
+msgid "Business with a mother and daughter set? How\n"
+"perverted can adults be!?"
+msgstr ""
+
+#. …あ、違った。オトナじゃなくて魔物でした。
+msgctxt "0019 | KOTOKO UTSUGI"
+msgid "Oh, my mistake. I meant \"Demons,\" not adults."
+msgstr ""
+
+#. ホント、そんな醜い魔物の言いなりになっていた
+#. 過去の自分が恥ずかしいですよ。
+msgctxt "0020 | KOTOKO UTSUGI"
+msgid "Seriously, I'm so ashamed of myself for actually\n"
+"listening to what those ugly Demons used to say..."
+msgstr ""
+
+#. けれど…今はもう違います。
+msgctxt "0021 | KOTOKO UTSUGI"
+msgid "But everything's changed now."
+msgstr ""
+
+#. <CLT 03>『何をすればオトナが喜ぶ』<CLT>か知っている私は、
+#. <CLT 03>『何をすればオトナが嫌がる』<CLT>かも知っているんです。
+msgctxt "0022 | KOTOKO UTSUGI"
+msgid "As someone who knows <CLT 03>what makes adults happy<CLT>,\n"
+"I also know <CLT 03>the things they don't want<CLT>."
+msgstr ""
+
+#. その経験を駆使して、
+#. 魔物をできる限り苦しめながら駆逐してやるんでーす！
+msgctxt "0023 | KOTOKO UTSUGI"
+msgid "Using what I've learned, I can take down the\n"
+"Demons and make them suffer as much as I did!"
+msgstr ""
+
+#. ぜ、全部が全部そんな大人ばっかりじゃないよ！
+#. ちゃんとまともな人だって…
+msgctxt "0024 | KOMARU NAEGI"
+msgid "N-Not all adults are like that! There are\n"
+"good people who--"
+msgstr ""
+
+#. だったら、なんで誰も助けてくれなかったんですかぁ！
+msgctxt "0025 | KOTOKO UTSUGI"
+msgid "Then why didn't anyone save me!?"
+msgstr ""
+
+#. 世界がまともなら、
+#. なんで誰も私を逃がしてくれなかったんですかぁ！
+msgctxt "0026 | KOTOKO UTSUGI"
+msgid "...If the world is so good...why didn't anyone\n"
+"help me escape!?"
+msgstr ""
+
+#. ………………
+msgctxt "0027 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. …ま、どうでもいいですけどね。
+#. 今のだって本音じゃなくて、ただのお芝居ですから。
+msgctxt "0028 | KOTOKO UTSUGI"
+msgid "...Welp, doesn't matter. What I said just now,\n"
+"that wasn't how I really feel. That was acting."
+msgstr ""
+
+#. <CLT 03>“元”<CLT>天才子役の私にかかれば、
+#. これくらいの迫真に迫る演技はお手の物なのです。
+msgctxt "0029 | KOTOKO UTSUGI"
+msgid "Just leave it to the <CLT 03>former<CLT> child acting genius,\n"
+"and a perfect performance is easy as cake!"
+msgstr ""
+
+#. フン…どうだか…
+msgctxt "0030 | TOUKO FUKAWA"
+msgid "Hmph..."
+msgstr ""
+
+#. それに、私はちゃーんと、
+#. <CLT 03>“ジュンコお姉ちゃん”<CLT>に助けて貰いましたし。
+msgctxt "0031 | KOTOKO UTSUGI"
+msgid "And also, I've been saved by\n"
+"<CLT 03>Big Sis Junko<CLT> anyway."
+msgstr ""
+
+#. ま、またその名前…？　もう…うんざりよ！
+msgctxt "0032 | TOUKO FUKAWA"
+msgid "Th-That name again!? I'm sick of \n"
+"hearing that name!"
+msgstr ""
+
+#. あら？　そっちのブスメガネさんは、
+#. <CLT 03>“ジュンコお姉ちゃん”<CLT>をご存知なのですか？
+msgctxt "0033 | KOTOKO UTSUGI"
+msgid "Oh? Does Miss Ugly Glasses over there\n"
+"happen to knooow <CLT 03>Big Sis Junko<CLT>?"
+msgstr ""
+
+#. ブスメガネさんっ！？
+msgctxt "0034 | TOUKO FUKAWA"
+msgid "Miss Ugly Glasses!?"
+msgstr ""
+
+#. だ、大体…あんたらは知らないのよ。
+#. あの女が…どれだけ恐ろしいのか…
+msgctxt "0035 | TOUKO FUKAWA"
+msgid "Y-You guys have no idea... You don't know\n"
+"how horrifying that woman really is..."
+msgstr ""
+
+#. あんたは騙されてんのよ！
+#. あの女が、あんたにどれだけ優しくしたか知らないけど…
+msgctxt "0036 | TOUKO FUKAWA"
+msgid "You were fooled! I don't know how she convinced\n"
+"you that she was some sweet, gentle girl, but..."
+msgstr ""
+
+#. や…さし……？
+msgctxt "0037 | KOTOKO UTSUGI"
+msgid "G-Gentle?"
+msgstr ""
+
+#. や、優しい…のは…
+#. 優じいのは…やめばしょうよぉ…
+msgctxt "0038 | KOTOKO UTSUGI"
+msgid "Gentle... Please...*sob* Stop with the gentle..."
+msgstr ""
+
+#. え？
+msgctxt "0039 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. わ、わだじ…や、優じぐざれると…
+#. ビクビクって…なっちゃっでぇ…
+msgctxt "0040 | KOTOKO UTSUGI"
+msgid "Wh-When they're...gentle, I...\n"
+"I get all flinchy..."
+msgstr ""
+
+#. い、嫌だよぉ…優しいのは嫌だよぉ…
+#. やべばしょうよぉ…
+msgctxt "0041 | KOTOKO UTSUGI"
+msgid "N-No! *sob* I don't want gentle, I don't...\n"
+"Please stop...*sob*"
+msgstr ""
+
+#. ううぅっ…ううっぐぅっ！
+#. や、優じいのだけは…やべばしょうよおおおおおっ…！
+msgctxt "0042 | KOTOKO UTSUGI"
+msgid "A-Anything but gentle! *sob* Please, no, stop\n"
+"with the gentle! *sob*"
+msgstr ""
+
+#. ど、どうしちゃったの？
+msgctxt "0043 | KOMARU NAEGI"
+msgid "Wh-What happened to her?"
+msgstr ""
+
+#. 今度のは…演技には見えないわね。
+msgctxt "0044 | TOUKO FUKAWA"
+msgid "This...doesn't look like acting."
+msgstr ""
+
+#. い、嫌だぁ…もお優じいのは嫌だよぉ…
+#. ビクビクって…じだぐないよぉ…！
+msgctxt "0045 | KOTOKO UTSUGI"
+msgid "No, I don't want gentle! I don't\n"
+"want any more gentle!"
+msgstr ""
+

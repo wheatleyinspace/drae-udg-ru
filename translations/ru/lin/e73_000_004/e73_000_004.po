@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:01\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e73_000_004/e73_000_004.po\n"
+"X-Crowdin-File-ID: 2471\n"
+
+#. 武器としては使えなさそうだけど…役には立ちそうね。
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "Doesn't look like it'd do any damage...\n"
+"But it might be of some use."
+msgstr ""
+
+#. 武器としては使えなさそうだけど…役には立ちそうね。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "Doesn't look like it'd do any damage...\n"
+"But it might be of some use."
+msgstr ""
+
+#. 今のヤツ…倒しちゃマズかったんじゃないの？
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Wasn't it a bad idea to do that?"
+msgstr ""
+
+#. やったぁ！　これで先に進めるよ！
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Yay! Now we can move on!"
+msgstr ""
+
+#. バカとモノクマも使いようね…
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Everything comes in handy if you use it right.\n"
+"Even a Monokuma..."
+msgstr ""
+
+#. これ以上は進めないみたいだね。
+#. いったん引き返そうか。
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Looks like we can't go any further. Let's\n"
+"head back."
+msgstr ""
+

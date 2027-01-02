@@ -1,0 +1,112 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:57\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e13_010_001/e13_010_001.po\n"
+"X-Crowdin-File-ID: 2145\n"
+
+#. …猫…だよね？
+#. …アタシの見間違いじゃないよね？
+msgctxt "0001 | HIROKO HAGAKURE"
+msgid "This...is a cat, right? I'm not going\n"
+"crazy, am I?"
+msgstr ""
+
+#. 猫ですね…
+msgctxt "0002 | KOMARU NAEGI"
+msgid "Nope, that's...definitely a cat."
+msgstr ""
+
+#. 猫ね…
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "It's a cat..."
+msgstr ""
+
+#. 参ったわね…まさか猫までターゲットになってるとは、
+#. 思いもしなかったよ。
+msgctxt "0004 | HIROKO HAGAKURE"
+msgid "Well...shit. I never thought a *cat*\n"
+"would end up a target."
+msgstr ""
+
+#. まぁ、元々<CLT 03>“要救助民”<CLT>を集めたのは子供じゃないから
+#. 仕方ないと言えば仕方ないけど…
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Well those brats weren't originally responsible\n"
+"for kidnapping the <CLT 03>Captives<CLT>..."
+msgstr ""
+
+#. こんな猫までゲームのターゲットにするなんて、
+#. あのガキ共はやっぱりエゲツないわね。
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "But they're still gonna use this cat as a target?\n"
+"That's pretty messed up."
+msgstr ""
+
+#. それにしても…
+#. グランボアなんとかって凄い名前だね。
+msgctxt "0007 | HIROKO HAGAKURE"
+msgid "And check out that name. Grand Bois-something...\n"
+"That's one hell of a name."
+msgstr ""
+
+#. はい、オシャレなんだかクドいんだか…
+msgctxt "0008 | KOMARU NAEGI"
+msgid "Yeah, I can't tell if it's fancy long or\n"
+"gaudy long..."
+msgstr ""
+
+#. ダサいだけよ。
+#. 飼い主のネーミングセンスのなさが透けて見えるわ。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "It's lame is what it is. That cat owner\n"
+"sucks at naming..."
+msgstr ""
+
+#. もしかして腐川っちは、
+#. この猫ちゃんの飼い主を知ってるの？
+msgctxt "0010 | HIROKO HAGAKURE"
+msgid "Do you...know who owns this cat?"
+msgstr ""
+
+#. 知ってるも何も…いや、もう忘れたわよ。
+msgctxt "0011 | TOUKO FUKAWA"
+msgid "Do I? No, I don't think so..."
+msgstr ""
+
+#. まぁ、猫だからって放って置けないし、
+#. とりあえずは公民館に、ここの大人を見に行かせるよ。
+msgctxt "0012 | HIROKO HAGAKURE"
+msgid "Welp, even if it's just a cat, I can't just\n"
+"let the kids get it. I'll send someone over."
+msgstr ""
+
+#. …生きて帰れたとしても、飼い主はもういないけど。
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "...Even if that cat makes it all the way home,\n"
+"its owner won't be waiting for it."
+msgstr ""
+
+#. うん？　何か言った？
+msgctxt "0014 | KOMARU NAEGI"
+msgid "Hm? Did you say something?"
+msgstr ""
+
+#. べ、別に…性格の悪そうな猫だと思っただけよ。
+msgctxt "0015 | TOUKO FUKAWA"
+msgid "N-Nothing. I just think this cat has\n"
+"a bad personality, that's all."
+msgstr ""
+

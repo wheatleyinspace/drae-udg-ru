@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:03\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0029]/file_scrapnote-[0029].po\n"
+"X-Crowdin-File-ID: 2709\n"
+
+#. 空木言子の手記
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "Memoirs of Kotoko Utsugi"
+msgstr ""
+
+#. しょうもない！　あまりにもしょうもないですっ！
+#. なんで魔物の死体は、
+#. こんなにもキャワイクないんですか！？
+#. 無駄に図体ばかり大きくても、
+#. 中にキャワイイ物が詰まっていないんじゃ、
+#. 黄身も白身も入っていない卵の殻とおんなじです！
+#. エンプティがダンプティです！
+#. この無念は、さらに魔物を狩って
+#. 晴らすしかありませんっ！
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "Lame! Sooo lame! Why are the bodies of Demons\n"
+"not adorbs AT ALL!?\n"
+"Like, their bodies are bigger for no reason!\n"
+"They're not even filled with adorbs things inside!\n"
+"It's like an egg that has nothing inside!\n"
+"Empty Dumpty! I should kill them all\n"
+"just for that."
+msgstr ""
+
+#. ちなみに卵と言えば、『卵』と『玉子』と２つの書き方
+#. がありますけど、これらは簡単に使い分ける事が
+#. 可能なのです。
+#. 生物が産まれてくる宿としての、
+#. 生命的な意味を持つのが『卵』。
+#. 料理に使われる食材としての意味をもつのが
+#. 『玉子』なのです。
+#. うふふふふ、『豆知識』ってフレーズは、
+#. 天井知らずにキャワイイのです！
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "Speaking of eggs, there are two ways to write\n"
+"\"egg\" in Japanese, but you can use the words\n"
+"in different ways. The first \"egg\" means shelter\n"
+"from where life is born. The other \"egg\" means\n"
+"a cooking ingredient.\n"
+"Woo hoo! Isn't trivia just so adorbs!?"
+msgstr ""
+

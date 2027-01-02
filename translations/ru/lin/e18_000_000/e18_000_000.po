@@ -1,0 +1,43 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e18_000_000/e18_000_000.po\n"
+"X-Crowdin-File-ID: 2245\n"
+
+#. …絵本…だよね？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "...It's...a picture book, right?"
+msgstr ""
+
+#. おそらく、ガキが落としたモノでしょうね。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "I guess one of the kids must have dropped it."
+msgstr ""
+
+#. モノクマを操って大人を殺し回ってるだけと思ったら、
+#. こういう子供っぽいところもあるのね。
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "With them controlling the Monokumas and killing\n"
+"adults, I forgot there was even a child inside."
+msgstr ""
+
+#. なんか…わたし達にはわからないセンスだったね。
+#. これが流行ってるのかな？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "Maybe it's just a phase we don't understand.\n"
+"Is this what's \"in\" right now?"
+msgstr ""
+

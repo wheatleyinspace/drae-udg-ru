@@ -1,0 +1,360 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:56\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e05_062_001/e05_062_001.po\n"
+"X-Crowdin-File-ID: 2001\n"
+
+#. ほら…お姉さん方に負けた後、
+#. 私はモノクマキッズに襲われましたよね？
+msgctxt "0001 | KOTOKO UTSUGI"
+msgid "Remember, after I lost to you two, I got ambushed\n"
+"by Monokuma Kids?"
+msgstr ""
+
+#. おそらく、あれもあいつの仕業です。
+#. きっと、大門君や蛇太郎君も同じ目に遭ったんです。
+msgctxt "0002 | KOTOKO UTSUGI"
+msgid "I think that was her doing. Masaru and Jataro\n"
+"probably ended up the same way."
+msgstr ""
+
+#. あいつは…<CLT 03>“希望の戦士”<CLT>を裏切っただけでなく、
+#. 殺したんですよ…
+msgctxt "0003 | KOTOKO UTSUGI"
+msgid "She didn't just betray the <CLT 03>Warriors of Hope<CLT>...\n"
+"She wanted to kill us."
+msgstr ""
+
+#. あいつには<CLT 03>“友情”<CLT>も<CLT 03>“努力”<CLT>も<CLT 03>“勝利”<CLT>も
+#. 最初から、なかったんです。
+msgctxt "0004 | KOTOKO UTSUGI"
+msgid "She didn't believe in <CLT 03>friendship<CLT> or\n"
+"<CLT 03>effort<CLT> or <CLT 03>victory<CLT>..."
+msgstr ""
+
+#. 私達が夢見ていた<CLT 03>『コドモの楽園』<CLT>なんて…
+#. 最初から、どこにもなかったんです。
+msgctxt "0005 | KOTOKO UTSUGI"
+msgid "The <CLT 03>Children's Paradise<CLT> we dreamed of... It was\n"
+"never gonna happen, from the very beginning..."
+msgstr ""
+
+#. だったら…そいつの目的はなんなのよ？
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "If that's true, then what is she really after?"
+msgstr ""
+
+#. よくわかりませんが…
+#. <CLT 03>“２代目江ノ島盾子”<CLT>がどうとか言ってましたね。
+msgctxt "0007 | KOTOKO UTSUGI"
+msgid "I'm not sure... But she said something about\n"
+"<CLT 03>The Successor<CLT> to Junko Enoshima or something..."
+msgstr ""
+
+#. に、２代目…？
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "A successor?"
+msgstr ""
+
+#. きっと手柄を独り占めして、<CLT 03>『みんなの楽園』<CLT>ではなく、
+#. <CLT 03>『自分だけの王国』<CLT>を作りたいのでしょう。
+msgctxt "0009 | KOTOKO UTSUGI"
+msgid "She's twisting this whole situation to make a\n"
+"<CLT 03>kingdom for herself<CLT>, not a <CLT 03>paradise for all<CLT>."
+msgstr ""
+
+#. その王国で<CLT 03>“２代目江ノ島盾子”<CLT>を名乗って、
+#. 周りからチヤホヤされたいのでしょう。
+msgctxt "0010 | KOTOKO UTSUGI"
+msgid "And as queen of her little kingdom, she probably\n"
+"wants to be the pampered <CLT 03>Successor<CLT>."
+msgstr ""
+
+#. ほーんと、ゲスいヤツです！
+#. ウンコ丼を喉に詰まらせて、死んでしまえばいいんです！
+msgctxt "0011 | KOTOKO UTSUGI"
+msgid "She's seriously the worst! She should just...\n"
+"choke on a bowl of poo and die!"
+msgstr ""
+
+#. ねぇ、腐川さん…どう思う？
+msgctxt "0012 | KOMARU NAEGI"
+msgid "Hey Toko... What do you think?"
+msgstr ""
+
+#. そもそも…こいつの言っている事が
+#. 信用できるのか疑問ね…
+msgctxt "0013 | TOUKO FUKAWA"
+msgid "Well, first off, I still don't\n"
+"think we can trust her..."
+msgstr ""
+
+#. <CLT 03>『裏切られた』<CLT>とか言って…
+#. あたし達を油断させる作戦なんじゃないの？
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "Saying things like <CLT 03>\"I was betrayed\"<CLT>...\n"
+"She probably just wants us to let our guard down."
+msgstr ""
+
+#. とんでもありませんよ。
+#. ご覧の通り…ほら、ノー武装ですから。
+msgctxt "0015 | KOTOKO UTSUGI"
+msgid "Never! Look, I'm completely unarmed! See?"
+msgstr ""
+
+#. ちょ、ちょっと…やめなって！
+msgctxt "0016 | KOMARU NAEGI"
+msgid "H-Hey, stop!"
+msgstr ""
+
+#. では、信じて貰えるように、
+#. 耳寄りな情報をお教えしましょう。
+msgctxt "0017 | KOTOKO UTSUGI"
+msgid "If you still don't trust me... I'll let you\n"
+"in on a little secret."
+msgstr ""
+
+#. …あの嘘つきモナカの居場所です。
+msgctxt "0018 | KOTOKO UTSUGI"
+msgid "...The whereabouts of that big fat\n"
+"liar, Monaca."
+msgstr ""
+
+#. あいつは、屋上ヘリポートに停泊中の、
+#. <CLT 03>『エクスカリバー号』<CLT>の中にいるはずです。
+msgctxt "0019 | KOTOKO UTSUGI"
+msgid "She should be inside <CLT 03>The Excalibur<CLT>, anchored\n"
+"at the rooftop helicopter port."
+msgstr ""
+
+#. …エクスカリバー号？
+msgctxt "0020 | KOMARU NAEGI"
+msgid "The Excalibur?"
+msgstr ""
+
+#. お姉さんが勇敢に飛び降りた巨大ヘリですよ。
+#. 現在、塔和ヒルズの屋上ヘリポートに、停泊中なのです。
+msgctxt "0021 | KOTOKO UTSUGI"
+msgid "It's that big airship thingy you so courageously\n"
+"jumped out of. It's on top of Towa Hills."
+msgstr ""
+
+#. 居場所がわかってるなら…
+#. どうして、自分で仕返しに行かないのよ？
+msgctxt "0022 | TOUKO FUKAWA"
+msgid "If you know where she is, why don't\n"
+"you go find her yourself?"
+msgstr ""
+
+#. もちろん行こうと思っていましたが…
+#. モノクマに襲われて、この様なのです。
+msgctxt "0023 | KOTOKO UTSUGI"
+msgid "Well, I was planning to do just that! But that's\n"
+"when I got jumped by these Monokumas."
+msgstr ""
+
+#. モノクマを操ってる装置も…そのヘリにあるの？
+msgctxt "0024 | KOMARU NAEGI"
+msgid "The device that controls the Monokumas...\n"
+"Is that in this Excalibur thing, too?"
+msgstr ""
+
+#. おそらく、嘘つきウンコモナカが持っているはずです。
+#. モノクマを操っているのは、あいつですからね。
+msgctxt "0025 | KOTOKO UTSUGI"
+msgid "I'm guessing that liar poophead Monaca is holding\n"
+"on to it. She's controlling the Monokumas."
+msgstr ""
+
+#. まったく…何が<CLT 03>“魔法”<CLT>だか…
+#. あんな物があるから、あいつは調子に乗るんです。
+msgctxt "0026 | KOTOKO UTSUGI"
+msgid "Jeez, her stupid \"<CLT 03>magic<CLT>\"... Getting all\n"
+"carried away with that controller..."
+msgstr ""
+
+#. ですので…あいつからアレを奪い取って、
+#. 安全な私に渡してくれると助かります。
+msgctxt "0027 | KOTOKO UTSUGI"
+msgid "You should snatch it from her. Then, you can give\n"
+"it to me for safekeeping."
+msgstr ""
+
+#. どこが安全よ…！
+#. あんただって似たようなもんじゃない…！
+msgctxt "0028 | TOUKO FUKAWA"
+msgid "S-Safekeeping!? You're just as bad as Monaca!"
+msgstr ""
+
+#. それより…未来機関の人質はどこ？
+#. あたしはそっちの方がずっと大事なのよ。
+msgctxt "0029 | TOUKO FUKAWA"
+msgid "And more importantly, where's the hostage from\n"
+"Future Foundation? This is *crucial*!"
+msgstr ""
+
+#. それって…パツキンで乳首のキレイそうな
+#. お兄さんの事ですか？
+msgctxt "0030 | KOTOKO UTSUGI"
+msgid "You mean that blond guy who looks like he\n"
+"has really pretty nipples?"
+msgstr ""
+
+#. そ、それよ！　乳首がキレイなのは、
+#. 間違いなく白夜様だわ！
+msgctxt "0031 | TOUKO FUKAWA"
+msgid "...Yeah, th-that's him! No doubt about it,\n"
+"Master *has* to have beautiful nipples!"
+msgstr ""
+
+#. そのビャクヤサマーという方なら、
+#. 塔和ヒルズ最上階付近の倉庫に捕らわれていますよ。
+msgctxt "0032 | KOTOKO UTSUGI"
+msgid "The \"Master\" you're talking about is in the\n"
+"storage room on the top floor of Towa Hills."
+msgstr ""
+
+#. ですが…その部屋に入る為の鍵も、
+#. 嘘つきウンコビッチモナカが保管してるはずです。
+msgctxt "0033 | KOTOKO UTSUGI"
+msgid "Buuut... The key to that room is in that liar\n"
+"poophead bitch Monaca's pocket."
+msgstr ""
+
+#. じゃあ…そのガキを裸にひん剥いて、
+#. 鍵をぶん取ればいいのね…！
+msgctxt "0034 | TOUKO FUKAWA"
+msgid "Then all I gotta do is strip that brat down\n"
+"and snag that key!"
+msgstr ""
+
+#. えぇ、ひん剥いた後で下半身を生き埋めにして、
+#. 空腹の犬に襲わせればいいのです。
+msgctxt "0035 | KOTOKO UTSUGI"
+msgid "Yeah, and after she's stripped down, bury her legs\n"
+"and let starving dogs come eat her!"
+msgstr ""
+
+#. そこまでしなくても…
+#. 鍵を渡して貰えばいいだけだよね？
+msgctxt "0036 | KOMARU NAEGI"
+msgid "You don't have to go that far... All we have to\n"
+"do is make her give us the key."
+msgstr ""
+
+#. うふふ、お姉さんは優しいですね。
+msgctxt "0037 | KOTOKO UTSUGI"
+msgid "Ufufu, you're so kind, miss."
+msgstr ""
+
+#. では、さっきの件も覚えておいてくださいね。
+#. <CLT 03>『モノクマを操る装置』<CLT>の件です。
+msgctxt "0038 | KOTOKO UTSUGI"
+msgid "But remember, the\n"
+"<CLT 03>device that controls the Monokumas<CLT>..."
+msgstr ""
+
+#. 私に預けて貰えれば…何も問題ありませんから。
+msgctxt "0039 | KOTOKO UTSUGI"
+msgid "Just leave it to me, you can trust me with it!"
+msgstr ""
+
+#. だって…もうオトナへの憎しみはありませんから。
+#. 魔物だなんてこれーっぽっちも思っていませんから。
+msgctxt "0040 | KOTOKO UTSUGI"
+msgid "After all... I don't hate adults anymore. They're\n"
+"not Demons to me, not one bit!"
+msgstr ""
+
+#. それでは…ごきげんよう。
+msgctxt "0041 | KOTOKO UTSUGI"
+msgid "Now then... Good day."
+msgstr ""
+
+#. ごきげんようって…どこに行くんだろ？
+msgctxt "0042 | KOMARU NAEGI"
+msgid "Good day? ...Where is she going?"
+msgstr ""
+
+#. オトナへの憎しみはないなんて…よく言うわよ。
+#. 演技し切れないで…にじみ出てたじゃない。
+msgctxt "0043 | TOUKO FUKAWA"
+msgid "She doesn't hate the adults anymore, huh? Don't\n"
+"make me laugh, you aren't *that* good at acting..."
+msgstr ""
+
+#. あんなヤツ…助けて良かったのか疑問ね。
+msgctxt "0044 | TOUKO FUKAWA"
+msgid "Maybe we shouldn't have saved\n"
+"someone like her..."
+msgstr ""
+
+#. それより…目的地もわかったんだし、
+#. 早く屋上のヘリコプターに行こうよ！
+msgctxt "0045 | KOMARU NAEGI"
+msgid "Right now, we know where we need to go, so\n"
+"let's get to the roof already!"
+msgstr ""
+
+#. 犠牲者が増える前に…
+#. なんとかして子供と大人の衝突を止めないと！
+msgctxt "0046 | KOMARU NAEGI"
+msgid "Before there are more victims... We have\n"
+"to stop the kids and adults from fighting!"
+msgstr ""
+
+#. ………………
+msgctxt "0047 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. …こまる、あんた目が怖いわよ。
+msgctxt "0048 | TOUKO FUKAWA"
+msgid "Komaru, your eyes are scary..."
+msgstr ""
+
+#. …えっ？
+msgctxt "0049 | KOMARU NAEGI"
+msgid "...Huh?"
+msgstr ""
+
+#. 何度も言ってるじゃない…
+#. この街の連中なんて<CLT 03>“ついで”<CLT>でいいって。
+msgctxt "0050 | TOUKO FUKAWA"
+msgid "I told you before, Master comes first. But if\n"
+"we can save the city <CLT 03>while we're at it<CLT>..."
+msgstr ""
+
+#. だ、だけど…
+msgctxt "0051 | KOMARU NAEGI"
+msgid "B-But..."
+msgstr ""
+
+#. …わかった？
+msgctxt "0052 | TOUKO FUKAWA"
+msgid "Got it?"
+msgstr ""
+
+#. ………………
+msgctxt "0053 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. わかった…よ…
+msgctxt "0054 | KOMARU NAEGI"
+msgid "Got it."
+msgstr ""
+

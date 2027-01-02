@@ -1,0 +1,121 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 19:00\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e61_000_002/e61_000_002.po\n"
+"X-Crowdin-File-ID: 2385\n"
+
+#. ここにも…モノクマっているのかな？
+msgctxt "0001 | KOMARU NAEGI"
+msgid "Will there be Monokumas here, too...?"
+msgstr ""
+
+#. そ、そんなに心配なら…引き返してもいいのよ。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "I-If you're w-worried, we could always\n"
+"turn around..."
+msgstr ""
+
+#. また変なのが出てきた！
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Something popped out again!"
+msgstr ""
+
+#. こんなモノクマ…誰が作ったのよぉ！
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Who the hell made all these things!?"
+msgstr ""
+
+#. 囲まれたら終わりよ…距離を取って戦いなさいっ！
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "We're done for if they surround us! Keep\n"
+"your distance and fight!"
+msgstr ""
+
+#. でも…おじさんも守らないとっ！
+msgctxt "0006 | KOMARU NAEGI"
+msgid "But we have to protect him, too!"
+msgstr ""
+
+#. あたしに任せて…あんたは引っ込んでなさいっ！
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "Leave it to me!"
+msgstr ""
+
+#. モノクマと戦えるなんて君達は凄いね…感心するよ。
+msgctxt "0008 | ???"
+msgid "You guys are so amazing, fighting against the\n"
+"Monokumas like that... I'm impressed."
+msgstr ""
+
+#. あんたも…もっと頑張りなさいよ。
+msgctxt "0009 | TOUKO FUKAWA"
+msgid "Wanna speed it up a little there?"
+msgstr ""
+
+#. うわぁあああっ！
+msgctxt "0010 | ???"
+msgid "Uwaaah!"
+msgstr ""
+
+#. はぁはぁ…こ、このままじゃ…
+msgctxt "0011 | ???"
+msgid "Haaa... Ahhh..."
+msgstr ""
+
+#. ゴ、ゴメン…もうダメかもしれないよ…
+msgctxt "0012 | ???"
+msgid "So sorry... I don't think I can..."
+msgstr ""
+
+#. まだですかっ！？
+msgctxt "0013 | KOMARU NAEGI"
+msgid "Are you done yet!?"
+msgstr ""
+
+#. ま、待ってよ！　もう少しだから！
+msgctxt "0014 | ???"
+msgid "W-Wait! Just a bit more!"
+msgstr ""
+
+#. もう…やめてぇっ！！
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Please, stooop!"
+msgstr ""
+
+#. わぁあああああああっ！
+msgctxt "0016 | KOMARU NAEGI"
+msgid "Waaah!"
+msgstr ""
+
+#. ………………
+msgctxt "0017 | SYSTEM/CHOICE"
+msgid "..."
+msgstr ""
+
+#. ま、待ってくれ！
+#. 今逃げたら…このパソコンが壊されちゃうよ！
+msgctxt "0018 | ???"
+msgid "W-Wait! If you run now, this laptop is\n"
+"going to be destroyed!"
+msgstr ""
+
+#. ま、待ってくれ！
+#. 今逃げたら…このパソコンが壊されちゃうよ！
+msgctxt "0019 | ???"
+msgid "W-Wait! If you run now, this laptop is\n"
+"going to be destroyed!"
+msgstr ""
+

@@ -1,0 +1,81 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:51\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e01_057_000/e01_057_000.po\n"
+"X-Crowdin-File-ID: 1543\n"
+
+#. クスクス…
+msgctxt "0001 | MONOKUMA KID"
+msgid "Tee hee..."
+msgstr ""
+
+#. 何これ…？　手紙？
+msgctxt "0002 | KOMARU NAEGI"
+msgid "What is this? A letter...?"
+msgstr ""
+
+#. ラブレター…じゃない？
+#. 最後の機会かもしれないし…貰っておけば？
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Maybe it's a love letter! This might be the last\n"
+"one you ever receive, so open it!"
+msgstr ""
+
+#. ふ、不吉な事言わないでよ…
+msgctxt "0004 | KOMARU NAEGI"
+msgid "You don't have to make it sound so ominous!"
+msgstr ""
+
+#. なぞなぞを解いて…
+#. ここに…正解を入力しろって事みたいね。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "Hm, looks like they want us to solve a riddle.\n"
+"We put the right answer in here..."
+msgstr ""
+
+#. な、なんなのそれ…
+#. こっちは遊んでる場合じゃないのに…！
+msgctxt "0006 | KOMARU NAEGI"
+msgid "Wh-What the heck...? This is no time to\n"
+"be playing games like this!"
+msgstr ""
+
+#. 引っ叩いてやりたいところだけど…
+#. 手を出すとモノクマが集まってくるかもしれないし…
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "I want to slap this brat in the face for this...\n"
+"Monokumas would ambush us if I did..."
+msgstr ""
+
+#. 面倒だけど…やるしかないわね。
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "It's a pain in the ass... But we gotta do it."
+msgstr ""
+
+#. だったら、ここは任せてよ！
+#. 子供のなぞなぞなんか卒倒だから！
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Then leave it to me! This kid's riddle will\n"
+"be... child's play!"
+msgstr ""
+
+#. 即答…って言いたいの？
+#. なんか…いきなり不安ね。
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "Did... Did you just make a pun?\n"
+"Wow... That does not inspire confidence."
+msgstr ""
+

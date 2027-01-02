@@ -1,0 +1,309 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:56\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e05_103_002/e05_103_002.po\n"
+"X-Crowdin-File-ID: 2049\n"
+
+#. でもー、全部モナカのせいにしないでよ？
+#. 最終的にはパパだってノリノリだったんだし…
+msgctxt "0001 | MONACA"
+msgid "Buuut, you better not blame this all on me. By\n"
+"the end, even Papa was into it..."
+msgstr ""
+
+#. お金と名誉の為に<CLT 03>“あの事件”<CLT>を支援して、
+#. ジュンコお姉ちゃんのパトロンみたくなってたよね？
+msgctxt "0002 | MONACA"
+msgid "He supported <CLT 03>the incident<CLT> for money and honor.\n"
+"He ended up being a patron of Big Sis Junko."
+msgstr ""
+
+#. 塔和グループが…江ノ島盾子のパトロンに？
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Towa Group... Junko Enoshima's patron?"
+msgstr ""
+
+#. それがあったから…
+#. 灰慈さんは未来機関を敬遠してたんですね？
+msgctxt "0004 | KOMARU NAEGI"
+msgid "So that's why you distanced yourself from Future\n"
+"Foundation... You didn't want to get found out."
+msgstr ""
+
+#. たとえ腐ってようが…
+#. オレにとって塔和グループは守りたい場所なんだよ。
+msgctxt "0005 | HAIJI TOUWA"
+msgid "No matter how rotten it is... Towa Group\n"
+"is still my legacy. I want to protect it."
+msgstr ""
+
+#. でもね…上手くいってたのは、
+#. ほんの少しの短い間だけだったんだ…
+msgctxt "0006 | MONACA"
+msgid "But the good times had to end eventually..."
+msgstr ""
+
+#. これからもっともっと楽しくなるって矢先に、
+#. ジュンコお姉ちゃんは死んじゃったの。
+msgctxt "0007 | MONACA"
+msgid "Just when things were gonna get much, much more\n"
+"fun, Big Sis Junko died."
+msgstr ""
+
+#. 苗木こまるさんの…お兄さんのせいでね。
+msgctxt "0008 | MONACA"
+msgid "All thanks to your brother, Miss Komaru Naegi."
+msgstr ""
+
+#. ………………
+msgctxt "0009 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. そこからは未来機関の台頭もあって、
+#. お姉ちゃんの勢力はどんどん衰えていって…
+msgctxt "0010 | MONACA"
+msgid "Since then, Future Foundation gained power, and\n"
+"Big Sis's influence got weaker and weaker..."
+msgstr ""
+
+#. それでも、モナカはなんとかして建て直そうと、
+#. 頑張ったんだけど…
+msgctxt "0011 | MONACA"
+msgid "Monaca tried her best to rebuild\n"
+"it by any means necessary..."
+msgstr ""
+
+#. でもね、肝心のパパが<CLT 03>『潮時だ』<CLT>って言うんだよ。
+#. オトナが得意の手の平返しでさ。
+msgctxt "0012 | MONACA"
+msgid "But Papa just said <CLT 03>\"It's over,\"<CLT> and gave up\n"
+"like all the fickle, wishy-washy adults do."
+msgstr ""
+
+#. パパはお姉ちゃんを裏切ったんだよ。
+#. もうモナカが何を言っても聞いてくれなかった…
+msgctxt "0013 | MONACA"
+msgid "Papa betrayed Big Sis. No matter what Monaca said,\n"
+"Papa just wouldn't listen anymore..."
+msgstr ""
+
+#. お前はそれが許せなくて…
+#. この街に復讐しようとしたんだな。
+msgctxt "0014 | HAIJI TOUWA"
+msgid "And you couldn't forgive him for that, could you?\n"
+"That's why you targeted this city."
+msgstr ""
+
+#. …私達にはそう言いましたよね？
+msgctxt "0015 | KOTOKO UTSUGI"
+msgid "That's what you told us, right?"
+msgstr ""
+
+#. <CLT 03>“ジュンコお姉ちゃん”<CLT>が与えてくれた希望を
+#. モナカ達で叶えればいいんだよ。
+msgctxt "0016 | MONACA"
+msgid "All we gotta do is fulfill the hopeful dream\n"
+"<CLT 03>Big Sis Junko<CLT> gave us..."
+msgstr ""
+
+#. 諦めちゃダメだよ。希望を捨てちゃダメだよ。
+msgctxt "0017 | MONACA"
+msgid "We shouldn't give up. We can't abandon hope."
+msgstr ""
+
+#. モナカ達が<CLT 03>“楽園”<CLT>をつくって、
+#. 裏切り者のオトナ達に<CLT 03>“復讐”<CLT>してやろうよ。
+msgctxt "0018 | MONACA"
+msgid "We need to build a <CLT 03>paradise<CLT> and take <CLT 03>revenge<CLT>\n"
+"against the adults who betrayed us."
+msgstr ""
+
+#. モナカ…<CLT 03>“希望の戦士”<CLT>のみんなには
+#. 感謝してるんだよ。
+msgctxt "0019 | MONACA"
+msgid "Monaca...is so grateful to the <CLT 03>Warriors of Hope<CLT>."
+msgstr ""
+
+#. <CLT 03>『オトナはお姉ちゃんを裏切った汚い魔物だ』<CLT>って…
+#. バッサバッサ殺しまくってくれたもんね。
+msgctxt "0020 | MONACA"
+msgid "<CLT 03>Adults are dirty Demons who killed Big Sis<CLT>...\n"
+"You guys killed them off so well for me."
+msgstr ""
+
+#. 嬉しかったなー。
+#. やっぱり、コドモはオトナと違って単純でいいよねー。
+msgctxt "0021 | MONACA"
+msgid "I was sooo happy... It was just as I thought,\n"
+"kids are so simple-minded."
+msgstr ""
+
+#. ………………
+msgctxt "0022 | KOTOKO UTSUGI"
+msgid "..."
+msgstr ""
+
+#. でもね、モナカにとっては、
+#. <CLT 03>“復讐”<CLT>も<CLT 03>“楽園”<CLT>もどうでも良かったんだ。
+msgctxt "0023 | MONACA"
+msgid "The truth is...Monaca didn't really care about\n"
+"things like <CLT 03>revenge<CLT> and <CLT 03>paradise<CLT>..."
+msgstr ""
+
+#. そんな事より…お姉ちゃんの遺志を継ぐ方が、
+#. ずっとずっと大事だからね。
+msgctxt "0024 | MONACA"
+msgid "Succeeding Big Sis's will was far more important."
+msgstr ""
+
+#. モナカは…江ノ島盾子を終わらせたくなかったんだ。
+msgctxt "0025 | MONACA"
+msgid "Monaca...doesn't want Junko Enoshima's\n"
+"legacy to end."
+msgstr ""
+
+#. それで<CLT 03>“２代目江ノ島盾子”<CLT>になろうなんて、
+#. くだらない妄想に行き着いたのね…
+msgctxt "0026 | TOUKO FUKAWA"
+msgid "So that's how you came to the brilliant conclusion\n"
+"that you should become <CLT 03>The Successor<CLT>?"
+msgstr ""
+
+#. で…その<CLT 03>“２代目江ノ島盾子”<CLT>ってのになる為に、
+#. お前は何をしようとしたんだ？
+msgctxt "0027 | HAIJI TOUWA"
+msgid "And in order to become <CLT 03>The Successor<CLT>...\n"
+"What exactly did you do?"
+msgstr ""
+
+#. お姉ちゃんはよく言ってたよ…
+#. <CLT 03>『世界をもっと絶望に染め上げたい』<CLT>…って。
+msgctxt "0028 | MONACA"
+msgid "Big Sis used to say all the time that she\n"
+"<CLT 03>wanted to paint the world with despair<CLT>..."
+msgstr ""
+
+#. だからさー、それができたら、
+#. もう立派な<CLT 03>“２代目”<CLT>だと思わないー？
+msgctxt "0029 | MONACA"
+msgid "If someone could do that... Don't you think they\n"
+"would make the best <CLT 03>Successor<CLT> ever?"
+msgstr ""
+
+#. …どういう意味？
+msgctxt "0030 | KOMARU NAEGI"
+msgid "...What do you mean?"
+msgstr ""
+
+#. …戦争だよ。
+msgctxt "0031 | MONACA"
+msgid "...War."
+msgstr ""
+
+#. …は？
+msgctxt "0032 | KOMARU NAEGI"
+msgid "Huh?"
+msgstr ""
+
+#. 戦争を起こすんだよー。
+msgctxt "0033 | MONACA"
+msgid "Causing war."
+msgstr ""
+
+#. だってさー、おっきい戦争が起これば、
+#. 世界中が絶望に染め上げられるでしょー？
+msgctxt "0034 | MONACA"
+msgid "If a war breaks out, the world topples\n"
+"back into despair, right?"
+msgstr ""
+
+#. 戦争って…あんた何言ってんの？
+msgctxt "0035 | TOUKO FUKAWA"
+msgid "War...? What are you talking about, brat?"
+msgstr ""
+
+#. さては…また得意のハッタリで
+#. オレらを騙そうって魂胆だな？
+msgctxt "0036 | HAIJI TOUWA"
+msgid "You're bluffing. You're trying to trick us again,\n"
+"aren't you? You've got some ulterior motive."
+msgstr ""
+
+#. んー、そう思うなら、
+#. お姉ちゃんが持ってるコントローラーを壊してみれば？
+msgctxt "0037 | MONACA"
+msgid "If you think so...why don't you just\n"
+"break that controller Miss Komaru has."
+msgstr ""
+
+#. …戦争が起こるからさー。
+msgctxt "0038 | MONACA"
+msgid "Break the controller...and start a war."
+msgstr ""
+
+#. ま、待ってよ…どうしてコントローラーを壊すと、
+#. 戦争って事になるの…？
+msgctxt "0039 | KOMARU NAEGI"
+msgid "W-Wait...why would a war break out if\n"
+"this controller is destroyed...?"
+msgstr ""
+
+#. そうやって…適当なハッタリで、
+#. コントローラーを壊させないようにしてんだろ？
+msgctxt "0040 | HAIJI TOUWA"
+msgid "I told you, she's bluffing. She's just using\n"
+"reverse psychology."
+msgstr ""
+
+#. い、痛いよぉ…モナカはお兄ちゃんが話せって言うから
+#. 話したのにぃ…
+msgctxt "0041 | MONACA"
+msgid "Ow! Heyyy, don't call Monaca a liar! You\n"
+"told me to talk..."
+msgstr ""
+
+#. オレは<CLT 03>『正直に話せ』<CLT>って言ったはずだ！
+#. 余計なハッタリを話していいなんて言ってねーぞ！
+msgctxt "0042 | HAIJI TOUWA"
+msgid "I told you to <CLT 03>tell the truth<CLT>, not spew\n"
+"more of your lies!"
+msgstr ""
+
+#. もういい…話は終わりだ。
+#. さっさとコントローラーをぶっ壊せ。
+msgctxt "0043 | HAIJI TOUWA"
+msgid "Enough of this. No more talk,\n"
+"destroy that controller right now!"
+msgstr ""
+
+#. …え？　え？
+msgctxt "0044 | KOMARU NAEGI"
+msgid "Huh?"
+msgstr ""
+
+#. おい、どうした…！
+#. まさか、こんなガキの話を信じる訳じゃねーよな？
+msgctxt "0045 | HAIJI TOUWA"
+msgid "Hey, hey what are you doing? Don't tell me\n"
+"you seriously trust what this kid said..."
+msgstr ""
+
+#. ………………
+msgctxt "0046 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+

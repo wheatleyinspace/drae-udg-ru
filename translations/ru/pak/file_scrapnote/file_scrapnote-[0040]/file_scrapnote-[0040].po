@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 01.01.2027\n"
+"PO-Revision-Date: 2027-01-01 19:04\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/pak/file_scrapnote/file_scrapnote-[0040]/file_scrapnote-[0040].po\n"
+"X-Crowdin-File-ID: 2731\n"
+
+#. “絶望”と“塔和”の衝突は近い？
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "The war between \"Despair\" and \"Towa\" is near?"
+msgstr ""
+
+#. “超高校級の絶望”と塔和グループの全面衝突が
+#. 近いのではと、一部関係者筋の間で噂されている。
+#. “人類史上最大最悪の絶望的事件”が勃発してから、
+#. ただでさえ塔和グループは“絶望”に
+#. 対抗する為の活動を数多く行ってきた。
+msgctxt "0002 | EMPTY SPEAKER"
+msgid "It has been rumored that a full-on war between\n"
+"the \"Ultimate Despairs\" and Towa Group is\n"
+"drawing near. Ever since the incident, Towa Group\n"
+"has been doing everything it can to counteract\n"
+"the despair."
+msgstr ""
+
+#. なんの思惑があってか、“超高校級の絶望”は
+#. 塔和グループ・塔和シティを攻め込む事はしなかったが
+#. いつまでもこう着状態が続くとは考え辛い。
+#. 塔和シティに“超高校級の絶望”が攻め込んで来るのも
+#. 時間の問題であろう。
+#. そうなる前に“あの事件”が収束する事を切に願う。
+msgctxt "0003 | EMPTY SPEAKER"
+msgid "We can't really know what they're thinking, but\n"
+"the Ultimate Despairs didn't attack Towa Group\n"
+"and Towa City. But it's hard to imagine that will\n"
+"be the case forever. This stalemate can't\n"
+"continue. It's only a matter of time until\n"
+"the Ultimate Despairs show their true colors.\n\n"
+"Before then, we dearly hope this incident is over."
+msgstr ""
+

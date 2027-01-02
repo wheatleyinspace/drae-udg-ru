@@ -1,0 +1,127 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:58\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e17_011_000/e17_011_000.po\n"
+"X-Crowdin-File-ID: 2221\n"
+
+#. JAPANESE LINE NOT FOUND
+msgctxt "0001 | EMPTY SPEAKER"
+msgid "[EMPTY_LINE]"
+msgstr ""
+
+#. ………………
+msgctxt "0002 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. ………………
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. ………………
+msgctxt "0004 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. ………………
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. …いる？
+msgctxt "0006 | KOMARU NAEGI"
+msgid "...You want it?"
+msgstr ""
+
+#. い、いらないわよっ！
+msgctxt "0007 | TOUKO FUKAWA"
+msgid "O-Of course not!"
+msgstr ""
+
+#. そんなクソ本なんか読まなくったって、
+#. 自力で白夜様と結ばれてみせるものっ！
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "What a stupid book! Everything will turn out fine\n"
+"between me and Master! He'll wait for me!"
+msgstr ""
+
+#. <CLT 03>『自分だけは大丈夫だなんて思っていませんか？』<CLT>
+msgctxt "0009 | KOMARU NAEGI"
+msgid "<CLT 03>\"Think everything is going to turn out fine?\"<CLT>"
+msgstr ""
+
+#. うぐっ！
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "Ugh!"
+msgstr ""
+
+#. <CLT 03>『後悔してからでは遅いのです。<CLT>
+#. <CLT 03>御曹司は待ってくれません。』<CLT>
+msgctxt "0011 | KOMARU NAEGI"
+msgid "<CLT 03>\"Act before it's too late. That son of a\n"
+"noble family isn't going to wait for you.\"<CLT>"
+msgstr ""
+
+#. うぐぐぐっ！
+msgctxt "0012 | TOUKO FUKAWA"
+msgid "Ughhh!"
+msgstr ""
+
+#. …いいの？
+msgctxt "0013 | KOMARU NAEGI"
+msgid "...So you sure you don't want this?"
+msgstr ""
+
+#. 余計なお世話だって言ってるじゃない！
+#. そんなクソ本、刑務所に入れられたって読まないわよ！
+msgctxt "0014 | TOUKO FUKAWA"
+msgid "I said I don't want it! Even if I were locked in\n"
+"jail, I wouldn't read that garbage!"
+msgstr ""
+
+#. ならいいんだけど…
+msgctxt "0015 | KOMARU NAEGI"
+msgid "Okay, if you say so..."
+msgstr ""
+
+#. ………………
+msgctxt "0016 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. …出版社は？
+msgctxt "0017 | TOUKO FUKAWA"
+msgid "...So who's the publisher?"
+msgstr ""
+
+#. …何？
+msgctxt "0018 | KOMARU NAEGI"
+msgid "What's that?"
+msgstr ""
+
+#. そ、そのクソ本が、
+#. どこのクソ出版社から出てるか聞いてるのよぉっ！
+msgctxt "0019 | TOUKO FUKAWA"
+msgid "I-I'm asking what kind of awful publisher would\n"
+"print this nonsense!"
+msgstr ""
+
+#. ………………
+msgctxt "0020 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+

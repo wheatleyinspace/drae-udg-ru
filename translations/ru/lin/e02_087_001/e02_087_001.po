@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:53\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e02_087_001/e02_087_001.po\n"
+"X-Crowdin-File-ID: 1731\n"
+
+#. ………………
+msgctxt "0001 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. ………………
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "..."
+msgstr ""
+
+#. ねぇ、おまる…ちょっといい？
+msgctxt "0003 | TOUKO FUKAWA"
+msgid "Hey, Omaru... Got a second?"
+msgstr ""
+
+#. ………………
+msgctxt "0004 | KOMARU NAEGI"
+msgid "..."
+msgstr ""
+
+#. …何？
+msgctxt "0005 | KOMARU NAEGI"
+msgid "...What?"
+msgstr ""
+
+#. え、えっと…
+#. 未来機関の事…なんだけど…
+msgctxt "0006 | TOUKO FUKAWA"
+msgid "U-Um, about Future Foundation..."
+msgstr ""
+
+#. わっ！　何っ！？
+msgctxt "0007 | KOMARU NAEGI"
+msgid "Wh--!? What!?"
+msgstr ""
+
+#. エ、エレベーターが…止まったみたいね。
+msgctxt "0008 | TOUKO FUKAWA"
+msgid "L-Looks like the elevator stopped..."
+msgstr ""
+
+#. なんでっ！？　どうしてこんな所でっ！？
+msgctxt "0009 | KOMARU NAEGI"
+msgid "Why!? Why here!?"
+msgstr ""
+
+#. と、とりあえず…扉をこじ開けるわよ！
+msgctxt "0010 | TOUKO FUKAWA"
+msgid "L-Let's just force open the door!"
+msgstr ""
+
+#. う、うん…！
+msgctxt "0011 | KOMARU NAEGI"
+msgid "Y-Yeah!"
+msgstr ""
+

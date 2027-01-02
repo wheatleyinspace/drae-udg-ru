@@ -1,0 +1,52 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: draeudg-RU\n"
+"Report-Msgid-Bugs-To: your_email\n"
+"POT-Creation-Date: 10.12.2026\n"
+"PO-Revision-Date: 2027-01-01 18:59\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: draeudg-RU\n"
+"X-Crowdin-Project-ID: 968313\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /main/source/lin/e52_101_001/e52_101_001.po\n"
+"X-Crowdin-File-ID: 2331\n"
+
+#. いったん、さっきホテルから出た所まで、
+#. 戻った方がいいわね…
+msgctxt "0001 | TOUKO FUKAWA"
+msgid "I-It might be better if we go back to where we\n"
+"came out of that hotel before..."
+msgstr ""
+
+#. さっきはまっすぐ橋に来たけど…
+#. 反対方向にも道が続いてたはずよ。
+msgctxt "0002 | TOUKO FUKAWA"
+msgid "We went straight for the bridge last time. There\n"
+"should be a path going the opposite way."
+msgstr ""
+
+#. じゃあ、そっちに行ってみようか。
+msgctxt "0003 | KOMARU NAEGI"
+msgid "Then let's go over there."
+msgstr ""
+
+#. また、この廃墟に入るの…？
+#. あんたって…廃墟マニア？
+msgctxt "0004 | TOUKO FUKAWA"
+msgid "Are we going back to the ruined building\n"
+"again? What are you, a ruin enthusiast!?"
+msgstr ""
+
+#. また崩れるかもしれないし…
+#. あんまり近付かない方がいいわよ。
+msgctxt "0005 | TOUKO FUKAWA"
+msgid "It might collapse further... It's better if\n"
+"we don't get too close."
+msgstr ""
+
